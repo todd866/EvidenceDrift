@@ -10,6 +10,10 @@ In 41 papers the posted data cannot be the patients the paper describes, or do n
 156 findings about printed numbers were checked again. 146 hold, though 88 of our own pages needed a correction. 8 turned out not to be errors in the paper. 2 concern only the copy at PubMed Central, not the paper. 4 of them are in the first list too.
 <!-- /counts -->
 
+## What could a warning system have known?
+
+[Could the warning have predicted the retraction?](evaluation/warnings.md) Using the files available at the end of 2024 and 2025, none of 251 recent warnings had a recorded retraction in the following year. Rebuilding the same comparison from a later file gives 37 of 317. For 35 of those papers the archive added the warning and the retraction in the same update.
+
 ## Safety reviews checked against the trials
 
 [The trial recorded 35 cases. The revised table says 17.](evaluation/glucose.md) Seventeen was the percentage. We traced ten high-grade comparisons back to the trials. Seven conflict with source tables. Even when the figures agree, two trials show why the choice between a blood test and a reported event matters.
