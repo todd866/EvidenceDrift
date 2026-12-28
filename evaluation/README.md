@@ -2,6 +2,8 @@
 
 A wrong number in one table can be copied into a review and then into a guideline. The first table shows where some of the numbers in this repository went. The second lists quick checks that catch most errors of this kind.
 
+[How a retraction can look like an erratum](notice_types.md) compares four ways of finding the same 940 retracted health science papers. A separate check follows 12 citations to withdrawn oncology abstracts.
+
 [Who got better?](followup.md) A fall of 107 cases hides 219 people leaving the symptomatic group and 112 entering it. Two pooled estimates tell us even less about individual outcomes.
 
 [Three safety checks](safety.md) trace the people, events and denominators behind pooled estimates.
