@@ -12,6 +12,8 @@ In 41 papers the posted data cannot be the patients the paper describes, or do n
 
 ## Safety reviews checked against the trials
 
+[The trial recorded 35 cases. The revised table says 17.](evaluation/glucose.md) Seventeen was the percentage. We traced ten high-grade comparisons back to the trials. Seven conflict with source tables. Even when the figures agree, two trials show why the choice between a blood test and a reported event matters.
+
 [When the placebo count went from 1 to 137](evaluation/endpoint_pairs.md). A cancer trial recorded two severe glucose elevations among 137 people on placebo. A dataset put all 137 in the event column. A later paper flagged that outcome for possible publication bias. With the other nine comparisons fixed, every informative pair of severe-event counts compatible with the trial’s totals clears the flag.
 
 [How nine trials passed a ten-trial minimum](evaluation/ten_trials.md). A review of the antipsychotic cariprazine contributed 18 dose comparisons. Several used the same placebo patients. Counting each placebo group once recovers the original review’s 4,324 participants and its estimate for stopping treatment because of side effects.
