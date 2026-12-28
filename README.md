@@ -10,6 +10,10 @@ In 41 papers the posted data cannot be the patients the paper describes, or do n
 156 findings about printed numbers were checked again. 146 hold, though 88 of our own pages needed a correction. 8 turned out not to be errors in the paper. 2 concern only the copy at PubMed Central, not the paper. 4 of them are in the first list too.
 <!-- /counts -->
 
+## Safety reviews checked against the trials
+
+[Four people had 27 serious events between them.](evaluation/safety.md) Counting affected people instead of events moved an eleven-trial confidence interval across one. Two more checks trace a placebo count and a pair of mismatched trial populations. These three cases sit outside the two lists above.
+
 ## Papers their own posted data contradict
 
 Worst first, by how completely the paper falls. Each page gives the rows and columns, the results with each person counted once, what holds, and how to see it in a spreadsheet.
