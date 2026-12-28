@@ -16,7 +16,7 @@ def get(endpoint, params, validate):
         "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
         + endpoint
         + ".fcgi?"
-        + parse.urlencode(dict(db="pubmed", tool="sheettrace", **params))
+        + parse.urlencode(dict(db="pubmed", tool="sheettrace", **params), doseq=True)
     )
     for attempt in range(6):
         time.sleep(0.52 * 2**attempt)
