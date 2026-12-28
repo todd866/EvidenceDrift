@@ -12,6 +12,8 @@ In 41 papers the posted data cannot be the patients the paper describes, or do n
 
 ## Safety reviews checked against the trials
 
+[When the placebo count went from 1 to 137](evaluation/endpoint_pairs.md). A cancer trial recorded two severe glucose elevations among 137 people on placebo. A dataset put all 137 in the event column. A later paper flagged that outcome for possible publication bias. With the other nine comparisons fixed, every informative pair of severe-event counts compatible with the trial’s totals clears the flag.
+
 [How nine trials passed a ten-trial minimum](evaluation/ten_trials.md). A review of the antipsychotic cariprazine contributed 18 dose comparisons. Several used the same placebo patients. Counting each placebo group once recovers the original review’s 4,324 participants and its estimate for stopping treatment because of side effects.
 
 [One trial on both sides of a comparison](evaluation/trial_checks.md). A diabetes trial carries its own registration number in one row and a liver cancer trial’s number in another. We also checked the direction of 277 tests for missing evidence.
