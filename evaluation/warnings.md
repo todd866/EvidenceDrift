@@ -4,6 +4,8 @@ Take the papers with a recent expression of concern at the end of 2024. How many
 
 **The archived files give 0 of 251. A later edition gives 37 of 317.** All 37 apparent successes came from warnings absent from the original list. The historical dates on those warnings still put them inside the prediction window.
 
+The [independent PubMed comparison](pubmed.md) found 22 retractions among 467 paired papers with warnings and none among their controls. The source a reader searched made a difference.
+
 For **35 of those 37 papers**, one update to the archive added both the concern and the retraction under the paper's DOI. Their published notice dates were a median of **275 days apart**. An AI evaluated on those dates alone could appear to give months of warning using a record that arrived in the same update as the outcome.
 
 ## Change one input at a time

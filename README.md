@@ -12,6 +12,8 @@ In 41 papers the posted data cannot be the patients the paper describes, or do n
 
 ## What could a warning system have known?
 
+[Which papers carried a warning before retraction?](evaluation/pubmed.md) In 467 pairs from the same journal and year, 22 papers with a concern gained a retraction notice the next year, versus none of their controls. Across the full PubMed archives, only 69 of 5,109 newly linked retractions had an earlier concern on file.
+
 [Could the warning have predicted the retraction?](evaluation/warnings.md) Using the files available at the end of 2024 and 2025, none of 251 recent warnings had a recorded retraction in the following year. Rebuilding the same comparison from a later file gives 37 of 317. For 35 of those papers the archive added the warning and the retraction in the same update.
 
 ## Safety reviews checked against the trials
