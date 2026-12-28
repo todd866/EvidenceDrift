@@ -4,6 +4,8 @@ A wrong number in one table can be copied into a review and then into a guidelin
 
 [Three safety checks](safety.md) trace the people, events and denominators behind pooled estimates.
 
+[How nine trials passed a ten-trial minimum](ten_trials.md) follows shared controls from an antipsychotic review into a study of publication bias. [One trial on both sides](trial_checks.md) checks registration records and the direction of one-sided tests.
+
 ## When one trial appears in several comparisons
 
 [Compare all pairings that use each source at most once](source_pairs.md). The check reports which choices give the smallest and largest pooled estimates, with equal and precision weights.
