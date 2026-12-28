@@ -6,6 +6,8 @@ A wrong number in one table can be copied into a review and then into a guidelin
 
 [Could the warning have predicted the retraction?](warnings.md) Holding the calendar dates fixed and changing the database edition turns 0 of 251 into 37 of 317.
 
+[Which papers carried a warning before retraction?](pubmed.md) Compare the same journals and check the warning links against archived PubMed records.
+
 [The trial recorded 35 cases. The revised table says 17.](glucose.md) A percentage entered as a count, grade labels exchanged, and two ways of measuring high blood glucose.
 
 The [retraction checker](notice_links.py) follows both Crossref link directions. A notice can point to a paper, a paper can point back to a notice, and sometimes both use one DOI. The checker counts each affected DOI once and separates title labels from metadata. A missing link can also mean the other record was outside the search. Read the notice before drawing conclusions about what went wrong.
