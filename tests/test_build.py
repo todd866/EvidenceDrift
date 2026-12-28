@@ -44,6 +44,15 @@ class PublicPages(unittest.TestCase):
 
     def test_every_proof_is_used_by_a_page(self):
         used = {r["lean"]["file"] for r in self.rows if r["lean"]}
+        # Evaluation pages are authored directly, outside the numbered case index.
+        for page in (build.ROOT / "evaluation").glob("*.md"):
+            text = page.read_text(encoding="utf8")
+            for name, file, line in re.findall(
+                r"\[`(\w+)`\]\(\.\./lean/(\w+\.lean)#L([1-9]\d*)\)", text
+            ):
+                proof = (build.ROOT / "lean" / file).read_text(encoding="utf8").splitlines()
+                self.assertRegex(proof[int(line) - 1], rf"^theorem {re.escape(name)}\b", page.name)
+                used.add(file)
         self.assertEqual(used, {p.name for p in (build.ROOT / "lean").glob("*.lean")})
 
     def test_only_what_holds_is_exported(self):

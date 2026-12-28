@@ -12,6 +12,10 @@ In 41 papers the posted data cannot be the patients the paper describes, or do n
 
 ## Safety reviews checked against the trials
 
+[How nine trials passed a ten-trial minimum](evaluation/ten_trials.md). A review of the antipsychotic cariprazine contributed 18 dose comparisons. Several used the same placebo patients. Counting each placebo group once recovers the original review’s 4,324 participants and its estimate for stopping treatment because of side effects.
+
+[One trial on both sides of a comparison](evaluation/trial_checks.md). A diabetes trial carries its own registration number in one row and a liver cancer trial’s number in another. We also checked the direction of 277 tests for missing evidence.
+
 [Four people had 27 serious events between them.](evaluation/safety.md) Counting affected people instead of events moved an eleven-trial confidence interval across one. Two more checks trace a placebo count and a pair of mismatched trial populations. These three cases sit outside the two lists above.
 
 ## Papers their own posted data contradict
