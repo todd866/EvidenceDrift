@@ -38,6 +38,35 @@ def interval(p, v):
     return tuple(round(x, 2) for x in (p, p - Z * sqrt(v), p + Z * sqrt(v)))
 
 
+def compare_row(printed, *, sample, percent, events=None, same_endpoint):
+    """Test rival explanations after checking endpoint, visit and subgroup.
+
+    A two-decimal point and its two limits can match more than one input.
+    Keep all matches. A candidate count needs follow-up even when unique.
+    """
+    if not isinstance(sample, int) or sample <= 0 or not 0 <= percent <= 100:
+        raise ValueError("invalid denominator or percentage")
+    if events is not None and (
+        not isinstance(events, int) or not 0 <= events <= sample
+    ):
+        raise ValueError("invalid event count")
+    if len(printed) != 3 or not printed[1] <= printed[0] <= printed[2]:
+        raise ValueError("expected point and limits")
+    modes = {}
+    if events is not None:
+        modes["reported_events"] = events / sample
+    if same_endpoint:
+        modes["rate"] = percent / 100
+        if percent <= sample:
+            modes["percent_as_count"] = percent / sample
+    matches = tuple(
+        name
+        for name, p in modes.items()
+        if interval(p, p * (1 - p) / sample) == tuple(printed)
+    )
+    return matches
+
+
 def replay(table, *, as_events):
     if len(table) < 2 or any(not (0 < x < 100 and n > 0) for x, n in table):
         raise ValueError("expected percentages and positive sample sizes")
