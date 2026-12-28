@@ -4,6 +4,8 @@ A wrong number in one table can be copied into a review and then into a guidelin
 
 [Three safety checks](safety.md) trace the people, events and denominators behind pooled estimates.
 
+[When the placebo count went from 1 to 137](endpoint_pairs.md) traces a high-grade event count and a comparison that measures restlessness differently in each arm.
+
 [How nine trials passed a ten-trial minimum](ten_trials.md) follows shared controls from an antipsychotic review into a study of publication bias. [One trial on both sides](trial_checks.md) checks registration records and the direction of one-sided tests.
 
 ## When one trial appears in several comparisons
