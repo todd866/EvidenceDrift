@@ -10,7 +10,13 @@ In 41 papers the posted data cannot be the patients the paper describes, or do n
 156 findings about printed numbers were checked again. 146 hold, though 88 of our own pages needed a correction. 8 turned out not to be errors in the paper. 2 concern only the copy at PubMed Central, not the paper. 4 of them are in the first list too.
 <!-- /counts -->
 
+## When a percentage becomes a count
+
+[A cohort of 273,618 people goes from 15.49% in a table to 0.00 in a forest plot](evaluation/review_inputs.md). Treating each percentage as a number of events reproduces all nine estimates, 18 interval limits and nine weights. In a separate review, removing a retracted study changes a reconstructed three-year symptom estimate from 19.9% to 28.4%.
+
 ## What could a warning system have known?
+
+[Where would ten checks in a hundred find the most later retractions?](evaluation/journal_history.md) In a historical test of 1.24 million papers without an earlier warning, ranking by a journal's recent retraction rate reached 39.9% of later retractions. After removing the journal with the most later events it reached 24.9%.
 
 [Which papers carried a warning before retraction?](evaluation/pubmed.md) In 467 pairs from the same journal and year, 22 papers with a concern gained a retraction notice the next year, versus none of their controls. Across the full PubMed archives, only 69 of 5,109 newly linked retractions had an earlier concern on file.
 
