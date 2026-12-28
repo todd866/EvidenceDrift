@@ -4,6 +4,8 @@ A wrong number in one table can be copied into a review and then into a guidelin
 
 [How a retraction can look like an erratum](notice_types.md) compares four ways of finding the same 940 retracted health science papers. A separate check follows 12 citations to withdrawn oncology abstracts.
 
+[Following the 940 papers into reviews](pcos_homa.md) found a retracted trial in a contraceptive analysis. [Checking the trial lists and counting patients](uterotonics.md) shows why two reviews published on the same day used different evidence about bleeding after delivery.
+
 [Who got better?](followup.md) A fall of 107 cases hides 219 people leaving the symptomatic group and 112 entering it. Two pooled estimates tell us even less about individual outcomes.
 
 [Three safety checks](safety.md) trace the people, events and denominators behind pooled estimates.

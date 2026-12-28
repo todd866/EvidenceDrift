@@ -24,6 +24,10 @@ In 41 papers the posted data cannot be the patients the paper describes, or do n
 
 ## Safety reviews checked against the trials
 
+[How many women had a side effect?](evaluation/uterotonics.md) Six trials with 1,124 participants generated 3,652 symptom entries. The same counts fit opposite answers about which group had more women with symptoms. Restricting the question to nausea or headache recovers an answer.
+
+[A retracted trial supplied 14% of the weight.](evaluation/pcos_homa.md) One estimate of change in insulin resistance falls from 0.96 to 0.69 without two age groups from that trial. Its confidence interval now includes zero.
+
 [The trial recorded 35 cases. The revised table says 17.](evaluation/glucose.md) Seventeen was the percentage. We traced ten high-grade comparisons back to the trials. Seven conflict with source tables. Even when the figures agree, two trials show why the choice between a blood test and a reported event matters.
 
 [When the placebo count went from 1 to 137](evaluation/endpoint_pairs.md). A cancer trial recorded two severe glucose elevations among 137 people on placebo. A dataset put all 137 in the event column. A later paper flagged that outcome for possible publication bias. With the other nine comparisons fixed, every informative pair of severe-event counts compatible with the trial’s totals clears the flag.
