@@ -4,6 +4,10 @@ A wrong number in one table can be copied into a review and then into a guidelin
 
 [Three safety checks](safety.md) trace the people, events and denominators behind pooled estimates.
 
+[When 15.49% appears as zero](review_inputs.md) follows a percentage into a prevalence plot, a retraction into a second plot, and a mismatched reference into an imaging review.
+
+[Where would ten checks in a hundred find the most later retractions?](journal_history.md) A test on separate publication cohorts measures how much a handful of journals affect the result.
+
 [Could the warning have predicted the retraction?](warnings.md) Holding the calendar dates fixed and changing the database edition turns 0 of 251 into 37 of 317.
 
 [Which papers carried a warning before retraction?](pubmed.md) Compare the same journals and check the warning links against archived PubMed records.
