@@ -4,6 +4,10 @@ A wrong number in one table can be copied into a review and then into a guidelin
 
 [Three safety checks](safety.md) trace the people, events and denominators behind pooled estimates.
 
+## When one trial appears in several comparisons
+
+[Compare all pairings that use each source at most once](source_pairs.md). The check reports which choices give the smallest and largest pooled estimates, with equal and precision weights.
+
 ## Where they went
 
 | Wrong number | Who repeated it |
