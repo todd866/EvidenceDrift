@@ -4,6 +4,8 @@ A cancer trial recorded high blood glucose in **34 of 137** people taking placeb
 
 A [later paper on publication bias](https://link.springer.com/article/10.1186/s12916-024-03707-2) used that row. Its test asks whether smaller trials tend to report less harm. This outcome crossed the paper's threshold. It falls below the required strength of evidence for **every** informative pair of high-grade counts compatible with the trial's all-grade totals, holding nine other comparisons fixed.
 
+We then [checked the other nine comparisons](glucose.md). Four pairs of grades are reversed, a fifth fits a reversal after rounding, and one trial's percentages appear as counts. The follow-up varies the one unresolved trial over every possible pair of counts.
+
 ## Following the same trial through four records
 
 | Record | Active | Placebo |
