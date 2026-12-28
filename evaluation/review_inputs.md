@@ -40,6 +40,16 @@ The [numerical fit](three_years.py) reproduces both printed panels' estimates, i
 
 One other row needs source data. Figure 2a and Table 2 give 33/111 (29.7%) for reference 10. Its [primary abstract](https://pubmed.ncbi.nlm.nih.gov/38572864/) describes 613 people followed at three years and reports 39.80% with at least one symptom. We have not established the basis of the 111-person subset.
 
+## What happened in the wider screen?
+
+We screened 8,035 review records for tables reporting percentages alongside potential prevalence plots. Of 1,060 candidate graphics in 429 reviews, 1,057 returned text from optical character recognition. Only 343 graphics in 155 reviews gave at least three distinct two-decimal triples of estimate and limits and at least three table rows with candidate denominators and percentages.
+
+Allowing a percentage from any column of the row to stand for events yielded 32 graphics in 16 reviews with three or more numerical matches. Requiring a shared word between the first two cells and the figure's study label reduced this to three reviews. Shifting those labels by one eligible row left zero at that threshold. This is a check on linkage, with no random sampling or claim of a calibrated error rate.
+
+**Two of the three were false alarms.** In a [kidney injury review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7723763/), one row reports 7.4% with diabetes and 6 kidney injuries among 1,099 people. Either 7.4 or 6 divided by 1,099 reproduces the plotted 0.01 (0.00–0.01) under a simple normal approximation. The [plot](https://pmc-oa-opendata.s3.amazonaws.com/PMC7723763.1/gr1_lrg.jpg) explicitly uses 6. The other review's [arrhythmia table](https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2021.795750/full) likewise supplies event counts that explain the [plotted results](https://pmc-oa-opendata.s3.amazonaws.com/PMC8814312.1/fcvm-08-795750-g0002.jpg). All seven flagged rows across those two reviews match the relevant event counts in the [control checks](../tests/test_unit_controls.py).
+
+Only the already known mental health plot survived this check. Rounding, other interval models, image quality, missing labels and tables without explicit percent signs all limit detection. The result cannot estimate the frequency of unit errors. The [follow-up](followup.md) traces the conflicting summary into a national evidence assessment.
+
 ## A citation can point to the wrong study
 
 The [brain-imaging review](https://academic.oup.com/braincomms/article/7/5/fcaf315/8242808) lists 15 people with chronic fatigue syndrome and 13 controls performing a reading task. Its [reference 68](https://pubmed.ncbi.nlm.nih.gov/26310381/) is a study of reward processing in children with a different diagnosis. It was [retracted in 2023](https://pubmed.ncbi.nlm.nih.gov/37802696/). A [different paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC4589845/) matches the task and both group sizes. A miscitation could explain the row. The published tables alone cannot establish which brain coordinates were used.
