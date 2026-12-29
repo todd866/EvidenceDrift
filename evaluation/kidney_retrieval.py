@@ -30,7 +30,7 @@ def queries():
     ]
 
 
-def panel(paras, targets, b=0.75, radius=0):
+def rankings(paras, targets, b=0.75, radius=0):
     bags = [
         Counter(terms(" ".join(paras[max(i - radius, 0) : i + radius + 1])))
         for i in range(len(paras))
@@ -59,7 +59,12 @@ def panel(paras, targets, b=0.75, radius=0):
             )
 
         ranked = sorted(range(n), key=score, reverse=True)
-        yield q, ranked[0], match(ranked[:1]), match(ranked[:5])
+        yield q, ranked[:5], match(ranked[:1]), match(ranked[:5])
+
+
+def panel(paras, targets, b=0.75, radius=0):
+    for q, ranked, first, five in rankings(paras, targets, b, radius):
+        yield q, ranked[0], first, five
 
 
 def paper(raw):

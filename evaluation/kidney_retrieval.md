@@ -12,6 +12,8 @@ The trial accepted people with eGFR from 20 to below 45 mL/min/1.73 m² regardle
 
 The hazard ratio of 0.72 appears correctly in section 14. Its 95% interval is 0.64–0.82. The 18% corresponds to the least favourable limit, while the point estimate gives 28%. We cannot establish why 18% was printed. From 432/3,304 versus 558/3,305, the crude relative risk reduction is about 22.6%. None of those measures is an 18% point estimate.
 
+Follow-up · [What Gemini answered](kidney_answers.md) · [What happened in an NHS appraisal](appraisal.md)
+
 ## A search experiment with one source
 
 We froze 24 queries after spotting the conflict and before running the rankings. A standard BM25 search scored the 1,678 body paragraphs in the same article. No query included an effect size or a filtration threshold.
