@@ -2,6 +2,8 @@
 
 A wrong number in one table can be copied into a review and then into a guideline. The first table shows where some of the numbers in this repository went. The second lists quick checks that catch most errors of this kind.
 
+[The appraisal](appraisal.md) traces the evidence behind a choice between drugs. [The subgroup calculation](intersection.md) shows exactly which event counts are missing. [The answer experiment](kidney_answers.md) measures what Gemini returned under four evidence conditions.
+
 [One guideline, two answers](kidney_retrieval.md) tests 24 queries against the same document. [Passage attribution](passage_recall.md) rechecks the original readings with deliberately mismatched trial titles.
 
 [How kidney events get counted](scored.md) compares two analyses of the same 10,584 people. [The missing decimal](guideline_changes.md) follows a safety figure through two editions. [What guidelines use](guideline_use.md) measures how often we could locate an actual trial comparison.

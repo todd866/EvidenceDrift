@@ -22,6 +22,8 @@ LeanScience traces published claims back to the data, recalculates the results a
 
 | What went wrong | What the audit found |
 |---|---|
+| [Two subgroup results, opposite answers at their intersection](evaluation/intersection.md) | Two tables reproduce every count used in the calculation. The difference reverses for people with both characteristics. |
+| [What did “similar” buy?](evaluation/appraisal.md) | In an NHS appraisal, 13 comparisons include equality. Only two intervals fit inside 0.80–1.25. Two tables repeat a separate error that moves a subgroup interval below one. |
 | [Adding the trial name made the search worse](evaluation/kidney_retrieval.md) | One guideline gives 18% and 28% for the same trial. Requiring a citation in the same paragraph drops the correct answer. |
 | [The same 10,584 people, two kidney results](evaluation/scored.md) | The event count rose from 89 to 223 when the investigators changed records. Lean bounds how many patients changed classification. |
 | [The missing decimal in a kidney guideline](evaluation/guideline_changes.md) | The placebo discontinuation rate changed from 0.6% to 6% between editions. Both cite the same table. |
