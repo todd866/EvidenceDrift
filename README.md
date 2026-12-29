@@ -23,6 +23,7 @@ Evidence Drift investigates how medical research goes wrong and how the errors s
 | What went wrong | What the audit found |
 |---|---|
 | [A diagnosis came from the wrong question](findings/ST-157.md) | A study of zinc and lung disease used a thyroid question to identify COPD. Its analysis turned 4,274 people into 67,502 observations. |
+| [Does metformin work better in Taiwan?](evaluation/metformin.md) | A cancer review changed what it measured when it crossed a border. It also counted the same 3,963 people twice. |
 | [Nine trials passed a ten-trial minimum](evaluation/ten_trials.md) | The screening code counted rows. Several doses shared the same placebo patients. |
 | [An abstract overstated a result](evaluation/citation_claims.md) | The combination treatment supposedly beat metformin alone on bone metastasis. Both groups had zero observed cases. Two later papers carried the comparison forward. |
 | [How hindsight inflated a warning system](evaluation/warnings.md) | A later archive made 37 retractions look predictable. The original files showed zero. For 35 of those papers the warning and retraction entered the archive together. |
