@@ -65,7 +65,7 @@ def fetch(keys, path):
                 Request(
                     u,
                     headers={
-                        "User-Agent": "SheetTrace/1.0 (https://github.com/todd866/SheetTrace-public)"
+                        "User-Agent": "EvidenceDrift/1.0 (https://github.com/todd866/EvidenceDrift)"
                     },
                 ),
                 timeout=60,

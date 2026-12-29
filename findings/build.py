@@ -10,7 +10,7 @@ from urllib.parse import unquote
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-REPO = "https://github.com/todd866/SheetTrace-public"
+REPO = "https://github.com/todd866/EvidenceDrift"
 BASE = REPO + "/blob/main/findings/"
 FIRST = REPO + "/blob/b40bf92707a00fcc693c976ef7af7f4ab97a7c4c/findings/"
 FIELDS = (
@@ -304,7 +304,7 @@ def feeds(rows):
             table.writerow(
                 dict(
                     doi=p["doi"], finding_url=url, title=p.get("title", ""), journal=p.get("journal", ""), year=p.get("year", ""),
-                    severity=p["matters"], review="two AI systems, no person yet", reviewed_on=r["checked"], source="SheetTrace",
+                    severity=p["matters"], review="two AI systems, no person yet", reviewed_on=r["checked"], source="Evidence Drift",
                     added="2026-12-22" if is_case(r) else "2026-12-21", repo_url=REPO, finding=about(r, p), card_markdown=f"[{r['id']}]({url}) · {r['title']}. {about(r, p)}",
                 )
             )
@@ -333,10 +333,10 @@ def render():
     files[HERE / "README.md"] = listing(rows)
     for r in rows:
         files[HERE / (r["id"] + ".md")] = page(r, rows)
-    front = (ROOT / "README.md").read_text(encoding="utf8")
+    front = (ROOT / "CASEBOOK.md").read_text(encoding="utf8")
     for tag, body in (("data", data_list(rows)), ("top", top(rows)), ("counts", summary(rows))):
         front = re.sub(rf"(<!-- {tag} -->\n).*?(<!-- /{tag} -->)", lambda m: m[1] + body + "\n" + m[2], front, flags=re.S)
-    files[ROOT / "README.md"] = front
+    files[ROOT / "CASEBOOK.md"] = front
     return files
 
 
