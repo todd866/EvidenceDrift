@@ -22,6 +22,8 @@ LeanScience traces published claims back to the data, recalculates the results a
 
 | What went wrong | What the audit found |
 |---|---|
+| [The same 10,584 people, two kidney results](evaluation/scored.md) | The event count rose from 89 to 223 when the investigators changed records. Lean bounds how many patients changed classification. |
+| [The missing decimal in a kidney guideline](evaluation/guideline_changes.md) | The placebo discontinuation rate changed from 0.6% to 6% between editions. Both cite the same table. |
 | [A treatment comparison loses its control group](evaluation/response_plot.md) | In a retracted cancer review, the lowest point on a plot labelled OR has the largest odds ratio. All four points track one arm alone. |
 | [Which trials get heard?](evaluation/trial_reach.md) | Trials below p = .05 made up 36% of a registry sample and 72% of trial–citation pairs. The pattern differed by lead sponsor. |
 | [Which trial results can a machine find?](evaluation/channels.md) | Following publication links raised the share of trials with p below .05 from 36% to 46% in a registry subset. [A COVID-19 trial](evaluation/panamo.md) shows which analysis regulators used. |

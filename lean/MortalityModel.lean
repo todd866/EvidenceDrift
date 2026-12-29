@@ -42,3 +42,19 @@ theorem swapPrecision (m u l k : Nat) (hk : 0 < k)
   boxAbove _ _ _ _ _ _ _ hm hu hl (scaleThree _ _ _ _ _ _ _ hk shiftedPrecision)
 
 end MortalityModel
+
+namespace MortalityModel
+
+-- SCORED. Integer units of 1/200 allow a half-unit of rounding
+-- around each published hundredth. Check both crossed intervals.
+theorem scoredNewCentre (m u l k : Nat) (hk : 0 < k)
+    (hm : m ≤ 125*k) (hu : u ≤ 217*k) (hl : 91*k ≤ l) :
+    m * m * u < l * (200*k) * (200*k) :=
+  boxBelow _ _ _ _ _ _ _ hm hu hl (scaleThree 125 125 217 91 200 200 k hk (by decide))
+
+theorem scoredNewPrecision (m u l k : Nat) (hk : 0 < k)
+    (hm : m ≤ 143*k) (hu : u ≤ 165*k) (hl : 95*k ≤ l) :
+    m * m * u < l * (200*k) * (200*k) :=
+  boxBelow _ _ _ _ _ _ _ hm hu hl (scaleThree 143 143 165 95 200 200 k hk (by decide))
+
+end MortalityModel

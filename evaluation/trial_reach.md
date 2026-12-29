@@ -1,5 +1,7 @@
 # Which trials get heard?
 
+**Follow-up** · [Which guideline passages actually use the trial result?](guideline_use.md)
+
 Draw one trial at random from [1,084 registry results](channels.md). The chance its primary p value falls below .05 is **36%**. Draw one of the 54,832 trial–paper pairs instead, counting each citing paper once per trial, and the chance rises to **72%**.
 
 Those are two different ways a machine could sample the same evidence. The patients and their outcomes did not change between draws. The index gave some trials thousands of chances to be seen and others none.
