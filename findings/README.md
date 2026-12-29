@@ -1,10 +1,10 @@
 # All findings, in order of consequence
 
-In 41 papers the posted data cannot be the patients the paper describes, or do not give the result it reports. Two separate checks agree on each, and in 28 of them the main result falls or the data cannot carry it.
+In 42 papers the posted data cannot be the patients the paper describes, or do not give the result it reports. Two separate checks agree on each, and in 28 of them the main result falls or the data cannot carry it.
 
 156 findings about printed numbers were checked again. 146 hold, though 88 of our own pages needed a correction. 8 turned out not to be errors in the paper. 2 concern only the copy at PubMed Central, not the paper. 4 of them are in the first list too. These counts say nothing about how common such errors are, because the papers were not a random sample.
 
-## Papers their own posted data contradict (37)
+## Papers their own posted data contradict (38)
 
 Worst first, by how completely the paper falls.
 
@@ -47,6 +47,7 @@ Worst first, by how completely the paper falls.
 | [ST-193](ST-193.md) | **One of 20 classes in a writing trial is pupils from two other classes.** All 14 pupils of teacher 4 also appear under teachers 2 and 5, in the same order, with at least 45 of 48 weekly scores the same. With other repeats, the 370 pupils are 343 to 346 and the 20 classes are 19. Taught pupils still write better than the control group. | Count this trial as 19 classes and about 345 pupils. Be careful with its claim that the gain grows over time. |
 | [ST-186](ST-186.md) | **38 of 89 dialysis patients carry other patients' ages.** Patients 52 to 89 have the same ages, to one decimal, and the same sex as patients 1 to 38, in the same order. Everything else about them differs. The table comparing the two arms at the start used these ages. The infection results do not use age or sex. | Do not rely on the comparison of age and sex between the arms. The infection results are not touched by this. |
 | [ST-194](ST-194.md) | **Half the women in a nerve block trial carry another woman's weight.** Weights repeat in unbroken blocks, the longest 17 women in a row. Heights repeat too, in other places. The painkiller dose in the file is calculated from weight, so it carries the same fault. The blood counts, which are the main result, are not copied. | Do not rely on the body size table or the exact remifentanil doses. The blood count results do not use them. |
+| [ST-195](ST-195.md) | **Every lab profile in a surgical trial appears in both treatment arms.** The workbook has 100 different study IDs. One lab panel is blank. The other 99 rows repeat the same sequence of 31 profiles over and over. Every profile appears under both sutures. The evidence concerns the laboratory columns alone. | Keep the handling scores separate. Reconstruct the lab comparison from the original laboratory records before relying on it. |
 
 ## Changes an answer that care or policy could rest on (4)
 

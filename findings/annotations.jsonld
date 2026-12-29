@@ -2785,6 +2785,20 @@
    "target": [
     "https://doi.org/10.1371/journal.pone.0315175"
    ]
+  },
+  {
+   "id": "https://github.com/todd866/LeanScience/blob/main/findings/ST-195.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The workbook has 100 different study IDs. One lab panel is blank. The other 99 rows repeat the same sequence of 31 profiles over and over. Every profile appears under both sutures. The evidence concerns the laboratory columns alone. https://github.com/todd866/LeanScience/blob/main/findings/ST-195.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12893-018-0377-4"
+   ]
   }
  ]
 }

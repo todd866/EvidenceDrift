@@ -5,7 +5,7 @@
 There are two lists. The first is papers whose own posted data cannot be the patients the paper describes: people entered twice, one group copied from another, a column that measures something else, or a headline result that the posted data do not give. The second is numbers printed in papers, mostly about COVID-19, that cannot all be right. Each entry gives the exact rows, table or figure, and says what still holds.
 
 <!-- counts -->
-In 41 papers the posted data cannot be the patients the paper describes, or do not give the result it reports. Two separate checks agree on each, and in 28 of them the main result falls or the data cannot carry it.
+In 42 papers the posted data cannot be the patients the paper describes, or do not give the result it reports. Two separate checks agree on each, and in 28 of them the main result falls or the data cannot carry it.
 
 156 findings about printed numbers were checked again. 146 hold, though 88 of our own pages needed a correction. 8 turned out not to be errors in the paper. 2 concern only the copy at PubMed Central, not the paper. 4 of them are in the first list too.
 <!-- /counts -->
@@ -86,6 +86,7 @@ Worst first, by how completely the paper falls. Each page gives the rows and col
 39. In a trial of writing lessons in 20 classes, one whole control class of 14 pupils is made of pupils from two other classes with a few scores changed, and the main result stands. [ST-193](findings/ST-193.md)
 40. In a dialysis trial, the last 38 of 89 patients have the ages of the first 38 in the same order, so its table of starting ages is not right, and the infection results do not use them. [ST-186](findings/ST-186.md)
 41. In a nerve block trial of 84 women, about 43 have the weight of another woman, once for 17 in a row, so its table of the groups at the start and its painkiller doses are unreliable, while its blood results stand. [ST-194](findings/ST-194.md)
+42. 99 rows of lab results contain 31 different profiles. All 31 occur on both sides of a randomised suture comparison. [ST-195](findings/ST-195.md)
 <!-- /data -->
 
 A double paste or a wrong table join would explain several of these files, and the pages say where. The data are still wrong.
