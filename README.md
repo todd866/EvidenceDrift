@@ -22,6 +22,7 @@ LeanScience traces published claims back to the data, recalculates the results a
 
 | What went wrong | What the audit found |
 |---|---|
+| [Adding the trial name made the search worse](evaluation/kidney_retrieval.md) | One guideline gives 18% and 28% for the same trial. Requiring a citation in the same paragraph drops the correct answer. |
 | [The same 10,584 people, two kidney results](evaluation/scored.md) | The event count rose from 89 to 223 when the investigators changed records. Lean bounds how many patients changed classification. |
 | [The missing decimal in a kidney guideline](evaluation/guideline_changes.md) | The placebo discontinuation rate changed from 0.6% to 6% between editions. Both cite the same table. |
 | [A treatment comparison loses its control group](evaluation/response_plot.md) | In a retracted cancer review, the lowest point on a plot labelled OR has the largest odds ratio. All four points track one arm alone. |
