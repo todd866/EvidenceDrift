@@ -2,6 +2,8 @@
 
 A wrong number in one table can be copied into a review and then into a guideline. The first table shows where some of the numbers in this repository went. The second lists quick checks that catch most errors of this kind.
 
+[How kidney events get counted](scored.md) compares two analyses of the same 10,584 people. [The missing decimal](guideline_changes.md) follows a safety figure through two editions. [What guidelines use](guideline_use.md) measures how often we could locate an actual trial comparison.
+
 [Which trials get heard?](trial_reach.md) follows 1,084 trials through 791 linked reports into systematic reviews and guidelines.
 
 [Trial visibility](channels.md) compares 29,009 randomised treatment trials. [Which analysis counted as the result?](panamo.md) follows one mortality comparison from the statistical plan to regulatory decisions and guidance.
