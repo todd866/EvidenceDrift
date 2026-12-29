@@ -58,7 +58,7 @@ def retrieve(url):
         time.sleep(0.29)
     with urlopen(
         Request(
-            url, headers={"User-Agent": "EvidenceDrift/1.0 publication metadata audit"}
+            url, headers={"User-Agent": "LeanScience/1.0 publication metadata audit"}
         ),
         timeout=19,
     ) as res:

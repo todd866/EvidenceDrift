@@ -37,10 +37,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-001.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-001.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/cpr.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/cpr.py",
     "covers": "the main numbers"
    }
   ],
@@ -87,10 +87,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-002.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-002.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/dhaka.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/dhaka.py",
     "covers": "the main numbers"
    }
   ],
@@ -147,14 +147,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-003.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-003.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/shanghai.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/shanghai.py",
     "covers": "table row 2, downloads the papers"
    }
   ],
@@ -204,10 +204,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-004.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-004.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/hospital.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/hospital.py",
     "covers": "the main numbers"
    }
   ],
@@ -232,7 +232,7 @@
   "matters_by_doi": {},
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-005.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-005.md",
   "calculation": [],
   "review": "Found by one AI system (OpenAI's Codex) and checked against the source by another (Anthropic's Claude). No person has checked it yet.",
   "cause": "unknown"
@@ -275,14 +275,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-006.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-006.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/arms.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/arms.py",
     "covers": "table rows 2 and 3, downloads the paper"
    }
   ],
@@ -327,10 +327,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-007.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-007.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/arms.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/arms.py",
     "covers": "the main numbers"
    }
   ],
@@ -370,14 +370,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-008.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-008.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/arms.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/arms.py",
     "covers": "the sums in table row 1, downloads the paper"
    }
   ],
@@ -427,14 +427,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-009.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-009.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/intervals.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/intervals.py",
     "covers": "deaths and their p-values, read from the PDF"
    }
   ],
@@ -500,14 +500,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-010.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-010.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/intervals.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/intervals.py",
     "covers": "table rows 4 to 6, downloads the papers"
    }
   ],
@@ -552,10 +552,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-011.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-011.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/outcomes.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/outcomes.py",
     "covers": "the main numbers"
    }
   ],
@@ -602,14 +602,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-012.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-012.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/icu.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/icu.py",
     "covers": "table row 2, downloads the papers"
    }
   ],
@@ -666,14 +666,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-013.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-013.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/rapid.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/rapid.py",
     "covers": "table rows 4 and 5, downloads the papers"
    }
   ],
@@ -731,10 +731,10 @@
    "10.1016/S2213-2600(22)00043-1"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-014.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-014.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/prone.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/prone.py",
     "covers": "the main numbers"
    }
   ],
@@ -784,10 +784,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-015.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-015.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/lsalt.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/lsalt.py",
     "covers": "the main numbers"
    }
   ],
@@ -854,14 +854,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-016.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-016.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/denominators.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/denominators.py",
     "covers": "table rows 1, 3 and 7; downloads the papers"
    }
   ],
@@ -911,14 +911,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-017.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-017.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/burnout.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/burnout.py",
     "covers": "part of table rows 2 and 3, downloads the paper"
    }
   ],
@@ -970,10 +970,10 @@
    "10.1371/journal.pone.0293476"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-018.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-018.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/bogota.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/bogota.py",
     "covers": "the main numbers"
    }
   ],
@@ -1013,10 +1013,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-019.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-019.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/archive.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/archive.py",
     "covers": "the main numbers"
    }
   ],
@@ -1077,14 +1077,14 @@
    "10.1371/journal.pmed.1002797"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-020.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-020.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/discharge.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/discharge.py",
     "covers": "table rows 1, 2 and 4, without the 0.2 to 0.8% in row 4; downloads the papers"
    }
   ],
@@ -1139,10 +1139,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-021.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-021.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/diary.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/diary.py",
     "covers": "the main numbers"
    }
   ],
@@ -1192,10 +1192,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-022.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-022.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/stroke.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/stroke.py",
     "covers": "the main numbers"
    }
   ],
@@ -1238,14 +1238,14 @@
   "trials": [
    "NCT04870606"
   ],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-023.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-023.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/duration.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/duration.py",
     "covers": "the same counts and the 0.025 entries, read from the registry"
    }
   ],
@@ -1300,10 +1300,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-024.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-024.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/metabolites.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/metabolites.py",
     "covers": "the main numbers"
    }
   ],
@@ -1357,14 +1357,14 @@
    "10.1371/journal.pone.0293476"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-025.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-025.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/support.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/support.py",
     "covers": "table rows 2 and 3; needs a download"
    }
   ],
@@ -1414,10 +1414,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-026.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-026.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/troponin.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/troponin.py",
     "covers": "the main numbers"
    }
   ],
@@ -1482,14 +1482,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-027.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-027.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/inspiration.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/inspiration.py",
     "covers": "the Figure 3C pool and other ways to correct it"
    }
   ],
@@ -1549,18 +1549,18 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-028.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-028.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/prone_units.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/prone_units.py",
     "covers": "table rows 1 and 3, also with other group sizes"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/prone_overlap.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/prone_overlap.py",
     "covers": "table row 5, the printed 0.60 only"
    }
   ],
@@ -1631,14 +1631,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-029.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-029.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/prone_overlap.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/prone_overlap.py",
     "covers": "table rows 2 to 5, except the HFNC subgroups"
    }
   ],
@@ -1698,14 +1698,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-030.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-030.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/transfer.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/transfer.py",
     "covers": "table rows 2 to 4, downloads the papers"
    }
   ],
@@ -1754,10 +1754,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-031.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-031.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/figure_pairs.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/figure_pairs.py",
     "covers": "the main numbers"
    }
   ],
@@ -1812,10 +1812,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-032.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-032.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/profile_overlap.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/profile_overlap.py",
     "covers": "the main numbers"
    }
   ],
@@ -1870,14 +1870,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-033.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-033.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/validation_bounds.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/validation_bounds.py",
     "covers": "averaging over ten runs, Table 2 only; downloads the paper"
    }
   ],
@@ -1945,14 +1945,14 @@
    "10.3389/fmed.2021.696976"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-034.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-034.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/cabins.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/cabins.py",
     "covers": "table row 4 and the interval in row 5"
    }
   ],
@@ -2004,10 +2004,10 @@
    "10.1016/j.phymed.2020.153242"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-035.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-035.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/trial_labels.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/trial_labels.py",
     "covers": "the main numbers"
    }
   ],
@@ -2065,10 +2065,10 @@
    "10.4014/jmb.2009.09029"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-036.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-036.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/mortality_rows.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/mortality_rows.py",
     "covers": "the main numbers"
    }
   ],
@@ -2131,10 +2131,10 @@
    "10.3389/fnut.2022.979667"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-037.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-037.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/vitamin_panels.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/vitamin_panels.py",
     "covers": "the main numbers"
    }
   ],
@@ -2184,10 +2184,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-038.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-038.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/icu_endpoints.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/icu_endpoints.py",
     "covers": "the main numbers"
    }
   ],
@@ -2237,10 +2237,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-039.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-039.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/ward_scores.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/ward_scores.py",
     "covers": "the main numbers"
    }
   ],
@@ -2290,10 +2290,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-040.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-040.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/icu_matches.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/icu_matches.py",
     "covers": "the main numbers"
    }
   ],
@@ -2351,10 +2351,10 @@
    "10.2139/ssrn.3771318"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-041.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-041.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/barcelona.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/barcelona.py",
     "covers": "the main numbers"
    }
   ],
@@ -2411,14 +2411,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-042.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-042.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/repeated_followup.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/repeated_followup.py",
     "covers": "Figure 5A and the second review"
    }
   ],
@@ -2479,10 +2479,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-043.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-043.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    }
   ],
@@ -2532,10 +2532,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-044.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-044.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/raas.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/raas.py",
     "covers": "the main numbers"
    }
   ],
@@ -2599,10 +2599,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-045.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-045.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/raas_influence.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/raas_influence.py",
     "covers": "the main numbers"
    }
   ],
@@ -2654,10 +2654,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-046.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-046.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/liver_tables.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/liver_tables.py",
     "covers": "the main numbers"
    }
   ],
@@ -2714,14 +2714,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-047.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-047.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/survival_reuse.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/survival_reuse.py",
     "covers": "matching adjusted rows in table rows 2 and 3"
    }
   ],
@@ -2778,10 +2778,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-048.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-048.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/limb_outcomes.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/limb_outcomes.py",
     "covers": "the main numbers"
    }
   ],
@@ -2845,14 +2845,14 @@
    "10.1016/j.jiph.2022.04.006"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-049.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-049.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/dose_labels.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/dose_labels.py",
     "covers": "the shifted vaccine labels in table row 3"
    }
   ],
@@ -2899,10 +2899,10 @@
    "10.1155/2021/3440714"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-050.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-050.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/cardiac_tables.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/cardiac_tables.py",
     "covers": "the main numbers"
    }
   ],
@@ -2947,10 +2947,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-051.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-051.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/valladolid.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/valladolid.py",
     "covers": "the main numbers"
    }
   ],
@@ -3012,14 +3012,14 @@
    "10.3390/ijerph18031174"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-052.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-052.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/admission_precision.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/admission_precision.py",
     "covers": "the four matching odds ratios and their narrow intervals"
    }
   ],
@@ -3064,14 +3064,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-053.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-053.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/worker_precision.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/worker_precision.py",
     "covers": "the 34 narrow intervals in table row 3"
    }
   ],
@@ -3133,14 +3133,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-054.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-054.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/pediatric_overlap.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/pediatric_overlap.py",
     "covers": "table rows 3 and 6, and the seven equal odds ratios in row 5"
    }
   ],
@@ -3193,10 +3193,10 @@
    "10.3389/fmed.2021.725265"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-055.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-055.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    }
   ],
@@ -3244,14 +3244,14 @@
    "10.1186/s12931-022-02166-8"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-056.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-056.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/ct_sensitivity.R",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/ct_sensitivity.R",
     "covers": "the pooled rates in table rows 2 and 3, refitted in R"
    }
   ],
@@ -3296,10 +3296,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-057.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-057.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/pe_screening.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/pe_screening.py",
     "covers": "the main numbers"
    }
   ],
@@ -3354,14 +3354,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-058.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-058.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/survey_order.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/survey_order.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "table rows 2 to 5, from the printed tables"
    }
   ],
@@ -3411,10 +3411,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-059.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-059.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/survey_order.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/survey_order.py",
     "covers": "the main numbers"
    }
   ],
@@ -3459,14 +3459,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-060.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-060.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/survey_order.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/survey_order.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "only the direction of the income result"
    }
   ],
@@ -3524,14 +3524,14 @@
    "10.1371/journal.pone.0234850"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-061.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-061.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/eq_variance.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/eq_variance.py",
     "covers": "the eight intervals of Figure 3"
    }
   ],
@@ -3583,14 +3583,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-062.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-062.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/speech_files.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/speech_files.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the percentages, from the printed tables"
    }
   ],
@@ -3645,10 +3645,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-063.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-063.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/icu_profiles.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/icu_profiles.py",
     "covers": "the main numbers"
    }
   ],
@@ -3693,14 +3693,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-064.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-064.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/paired_surveys.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/paired_surveys.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "table rows 2 and 3, from the printed tables"
    }
   ],
@@ -3750,10 +3750,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-065.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-065.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/paired_surveys.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/paired_surveys.py",
     "covers": "the main numbers"
    }
   ],
@@ -3803,10 +3803,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-066.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-066.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/paired_surveys.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/paired_surveys.py",
     "covers": "the main numbers"
    }
   ],
@@ -3851,14 +3851,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-067.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-067.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/cardiac_plots.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/cardiac_plots.py",
     "covers": "the same pool, with each study's weight"
    }
   ],
@@ -3908,14 +3908,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-068.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-068.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/collection_ranks.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/collection_ranks.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/figure_pairs.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/figure_pairs.py",
     "covers": "table row 3, the identical pictures; needs a download"
    }
   ],
@@ -3955,10 +3955,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-069.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-069.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/figure_pairs.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/figure_pairs.py",
     "covers": "the main numbers"
    }
   ],
@@ -4005,10 +4005,10 @@
    "10.1177/17534666231164536"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-070.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-070.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/prone_endpoint.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/prone_endpoint.py",
     "covers": "the main numbers"
    }
   ],
@@ -4048,10 +4048,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-071.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-071.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/score_space.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/score_space.py",
     "covers": "the main numbers"
    }
   ],
@@ -4184,10 +4184,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-072.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-072.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/linked_tables.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/linked_tables.py",
     "covers": "the main numbers"
    }
   ],
@@ -4242,14 +4242,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-073.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-073.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/integer_score.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/integer_score.py",
     "covers": "table rows 3 and 4, as numbers of patients"
    }
   ],
@@ -4299,10 +4299,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-074.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-074.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/threshold_counts.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/threshold_counts.py",
     "covers": "the main numbers"
    }
   ],
@@ -4347,10 +4347,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-075.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-075.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/figure_pairs.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/figure_pairs.py",
     "covers": "the main numbers"
    }
   ],
@@ -4395,10 +4395,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-076.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-076.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/figure_sources.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/figure_sources.py",
     "covers": "the main numbers"
    }
   ],
@@ -4448,10 +4448,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-077.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-077.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/figure_sources.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/figure_sources.py",
     "covers": "the main numbers"
    }
   ],
@@ -4496,10 +4496,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-078.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-078.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/figure_pairs.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/figure_pairs.py",
     "covers": "the main numbers"
    }
   ],
@@ -4544,14 +4544,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-079.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-079.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/figure_sources.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/figure_sources.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/figure_pairs.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/figure_pairs.py",
     "covers": "the same picture inside the PDF, table row 1"
    }
   ],
@@ -4598,10 +4598,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-080.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-080.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/periods.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/periods.py",
     "covers": "the main numbers"
    }
   ],
@@ -4651,10 +4651,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-081.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-081.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/cova.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/cova.py",
     "covers": "the main numbers"
    }
   ],
@@ -4704,14 +4704,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-082.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-082.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/cox_events.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/cox_events.py",
     "covers": "fewest events for Table 3, rows 2 and 3"
    }
   ],
@@ -4761,10 +4761,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-083.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-083.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/followup_events.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/followup_events.py",
     "covers": "the main numbers"
    }
   ],
@@ -4819,14 +4819,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-084.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-084.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/mortality_pairs.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/mortality_pairs.py",
     "covers": "table rows 2 and 5; needs a download"
    }
   ],
@@ -4871,10 +4871,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-085.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-085.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/mortality_pairs.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/mortality_pairs.py",
     "covers": "the main numbers"
    }
   ],
@@ -4919,10 +4919,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-086.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-086.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    }
   ],
@@ -4972,10 +4972,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-087.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-087.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    }
   ],
@@ -5025,14 +5025,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-088.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-088.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/trial_windows.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/trial_windows.py",
     "covers": "the three Figure 3 pools; needs a download"
    }
   ],
@@ -5077,14 +5077,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-089.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-089.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/trial_windows.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/trial_windows.py",
     "covers": "the severe group in Figure 3; needs a download"
    }
   ],
@@ -5139,10 +5139,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-090.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-090.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/trial_windows.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/trial_windows.py",
     "covers": "the main numbers"
    }
   ],
@@ -5192,14 +5192,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-091.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-091.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/recognition.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/recognition.py",
     "covers": "the Wuhan ICU, table row 1; downloads the papers"
    }
   ],
@@ -5249,10 +5249,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-092.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-092.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/vaccine_type.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/vaccine_type.py",
     "covers": "the main numbers"
    }
   ],
@@ -5312,14 +5312,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-093.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-093.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/partitions.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/partitions.py",
     "covers": "table rows 5 and 6; needs a download"
    }
   ],
@@ -5374,14 +5374,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-094.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-094.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/partitions.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/partitions.py",
     "covers": "table rows 4 and 5; needs a download"
    }
   ],
@@ -5436,10 +5436,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-095.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-095.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/coinfection.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/coinfection.py",
     "covers": "the main numbers"
    }
   ],
@@ -5491,10 +5491,10 @@
    "10.1038/s41598-024-75833-z"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-096.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-096.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/access.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/access.py",
     "covers": "the main numbers"
    }
   ],
@@ -5539,10 +5539,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-097.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-097.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/nested_counts.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/nested_counts.py",
     "covers": "the main numbers"
    }
   ],
@@ -5592,10 +5592,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-098.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-098.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/nested_counts.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/nested_counts.py",
     "covers": "the main numbers"
    }
   ],
@@ -5645,14 +5645,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-099.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-099.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/nested_counts.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/nested_counts.py",
     "covers": "table row 4; needs a download"
    }
   ],
@@ -5709,10 +5709,10 @@
    "10.3390/jcm11226777"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-100.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-100.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/icu_block.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/icu_block.py",
     "covers": "the main numbers"
    }
   ],
@@ -5762,14 +5762,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-101.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-101.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/il8_threshold.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/il8_threshold.py",
     "covers": "interleukin-8, table rows 2 to 4; downloads the paper"
    }
   ],
@@ -5822,14 +5822,14 @@
    "10.3390/medicina62081564"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-102.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-102.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/survey_margins.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/survey_margins.py",
     "covers": "table rows 2 and 3; needs a download"
    }
   ],
@@ -5874,10 +5874,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-103.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-103.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/paired_rates.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/paired_rates.py",
     "covers": "the main numbers"
    }
   ],
@@ -5917,10 +5917,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-104.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-104.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/paired_rates.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/paired_rates.py",
     "covers": "the main numbers"
    }
   ],
@@ -5960,10 +5960,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-105.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-105.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/paired_rates.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/paired_rates.py",
     "covers": "the main numbers"
    }
   ],
@@ -6008,10 +6008,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-106.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-106.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/paired_rates.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/paired_rates.py",
     "covers": "the main numbers"
    }
   ],
@@ -6056,14 +6056,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-107.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-107.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/paired_rates.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/paired_rates.py",
     "covers": "table row 2; needs a download"
    }
   ],
@@ -6118,14 +6118,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-108.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-108.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/paired_rates.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/paired_rates.py",
     "covers": "table row 3; downloads the paper"
    }
   ],
@@ -6185,14 +6185,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-109.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-109.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/stroke_periods.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/stroke_periods.py",
     "covers": "table rows 3 to 5; downloads the paper"
    }
   ],
@@ -6242,10 +6242,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-110.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-110.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/pain_visits.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/pain_visits.py",
     "covers": "the main numbers"
    }
   ],
@@ -6295,14 +6295,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-111.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-111.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/group_totals.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/group_totals.py",
     "covers": "table row 1; downloads the paper"
    }
   ],
@@ -6357,10 +6357,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-112.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-112.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/group_totals.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/group_totals.py",
     "covers": "the pneumonia row only (table rows 3 to 5); the main point compares printed cells: 13 + 134 = 147"
    }
   ],
@@ -6410,10 +6410,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-113.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-113.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/group_totals.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/group_totals.py",
     "covers": "past heart attacks, table row 3"
    }
   ],
@@ -6470,14 +6470,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-114.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-114.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/conditioning.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/conditioning.py",
     "covers": "table rows 1 to 3; downloads both papers"
    }
   ],
@@ -6537,14 +6537,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-115.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-115.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/partition_witnesses.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/partition_witnesses.py",
     "covers": "table rows 3 to 5; downloads the paper"
    }
   ],
@@ -6599,14 +6599,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-116.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-116.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/partition_witnesses.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/partition_witnesses.py",
     "covers": "table rows 2 and 3; downloads the paper"
    }
   ],
@@ -6666,14 +6666,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-117.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-117.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/partition_witnesses.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/partition_witnesses.py",
     "covers": "table rows 1 and 2; downloads the paper"
    }
   ],
@@ -6728,14 +6728,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-118.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-118.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/partition_witnesses.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/partition_witnesses.py",
     "covers": "table rows 3 and 5; downloads the paper"
    }
   ],
@@ -6787,14 +6787,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-119.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-119.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/diabetes_pair.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/diabetes_pair.py",
     "covers": "table rows 1 and 2; downloads both papers"
    }
   ],
@@ -6839,10 +6839,10 @@
   "trials": [
    "NCT04340050"
   ],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-120.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-120.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/plasma_clock.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/plasma_clock.py",
     "covers": "the main numbers"
    }
   ],
@@ -6892,10 +6892,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-121.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-121.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/ordinal_groups.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/ordinal_groups.py",
     "covers": "the main numbers"
    }
   ],
@@ -6945,10 +6945,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-122.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-122.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/long_column.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/long_column.py",
     "covers": "the main numbers"
    }
   ],
@@ -7008,14 +7008,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-123.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-123.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/long_forest.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/long_forest.py",
     "covers": "the points read off Figure 2 and the sample sizes"
    }
   ],
@@ -7075,10 +7075,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-124.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-124.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/shifted_profiles.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/shifted_profiles.py",
     "covers": "table rows 1 and 3 only; needs a download"
    }
   ],
@@ -7123,10 +7123,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-125.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-125.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/count_break.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/count_break.py",
     "covers": "the main numbers"
    }
   ],
@@ -7171,10 +7171,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-126.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-126.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/fixed_fraction.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/fixed_fraction.py",
     "covers": "the main numbers"
    }
   ],
@@ -7219,10 +7219,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-127.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-127.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/sorted_counts.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/sorted_counts.py",
     "covers": "the main numbers"
    }
   ],
@@ -7277,10 +7277,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-128.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-128.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/paired_clock.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/paired_clock.py",
     "covers": "the main numbers"
    }
   ],
@@ -7340,10 +7340,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-129.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-129.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/matched_reports.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/matched_reports.py",
     "covers": "the main numbers"
    }
   ],
@@ -7403,10 +7403,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-130.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-130.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/matched_reports.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/matched_reports.py",
     "covers": "the main numbers"
    }
   ],
@@ -7451,10 +7451,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-131.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-131.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/complement_odds.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/complement_odds.py",
     "covers": "the main numbers"
    }
   ],
@@ -7499,14 +7499,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-132.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-132.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/one_group.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/one_group.py",
     "covers": "table row 1; needs a download"
    }
   ],
@@ -7561,10 +7561,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-133.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-133.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/one_group.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/one_group.py",
     "covers": "the main numbers"
    }
   ],
@@ -7611,10 +7611,10 @@
    "10.1007/s40121-025-01228-w"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-134.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-134.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/arm_partition.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/arm_partition.py",
     "covers": "the main numbers"
    }
   ],
@@ -7669,10 +7669,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-135.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-135.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/cardiac_margins.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/cardiac_margins.py",
     "covers": "the main numbers"
    }
   ],
@@ -7722,10 +7722,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-136.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-136.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/cardiac_margins.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/cardiac_margins.py",
     "covers": "the main numbers"
    }
   ],
@@ -7770,10 +7770,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-137.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-137.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/repeated_split.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/repeated_split.py",
     "covers": "the main numbers"
    }
   ],
@@ -7818,10 +7818,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-138.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-138.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/repeated_split.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/repeated_split.py",
     "covers": "the main numbers"
    }
   ],
@@ -7866,14 +7866,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-139.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-139.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/repeated_split.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/repeated_split.py",
     "covers": "the same numbers, read from the paper; needs a download"
    }
   ],
@@ -7923,14 +7923,14 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-140.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-140.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/proxy_weight.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/proxy_weight.py",
     "covers": "source tables for rows 1 and 2; needs a download"
    }
   ],
@@ -7997,10 +7997,10 @@
    "10.3390/vaccines10030435"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-141.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-141.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/control_fields.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/control_fields.py",
     "covers": "pictures, table rows 1 to 4; needs a download"
    }
   ],
@@ -8052,10 +8052,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-142.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-142.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/cell_grid.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/cell_grid.py",
     "covers": "the four pictures; needs a download"
    }
   ],
@@ -8107,10 +8107,10 @@
    "10.1186/s13063-020-04765-6"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-143.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-143.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/ginger_trial.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/ginger_trial.py",
     "covers": "the main numbers"
    }
   ],
@@ -8160,10 +8160,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-144.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-144.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/nano_discharge.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/nano_discharge.py",
     "covers": "the main numbers"
    }
   ],
@@ -8203,10 +8203,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-145.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-145.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/epithelium.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/epithelium.py",
     "covers": "the main numbers"
    }
   ],
@@ -8256,10 +8256,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-146.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-146.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/comorbidity_shift.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/comorbidity_shift.py",
     "covers": "the main numbers"
    }
   ],
@@ -8308,10 +8308,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-147.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-147.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/henan.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/henan.py",
     "covers": "the 41 identical rows; needs a download"
    }
   ],
@@ -8364,14 +8364,14 @@
    "10.3389/fimmu.2021.708523"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-148.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-148.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/response_units.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/response_units.py",
     "covers": "table rows 2 and 3; needs a download"
    }
   ],
@@ -8421,10 +8421,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-149.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-149.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/five_events.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/five_events.py",
     "covers": "the main numbers"
    }
   ],
@@ -8469,10 +8469,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-150.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-150.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/news_rate.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/news_rate.py",
     "covers": "the main numbers"
    }
   ],
@@ -8527,10 +8527,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-151.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-151.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/marker_direction.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/marker_direction.py",
     "covers": "the main numbers"
    }
   ],
@@ -8575,10 +8575,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-152.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-152.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/threshold_side.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/threshold_side.py",
     "covers": "the main numbers"
    }
   ],
@@ -8635,14 +8635,14 @@
    "10.1111/jgs.16956"
   ],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-153.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-153.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/main_numbers.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/main_numbers.py",
     "covers": "the main numbers"
    },
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/score_transfer.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/score_transfer.py",
     "covers": "the two miscopied figures; needs a download"
    }
   ],
@@ -8697,10 +8697,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-154.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-154.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/combined_screen.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/combined_screen.py",
     "covers": "the main numbers"
    }
   ],
@@ -8745,10 +8745,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-155.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-155.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/reference_links.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/reference_links.py",
     "covers": "the main numbers"
    }
   ],
@@ -8798,10 +8798,10 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-156.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-156.md",
   "calculation": [
    {
-    "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/checks/shifted_titles.py",
+    "url": "https://github.com/todd866/LeanScience/blob/main/findings/checks/shifted_titles.py",
     "covers": "the main numbers"
    }
   ],
@@ -8870,7 +8870,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-157.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-157.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -8937,7 +8937,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-158.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-158.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9009,7 +9009,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-159.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-159.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9096,7 +9096,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-160.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-160.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9178,7 +9178,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-161.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-161.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9265,7 +9265,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-162.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-162.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9332,7 +9332,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-163.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-163.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9399,7 +9399,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-164.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-164.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9476,7 +9476,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-165.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-165.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9538,7 +9538,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-166.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-166.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9600,7 +9600,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-167.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-167.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9667,7 +9667,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-168.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-168.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9734,7 +9734,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-169.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-169.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9806,7 +9806,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-170.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-170.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9878,7 +9878,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-171.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-171.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -9945,7 +9945,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-172.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-172.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10022,7 +10022,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-173.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-173.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10099,7 +10099,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-174.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-174.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10171,7 +10171,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-175.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-175.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10253,7 +10253,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-176.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-176.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10315,7 +10315,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-177.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-177.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10382,7 +10382,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-178.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-178.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10444,7 +10444,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-179.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-179.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10506,7 +10506,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-180.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-180.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10563,7 +10563,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-181.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-181.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10620,7 +10620,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-182.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-182.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10677,7 +10677,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-183.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-183.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10744,7 +10744,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-184.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-184.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10811,7 +10811,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-185.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-185.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10878,7 +10878,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-186.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-186.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
@@ -10945,7 +10945,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-187.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-187.md",
   "calculation": [],
   "review": "Checked by AI systems from two companies, neither shown the other's answer; no person has checked it yet.",
   "cause": "unknown"
@@ -11012,7 +11012,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-189.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-189.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
   "cause": "unknown"
@@ -11084,7 +11084,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-190.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-190.md",
   "calculation": [],
   "review": "Checked by AI systems from two companies, neither shown the other's answer; no person has checked it yet.",
   "cause": "unknown"
@@ -11156,7 +11156,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-191.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-191.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
   "cause": "unknown"
@@ -11218,7 +11218,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-192.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-192.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
   "cause": "unknown"
@@ -11280,7 +11280,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-193.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-193.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
   "cause": "unknown"
@@ -11347,7 +11347,7 @@
   },
   "sources": [],
   "trials": [],
-  "url": "https://github.com/todd866/EvidenceDrift/blob/main/findings/ST-194.md",
+  "url": "https://github.com/todd866/LeanScience/blob/main/findings/ST-194.md",
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
   "cause": "unknown"

@@ -10,7 +10,7 @@ Duped gives readers a way to inspect the images side by side across thousands of
 
 ## What overlaps?
 
-We matched the [Duped export](https://rtrd.dev/duped/plain.html) against the 233 distinct target DOIs in our [numbered index at the time of comparison](https://github.com/todd866/EvidenceDrift/blob/6139440cca90df3a62f352a84bee71958470fa92/findings/index.json). The index includes corrected and withdrawn assessments. It excludes separate investigations in this directory.
+We matched the [Duped export](https://rtrd.dev/duped/plain.html) against the 233 distinct target DOIs in our [numbered index at the time of comparison](https://github.com/todd866/LeanScience/blob/6139440cca90df3a62f352a84bee71958470fa92/findings/index.json). The index includes corrected and withdrawn assessments. It excludes separate investigations in this directory.
 
 | Duped section | Findings | Unique PMC articles | Unique nonempty DOIs | DOI matches |
 |---|---:|---:|---:|---:|

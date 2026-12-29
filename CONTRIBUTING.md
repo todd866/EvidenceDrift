@@ -2,7 +2,7 @@
 
 ## A page is wrong
 
-[Open an issue](https://github.com/todd866/EvidenceDrift/issues/new) with the record ID (for example ST-041), the table or figure, and what it should say. Link to a public source. If you wrote the paper, you know the answer better than we do. We will correct or withdraw the page itself. The old version stays in the history.
+[Open an issue](https://github.com/todd866/LeanScience/issues/new) with the record ID (for example ST-041), the table or figure, and what it should say. Link to a public source. If you wrote the paper, you know the answer better than we do. We will correct or withdraw the page itself. The old version stays in the history.
 
 ## The code is wrong
 

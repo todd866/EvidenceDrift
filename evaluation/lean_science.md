@@ -4,6 +4,8 @@ A review can cite a paper with a duplicated photograph, describe an unrelated ex
 
 We followed [Duped](duped.md) into PubMed and the full text of reviews. The [compiler](lean_science.py) stores the links as compact records that [Lean reads directly](../lean/LeanScience.lean). It generates a theorem when there is a specific claim to check.
 
+The [multi-paper interval audit](interval_audit.md) extends the compiler to 66 papers and 21 checked inequalities.
+
 ## What survived the translation?
 
 In [the allocation case](wound_allocation.md), the source says the experiment had 20 rats. It lists five groups of five. The review gives 25 for that experiment. Here is the entire 110-byte Lean file generated from the two articles.
