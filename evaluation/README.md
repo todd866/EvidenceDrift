@@ -2,6 +2,8 @@
 
 A wrong number in one table can be copied into a review and then into a guideline. The first table shows where some of the numbers in this repository went. The second lists quick checks that catch most errors of this kind.
 
+[Two audits found the same photograph](duped.md) compares the Duped image collection with our numbered findings.
+
 [When the abstract gets copied correctly](citation_claims.md) traces four statements about prostate cancer through later papers.
 
 [Can adjustment establish a drug interaction?](interaction.md) Two populations match on every pairwise table and both summary odds ratios. The interaction reverses.
