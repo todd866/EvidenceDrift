@@ -2,6 +2,8 @@
 
 A wrong number in one table can be copied into a review and then into a guideline. The first table shows where some of the numbers in this repository went. The second lists quick checks that catch most errors of this kind.
 
+[Do different checks catch the same papers?](signal_map.md) compares 22,581 records with Duped and retraction lists. [What survives when we put the trial back together?](endpoint_history.md) separates a reporting error, a modelling choice and a question the data cannot answer.
+
 [The p-values fit the opposite rows](interval_audit.md) reconstructs the diabetes claim and a wound-healing result that loses significance when a retracted study is removed.
 
 [LeanScience](lean_science.md) follows a citation from a forest of references down to a 110-byte proof.
