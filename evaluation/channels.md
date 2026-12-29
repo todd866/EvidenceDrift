@@ -4,6 +4,8 @@ An evidence system that follows publication links encounters a different mix of 
 
 The p values come from the registry in both calculations. We changed only which trials a reader could find by following a link. We did not establish that the paper reported that particular test or that the intervention helped patients.
 
+[Within the same trial](within_trial.md), which of two results gets a number in the abstract?
+
 ## Where the difference enters
 
 We [retrieved](channel_fetch.py) 50,798 completed randomised interventional studies with primary completion in 2018–22 from ClinicalTrials.gov on 29 December 2026 UTC. Of 29,009 treatment trials, 7,838 had posted results. Just 1,736 had one primary measure with one recorded analysis. Of those, 208 lacked a p value, 430 gave inequalities and 14 printed exactly .05. The main comparison retains 1,084 trials with numerical p values strictly on either side.
