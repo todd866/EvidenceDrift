@@ -134,6 +134,9 @@ def main(snapshot, folder):
     ids = {k for k, v in reverse(papers, edges).items() if len(v) > 1}
     records = {pmid(x): record(x) for x in fetch(folder, ids, "multi", manifest)}
     report = analyse(content, edges, records)
+    links = json.dumps(edges, sort_keys=True, separators=(",", ":")).encode()
+    report["links_sha256"] = sha256(links).hexdigest()
+    (folder / "graph.json").write_bytes(links)
     jats = folder / "jats"
     jats.mkdir(exist_ok=True)
     locate(jats, papers, report)
