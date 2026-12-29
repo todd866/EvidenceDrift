@@ -22,6 +22,7 @@ LeanScience traces published claims back to the data, recalculates the results a
 
 | What went wrong | What the audit found |
 |---|---|
+| [Which trial results can a machine find?](evaluation/channels.md) | Following publication links raised the share of trials with p below .05 from 36% to 46% in a registry subset. [A COVID-19 trial](evaluation/panamo.md) shows which analysis regulators used. |
 | [When a retraction notice gets flagged](evaluation/notice_roles.md) | 13,216 notices appeared on two warning lists. Their only flagged references were the papers they retracted. |
 | [22,581 meta-analysis records](evaluation/signal_map.md) | Our interval checks missed every retracted paper in the set. [Four cardiology trials](evaluation/endpoint_history.md) give p = .060 or .048 depending on the estimator. |
 | [The p-values fit the opposite rows](evaluation/interval_audit.md) | A diabetes review claimed a significant association in its Asian subgroup. Its own counts give p = 0.340. A later paper repeated the claim. |

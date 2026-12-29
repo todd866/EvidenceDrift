@@ -2,6 +2,8 @@
 
 A wrong number in one table can be copied into a review and then into a guideline. The first table shows where some of the numbers in this repository went. The second lists quick checks that catch most errors of this kind.
 
+[Trial visibility](channels.md) compares 29,009 randomised treatment trials. [Which analysis counted as the result?](panamo.md) follows one mortality comparison from the statistical plan to regulatory decisions and guidance.
+
 [When a retraction notice gets flagged](notice_roles.md) follows 1.2 million screener records and separates withdrawal notices from the papers they name.
 
 [Do different checks catch the same papers?](signal_map.md) compares 22,581 records with Duped and retraction lists. [What survives when we put the trial back together?](endpoint_history.md) separates a reporting error, a modelling choice and a question the data cannot answer.
