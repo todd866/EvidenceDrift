@@ -1,5 +1,7 @@
 # What did the guideline use?
 
+**Follow-up** · [Second readings and wrong-title controls](passage_recall.md)
+
 A search of PubMed found 129 trials cited by at least one guideline. **We located an explicit comparison of outcomes between randomised groups for 65 trials.** Fourteen of those passages also linked the result to a particular recommendation. The remaining 64 trials are unresolved. Some were mentioned only for background in the passages we found. Others had no accessible passage.
 
 That difference matters for an evidence engine. In [one guideline](guideline_changes.md) the right trial is cited, the intervention is right and the safety comparison runs backwards. In [another](scored.md) the drug is right and the trial identity is wrong.
