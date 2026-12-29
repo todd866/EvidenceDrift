@@ -22,6 +22,7 @@ LeanScience traces published claims back to the data, recalculates the results a
 
 | What went wrong | What the audit found |
 |---|---|
+| [When a retraction notice gets flagged](evaluation/notice_roles.md) | 13,216 notices appeared on two warning lists. Their only flagged references were the papers they retracted. |
 | [22,581 meta-analysis records](evaluation/signal_map.md) | Our interval checks missed every retracted paper in the set. [Four cardiology trials](evaluation/endpoint_history.md) give p = .060 or .048 depending on the estimator. |
 | [The p-values fit the opposite rows](evaluation/interval_audit.md) | A diabetes review claimed a significant association in its Asian subgroup. Its own counts give p = 0.340. A later paper repeated the claim. |
 | [How 20 rats became 25](evaluation/wound_allocation.md) | Five groups of five came from a set of 20. A systematic review kept the group sizes and lost the contradiction. |

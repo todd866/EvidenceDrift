@@ -4,6 +4,8 @@ We started with a year of meta-analysis records chosen independently of warning 
 
 An error detector can be right about every inequality it checks and miss the reason a paper fails. The converse matters too. [Two reviews with conflicting numbers](endpoint_history.md) retain their stated conclusions when we reconstruct the forest plots. One conclusion is sensitive to a routine modelling choice.
 
+A [separate follow-up](notice_roles.md) added all ten screener streams, checked 25 reciprocal notice links and found two withdrawn letters linked as retractions of the papers they discuss.
+
 ## What the lists measure
 
 | Papers in the 2025 indexing cohort | Records | Readable interval | Also a nearby p value | Any interval flag |
