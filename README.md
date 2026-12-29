@@ -30,6 +30,8 @@ Evidence Drift investigates how medical research goes wrong and how the errors s
 | [How hindsight inflated a warning system](evaluation/warnings.md) | A later archive made 37 retractions look predictable. The original files showed zero. For 35 of those papers the warning and retraction entered the archive together. |
 | [The same statistics support opposite conclusions](evaluation/interaction.md) | Two synthetic populations agree on every pairwise table and both summary odds ratios. The drug interaction reverses. A [Lean proof](lean/Interaction.lean) shows why no algorithm can recover its direction from those inputs alone. |
 
+[LeanScience](evaluation/lean_science.md) traces 61,690 citation links and turns selected numerical claims into Lean proofs.
+
 ## What happens when AI reads this literature?
 
 A model can cite the right paper, repeat its abstract faithfully and still give the wrong answer. In our [citation audit](evaluation/citation_claims.md), Gemini accepted a review’s claim against the source abstract. With the animal results available, a second assessment caught the zero-versus-zero comparison.
