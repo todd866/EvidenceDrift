@@ -106,10 +106,11 @@ class PublicPages(unittest.TestCase):
 
 class PublicEntryPoints(unittest.TestCase):
     def test_current_repository_and_links(self):
-        self.assertEqual(build.REPO, "https://github.com/todd866/EvidenceDrift")
+        self.assertEqual(build.REPO, "https://github.com/todd866/LeanScience")
         for name in ("README.md", "CASEBOOK.md", "CONTRIBUTING.md"):
             text = (build.ROOT / name).read_text(encoding="utf8")
             self.assertNotIn("todd866/SheetTrace", text)
+            self.assertNotIn("todd866/Evidence" + "Drift", text)
             for target in re.findall(r"\]\(([^)]+)\)", text):
                 if target.startswith(("https://", "http://", "#")):
                     continue

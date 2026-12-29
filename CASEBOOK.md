@@ -1,4 +1,4 @@
-# Evidence Drift casebook
+# LeanScience casebook
 
 [Research programme](README.md) · [All findings and corrections](findings/README.md) · [Methods and investigations](evaluation/README.md)
 

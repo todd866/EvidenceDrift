@@ -65,7 +65,7 @@ def fetch(keys, path):
                 Request(
                     u,
                     headers={
-                        "User-Agent": "EvidenceDrift/1.0 (https://github.com/todd866/EvidenceDrift)"
+                        "User-Agent": "LeanScience/1.0 (https://github.com/todd866/LeanScience)"
                     },
                 ),
                 timeout=60,

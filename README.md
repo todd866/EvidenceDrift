@@ -1,4 +1,4 @@
-# Evidence Drift
+# LeanScience
 
 ## How bad science becomes medical evidence
 
@@ -16,12 +16,13 @@ The trial estimate reversed direction. The pooled estimate still favoured treatm
 
 **How many times can a claim pass peer review before somebody checks what was counted?**
 
-Evidence Drift investigates how medical research goes wrong and how the errors survive. We go back to the data, rerun the analysis and follow the claim into reviews, guidelines and AI answers. Sometimes the arithmetic is impeccable and the study still cannot answer the question being asked.
+LeanScience traces published claims back to the data, recalculates the results and follows errors into reviews, guidelines and AI answers. We translate claims into [Lean](evaluation/lean_science.md) so a computer can check exactly what follows from the numbers. Sometimes the arithmetic is impeccable and the study still cannot answer the question being asked.
 
 ## Follow a claim
 
 | What went wrong | What the audit found |
 |---|---|
+| [The p-values fit the opposite rows](evaluation/interval_audit.md) | A diabetes review claimed a significant association in its Asian subgroup. Its own counts give p = 0.340. A later paper repeated the claim. |
 | [How 20 rats became 25](evaluation/wound_allocation.md) | Five groups of five came from a set of 20. A systematic review kept the group sizes and lost the contradiction. |
 | [A diagnosis came from the wrong question](findings/ST-157.md) | A study of zinc and lung disease used a thyroid question to identify COPD. Its analysis turned 4,274 people into 67,502 observations. |
 | [Does metformin work better in Taiwan?](evaluation/metformin.md) | A cancer review changed what it measured when it crossed a border. It also counted the same 3,963 people twice. |
@@ -30,7 +31,7 @@ Evidence Drift investigates how medical research goes wrong and how the errors s
 | [How hindsight inflated a warning system](evaluation/warnings.md) | A later archive made 37 retractions look predictable. The original files showed zero. For 35 of those papers the warning and retraction entered the archive together. |
 | [The same statistics support opposite conclusions](evaluation/interaction.md) | Two synthetic populations agree on every pairwise table and both summary odds ratios. The drug interaction reverses. A [Lean proof](lean/Interaction.lean) shows why no algorithm can recover its direction from those inputs alone. |
 
-[LeanScience](evaluation/lean_science.md) traces 61,690 citation links and turns selected numerical claims into Lean proofs.
+The [citation compiler](evaluation/lean_science.md) indexed 61,690 links. We matched 123 to full-text references and checked selected claims in Lean.
 
 ## What happens when AI reads this literature?
 
@@ -46,6 +47,6 @@ The casebook is a selected collection. It cannot tell us what fraction of medica
 
 A proof checks the stated assumptions. A person still has to ask whether those assumptions describe the patient, the measurement and the decision. The pages identify what was checked and what remains open. The project’s AI audits have not had independent human verification.
 
-[Challenge a finding](https://github.com/todd866/EvidenceDrift/issues/new) with the record ID and a public source, or [contribute a check](CONTRIBUTING.md). Keep patient data out of issues.
+[Challenge a finding](https://github.com/todd866/LeanScience/issues/new) with the record ID and a public source, or [contribute a check](CONTRIBUTING.md). Keep patient data out of issues.
 
 [JSON](findings/index.json) · [CSV](findings/observatory.csv) · [Web Annotations](findings/annotations.jsonld) · [Local file checks](METHODS.md) · [MITNC licence](LICENSE)

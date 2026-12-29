@@ -10,7 +10,7 @@ from urllib.parse import unquote
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-REPO = "https://github.com/todd866/EvidenceDrift"
+REPO = "https://github.com/todd866/LeanScience"
 BASE = REPO + "/blob/main/findings/"
 FIRST = REPO + "/blob/b40bf92707a00fcc693c976ef7af7f4ab97a7c4c/findings/"
 FIELDS = (
@@ -304,7 +304,7 @@ def feeds(rows):
             table.writerow(
                 dict(
                     doi=p["doi"], finding_url=url, title=p.get("title", ""), journal=p.get("journal", ""), year=p.get("year", ""),
-                    severity=p["matters"], review="two AI systems, no person yet", reviewed_on=r["checked"], source="Evidence Drift",
+                    severity=p["matters"], review="two AI systems, no person yet", reviewed_on=r["checked"], source="LeanScience",
                     added="2026-12-22" if is_case(r) else "2026-12-21", repo_url=REPO, finding=about(r, p), card_markdown=f"[{r['id']}]({url}) · {r['title']}. {about(r, p)}",
                 )
             )

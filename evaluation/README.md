@@ -2,6 +2,8 @@
 
 A wrong number in one table can be copied into a review and then into a guideline. The first table shows where some of the numbers in this repository went. The second lists quick checks that catch most errors of this kind.
 
+[The p-values fit the opposite rows](interval_audit.md) reconstructs the diabetes claim and a wound-healing result that loses significance when a retracted study is removed.
+
 [LeanScience](lean_science.md) follows a citation from a forest of references down to a 110-byte proof.
 
 [Can two fields share a model?](claim_transport.md) When a single number predicts every future allocation, and how to fake a mathematical correspondence.
