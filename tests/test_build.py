@@ -31,7 +31,7 @@ class PublicPages(unittest.TestCase):
                 self.assertTrue(r["proof"] and r["reader_note"], r["id"])
 
     def test_repeated_people_come_first_and_only_once(self):
-        front = build.render()[build.ROOT / "README.md"]
+        front = build.render()[build.ROOT / "CASEBOOK.md"]
         new = [r["id"] for r in build.cases(self.rows)]
         self.assertTrue(new)
         shown = [i for i, _ in build.data_order(self.rows)]
@@ -101,6 +101,25 @@ class PublicPages(unittest.TestCase):
             found = build.compare(path)
         self.assertEqual(found["checked"], 2)
         self.assertIn(r["id"], found["shared"][build.normalize(doi)])
+
+
+
+class PublicEntryPoints(unittest.TestCase):
+    def test_current_repository_and_links(self):
+        self.assertEqual(build.REPO, "https://github.com/todd866/EvidenceDrift")
+        for name in ("README.md", "CASEBOOK.md", "CONTRIBUTING.md"):
+            text = (build.ROOT / name).read_text(encoding="utf8")
+            self.assertNotIn("todd866/SheetTrace", text)
+            for target in re.findall(r"\]\(([^)]+)\)", text):
+                if target.startswith(("https://", "http://", "#")):
+                    continue
+                self.assertTrue((build.ROOT / target.split("#")[0]).exists(), target)
+
+    def test_casebook_keeps_all_generated_sections(self):
+        text = (build.ROOT / "CASEBOOK.md").read_text(encoding="utf8")
+        for key in ("counts", "data", "top"):
+            self.assertEqual(text.count(f"<!-- {key} -->"), 1)
+            self.assertEqual(text.count(f"<!-- /{key} -->"), 1)
 
 
 if __name__ == "__main__":
