@@ -12676,5 +12676,73 @@
     "matters": 1
    }
   ]
+ },
+ {
+  "id": "ST-195",
+  "status": "confirmed",
+  "checked": "29 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [
+   {
+    "file": "suture_profiles.py",
+    "covers": "Laboratory profiles, shifts and handling counts"
+   }
+  ],
+  "lean": null,
+  "anonymous": false,
+  "matters": 1,
+  "after": "ST-194",
+  "outside": "blind",
+  "title": "Every lab profile in a surgical trial appears in both treatment arms",
+  "line": "99 rows of lab results contain 31 different profiles. All 31 occur on both sides of a randomised suture comparison.",
+  "plain": "The workbook has 100 different study IDs. One lab panel is blank. The other 99 rows repeat the same sequence of 31 profiles over and over. Every profile appears under both sutures. The evidence concerns the laboratory columns alone.",
+  "reader_note": "Keep the handling scores separate. Reconstruct the lab comparison from the original laboratory records before relying on it.",
+  "reports": "A randomised trial compared coated and conventional sutures in urological surgery. Surgeons rated handling. Table 4 also compared blood tests between groups.",
+  "people": [
+   "100 randomised, 96 assessed for handling",
+   "100 distinct study IDs, 96 handling scores, 99 nonempty laboratory panels"
+  ],
+  "proof": [
+   {
+    "where": "Sheet1, E4:N71 compared with E35:N102",
+    "prints": "Two sets of five laboratory measurements per row, including missing cells.",
+    "conflict": "All 68 pairs match in all ten positions. The operation entry differs in every pair. The treatment arm differs in 31 pairs."
+   },
+   {
+    "where": "Sheet1, E4:N40 compared with E66:N102",
+    "prints": "A second repetition 62 rows later.",
+    "conflict": "All 37 pairs match across opposite treatment arms. Across the whole sheet 25 profiles occur three times and six occur four times. 92 panels have all ten values."
+   }
+  ],
+  "results": [
+   {
+    "what": "Top two overall handling ratings",
+    "published": "97.8% for the coated suture",
+    "once": "46/47 coated and 34/49 conventional. No lab values enter this calculation."
+   },
+   {
+    "what": "Laboratory comparisons in Table 4",
+    "published": "Two sets of blood tests by arm",
+    "once": "No unique assignment of each profile to one arm is justified. Deleting repeated profiles would discard distinct operations."
+   }
+  ],
+  "holds": "The handling advantage survives. A separate two-sided Fisher test on the top two ratings gives p = .00017. This does not establish an infection benefit.",
+  "innocent": "Copying a block while assembling the supplement could create this pattern. In 1,000 random reorderings of the observed profiles, the largest number of matches at any nonzero shift was 10. The observed shift of 31 gives 68 consecutive matches. This comparison tests ordering alone.",
+  "not_settled": "Which laboratory values belong to which patients, whether the study analysis used this file, and where the repetition entered. We have no basis to count 31 patients.",
+  "who_relies": "Europe PMC returned six citing PubMed records, including a [review of coated sutures](https://pubmed.ncbi.nlm.nih.gov/38823643/). We have not established that any review used these laboratory values.",
+  "known_already": "No linked correction or retraction found in Europe PMC or Crossref on 29 December 2026. PubPeer was not checked.",
+  "sign_off": "Open the [workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC6035400.1/12893_2018_377_MOESM1_ESM.xlsx). The second row contains the column headings. Compare columns E through N at offsets of 31 and 62 rows. D gives the treatment arm and Z the handling score. The [aggregate check](checks/suture_profiles.py) verifies the workbook hash and prints counts only.",
+  "papers": [
+   {
+    "doi": "10.1186/s12893-018-0377-4",
+    "title": "Comparison of intraoperative handling and wound healing between (NEOSORB® plus) and coated polyglactin 910 suture (NEOSORB®): a prospective, single-blind, randomized controlled trial",
+    "journal": "BMC Surgery",
+    "year": "2018",
+    "role": "in question",
+    "matters": 1
+   }
+  ]
  }
 ]

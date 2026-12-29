@@ -2,6 +2,8 @@
 
 A wrong number in one table can be copied into a review and then into a guideline. The first table shows where some of the numbers in this repository went. The second lists quick checks that catch most errors of this kind.
 
+[Following trial reports into 1,487 reviews and guidelines](endpoint_trace.md) separates references, table entries and evidence used in an analysis.
+
 [Which results get numbers in abstracts?](within_trial.md) compares two outcomes in each of 46 trials. [Did the same patients stay better?](responder_windows.md) follows one trial from protocol to insurance policy.
 
 [Eight trial datasets](profiles.md) test what survives when we remove the joint event counts. [The stroke analysis](stroke_profiles.md) counts how many bits would recover the missing answers.

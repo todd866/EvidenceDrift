@@ -22,6 +22,7 @@ LeanScience traces published claims back to the data, recalculates the results a
 
 | What went wrong | What the audit found |
 |---|---|
+| [Every lab profile appears in both arms](findings/ST-195.md) | In a surgical trial, 99 populated rows contain 31 different lab profiles. All 31 cross treatment arms. The primary handling result survives. |
 | [Did the same patients stay better?](evaluation/responder_windows.md) | Pain response went from 30.9% to 30.4%. Anywhere from 1 to 111 people could have changed status. [Across 46 trials](evaluation/within_trial.md), one coding decision moves the audit itself across p=.05. |
 | [Thirty signs can change in one stroke trial](evaluation/stroke_profiles.md) | Keep all four-way event counts. Two compatible tables give opposite answers for 30 of 32 profiles. A simple prediction rule still got 31 right. |
 | [Two subgroup results, opposite answers at their intersection](evaluation/intersection.md) | Two tables reproduce every count used in the calculation. The difference reverses for people with both characteristics. |
