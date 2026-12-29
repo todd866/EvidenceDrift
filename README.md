@@ -22,6 +22,7 @@ LeanScience traces published claims back to the data, recalculates the results a
 
 | What went wrong | What the audit found |
 |---|---|
+| [Thirty signs can change in one stroke trial](evaluation/stroke_profiles.md) | Keep all four-way event counts. Two compatible tables give opposite answers for 30 of 32 profiles. A simple prediction rule still got 31 right. |
 | [Two subgroup results, opposite answers at their intersection](evaluation/intersection.md) | Two tables reproduce every count used in the calculation. The difference reverses for people with both characteristics. |
 | [What did “similar” buy?](evaluation/appraisal.md) | In an NHS appraisal, 13 comparisons include equality. Only two intervals fit inside 0.80–1.25. Two tables repeat a separate error that moves a subgroup interval below one. |
 | [Adding the trial name made the search worse](evaluation/kidney_retrieval.md) | One guideline gives 18% and 28% for the same trial. Requiring a citation in the same paragraph drops the correct answer. |

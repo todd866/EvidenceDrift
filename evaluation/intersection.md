@@ -18,6 +18,8 @@ Here are two **constructed** completions of those six fractions. For this illust
 
 Add the first two columns to recover diabetes, the first and third to recover low eGFR, and all four to recover the total. The change **(+2, −2, −2, +2)** disappears from all three sums. Yet the subgroup difference goes from −0.2 to +0.2 percentage points. A system trained to predict the published totals can score perfectly in both worlds.
 
+[Follow-up in eight datasets](profiles.md) uses the recorded subgroup sizes in both arms.
+
 ## How much room is left?
 
 Among t people with an event, let a have diabetes and b have low eGFR. The number with both lies between max(0, a+b−t) and min(a,b). Apply the same calculation among people without events. If the subgroup has size k, the two overlap counts must sum to k. Each admissible pair constructs a full table, so these bounds are sharp relative to the stated inputs.

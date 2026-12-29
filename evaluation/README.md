@@ -2,6 +2,8 @@
 
 A wrong number in one table can be copied into a review and then into a guideline. The first table shows where some of the numbers in this repository went. The second lists quick checks that catch most errors of this kind.
 
+[Eight trial datasets](profiles.md) test what survives when we remove the joint event counts. [The stroke analysis](stroke_profiles.md) counts how many bits would recover the missing answers.
+
 [The appraisal](appraisal.md) traces the evidence behind a choice between drugs. [The subgroup calculation](intersection.md) shows exactly which event counts are missing. [The answer experiment](kidney_answers.md) measures what Gemini returned under four evidence conditions.
 
 [One guideline, two answers](kidney_retrieval.md) tests 24 queries against the same document. [Passage attribution](passage_recall.md) rechecks the original readings with deliberately mismatched trial titles.
