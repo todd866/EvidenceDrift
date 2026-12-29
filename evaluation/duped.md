@@ -4,6 +4,10 @@ In a [vaccine study, Figure 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC10675063
 
 Duped gives readers a way to inspect the images side by side across thousands of papers. We ask what conclusion depends on the disputed panel and whether later papers rely on it. Both questions need a source check. Two systems flagging a single figure still give us one figure.
 
+## What happened downstream?
+
+[How 20 rats became 25](wound_allocation.md) follows 61,670 citation links to a review that preserved five group sizes while losing the contradiction in the source. A second row changed microlitres to millilitres.
+
 ## What overlaps?
 
 We matched the [Duped export](https://rtrd.dev/duped/plain.html) against the 233 distinct target DOIs in our [numbered index at the time of comparison](https://github.com/todd866/EvidenceDrift/blob/6139440cca90df3a62f352a84bee71958470fa92/findings/index.json). The index includes corrected and withdrawn assessments. It excludes separate investigations in this directory.

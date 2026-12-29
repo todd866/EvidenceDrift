@@ -22,6 +22,7 @@ Evidence Drift investigates how medical research goes wrong and how the errors s
 
 | What went wrong | What the audit found |
 |---|---|
+| [How 20 rats became 25](evaluation/wound_allocation.md) | Five groups of five came from a set of 20. A systematic review kept the group sizes and lost the contradiction. |
 | [A diagnosis came from the wrong question](findings/ST-157.md) | A study of zinc and lung disease used a thyroid question to identify COPD. Its analysis turned 4,274 people into 67,502 observations. |
 | [Does metformin work better in Taiwan?](evaluation/metformin.md) | A cancer review changed what it measured when it crossed a border. It also counted the same 3,963 people twice. |
 | [Nine trials passed a ten-trial minimum](evaluation/ten_trials.md) | The screening code counted rows. Several doses shared the same placebo patients. |
