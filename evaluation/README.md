@@ -2,6 +2,8 @@
 
 A wrong number in one table can be copied into a review and then into a guideline. The first table shows where some of the numbers in this repository went. The second lists quick checks that catch most errors of this kind.
 
+[Which trials get heard?](trial_reach.md) follows 1,084 trials through 791 linked reports into systematic reviews and guidelines.
+
 [Trial visibility](channels.md) compares 29,009 randomised treatment trials. [Which analysis counted as the result?](panamo.md) follows one mortality comparison from the statistical plan to regulatory decisions and guidance.
 
 [When a retraction notice gets flagged](notice_roles.md) follows 1.2 million screener records and separates withdrawal notices from the papers they name.
