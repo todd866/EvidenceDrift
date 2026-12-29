@@ -22,6 +22,7 @@ LeanScience traces published claims back to the data, recalculates the results a
 
 | What went wrong | What the audit found |
 |---|---|
+| [Did the same patients stay better?](evaluation/responder_windows.md) | Pain response went from 30.9% to 30.4%. Anywhere from 1 to 111 people could have changed status. [Across 46 trials](evaluation/within_trial.md), one coding decision moves the audit itself across p=.05. |
 | [Thirty signs can change in one stroke trial](evaluation/stroke_profiles.md) | Keep all four-way event counts. Two compatible tables give opposite answers for 30 of 32 profiles. A simple prediction rule still got 31 right. |
 | [Two subgroup results, opposite answers at their intersection](evaluation/intersection.md) | Two tables reproduce every count used in the calculation. The difference reverses for people with both characteristics. |
 | [What did “similar” buy?](evaluation/appraisal.md) | In an NHS appraisal, 13 comparisons include equality. Only two intervals fit inside 0.80–1.25. Two tables repeat a separate error that moves a subgroup interval below one. |
