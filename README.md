@@ -62,4 +62,6 @@ A proof checks the stated assumptions. A person still has to ask whether those a
 
 [Challenge a finding](https://github.com/todd866/LeanScience/issues/new) with the record ID and a public source, or [contribute a check](CONTRIBUTING.md). Keep patient data out of issues.
 
+LeanScience is becoming part of a larger project. [Dimensional Unification](https://github.com/todd866/dimensional-unification) explains the idea behind it in plain words and lists the related repositories.
+
 [JSON](findings/index.json) · [CSV](findings/observatory.csv) · [Web Annotations](findings/annotations.jsonld) · [Local file checks](METHODS.md) · [MITNC licence](LICENSE)
