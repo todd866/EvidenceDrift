@@ -141,6 +141,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 * [A face records several histories](fields/face/EVIDENCE.md)
 * [What kinds of life shape a jaw?](fields/face/README.md)
+* [Did the same part of the forehead replicate?](fields/face/REPLICATION.md)
 * [What might political life leave in a jaw?](fields/face/SOCIETY.md)
 
 ## fields/fest
