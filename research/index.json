@@ -544,6 +544,22 @@
       "sha256": "454329657e630839094bc6a9c76ba30da6ddf0480c639aeacc07c8fff756c437"
     },
     {
+      "path": "fields/acute-response/GUIDED_POOL.md",
+      "title": "Which studies counted as recent in antidepressant genetic testing?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jama.2022.9805",
+        "doi:10.1002/da.23029",
+        "doi:10.1016/j.jagp.2020.05.005",
+        "doi:10.1038/s41398-022-01847-8",
+        "doi:10.3389/fpsyt.2024.1276410",
+        "pmid:26573817",
+        "pmid:30677646"
+      ],
+      "sha256": "3b55d9a2219b20b1dbcd9648eb1ea0f080ac2a204c85d03af5bedf51fceccad1"
+    },
+    {
       "path": "fields/acute-response/GUIDELINE.md",
       "title": "How much evidence for returning to work comes from people already absent?",
       "review": "open",
