@@ -1937,7 +1937,7 @@
       "sources": [
         "doi:10.1016/j.jhevol.2018.12.009"
       ],
-      "sha256": "e26365430047ca7255dc48a977098ec6cb2ddbf1540bbd80c11b6c61dce90f01"
+      "sha256": "bbc71353f2d9a3c6502a776957ad78593563e14654671bbd1a16c2bb6617700c"
     },
     {
       "path": "fields/ecology/SELECTION.md",
@@ -1961,6 +1961,16 @@
         "pmid:21998386"
       ],
       "sha256": "b3f566434503b733314244815380957d80cb72c7578d5d3500436ccf5f350fe9"
+    },
+    {
+      "path": "fields/ecology/YSTER.md",
+      "title": "How quickly did people build up the shell deposit at Ysterfontein?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2020042118"
+      ],
+      "sha256": "a66f0f0c96c60886c3c93b0a23c72735fdf29892f4621d8c515def3c63f89348"
     },
     {
       "path": "fields/face/ATLAS.md",
