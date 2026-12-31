@@ -57,24 +57,24 @@ def graphs(root):
         yield p[:-5], g
 
 
-def propagate(g, start=0):
+def propagate(g, start=0, ages=AGES, samples=("Nama", "Gumuz")):
     # Backwards from a single present lineage. Use all breakpoints.
     ids = {d.name: i for i, d in enumerate(g.demes)}
     n = len(ids)
-    state = np.eye(n)[[ids["Nama"], ids["Gumuz"]]]
-    times = {*AGES, *(p.time for p in g.pulses), *(d.start_time for d in g.demes)}
+    state = np.eye(n)[[ids[s] for s in samples]]
+    times = {*ages, *(p.time for p in g.pulses), *(d.start_time for d in g.demes)}
     for m in g.migrations:
         times.update([m.start_time, m.end_time])
     prev = start
     out = []
-    for t in sorted(x for x in times if start < x <= max(AGES)):
+    for t in sorted(x for x in times if start <= x <= max(ages)):
         q = np.zeros((n, n))
         for m in g.migrations:
             if m.end_time < (prev + t) / 2 < m.start_time:
                 q[ids[m.dest], ids[m.source]] += m.rate
         q -= np.diag(q.sum(axis=1))
         state = state @ expm(q * ((t - prev) / 29))
-        if t in AGES:
+        if t in ages and t > start:
             out.append(state.copy())
         for p in reversed(g.pulses):
             if p.time == t:

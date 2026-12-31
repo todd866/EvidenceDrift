@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted demographic reanalysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Ancestral%20habitat%20assignment). These are model ceilings for two sample branches. No person's habitat is inferred.
 
+[What survives when all dates use the same habitat map?](PAIRED.md)
+
 Imagine coastal households and inland households around 100,000 years ago. Could two present-day sample branches each trace at least 80% of their ancestry to opposite habitats then? I gave each ancestral branch whatever coastal share would make that separation easiest, provided the same share applies to both sets of descendants.
 
 **None of twenty published fits with exchange between the early stems permits that contrast for this pair.** Start the calculation with hypothetical lineages on the same two branches just 5,000 years ago and nineteen fits permit it. This change reflects recent ancestry in the models. It is not evidence that an 80/20 divide ever existed.

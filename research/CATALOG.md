@@ -137,6 +137,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 ## fields/diversity
 
 * [Did the maternal lineages split before the crossing to Sahul?](fields/diversity/LANDFALL.md)
+* [How much of an old coastal contrast must survive recent mixing?](fields/diversity/PAIRED.md)
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
 * [How much ancestral habitat separation could recent gene flow hide?](fields/diversity/ROUTES.md)
 
