@@ -2209,7 +2209,7 @@
         "pmc:pmc8478944",
         "pmid:25281232"
       ],
-      "sha256": "4e0d82b7e27376e55d8e1fe858db6bf85bd56f26c67dde1eacac9914830a609d"
+      "sha256": "015173e6753f87d24f0826e88ee5517420d810c2d57cf9178b1add6cc56c8b31"
     },
     {
       "path": "fields/ecology/DENSITY.md",
@@ -2868,6 +2868,16 @@
         "doi:10.1073/pnas.2020042118"
       ],
       "sha256": "54cc6bcd0eef067500fe9a4ee31dcfd8b7bbd175c851e7e5949c28d20384d615"
+    },
+    {
+      "path": "fields/ecology/ZONES.md",
+      "title": "What would we miss at the cave entrance?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8478944"
+      ],
+      "sha256": "ade291cb90a27460043c681198bbf219e36c50da4eca71498b623b5759a063e6"
     },
     {
       "path": "fields/face/ADULTS.md",
