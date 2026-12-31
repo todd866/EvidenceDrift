@@ -1620,7 +1620,18 @@
         "pmc:pmc12662211",
         "pmid:39666853"
       ],
-      "sha256": "d7040989e8d15acdd538f158d33b8c4405bf693c97c0a87f9b0cfc7eaa3ec589"
+      "sha256": "1941cdee392c855f2012eea9cb7f5abd1ca7a9539381d542b850249e45f1002d"
+    },
+    {
+      "path": "fields/diversity/LANDINGS.md",
+      "title": "How many people had to cross to Sahul together?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41559-019-0902-6",
+        "pmid:31209287"
+      ],
+      "sha256": "532bc31885bfe1833cd0dfa18cacb202f4a163fd5979a8da909675d40523226f"
     },
     {
       "path": "fields/diversity/PAIRED.md",
