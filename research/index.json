@@ -2037,6 +2037,17 @@
       "sha256": "f00b9447f3f361e0b6ac63381523e7ce20ed7d871c3f7ceac6b2e465be1a07ca"
     },
     {
+      "path": "fields/ecology/JACO.md",
+      "title": "Was the Jaco channel open when the first fish accumulated at Asitau Kuru?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-021-21469-w",
+        "doi:10.5194/cp-12-1079-2016"
+      ],
+      "sha256": "de864e6a7f774e04e8458364e4d05cb113af05b8a4ef03c25a322b508c619381"
+    },
+    {
       "path": "fields/ecology/LAGOON.md",
       "title": "Whose childhood survives at Skateholm?",
       "review": "open",
@@ -2157,7 +2168,7 @@
         "doi:10.1080/00438243.2023.2192518",
         "doi:10.1126/science.1207703"
       ],
-      "sha256": "2119b884e3a23a5810c88e22ee1e231b17640137ce6c2793bddf8ad12860c6bc"
+      "sha256": "ac7c688704368369953207b28d2f5f62e34c1c07a83714012339796833b6d2f8"
     },
     {
       "path": "fields/ecology/YSTER.md",
