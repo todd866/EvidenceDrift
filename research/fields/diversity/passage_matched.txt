@@ -1,0 +1,5 @@
+northern cells 178
+matched 1200 trials, regional local vacant empty, transfers and deaths per 1000 female-years
+thin regular 42 149 50 20 0.45134 0.02253
+need 22 38 11 7 0.45066 0.02249
+need minus thin regular pp and limits -1.667 -2.643 -0.691

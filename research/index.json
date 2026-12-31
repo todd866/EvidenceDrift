@@ -1665,6 +1665,17 @@
       "sha256": "830d0769e7bf7913b9f4293c09da299f6058b74b86ee02d88b98f868c2cc9719"
     },
     {
+      "path": "fields/diversity/PASSAGE.md",
+      "title": "Does a second settlement still help when crossings cost lives?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41559-019-0902-6",
+        "doi:10.1038/s41598-019-42946-9"
+      ],
+      "sha256": "1e6bb1e4238e1a8470a43bbef599330d44f36bee6d27971961c5194dd5082b9c"
+    },
+    {
       "path": "fields/diversity/PERSISTENCE.md",
       "title": "Could a network of landings survive the loss of a settlement?",
       "review": "open",
@@ -1672,7 +1683,7 @@
       "sources": [
         "doi:10.1038/s41559-019-0902-6"
       ],
-      "sha256": "e441f82cf89d5a3e64efda97b9e61ab18203642e8beffd878cb39321441c4b06"
+      "sha256": "91ec8f2daec1a0baf04900db0ac8441b990911cb46d7c3700301fee47577badc"
     },
     {
       "path": "fields/diversity/README.md",

@@ -157,6 +157,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the maternal lineages split before the crossing to Sahul?](fields/diversity/LANDFALL.md)
 * [How many people had to cross to Sahul together?](fields/diversity/LANDINGS.md)
 * [How much of an old coastal contrast must survive recent mixing?](fields/diversity/PAIRED.md)
+* [Does a second settlement still help when crossings cost lives?](fields/diversity/PASSAGE.md)
 * [Could a network of landings survive the loss of a settlement?](fields/diversity/PERSISTENCE.md)
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
 * [How much ancestral habitat separation could recent gene flow hide?](fields/diversity/ROUTES.md)
