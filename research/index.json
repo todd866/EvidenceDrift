@@ -2002,6 +2002,16 @@
       "sha256": "67f638c5ba4468d218e27d5d140bde9c3b7c83c98ccc177837fa3e6d731e427e"
     },
     {
+      "path": "fields/ecology/GIANTPREY.md",
+      "title": "Did people at Klasies River process giant buffalo as well as seals?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s12520-026-02470-0"
+      ],
+      "sha256": "f239c01029301f3603ab4d604120dc06dfab32673feaa630e15dc14096d1eb8d"
+    },
+    {
       "path": "fields/ecology/GLACIAL.md",
       "title": "A coast at 100,000 years ago and the severity of the last glaciation",
       "review": "open",
@@ -2066,7 +2076,7 @@
         "doi:10.1007/s12520-026-02470-0",
         "doi:10.1016/j.jasrep.2024.104667"
       ],
-      "sha256": "bd16e588f9dfc69dcfdd60bd94dbebb97a1de9cb2a082bccca492ad19cfe43fa"
+      "sha256": "fbb8218fd5f388f79b186f1577cd6a833e4219208831b3fdb2ab47bb238cd95e"
     },
     {
       "path": "fields/ecology/LAGOON.md",
