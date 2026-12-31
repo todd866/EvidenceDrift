@@ -916,6 +916,16 @@
       "sha256": "89923eb514b801fdf141810afe4991fbabc741c7fd51c17b4b420a2aaa5f7670"
     },
     {
+      "path": "fields/acute-response/REACH_SELECTION.md",
+      "title": "Would retraining REACH VET reach five more patients each month?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s44184-025-00143-9"
+      ],
+      "sha256": "4ea991bec61a03c5af186fd98014a8b3ce2f9e219b5f258e9ae5e2226baf2517"
+    },
+    {
       "path": "fields/acute-response/README.md",
       "title": "How much independent evidence supports a faster antidepressant response?",
       "review": "open",
