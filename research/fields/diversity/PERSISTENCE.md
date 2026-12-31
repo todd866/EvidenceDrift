@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reconstruction and model extension. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Sahul%20persistence). All probabilities below are conditional simulation results.
 
+[What happens when movement between landings costs lives?](PASSAGE.md)
+
 **A region can become more secure while its individual settlements become more vulnerable.** In a two-site model with 1,300 founders, giving each site independent disasters reduced the chance of a very small regional population from 12.08% to 1.16%. The chance of at least one very small settlement rose from 12.08% to 21.76%. Both comparisons use the same people at the start and the same marginal disaster rate.
 
 That distinction matters for reconstructing the coast of Sahul, the joined landmass of Australia and New Guinea. A discontinuity in a cave sequence could accompany persistence elsewhere. A regional genealogy could survive the loss of many local histories. Whether families could reach another landing, claim food there and later return might matter as much as the total number who first crossed.

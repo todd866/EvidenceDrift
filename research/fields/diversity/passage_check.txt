@@ -1,0 +1,16 @@
+60 10 individual 0.05 both >=13, total <25, mean lost 0.93284363 0.0 0.3
+60 10 individual 0.1 both >=13, total <25, mean lost 0.91544389 0.0 0.6
+60 10 shared 0.05 both >=13, total <25, mean lost 0.89960717 0.0 0.3
+60 10 shared 0.1 both >=13, total <25, mean lost 0.85225943 0.0 0.6
+30 10 individual 0.05 both >=13, total <25, mean lost 0.55237179 0.0 0.15
+30 10 individual 0.1 both >=13, total <25, mean lost 0.51446918 0.0 0.3
+30 10 shared 0.05 both >=13, total <25, mean lost 0.55921632 0.0 0.15
+30 10 shared 0.1 both >=13, total <25, mean lost 0.52978388 0.0 0.3
+20 6 individual 0.05 both >=13, total <25, mean lost 0.00137604 0.00447389 0.1
+20 6 individual 0.1 both >=13, total <25, mean lost 0.00094246 0.01685934 0.2
+20 6 shared 0.05 both >=13, total <25, mean lost 0.00187193 0.03041265 0.1
+20 6 shared 0.1 both >=13, total <25, mean lost 0.00177341 0.0608253 0.2
+26 0 individual 0.05 both >=13, total <25, mean lost 1.4e-07 0.00750223 0.13
+26 0 individual 0.1 both >=13, total <25, mean lost 7e-08 0.0277233 0.26
+26 0 shared 0.05 both >=13, total <25, mean lost 2.5e-07 0.03743679 0.13
+26 0 shared 0.1 both >=13, total <25, mean lost 2.4e-07 0.07487357 0.26

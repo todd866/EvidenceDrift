@@ -1,0 +1,22 @@
+northern cells 178
+trials 1200 years 2792 seed 57263 92109 3771
+regional by 500, regional ever, local ever, site empty ever, both empty at end, trips and losses per 1000 female-years
+closed 1 68 522 399 34 0.0 0.0
+regular0 0 15 28 9 7 10.03332 0.0
+regular5 2 76 117 43 34 10.05319 0.50283
+regular10 1 230 323 137 106 10.05961 1.00574
+need0 0 23 38 11 8 0.44181 0.0
+need5 0 21 30 13 11 0.45365 0.02263
+need10 0 29 41 14 11 0.46024 0.04605
+evacuate5 2 188 1200 1200 99 0.02648 0.00132
+paired regional differences in pp and Monte Carlo 95% normal limits
+regular0 closed -4.417 -5.731 -3.103
+regular5 closed 0.667 -0.883 2.216
+regular10 closed 13.5 11.307 15.693
+need0 closed -3.75 -5.13 -2.37
+need5 closed -3.917 -5.236 -2.598
+need10 closed -3.25 -4.634 -1.866
+evacuate5 closed 10.0 7.907 12.093
+need5 regular5 -4.583 -5.875 -3.292
+need5 evacuate5 -13.917 -15.969 -11.864
+need10 regular10 -16.75 -18.901 -14.599
