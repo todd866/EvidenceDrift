@@ -20,6 +20,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which Welcome Basket participants went back into hospital?](fields/acute-response/BASKET_RETURN.md)
 * [Whose costs fell?](fields/acute-response/BREX_COST.md)
 * [Did patients function better at work?](fields/acute-response/BREX_DOMAINS.md)
+* [Where did the sertraline effect of −2.76 come from?](fields/acute-response/CGI_SCALE.md)
 * [Did detained patients report coercion eight times as often?](fields/acute-response/COERCION_ODDS.md)
 * [How many patients reported coercion and relief together?](fields/acute-response/COERCION_OVERLAP.md)
 * [Can two measures of coercion agree across countries and classify different patients?](fields/acute-response/COERCION_PAIRS.md)
