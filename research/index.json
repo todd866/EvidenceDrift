@@ -1804,6 +1804,21 @@
       "sha256": "7ce023a16e518c4b7ee026d00e35019a8fe063c3ee56175b3a2bd943d2b6ff78"
     },
     {
+      "path": "fields/ear-canal/BROW_EAR.md",
+      "title": "Do fossils with ear canal growths have less projecting brows?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1086/677209",
+        "doi:10.1371/journal.pone.0189390.s001",
+        "doi:10.1371/journal.pone.0220464.s001",
+        "pmid:18603582",
+        "pmid:20066729",
+        "pmid:32485536"
+      ],
+      "sha256": "926729ebf17d443c26387d229b43b6f13be6c548a18998859c8efc6410fad3b0"
+    },
+    {
       "path": "fields/ear-canal/README.md",
       "title": "What does an ear canal record?",
       "review": "open",
@@ -1814,7 +1829,7 @@
         "doi:10.1371/journal.pone.0220464",
         "pmc:pmc13267281"
       ],
-      "sha256": "99f58105f29f75452a32c1138eff9e93f9482d8b2e14e47a88ee9bb95b2963eb"
+      "sha256": "2099d55b15a4e18fae5c2e39764b593537e72bf52281ff921a03b28d6fdf0a12"
     },
     {
       "path": "fields/ecology/BLOMBOS.md",
