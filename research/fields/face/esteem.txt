@@ -1,0 +1,14 @@
+outcome unique_fight unique_influence shared joint_R2
+births 0.01564 0.03622 0.09194 0.14381
+surviving 0.01283 0.06156 0.11822 0.19260
+role risk bouts_per_person hits distinct_people maximum_personal_probability
+self 0.1 0 1.00000 1.00000 0.10000
+self 0.1 1 2.00000 1.90000 0.19000
+rotation 0.1 0 1.00000 1.00000 0.10000
+rotation 0.1 1 2.00000 1.90000 0.19000
+rotation 0.05 0 0.50000 0.50000 0.05000
+rotation 0.05 1 1.50000 1.45000 0.14500
+delegation 0.1 0 1.00000 0.81902 0.40951
+delegation 0.1 1 2.00000 1.73712 0.46856
+delegation 0.05 0 0.50000 0.45244 0.22622
+delegation 0.05 1 1.50000 1.40719 0.30360
