@@ -1405,6 +1405,17 @@
       "sha256": "cac826d8c155f1c2086e8b31ded9f15646c1f28117486ca1464eadace4282f7e"
     },
     {
+      "path": "fields/acute-response/SCORE_RANGE.md",
+      "title": "Can these depression scores have the reported spread?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10411320",
+        "pmc:pmc9575794"
+      ],
+      "sha256": "0d358f30714b6516198facd8ab5e41f11965e66a060da350c0c5accdb68c413a"
+    },
+    {
       "path": "fields/acute-response/SDS_CLAIM.md",
       "title": "How often did a symptom result carry over to disability?",
       "review": "open",
