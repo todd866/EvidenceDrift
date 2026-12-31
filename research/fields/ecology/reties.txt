@@ -1,0 +1,71 @@
+people, ordered pairs, ever kin, always kin 56 3080 288 284
+support scope 09 14 17 09+14 14+17 09+17 all senders-all helpers-all
+outside 120 105 119 28 39 29 14 11 7
+ever 92 93 75 61 55 52 43 27 24
+always 91 91 72 60 53 51 42 26 23
+total 212 198 194 89 94 81 57 29 25
+09 to 17, direct missing relative-of-helper relative-of-sender either-or-both
+observed 29 91 47 51 81
+simulated rows: direct, present all three, back after gap, helper-side %, sender-side %, either-side %
+chain 0 accept% 28.12 10th median 90th
+22.00 25.00 28.00
+7.00 9.00 12.00
+13.00 15.00 18.00
+47.92 52.55 55.79
+48.96 54.64 60.42
+87.78 89.36 90.62
+chain 1 accept% 28.0 10th median 90th
+21.00 25.00 28.00
+7.00 9.00 12.00
+12.00 15.00 18.00
+47.92 52.04 56.38
+49.50 54.79 59.60
+87.50 89.36 90.53
+chain 2 accept% 28.19 10th median 90th
+22.00 25.00 28.00
+7.00 9.00 12.00
+12.00 15.00 18.00
+47.31 51.08 55.79
+50.00 55.50 60.42
+87.78 89.25 90.53
+change substitution rule always 29 91 46 47 80
+change substitution rule ever 29 91 47 51 81
+restrict later nominations to outside kin 29 91 39 41 75
+active senders 39
+09 all 102 14
+09 all 87 43
+work scope 09 14 17 09+14 14+17 09+17 all senders-all helpers-all
+outside 250 50 149 13 18 43 8 8 7
+ever 163 97 120 83 70 97 65 34 37
+always 161 97 116 83 70 95 65 34 37
+total 413 147 269 96 88 140 73 35 40
+09 to 17, direct missing relative-of-helper relative-of-sender either-or-both
+observed 43 207 62 74 169
+simulated rows: direct, present all three, back after gap, helper-side %, sender-side %, either-side %
+chain 0 accept% 58.93 10th median 90th
+18.00 23.00 27.00
+1.00 2.00 4.00
+16.00 21.00 25.00
+33.77 36.93 40.43
+35.56 38.60 41.26
+83.19 86.03 88.16
+chain 1 accept% 59.35 10th median 90th
+17.00 23.00 27.00
+1.00 2.00 3.00
+16.00 20.00 25.00
+33.92 37.17 40.71
+35.37 38.38 41.78
+82.81 85.84 88.70
+chain 2 accept% 58.91 10th median 90th
+18.00 23.00 26.00
+0.00 2.00 3.00
+16.00 21.00 25.00
+34.68 37.56 40.09
+35.56 38.65 41.52
+83.11 85.84 88.21
+change substitution rule always 43 207 60 72 163
+change substitution rule ever 43 207 62 74 169
+restrict later nominations to outside kin 43 207 46 57 158
+active senders 44
+09 all 200 8
+09 all 138 65
