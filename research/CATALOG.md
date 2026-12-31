@@ -218,6 +218,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/face
 
+* [Does a projecting brow still help if the eye moves forward too?](fields/face/ADVANCE.md)
 * [Which blows can a projecting brow intercept?](fields/face/ATLAS.md)
 * [How much support does a projecting brow need to shield the eye?](fields/face/BACKING.md)
 * [Do the diving study’s four genetic markers predict spleen volume elsewhere?](fields/face/BAJAU.md)

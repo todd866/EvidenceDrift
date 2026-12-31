@@ -2266,6 +2266,16 @@
       "sha256": "54cc6bcd0eef067500fe9a4ee31dcfd8b7bbd175c851e7e5949c28d20384d615"
     },
     {
+      "path": "fields/face/ADVANCE.md",
+      "title": "Does a projecting brow still help if the eye moves forward too?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s00414-026-03768-3"
+      ],
+      "sha256": "b93f503f9b84a48d0dc3deaa0a93250ccc5cb5752292a1899317ffce95f37d1c"
+    },
+    {
       "path": "fields/face/ATLAS.md",
       "title": "Which blows can a projecting brow intercept?",
       "review": "open",
@@ -2588,7 +2598,7 @@
       "sources": [
         "doi:10.1111/brv.12112"
       ],
-      "sha256": "cad198f68f81051f3273f8bf1b0974688ace3691ca14c70f84a1d40ecc83743b"
+      "sha256": "8026288e33f94cbddd5d0a07c13384e9932fefedef51a2c0ea3fcb72f8fff925"
     },
     {
       "path": "fields/face/TRIM.md",
