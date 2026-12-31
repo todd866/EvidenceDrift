@@ -45,6 +45,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can a service count identify a relationship?](fields/acute-response/ENRICH_CONTACTS.md)
 * [Does the reported 0.88 measure benefit among people who would engage?](fields/acute-response/ENRICH_ESTIMAND.md)
 * [Was the first return to hospital compulsory?](fields/acute-response/ENRICH_ORDER.md)
+* [Did the questionnaire and interview show different treatment effects?](fields/acute-response/EP_SCALE.md)
 * [Does the same depression questionnaire mean the same thing in both trial arms?](fields/acute-response/EP_TRANSFER.md)
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
 * [Can a six-point difference hide disagreement about a quarter of patients?](fields/acute-response/FIXED.md)
