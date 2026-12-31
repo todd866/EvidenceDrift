@@ -916,6 +916,18 @@
       "sha256": "89923eb514b801fdf141810afe4991fbabc741c7fd51c17b4b420a2aaa5f7670"
     },
     {
+      "path": "fields/acute-response/REACH_FLOW.md",
+      "title": "What happens after a veteran appears on a risk list?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s44184-025-00143-9",
+        "doi:10.1176/appi.ps.201800242",
+        "doi:10.1176/appi.ps.20230277"
+      ],
+      "sha256": "7eb5ceb9f923db3a420b18583614b1d162532a414bd519dc350e0e4b08e91ba2"
+    },
+    {
       "path": "fields/acute-response/REACH_SELECTION.md",
       "title": "Would retraining REACH VET reach five more patients each month?",
       "review": "open",
