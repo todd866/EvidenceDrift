@@ -1,0 +1,9 @@
+# External replication of pre-start links
+
+> **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20paper%2Fvalidity%2Frph%2Fcrosslinks_plan.md). Please use public evidence only.
+
+Before harvesting publication dates, freeze five condition searches in ClinicalTrials.gov. Hypertension, Depression, Type 2 Diabetes, Breast Cancer, COVID-19. Same completed randomised 2008–2022 frame as linked.md, requiring at least one RESULT reference. The hypertension size probe returned 257. Report search labels rather than validated diagnoses. Remove all prior 623 trials. Show each search and the deduplicated union. Compare RESULT and DERIVED references with PubMed identifiers in the same frame, and within trials containing both. Separately flag references in both categories. Same conservative date rule as linked.py. Treat unresolved links as unknown. Compare also requiring the publication year to precede the start year by at least two.
+
+Report papers, trial-paper pairs, affected trials and trials losing all RESULT links to chronology. Check whether concentrated in a few high-degree trials using trial-equal rates, a cap sensitivity excluding trials with more than five RESULT links, and manual examination of sample high-degree and singleton cases. No estimate of fraudulent papers. Protocols, methods, reviews, prior evidence and genuine related studies may legitimately be cited. The audit concerns treating these links as outcomes from the indexed trial.
+
+Before calculation, select the trial with most early RESULT PMIDs, and the singleton with the largest publication-to-start year gap, breaking ties by lowest NCT identifier. Look up a paper for each. Extreme cases illustrate failure modes and are not representative samples.

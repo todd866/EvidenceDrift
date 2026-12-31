@@ -1,0 +1,4173 @@
+{
+  "version": 1,
+  "notes": [
+    {
+      "path": "fields/AI_CITATIONS.md",
+      "title": "When faster symptom improvement becomes faster remission",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.xjmad.2026.100181",
+        "doi:10.1038/s44277-026-00068-x",
+        "doi:10.1177/02698811221116928",
+        "pmid:40875536"
+      ],
+      "sha256": "bf84aa2c1d091118ca80c9a6eccd69c8496717aaa12bd32574987e75614763f4"
+    },
+    {
+      "path": "fields/ANTHROPOLOGY.md",
+      "title": "How much human history could a missing shoreline hide?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1126/science.aao2646",
+        "doi:10.1371/journal.pone.0217596"
+      ],
+      "sha256": "b756b7c5576b9da439d148ea9b3f04c6dbbd19129c346538fb35cea500ebbce9"
+    },
+    {
+      "path": "fields/HISTORY.md",
+      "title": "Reconstructing life beyond the surviving record",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0217596"
+      ],
+      "sha256": "17e872893d5e8b7b81b90a21caae0bdff2a5b7cde4bcd249ff068239a227680c"
+    },
+    {
+      "path": "fields/acute-response/ABSENCE.md",
+      "title": "Which visit supplied the sick leave estimate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "009955e1a4dfafefe6f1582a38df9165367b31173c71a134c09c09c3da2f0381"
+    },
+    {
+      "path": "fields/acute-response/ADMISSION_FLOWS.md",
+      "title": "How many patients changed their account when the group looked stable?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1192/pb.bp.111.037358",
+        "doi:10.3390/healthcare13151868",
+        "pmid:10484949"
+      ],
+      "sha256": "9ae6b433da440aa42f897d1bc02f58e1dacaa333b6b5839bcd71d7b8908f78fa"
+    },
+    {
+      "path": "fields/acute-response/ARM_LINKS.md",
+      "title": "What reached the WHO Essential Medicines application?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10406422"
+      ],
+      "sha256": "f23ee07b3c19c8339b1375c847ec845ed9122d1ae9e75d91d81b2d3e44e0eb46"
+    },
+    {
+      "path": "fields/acute-response/BASKET_ED.md",
+      "title": "Which emergency visits went into the review?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct02946255",
+        "pmc:pmc11363221"
+      ],
+      "sha256": "93f4005125f896bd1aaa964c6fb07b3380ae6f409b9b8d2ab786dd09f875052b"
+    },
+    {
+      "path": "fields/acute-response/BASKET_POOL.md",
+      "title": "Does the hospitalisation conclusion depend on which count we use?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct02946255",
+        "pmc:pmc11363221"
+      ],
+      "sha256": "d6d62fb4fe089975051d113017b1c9a3ccaade0f262cb3d17d31e2b09c063613"
+    },
+    {
+      "path": "fields/acute-response/BASKET_RETURN.md",
+      "title": "Which Welcome Basket participants went back into hospital?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct02946255",
+        "pmc:pmc11363221"
+      ],
+      "sha256": "71cf2b75f0645b65aa4d20969d74906c2c52c9d1522bc18ab555a55c71cc3115"
+    },
+    {
+      "path": "fields/acute-response/BREX_COST.md",
+      "title": "Whose costs fell?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/13696998.2025.2549653",
+        "doi:10.2147/ceor.s220007",
+        "doi:10.2147/ceor.s231824",
+        "pmc:pmc6900467",
+        "pmid:27322768"
+      ],
+      "sha256": "d6237d3483a11b1a7268aaa9a4db36ea92de158c109f61c7f6ea8d5bc408bcc3"
+    },
+    {
+      "path": "fields/acute-response/BREX_DOMAINS.md",
+      "title": "Did patients function better at work?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct01360632",
+        "nct:nct01360645",
+        "nct:nct01727726",
+        "pmc:pmc6403084",
+        "pmc:pmc6494030"
+      ],
+      "sha256": "9fcedd95a96b2434940af9ce9a213ce033320fdfb3fdb7338efa9a6609f5f345"
+    },
+    {
+      "path": "fields/acute-response/COERCION_ODDS.md",
+      "title": "Did detained patients report coercion eight times as often?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1192/pb.bp.111.037358",
+        "pmc:pmc3332813",
+        "pmc:pmc4650287"
+      ],
+      "sha256": "a35333a55ace9eba8164662a68f64032f920be3a7dabab1df22a026a365c897d"
+    },
+    {
+      "path": "fields/acute-response/COERCION_OVERLAP.md",
+      "title": "How many patients reported coercion and relief together?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10027751",
+        "pmc:pmc3227658"
+      ],
+      "sha256": "41b5cfec7fcf659ee91e83c8b1e17c946a876ec02eb1dfe4b8722e8f3e9752b1"
+    },
+    {
+      "path": "fields/acute-response/COERCION_PAIRS.md",
+      "title": "Can two measures of coercion agree across countries and classify different patients?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/1471-244x-7-s1-s143",
+        "doi:10.1186/1471-244x-7-s1-s99"
+      ],
+      "sha256": "c762d562b6760c037f01adb38ca6940951f9a97fe3cabaa40f0f51487d03d914"
+    },
+    {
+      "path": "fields/acute-response/COERCION_REUSE.md",
+      "title": "What did the coercion review carry forward?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10096211",
+        "pmc:pmc10096214",
+        "pmc:pmc6425791",
+        "pmc:pmc6482694",
+        "pmc:pmc6673758",
+        "pmid:17143156",
+        "pmid:18569683",
+        "pmid:29857265"
+      ],
+      "sha256": "8ed0a44be5b82f672d93225ca8537bd334954475768b9187fa48a0d309c11eae"
+    },
+    {
+      "path": "fields/acute-response/COERCION_REVIEW.md",
+      "title": "How many independent cohorts support the review of involuntary care?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12459180",
+        "pmc:pmc6536685",
+        "pmid:26189340",
+        "pmid:30079449",
+        "pmid:30251025",
+        "pmid:31785727",
+        "pmid:9612714"
+      ],
+      "sha256": "ee65298356fca4f6ecc36094b86cfb9dc7045492ecd3050e56dde44f453d0d72"
+    },
+    {
+      "path": "fields/acute-response/CTI_MEDIATION.md",
+      "title": "Did family relationships prevent later admissions?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc2857773",
+        "pmc:pmc3966976"
+      ],
+      "sha256": "e92ae56965e795bfa8605fe765d91f7be58dfe586106b072857f5408dd6c90b6"
+    },
+    {
+      "path": "fields/acute-response/CTI_RETURN.md",
+      "title": "Did the benefit last after the worker left?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3132151",
+        "pmc:pmc4278177"
+      ],
+      "sha256": "1a4c14fd607e5b8b37f6d19bf9018eb0971c5c0abe52075bb68c62e6812ebb8b"
+    },
+    {
+      "path": "fields/acute-response/DEMO.md",
+      "title": "Does the strength-training result survive the shared control?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3485141",
+        "pmid:19573478"
+      ],
+      "sha256": "59f9195808adcb9534a020740e6ab4d8860b77570fd13201b2a10fb54dde64b9"
+    },
+    {
+      "path": "fields/acute-response/DEPRESSION_NEGATIVES.md",
+      "title": "Did the depression review miss funding reversals?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3410906",
+        "pmc:pmc5236064",
+        "pmc:pmc5595303",
+        "pmc:pmc7510122",
+        "pmid:18342952",
+        "pmid:19330495",
+        "pmid:23580379",
+        "pmid:24085535"
+      ],
+      "sha256": "f239fc1ad7b796e4eb465e8e0545173a21364e5c8ed3265f7c984ca5664398dd"
+    },
+    {
+      "path": "fields/acute-response/DEPRESSION_PERSPECTIVE.md",
+      "title": "How often does including costs outside health care change a depression decision?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/00048670902873664",
+        "doi:10.1192/bjp.bp.109.065748",
+        "doi:10.1192/bjp.bp.112.115212",
+        "pmc:pmc7510122"
+      ],
+      "sha256": "79c94029b8b4758dab379a0bfcbdf4807edccd0310e1453040fee989a7825b6b"
+    },
+    {
+      "path": "fields/acute-response/DEPRESSION_SOURCES.md",
+      "title": "Which of the nine depression funding reversals survive source tracing?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/hec.1481",
+        "doi:10.1080/00048670902873664",
+        "pmc:pmc3057305",
+        "pmc:pmc3849827",
+        "pmc:pmc4696099",
+        "pmc:pmc7510122",
+        "pmid:27155071"
+      ],
+      "sha256": "cc6f05206061019f4e551e8443a734b18c0a5f63bae44cead1f72cc617f7c3a2"
+    },
+    {
+      "path": "fields/acute-response/ECT_POOL.md",
+      "title": "Does the ECT discontinuation result survive competing counts?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "ab2ef5800935f56eef96a57e025ed07eb14e15e9944d65f2a85b8c9fb2a4cacd"
+    },
+    {
+      "path": "fields/acute-response/ECT_RANKING.md",
+      "title": "Can admission scores tell clinicians which measure to choose?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6425791",
+        "pmid:29857265"
+      ],
+      "sha256": "5466bd3f33470d5e50d838375566dbdc6ad707e5a256b6d3e7a0180f9fd8963f"
+    },
+    {
+      "path": "fields/acute-response/ECT_RETURN.md",
+      "title": "Would people who responded to ECT choose another course?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:19081638",
+        "pmid:19458534"
+      ],
+      "sha256": "5e54a6d26ac53be479e640869ae11837eae4c406398e3f4a8cbeaadd1297d87d"
+    },
+    {
+      "path": "fields/acute-response/EMPLOYED.md",
+      "title": "A trial about functioning had more power to detect symptom change",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00824291",
+        "pmc:pmc6676643",
+        "pmid:21869698"
+      ],
+      "sha256": "243cf66039d59ac625b2a8dfabeddba407e07d2ccce8246014d8c7ca3a17de26"
+    },
+    {
+      "path": "fields/acute-response/ENRICH_CONTACTS.md",
+      "title": "Can a service count identify a relationship?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10240623",
+        "pmc:pmc8776565",
+        "pmid:16870970"
+      ],
+      "sha256": "0f87511f1e33da1e228155a538aefc3f1dd1516aa5169ea4c2ed1bd0947a60c5"
+    },
+    {
+      "path": "fields/acute-response/ENRICH_ESTIMAND.md",
+      "title": "Does the reported 0.88 measure benefit among people who would engage?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3154088",
+        "pmc:pmc7478470",
+        "pmc:pmc8776565"
+      ],
+      "sha256": "4fa944a112d6e0a795d5b82e514ac253cd9a04ae42d26d3653e6773e89b1711a"
+    },
+    {
+      "path": "fields/acute-response/ENRICH_ORDER.md",
+      "title": "Was the first return to hospital compulsory?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7478470",
+        "pmc:pmc8776565"
+      ],
+      "sha256": "93366caaa14376c3fe2d38edce06c64e3aecddcd058a311e07b0c932ce34be76"
+    },
+    {
+      "path": "fields/acute-response/FIXED.md",
+      "title": "Can a six-point difference hide disagreement about a quarter of patients?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1097/yic.0b013e328341bb5f",
+        "pmid:21102344"
+      ],
+      "sha256": "c847eed9bf305f239650868871cec9472f004b2c030332e82ecd62ebeea42f1f"
+    },
+    {
+      "path": "fields/acute-response/GRISELDA.md",
+      "title": "How much does the extraction change the comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmid:29477251"
+      ],
+      "sha256": "8dc7d8a1b5a39a2dd0a34116e5f939f3b48c4b6a826b90bf2b7076b3977bcf3d"
+    },
+    {
+      "path": "fields/acute-response/GUIDELINE.md",
+      "title": "How much evidence for returning to work comes from people already absent?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5749311"
+      ],
+      "sha256": "240f929eea06d1315574fae925ff09f4b9c821bbb9404038e42219ede0538102"
+    },
+    {
+      "path": "fields/acute-response/HAP_FLOW.md",
+      "title": "Did the same people recover, relapse and regain function?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1002385.t002",
+        "doi:10.17037/data.205",
+        "pmc:pmc5595303"
+      ],
+      "sha256": "5a82fc814a8a920f7d65550aa4a461497059c4d431e1a2290cd1ee84fb0d5287"
+    },
+    {
+      "path": "fields/acute-response/HELSINKI.md",
+      "title": "Which Helsinki patients support the return-to-work review?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:21871667",
+        "pmid:22563790"
+      ],
+      "sha256": "b84b404f4c3ad2347ab865320a102443bc716638664e79ca4d17bacd833bbe9e"
+    },
+    {
+      "path": "fields/acute-response/IBBIS.md",
+      "title": "What counts as a successful return to work?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s13063-017-2272-1",
+        "nct:nct02872051",
+        "pmc:pmc8785062"
+      ],
+      "sha256": "ba6592649eb8b98218cecd3ca602326292715b9cd7a5a09fca50ae452cf56af4"
+    },
+    {
+      "path": "fields/acute-response/ITALY_MOMENTS.md",
+      "title": "Could both Italian tables describe the same patient scores?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11295432",
+        "pmc:pmc12345834",
+        "pmc:pmc6536685",
+        "pmc:pmc8057446"
+      ],
+      "sha256": "9b1b99feacc412f8d3e593982d9661ba3c588d263308e92bab5bc10a3a3df647"
+    },
+    {
+      "path": "fields/acute-response/JOB_TIME.md",
+      "title": "Who recovered and kept working?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc2859667",
+        "pmid:17895456"
+      ],
+      "sha256": "61c93c56d15d488832c9beef0d045f54627c323e6cbc8b3a1a93db1b088f327c"
+    },
+    {
+      "path": "fields/acute-response/KALDO.md",
+      "title": "Which trial arms did the exercise review compare?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1136/oemed-2017-104326",
+        "pmc:pmc5749311"
+      ],
+      "sha256": "30e5ce566e41adb88015b7cd477c60934de137d3d73de8d7e904c0e2f103ab22"
+    },
+    {
+      "path": "fields/acute-response/KARACHI_COERCION.md",
+      "title": "Did voluntary admission mean the patient felt free to choose?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3227658",
+        "pmc:pmc6734997"
+      ],
+      "sha256": "3d2f683637824577fc092d201819f97a0a12e5ff24f32ee690855a3a39e4ac55"
+    },
+    {
+      "path": "fields/acute-response/LEICESTER.md",
+      "title": "Did the trial count response and remission separately?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "eeb2bd31a841789d961d477bbc23d481bd5d55c1642536c149e19ae4cfb8c4f6"
+    },
+    {
+      "path": "fields/acute-response/LEV_JOINT.md",
+      "title": "Can the excluded participants reverse the remission result?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4047314",
+        "pmc:pmc4411644"
+      ],
+      "sha256": "660eb0d7ba4b4585133f95711de2fda9d725e034ea73c8c42c123e256757c855"
+    },
+    {
+      "path": "fields/acute-response/LEV_PLACEBO.md",
+      "title": "Five trials or eight independent effects?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4411644",
+        "pmc:pmc5087770"
+      ],
+      "sha256": "6560793efd4f82c047fdc24b7949dc1c70f3161bf32f344ceeb02983c75878ab"
+    },
+    {
+      "path": "fields/acute-response/LEV_PULSE.md",
+      "title": "What does 0.06 mean for increased heart rate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00969150",
+        "nct:nct00969709",
+        "nct:nct01377194",
+        "pmc:pmc5087770"
+      ],
+      "sha256": "b78ef0e5d45965dd7b273e168ac99e938c5c3e92c67e55c4de3dddba00d49ec0"
+    },
+    {
+      "path": "fields/acute-response/LEV_SAFETY.md",
+      "title": "Why do the withdrawal counts point the other way?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00969150",
+        "nct:nct00969709",
+        "nct:nct01034462",
+        "nct:nct01377194",
+        "pmc:pmc5087770",
+        "pmid:23656841",
+        "pmid:29127931"
+      ],
+      "sha256": "320e119f0aae5b7e17766b5669d244cf790b656b5bfd6f3562d084a94e62fac7"
+    },
+    {
+      "path": "fields/acute-response/LEV_SHIFT.md",
+      "title": "What does a negative safety record rule out?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s1092852916000663",
+        "pmc:pmc4047313",
+        "pmc:pmc5087770"
+      ],
+      "sha256": "79b0913152a46c74d04cdccfec54ee8cb5ca78b62b824efe3ef5a6fd267b8c99"
+    },
+    {
+      "path": "fields/acute-response/LIDZ_MODEL.md",
+      "title": "Can the admission model and its reported sample be reconstructed?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "9c3cdef132ada62e6feb418bfa86b5dcabef3097d0db939810631411358f98de"
+    },
+    {
+      "path": "fields/acute-response/LIDZ_PRESSURE.md",
+      "title": "Did anyone ask whether the patient wanted admission?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:9335194"
+      ],
+      "sha256": "32f6115058644e89b708cfdbb25d22a16df257153532cd80040ab93a2036993f"
+    },
+    {
+      "path": "fields/acute-response/LINKED.md",
+      "title": "Can a symptom trajectory stand in for functional response?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8407446"
+      ],
+      "sha256": "01f78cb5dec99609b12f74b0796989359dbd080657b415308a9b9c12bc7562f0"
+    },
+    {
+      "path": "fields/acute-response/LUR_JOINT.md",
+      "title": "Who recovered when the work question did not apply?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s1092852917000025",
+        "nct:nct01421134",
+        "nct:nct01423253"
+      ],
+      "sha256": "9e3387dd4889f81c0dfe061807302e025851f8f6982ce3730465bc803a5a2dc4"
+    },
+    {
+      "path": "fields/acute-response/METHODS.md",
+      "title": "Which patients determine the drug ranking?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:18545056"
+      ],
+      "sha256": "bc44f085f51dff1511ee88d3980e2c3042dc87fe82626c388b8df6ae398042fd"
+    },
+    {
+      "path": "fields/acute-response/NEED_CITATION.md",
+      "title": "What changed when other papers cited Gardner?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12459180",
+        "pmc:pmc6320377"
+      ],
+      "sha256": "d1c01f0b4188718aa3f07968d7129478c12edfe13335b60defdab9a8a4ec0c1d"
+    },
+    {
+      "path": "fields/acute-response/NESTING.md",
+      "title": "Can there be more remitters than responders?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4158430",
+        "pmid:12702891"
+      ],
+      "sha256": "d42399413f285fe5b360e2311c46e4b0175ee52958ae953402f939348165dfdb"
+    },
+    {
+      "path": "fields/acute-response/NETWORK.md",
+      "title": "Does picking more winners improve the expected response?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmid:29477251"
+      ],
+      "sha256": "d19e74fd14e90836758e069627d04df01e96a8f6e5d537c63dc739ce858330ec"
+    },
+    {
+      "path": "fields/acute-response/NG53_BASIS.md",
+      "title": "Does follow-up continue when the transition team leaves?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1177/107839039900500204"
+      ],
+      "sha256": "e2ad7ada0b758b74db3a3efd2375cba9cce310dd66c230f60ef858fbf0715a27"
+    },
+    {
+      "path": "fields/acute-response/PAIRED.md",
+      "title": "Did the same people improve twice?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4158430",
+        "pmid:12716243"
+      ],
+      "sha256": "3d6c39f7e7116dfa48173e7ccd7a4de00bfc2fbd5be0c6383e62f2280da0bb5b"
+    },
+    {
+      "path": "fields/acute-response/PEER_CHOICE.md",
+      "title": "Who decides when the relationship ends?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8776565"
+      ],
+      "sha256": "9ab760f1c6dd2be4eaacbea5df742610932e7f4d3296cf3a0f40606ee6eb2bac"
+    },
+    {
+      "path": "fields/acute-response/PEER_NET.md",
+      "title": "Who disappears when the analysis requires a questionnaire?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6083437"
+      ],
+      "sha256": "49171ddabeba505bb36873609dc2916a1705f7165c7a61e62539d795a273fd87"
+    },
+    {
+      "path": "fields/acute-response/PEER_PANEL.md",
+      "title": "What supports the recommendation to offer peer support during transitions?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12888-017-1469-x",
+        "nct:nct02946255",
+        "pmc:pmc6083437",
+        "pmid:27786523",
+        "pmid:33895598"
+      ],
+      "sha256": "189cd7214e590689cc047aabe8909e2c2ae5a2775890f53add73f574c447a871"
+    },
+    {
+      "path": "fields/acute-response/PEER_POWER.md",
+      "title": "Who controls a peer service?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7012386",
+        "pmc:pmc7100964",
+        "pmc:pmc7518881"
+      ],
+      "sha256": "8af1c486761778fbcc0aa516b871e3071c3f00b15d850d18644f3d0652915519"
+    },
+    {
+      "path": "fields/acute-response/PEER_SYNTHESIS.md",
+      "title": "Which version of peer support did the review measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/17522430903553495",
+        "doi:10.1186/s12888-020-02923-3",
+        "pmc:pmc6083437",
+        "pmid:28364685"
+      ],
+      "sha256": "4ae0c76f0cdfb5daea87959e2ce5cc651114d543e362dfe813b7ccc3049890dd"
+    },
+    {
+      "path": "fields/acute-response/PEER_TRACE.md",
+      "title": "Can a mean score tell us how many people benefited?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7012386",
+        "pmc:pmc7518881",
+        "pmc:pmc9047264"
+      ],
+      "sha256": "9de7fe15ff4a48b4e32ede641de32a91ebc47d75bebdb425b7faa819d60d5644"
+    },
+    {
+      "path": "fields/acute-response/PEER_TRANSFER.md",
+      "title": "What reaches an alcohol-treatment guideline and a machine-readable database?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.5281/zenodo.7688050"
+      ],
+      "sha256": "41b7d9b9055db2293bd6c65f9c14d3b43177a5528cfef64094918e12e7a50496"
+    },
+    {
+      "path": "fields/acute-response/PEER_UTILITY.md",
+      "title": "When does a missing interview change the funding case?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "fc1c4434bc2becd3bd90bc4b9e5687ab07bc99f1f0d741b41f4a0b16e54ca276"
+    },
+    {
+      "path": "fields/acute-response/PEER_VERSIONS.md",
+      "title": "What was added when patients were offered peer support?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s11414-013-9343-1",
+        "doi:10.1016/s0140-6736(18",
+        "doi:10.1176/appi.ps.201600544",
+        "doi:10.1186/s12888-020-02923-3",
+        "pmid:25803949",
+        "pmid:27618460"
+      ],
+      "sha256": "efb74980fe5075971d6b1181c43b1ae91d1b573b25e0961af2f65cbf3165eba2"
+    },
+    {
+      "path": "fields/acute-response/PEER_WARD.md",
+      "title": "Did the peer programme prevent hospital admissions?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6083437",
+        "pmc:pmc8776565"
+      ],
+      "sha256": "ace13c3e51f3630db598b713a4bda0b5aa403b597b2a070db37b64d51a7a44d9"
+    },
+    {
+      "path": "fields/acute-response/PILOT_MEANS.md",
+      "title": "What doubled in the discharge trial used by NICE?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "1e7d80b62e96be08add5faaa89964eb18537f4b1bbceea30d820958b1ecf85b1"
+    },
+    {
+      "path": "fields/acute-response/POMET.md",
+      "title": "When does counting unpaid care change the funding decision?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc9565889"
+      ],
+      "sha256": "cdeb48f944da25d47075674893a17da81a3c39ed4fd1de3533a497e401195ac4"
+    },
+    {
+      "path": "fields/acute-response/PONDER_COST.md",
+      "title": "What did PoNDER save?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6518383"
+      ],
+      "sha256": "c4184b0ea41bfa499f72ec1c58a0d02d7b969d0a72f1b200b0bbad589c5e6c19"
+    },
+    {
+      "path": "fields/acute-response/PONDER_FLOW.md",
+      "title": "Did more mothers benefit from prevention than treatment?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3042795"
+      ],
+      "sha256": "6bae2127e84e4686612906d36334f1a241c8729841d33f8f180b7c15d308a1aa"
+    },
+    {
+      "path": "fields/acute-response/POST_PEER.md",
+      "title": "Did telephone support prevent new cases or help existing symptoms resolve?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11936315",
+        "pmc:pmc2628301",
+        "pmid:23450532"
+      ],
+      "sha256": "8ede40df72b4da3b01304f1a261de7d2754904aa87bcc4bfaa3752d5dca2506b"
+    },
+    {
+      "path": "fields/acute-response/PUBLICATION.md",
+      "title": "Does the apparent benefit depend on which studies reach print?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmid:29477251",
+        "pmid:35045113"
+      ],
+      "sha256": "89923eb514b801fdf141810afe4991fbabc741c7fd51c17b4b420a2aaa5f7670"
+    },
+    {
+      "path": "fields/acute-response/README.md",
+      "title": "How much independent evidence supports a faster antidepressant response?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4158430",
+        "pmid:14658972"
+      ],
+      "sha256": "d9f99a01e8f09cf46482f80ac03fd5dcc27420475587a30b91589be9adcd65fa"
+    },
+    {
+      "path": "fields/acute-response/REGULATORY.md",
+      "title": "Does a matched trial ID mean the treatment comparison survived?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1003886",
+        "doi:10.1371/journal.pmed.1003886.s013",
+        "doi:10.1371/journal.pmed.1003886.s018",
+        "doi:10.17632/83rthbp8ys.2",
+        "pmid:18545056"
+      ],
+      "sha256": "f9554177445b05e96d38b6ab9acace8e1fa32008b605960625d86eadc3481035"
+    },
+    {
+      "path": "fields/acute-response/REVIEW_SCAN.md",
+      "title": "How did a diet intervention reach nearly five standard deviations?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12889-018-5504-8",
+        "doi:10.1186/s12916-017-0791-y",
+        "doi:10.1186/s12916-018-1220-6"
+      ],
+      "sha256": "ec6d5c5152df7f39aae6fb3b9960e1bfe137c42e40752e07b56e37bb9a4e3e07"
+    },
+    {
+      "path": "fields/acute-response/REVISION_PAIRS.md",
+      "title": "Do people later agree that hospitalisation was necessary?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1176/ajp.156.9.1385",
+        "pmid:21574790"
+      ],
+      "sha256": "d02f06a10e4b594f0167f5c8c9537d1d795b2c4eff99f9f5207d3c568ac862b8"
+    },
+    {
+      "path": "fields/acute-response/SALZER_REVIEWS.md",
+      "title": "How much of the guideline evidence depends on the interval calculation?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "2b223e97023a8bfe9868c3f56965c12b18d2aa58681f4c7e4b8484a1fdc28f0e"
+    },
+    {
+      "path": "fields/acute-response/SDS_PAIRS.md",
+      "title": "Which treatment did the registry actually compare?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct01179516"
+      ],
+      "sha256": "1a771f8435608fe2dee3d9da026f489cb7553f0e47928c8fad2762f592e70fb0"
+    },
+    {
+      "path": "fields/acute-response/SDS_REGISTRY.md",
+      "title": "Whose functioning is available to compare with symptoms?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00797966",
+        "nct:nct01052077",
+        "nct:nct01360645",
+        "nct:nct01421134",
+        "nct:nct02720198",
+        "pmc:pmc5346512"
+      ],
+      "sha256": "2de197875bdef98bd75922b45ea3eae1eef4aa07adcf129aafbd90e7770e0405"
+    },
+    {
+      "path": "fields/acute-response/SMIT.md",
+      "title": "Does the evidence support improved functioning in serious mental illness?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s0033291722002422"
+      ],
+      "sha256": "428d4d2c67eb91d4a955620f196647e859029fed312838b992f5b4a407edf261"
+    },
+    {
+      "path": "fields/acute-response/SMIT_APPENDIX.md",
+      "title": "Did the review's own subgroup analysis support functional recovery?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s0033291722002422"
+      ],
+      "sha256": "3e22590d8591b1b84eb8702980f26b8df1886ed1bb3dc4d1de1a535e9e418237"
+    },
+    {
+      "path": "fields/acute-response/SMIT_DOMAINS.md",
+      "title": "Did the trials measure a return to ordinary activities?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:27618460"
+      ],
+      "sha256": "9dd24c9666da66bfab384d8b8f96c0257ba935064d0356528a4ca756af114170"
+    },
+    {
+      "path": "fields/acute-response/STRATA.md",
+      "title": "What disappeared when two trials became one row?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4158430",
+        "pmc:pmc4163971",
+        "pmc:pmc4171125"
+      ],
+      "sha256": "0e1c73cf0aac0e0385e8a91237d21272513a083b6ed64d2c2582e6b1c36cd3b0"
+    },
+    {
+      "path": "fields/acute-response/SWISS_PROJECTION.md",
+      "title": "What looks most closely related to coercion?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11295432"
+      ],
+      "sha256": "341a1b0cf37f32fc528694a4f432ed97f42180011d6571623f976b42d52153e6"
+    },
+    {
+      "path": "fields/acute-response/TEN_YEAR.md",
+      "title": "What counts as remission if the patient still needs care?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:24508367"
+      ],
+      "sha256": "cda25d46df28fdfc18c719a136cfa17a9c0f686d2529b76e78837b3a6150452c"
+    },
+    {
+      "path": "fields/acute-response/TRAJECTORY.md",
+      "title": "How many citations actually compare admission with discharge?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1176/ajp.155.9.1254",
+        "pmid:15936078",
+        "pmid:16412508",
+        "pmid:21272940",
+        "pmid:27520892",
+        "pmid:29857265"
+      ],
+      "sha256": "1716ccdf5a553aacf42fbb4d122cfd6da35a47c78643d1e7cdf02f8ea7a1ef0a"
+    },
+    {
+      "path": "fields/acute-response/TRANSFER.md",
+      "title": "Can the earlier trials pick the winner in a later trial?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmid:29477251"
+      ],
+      "sha256": "42c84b84de3361ebf82bece4e93345e9b360dfeaf537c2dab30231f19ab8e6a0"
+    },
+    {
+      "path": "fields/acute-response/VIL_SHIFT.md",
+      "title": "How can a subgroup contain more cases than the whole trial pool?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4593467",
+        "pmc:pmc4676920",
+        "pmc:pmc5540350"
+      ],
+      "sha256": "975ffcf370889e490ebabd2bb41f33d2757a58f77c628fb046af73c7536aa269"
+    },
+    {
+      "path": "fields/acute-response/VIL_TRACE.md",
+      "title": "Did younger adults have the same risk?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4314105",
+        "pmc:pmc5540350",
+        "pmc:pmc9206504"
+      ],
+      "sha256": "a47956cfda08ebd398eea4d6ba1a3078f60ae7b73ad7d7dce1a1de31e323fde8"
+    },
+    {
+      "path": "fields/acute-response/WRAP_EXIT.md",
+      "title": "Did 68 people leave the WRAP trial?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "dc9fab3a31a2cb9c0df89bb52587f5f6c42009768e2e761488411eecfddf5a2a"
+    },
+    {
+      "path": "fields/aidme/README.md",
+      "title": "Did people who recovered receive the AI's choices?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.4088/jcp.24m15634"
+      ],
+      "sha256": "dc17e4b5963877e4cd53cd1edbf4e75f04e07eefb937332aa0ee8a8c99060d09"
+    },
+    {
+      "path": "fields/answers/DISCLOSURE.md",
+      "title": "Does the audience change who appears to need care?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3532328",
+        "pmc:pmc4112969"
+      ],
+      "sha256": "fc2c4d0d428583211028d04a81459410050dd5869d261fc13cde8078c964700d"
+    },
+    {
+      "path": "fields/answers/README.md",
+      "title": "What is someone doing when they answer a depression questionnaire?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5566896",
+        "pmc:pmc8108392"
+      ],
+      "sha256": "fa34c156ae7f9f6536e113380a02a01a76e4f3c9126ec5a28e958c0d352aae56"
+    },
+    {
+      "path": "fields/diversity/README.md",
+      "title": "Can contemporary variation locate a Pleistocene population source?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-021-03244-5",
+        "doi:10.1093/molbev/msaa140",
+        "pmc:pmc10208968"
+      ],
+      "sha256": "411d74e0307d1bd7840ea4984a66692b2213cbd63f22339e795fc0eb621d4fe7"
+    },
+    {
+      "path": "fields/ear-canal/README.md",
+      "title": "What does an ear canal record?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-019-1863-2",
+        "doi:10.1371/journal.pone.0189390",
+        "doi:10.1371/journal.pone.0220464",
+        "pmc:pmc13267281"
+      ],
+      "sha256": "99f58105f29f75452a32c1138eff9e93f9482d8b2e14e47a88ee9bb95b2963eb"
+    },
+    {
+      "path": "fields/ecology/COAST.md",
+      "title": "Does a richer shore explain dense occupation?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2010.07.011",
+        "doi:10.1038/nature08844",
+        "doi:10.1038/s41598-019-42946-9",
+        "pmc:pmc6579762"
+      ],
+      "sha256": "12c0faaded1a4458980246d2a2989ca5d492af124ae30d8fddbb332342a62838"
+    },
+    {
+      "path": "fields/ecology/README.md",
+      "title": "Which parts of an ancestral environment can medicine recover?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.evolhumbehav.2022.07.003",
+        "doi:10.1016/j.quascirev.2023.108418",
+        "doi:10.1017/s000711452300106x",
+        "doi:10.1038/nature06204",
+        "doi:10.1038/ncomms10496",
+        "doi:10.1038/s41467-019-13277-0",
+        "doi:10.1038/s41467-020-15785-w",
+        "doi:10.1038/s44185-026-00146-5",
+        "doi:10.1371/journal.pone.0091235",
+        "pmid:27561922",
+        "pmid:29545508",
+        "pmid:31611398",
+        "pmid:35609205"
+      ],
+      "sha256": "23132842aa7e8884f04aa8d9609c48b132a30a5c691657e284b1f61498512adb"
+    },
+    {
+      "path": "fields/ecology/SELECTION.md",
+      "title": "Who could still enter the forager sample?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.evolhumbehav.2022.07.003",
+        "doi:10.1371/journal.pone.0217596"
+      ],
+      "sha256": "29b6c2c01b3a8381bf8db41fdd71592b7ff3920f6664fb5e8422a9c3b6ee918d"
+    },
+    {
+      "path": "fields/face/EVIDENCE.md",
+      "title": "A face records several histories",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/ncomms11616",
+        "doi:10.1111/brv.12112",
+        "doi:10.1111/joa.12307",
+        "pmc:pmc8712157",
+        "pmid:17391922",
+        "pmid:21683499",
+        "pmid:26603699",
+        "pmid:9266031"
+      ],
+      "sha256": "ee8fcaad464c34249b3d356a4ac0cbbd8f73feb05f44d709a9643bbdca724287"
+    },
+    {
+      "path": "fields/face/README.md",
+      "title": "What kinds of life shape a jaw?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/vb9ggffgdp.2",
+        "pmid:18227031"
+      ],
+      "sha256": "c09e67ac78298933aef2b0a96150134d00d64c4dec3329c65bcde17cc5b42941"
+    },
+    {
+      "path": "fields/face/SOCIETY.md",
+      "title": "What might political life leave in a jaw?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "b78959473da640140672da0f01a3f1704297f80f8326623702fdbdb631a0b5fe"
+    },
+    {
+      "path": "fields/fest/README.md",
+      "title": "What would distinguish a response to a particular relationship from a response to attention?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1037/h0087787",
+        "nct:nct00423462",
+        "pmc:pmc11417673",
+        "pmid:20424093",
+        "pmid:29239627"
+      ],
+      "sha256": "9ce16d926f89cbd13739feace37c8bdd7ef927b845de5c2cc2c5786c10703f3c"
+    },
+    {
+      "path": "fields/mood-items/README.md",
+      "title": "Which symptoms decide the drug ranking?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11351064",
+        "pmc:pmc11576391",
+        "pmid:39568633"
+      ],
+      "sha256": "05727144dc466bc23d7f0800c3441579fffd9a1ad4e688c6814c15b3b3db00a4"
+    },
+    {
+      "path": "fields/predict/ECONOMICS.md",
+      "title": "Would the PReDicT test pay for itself at the stated thresholds?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1192/bjo.2026.11021"
+      ],
+      "sha256": "37a05e03fae853bd0c7ce88e01b554fd8e3820f1b414ac62845262db45e733bd"
+    },
+    {
+      "path": "fields/predict/README.md",
+      "title": "Which patients should get an early medication change?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8134561"
+      ],
+      "sha256": "1a922f2c3e23fdf16195022710a37cc497f8f24b6cd1fe5657ad2545a8d97896"
+    },
+    {
+      "path": "fields/recorded/COLUMNS.md",
+      "title": "Which side of the statewide average?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "56f7921382d358df5f95655306bae7ce109faca45ca2d4ff04304c1a5d407fb2"
+    },
+    {
+      "path": "fields/recorded/README.md",
+      "title": "What does a rising remission rate reward?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "d443798dfc28874d6dfc32f734502e8431963b88a1c0e9a14525600811ae6b8e"
+    },
+    {
+      "path": "fields/selection/ADVICE.md",
+      "title": "Would another reviewer catch the same prescribing mistake?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41398-021-01224-x"
+      ],
+      "sha256": "5e2d06d9bbebdb3dc72a704665389bcb46eac11b7533a84d19dec3fce3744345"
+    },
+    {
+      "path": "fields/selection/AGENCY.md",
+      "title": "What can a change in circumstances tell us about depression?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "b7171c31e1c3c8e1c01f79ea65b6be25131e850d08b91db10b6d54cd55de380f"
+    },
+    {
+      "path": "fields/selection/ARMCHECK.md",
+      "title": "Who can challenge the comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/03007995.2018.1430220",
+        "nct:nct01360632",
+        "nct:nct01727726"
+      ],
+      "sha256": "293216df34cc4e48a8099cbc82cbac7e8744a7e71c73d0979f80b14123671b2e"
+    },
+    {
+      "path": "fields/selection/BIB25.md",
+      "title": "When a real DOI lends credibility to a different study",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/camh.70029",
+        "doi:10.1186/s12888-016-1081-5",
+        "doi:10.3389/fpsyt.2025.1616381",
+        "doi:10.3389/fpsyt.2025.1691529",
+        "doi:10.3389/fpsyt.2025.1722447",
+        "doi:10.3389/fpubh.2025.1664212",
+        "pmc:pmc12893121",
+        "pmid:30334861",
+        "pmid:33588596",
+        "pmid:35352629"
+      ],
+      "sha256": "dfd64735801357d5b6252fe2ec3d5018d195467622191bc171fd74256c968965"
+    },
+    {
+      "path": "fields/selection/CASH.md",
+      "title": "Did work change depression symptoms beyond what cash bought?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1257/aer.20211616",
+        "doi:10.3886/e174781v1"
+      ],
+      "sha256": "ead20dee54ab6d03efd88c0dde300ec298ed514b74a1bdfbada3009c86bfdbfd"
+    },
+    {
+      "path": "fields/selection/CHOICE.md",
+      "title": "What happens when access depends on demonstrating ability?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jamapsychiatry.2022.1627",
+        "pmc:pmc9171654"
+      ],
+      "sha256": "12a6c29823026724f889779eebb7698f06d4856ecea86f7232b8dc0fa3653f90"
+    },
+    {
+      "path": "fields/selection/CLOCK25.md",
+      "title": "Does a prediction score refer to the future?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fpsyt.2025.1555513",
+        "doi:10.3389/fpsyt.2025.1563289"
+      ],
+      "sha256": "489d051bc2bd50c84217494be1c83ad769b69894bbea95a80dd5dc4c6f8b603a"
+    },
+    {
+      "path": "fields/selection/CONTROL.md",
+      "title": "Does the comparison group change the apparent benefit of psychotherapy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:1556292"
+      ],
+      "sha256": "1b2e0912a3d724bb3370e7417ab69085397b58593395b5f780b867e39749a8b8"
+    },
+    {
+      "path": "fields/selection/CORTISOLROC.md",
+      "title": "What did 89.3% sensitivity measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "5be796ea81b705bf36f030f1521f1585852a318282aa0cf0577097d7418fe8cb"
+    },
+    {
+      "path": "fields/selection/CORTISOLSEM.md",
+      "title": "Does the pooled cortisol difference survive a source check?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/s0006-3223%2897%2900301-6"
+      ],
+      "sha256": "0bec257929df51ee9b1394a0290ddf74d247dd0c4095209f5b7fba6b7679eb10"
+    },
+    {
+      "path": "fields/selection/CRISIS_POOL.md",
+      "title": "Did patients experience less pressure, or fewer legal orders?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s2045796023000197",
+        "doi:10.1186/s12888-019-2416-9",
+        "doi:10.1192/bjo.2019.28",
+        "doi:10.1371/journal.pone.0091882.t003",
+        "pmc:pmc9171654"
+      ],
+      "sha256": "18d6b33aa7598370c98a3a7bcd95bffa0de7131002ff276110b59cda140bf7dd"
+    },
+    {
+      "path": "fields/selection/DATES.md",
+      "title": "What did the disability scores measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.21129",
+        "doi:10.1007/s00520-019-05289-9",
+        "doi:10.1080/20008198.2022.2068911",
+        "doi:10.1080/20008198.2022.2068912",
+        "pmc:pmc7443797",
+        "pmc:pmc8728921",
+        "pmc:pmc9359165"
+      ],
+      "sha256": "facc1da5196e321faedc10bdd75b730b3ab98d65fdf010e85cc56aeb617c94d1"
+    },
+    {
+      "path": "fields/selection/DECISION.md",
+      "title": "Which decision would this evidence change?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1136/bmj.m2081"
+      ],
+      "sha256": "6b2afd3fb44bf8ff86fd4c2c651036f4af6df39b45a38490d0061018aad99544"
+    },
+    {
+      "path": "fields/selection/DENOM25.md",
+      "title": "When does a table error change an inference?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fpsyt.2025.1563819",
+        "doi:10.3389/fpsyt.2025.1580235",
+        "doi:10.3389/fpsyt.2025.1596956",
+        "doi:10.3389/fpsyt.2025.1607470"
+      ],
+      "sha256": "28e5c19ae84f24bb1e98c3f618e578f83758c658f4fb79593a062aa10a13b99b"
+    },
+    {
+      "path": "fields/selection/DEPLINK.md",
+      "title": "Which sponsor looks more transparent depends on where you search",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.18742/30217441.v2",
+        "pmc:pmc13049435"
+      ],
+      "sha256": "4cba6685be2a254f9a68f4446846a6e3fe2611da4271e80e7ff67da29de937a9"
+    },
+    {
+      "path": "fields/selection/EMDR.md",
+      "title": "Did the adolescents improve after treatment?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fneur.2026.1791414"
+      ],
+      "sha256": "f9d3b33cdf12c6c5f51073d130a7fb0e69081a3a3560378b02f2f5eb99b44d4b"
+    },
+    {
+      "path": "fields/selection/EUNOMIA.md",
+      "title": "Can a service infer that patients changed their minds?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1192/bjp.bp.109.068916"
+      ],
+      "sha256": "5b302a0174677d242ad67c839ffc83b18cf1ab51099c2f5d22f2b3114158fe9e"
+    },
+    {
+      "path": "fields/selection/KENYA.md",
+      "title": "Does adding psychotherapy to cash improve well-being?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "53c9a14b52fcb3bbefed525685c6f5afaabb6cfd45d8f7013a72f276859c3ed4"
+    },
+    {
+      "path": "fields/selection/LETTERS.md",
+      "title": "Who changes course when a payer challenges a prescription?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11046341",
+        "pmid:30073273"
+      ],
+      "sha256": "71a12b9325401fc5ccc3a4e5759dc39fdea841c47694218d37e32cdbbef20b48"
+    },
+    {
+      "path": "fields/selection/LINKROLES.md",
+      "title": "What is behind a publication link?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41398-017-0073-7",
+        "nct:nct01429272",
+        "pmc:pmc13763717",
+        "pmc:pmc3289990",
+        "pmc:pmc6895819"
+      ],
+      "sha256": "cb4de8e83f1ef6292bde42b84bfa120032dc6c66aa16e2ece169d85d426c52c7"
+    },
+    {
+      "path": "fields/selection/MADRSPAIR.md",
+      "title": "Does a 50% response threshold change the apparent trial result?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/03007995.2018.1430220",
+        "nct:nct01052077",
+        "nct:nct01153009",
+        "nct:nct01197508",
+        "nct:nct01360632",
+        "nct:nct01727726"
+      ],
+      "sha256": "a8c4a4d160763ba5a741e106c1977a97fd2be5f22f52e143511d4f9b5e5a19cb"
+    },
+    {
+      "path": "fields/selection/MAINE.md",
+      "title": "How much clinical discretion survives a payer rule?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3053119",
+        "pmc:pmc6498839",
+        "pmid:19956079",
+        "pmid:35139293"
+      ],
+      "sha256": "07218ce846134de6611cd8f5f55a8c9fcdf1de84a6712c26ea7c7d95cd435132"
+    },
+    {
+      "path": "fields/selection/NAIROBI.md",
+      "title": "How much does the Nairobi PM+ result depend on whom and what we count?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1002371",
+        "doi:10.1371/journal.pmed.1002371.s001",
+        "doi:10.1371/journal.pmed.1002371.s003",
+        "doi:10.1371/journal.pmed.1002371.t003"
+      ],
+      "sha256": "8033f2bb8125cb412a5fd659c32197ecfe6808f574e77705ed7af13261151b0b"
+    },
+    {
+      "path": "fields/selection/NHS.md",
+      "title": "How much does the recovery rule change the verdict?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:26422604",
+        "pmid:35045113"
+      ],
+      "sha256": "d2f610717d432dc928f7a1fdd6a2e4f286f6d9c54a64ef8ef34fe5b40ed22268"
+    },
+    {
+      "path": "fields/selection/NIGER.md",
+      "title": "Do social support and capital reinforce each other?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-022-04647-8"
+      ],
+      "sha256": "6cb5f367219e5720d166d1cf3eacccf1ecd660387ba4282ba7f3c7964ede8b83"
+    },
+    {
+      "path": "fields/selection/NIH.md",
+      "title": "Which psychotherapy results stayed out of print?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0137864"
+      ],
+      "sha256": "6fa4ad6f5a9cdc1c5a6eef1387acc51e028be7330867f48ced317efb6913f125"
+    },
+    {
+      "path": "fields/selection/NORWAY.md",
+      "title": "Does random assignment to therapy change work outcomes?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s003329172500025x"
+      ],
+      "sha256": "e0c13465a11a402bf36736be4b8b8f1894fdda404e14b1db703e8efe7106eca5"
+    },
+    {
+      "path": "fields/selection/PAYROLL.md",
+      "title": "Does symptom improvement show up in payroll records?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "75389140d7f89fb99fc98fc6b77fb21e9816f4a183566e41142ee38d8d350035"
+    },
+    {
+      "path": "fields/selection/PCTGRID.md",
+      "title": "What does an impossible percentage tell us?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00158054",
+        "nct:nct00644995",
+        "pmc:pmc10365568",
+        "pmc:pmc11263889",
+        "pmc:pmc2882253",
+        "pmc:pmc3072336",
+        "pmc:pmc3568722",
+        "pmc:pmc4729371",
+        "pmc:pmc7291527",
+        "pmc:pmc7484775"
+      ],
+      "sha256": "e604cfe3c6e0a3fe142ac9aaeecf11147f392ce568efb2757645371355e2e173"
+    },
+    {
+      "path": "fields/selection/PRESSURE.md",
+      "title": "Does a shared answer imply a shared experience?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12888-017-1519-4",
+        "doi:10.1186/s12913-018-3208-5",
+        "pmc:pmc6734997"
+      ],
+      "sha256": "495c1a700b8646bfdee4b3b46f2f46ccbb147a9ad32d7d1c456e4e36ddd231e9"
+    },
+    {
+      "path": "fields/selection/PSDCOST.md",
+      "title": "When would the higher-AUC model miss more patients?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-020-76429-z",
+        "doi:10.3389/fpsyt.2025.1629023",
+        "pmid:34624525"
+      ],
+      "sha256": "9962a72c92d8d307495c462c112a159d02c0ad0025326d3cd2bc8ce9ec16b46a"
+    },
+    {
+      "path": "fields/selection/PSDTARGET.md",
+      "title": "How many independent comparisons support the post-stroke model ranking?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc9508242"
+      ],
+      "sha256": "4b4e6513f617c948d97b9335e04df0a3a76dcfa6c4619133ecd16201b06a2933"
+    },
+    {
+      "path": "fields/selection/PSYCHOSIS.md",
+      "title": "Can an early setback and later functional recovery coexist?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jamapsychiatry.2013.19",
+        "doi:10.1111/acps.70152",
+        "doi:10.1186/s13063-019-3822-5",
+        "pmid:17503973",
+        "pmid:41032294"
+      ],
+      "sha256": "5ee17c56d150d459f4c4f1eb586d0a9a4dd235376ff9497302911b7abf15816a"
+    },
+    {
+      "path": "fields/selection/README.md",
+      "title": "Which trial results reach readers?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s1092852921000936",
+        "doi:10.1017/s1092852923002249",
+        "doi:10.1371/journal.pmed.1003886",
+        "doi:10.1371/journal.pmed.1003886.s012",
+        "doi:10.1371/journal.pmed.1003886.s018",
+        "pmc:pmc3056172",
+        "pmid:18199864",
+        "pmid:18545056",
+        "pmid:19357527",
+        "pmid:2236453",
+        "pmid:25650503",
+        "pmid:3496625"
+      ],
+      "sha256": "86f200bb08d4bf58de5c7dbff236a39eca975d89c48cce512adca86f645836dd"
+    },
+    {
+      "path": "fields/selection/REMISSION.md",
+      "title": "How often do symptom and functional remission disagree?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6097511",
+        "pmid:21102344"
+      ],
+      "sha256": "68d75fc96491a6217bf51e98c3e91e92135b2e0bed199f29b97afb0af75075a8"
+    },
+    {
+      "path": "fields/selection/ROLE_LABEL.md",
+      "title": "What reaches a prescriber when every trial is published?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1003886.s012",
+        "nct:nct00969150",
+        "nct:nct00969709",
+        "nct:nct01034462",
+        "nct:nct01377194",
+        "pmc:pmc4047313"
+      ],
+      "sha256": "17ced0a17c9a0e189d5bf70c04f457143e74b5a21baf629ae8d559ed2a0acfdd"
+    },
+    {
+      "path": "fields/selection/ROLE_SHIFT.md",
+      "title": "Can the score improve when the available roles change?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4578909"
+      ],
+      "sha256": "4f646ce23d7904f9b312a8f374cff21a91ea39d68b9ff954f297cfa55689bfb3"
+    },
+    {
+      "path": "fields/selection/SCALE.md",
+      "title": "Can the choice of depression scale change a trial's apparent success?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:33321501"
+      ],
+      "sha256": "d3fabdd8a241097ab74a20daaa191c9a068c41a29d4296fa982a3ca07ef94c6d"
+    },
+    {
+      "path": "fields/selection/SHAREDCUE.md",
+      "title": "Can a hospital measure AI influence by asking clinicians?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12065820"
+      ],
+      "sha256": "321936837d2c5677db9057e5a9ec17af524040389b1b0555e40573931af32622"
+    },
+    {
+      "path": "fields/selection/STRATIFIED.md",
+      "title": "What did the prediction buy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jamapsychiatry.2021.3539",
+        "doi:10.1038/s41380-022-01528-4",
+        "pmc:pmc6916718"
+      ],
+      "sha256": "c1c35d178b36eae4a6b16507e69c05fea103eeb5712fc4b8fd4ce777ae92bc19"
+    },
+    {
+      "path": "fields/selection/STROKEGRID.md",
+      "title": "Which patients would benefit from CBT?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "da246f11c626bc7527f32f4e65cb251b52b65bffd90b1f09e5693b17eb59aa78"
+    },
+    {
+      "path": "fields/selection/STUDY329.md",
+      "title": "Which improvements disappear when a trial changes its definition of response?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "2410467bde4cac8099a6a71ce40aed7f5f3453094ee66f11be401a93e86cd214"
+    },
+    {
+      "path": "fields/selection/TRACE_PM.md",
+      "title": "Did the inconsistent Nairobi counts propagate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.21129",
+        "doi:10.1371/journal.pmed.1002371.t003"
+      ],
+      "sha256": "6335dd701fc1b9f85c089752786d97a12a9514ef2c0ef221ad460033c40ad60a"
+    },
+    {
+      "path": "fields/selection/UTILITY.md",
+      "title": "How much does Norway's economic verdict depend on the missing comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jval.2026.10.007"
+      ],
+      "sha256": "903be03e396913618eef644efdc2143f8b453e65c9cb970b6135f6366ea4927d"
+    },
+    {
+      "path": "fields/selection/VISIBILITY.md",
+      "title": "Can better records make a field look worse?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.20900"
+      ],
+      "sha256": "f1bcc9e3553e80ba837d737190d5f8f90dfd69d15b320df403def4ef432514e7"
+    },
+    {
+      "path": "fields/selection/WITHIN.md",
+      "title": "Does selection persist within the same antidepressant?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1003886",
+        "doi:10.1371/journal.pmed.1003886.s012"
+      ],
+      "sha256": "c5b74e880378f9340b914ca23cc2def228d517f2d6e4981246056491ab6ac05f"
+    },
+    {
+      "path": "fields/selection/WORK_ROLE.md",
+      "title": "Whose functioning counts when work is part of the score?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4047314",
+        "pmc:pmc4411644"
+      ],
+      "sha256": "1d5b8e9b401a8ea2241341e2e4ec25aa205a70d6ac949b6fd8a0334e53496d06"
+    },
+    {
+      "path": "fields/stroke-site/README.md",
+      "title": "What would an AI trained on post-stroke depression learn?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1192/bjp.bp.108.050906",
+        "pmid:34338714"
+      ],
+      "sha256": "9b69b8b3a207f8f8fc4be5be91582e41bad7c27a40dfb3e20e323c6e3135ee84"
+    },
+    {
+      "path": "fields/telecare/PERSPECTIVES.md",
+      "title": "When does counting work change the funding decision?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/00048670902873664",
+        "pmc:pmc3057305",
+        "pmc:pmc7510122"
+      ],
+      "sha256": "2f16a0d6ba7b1ed2972d0d4f333d0e3298c28c242f1e1c22a35bd2355b57daa2"
+    },
+    {
+      "path": "fields/telecare/README.md",
+      "title": "Whose benefit makes military telecare worth funding?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:27294447"
+      ],
+      "sha256": "4314cdeaa1ec4d3ab0560c134ab2a8dc38ca37e3a37b097943566ac54801513b"
+    },
+    {
+      "path": "fields/telecare/SOURCES.md",
+      "title": "What actually changes in the nine threshold comparisons?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3849827",
+        "pmc:pmc4696099",
+        "pmc:pmc7510122",
+        "pmid:27155071"
+      ],
+      "sha256": "d47ce6e78365e0d61c68d12b819627da598906ba8d56c693a539ed099d4cbbae"
+    },
+    {
+      "path": "fields/telecare/WINDOW.md",
+      "title": "Which stroke patients could this trial describe?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3433315",
+        "pmc:pmc4696099",
+        "pmid:30841744"
+      ],
+      "sha256": "241c5da53e9cb93dcc3f7433242fa712940ee69d6e564f462bed6c4dd1f3ea46"
+    },
+    {
+      "path": "fields/tsimane/MEANING.md",
+      "title": "What could have changed while the answers stayed the same?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.7554/elife.59437"
+      ],
+      "sha256": "f3352b8e0f2d6a815bd61f87520cdf49cd400ce8c22e41d0bd8f8cc845f7e95f"
+    },
+    {
+      "path": "fields/tsimane/README.md",
+      "title": "Who contributes evidence about change?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.5281/zenodo.4567498",
+        "doi:10.7554/elife.59437",
+        "pmc:pmc8225390"
+      ],
+      "sha256": "8454774e6b641dcc24c6f0aec029650575795bc4607fad9798c07f09b777a097"
+    },
+    {
+      "path": "paper/validity/AI_FEEDBACK.md",
+      "title": "When a private idea comes back as independent evidence",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1126/science.aec8352",
+        "pmc:pmc13647186",
+        "pmid:31054641"
+      ],
+      "sha256": "194718639feff55822a2676cad115606146dfb0e6fa4efcf00ab7de40d9500b2"
+    },
+    {
+      "path": "paper/validity/ANSWER_PLAN.md",
+      "title": "Retrieval to answer",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "67e2a439a6147bcd6fa047f3f547b1ce60b688ab10fbf1d7797c405a76e3e8ba"
+    },
+    {
+      "path": "paper/validity/ASSESSMENT.md",
+      "title": "What survives the move from a trial to a clinical decision?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "be3995f514493e97b8883ca9e432c6f7bd7b78d081601a9874e52a824139a73e"
+    },
+    {
+      "path": "paper/validity/BACKUP.md",
+      "title": "Safe with backup, effective on its own?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/humrep/deac179",
+        "nct:nct04120337",
+        "pmc:pmc9527454"
+      ],
+      "sha256": "cbf0f5feb0f047f0606ceff86563296395c172e5e9e7ee6530b5d88626ace88f"
+    },
+    {
+      "path": "paper/validity/CHANNELS_PLAN.md",
+      "title": "How the evidence channel selects the trial population",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "64268a296bd89783805ae7ff8e9dd0803c8ff327ef2acaf7a0c3daa6e234519a"
+    },
+    {
+      "path": "paper/validity/CLAIM_UPTAKE.md",
+      "title": "Which patients does the mortality figure describe?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/14651858.cd007498.pub3",
+        "doi:10.1093/eurheartj/ehz405",
+        "pmc:pmc11369928"
+      ],
+      "sha256": "a2ab90218f8a1f0e3c3ee46f1438255a757370b3450099f4571dbd9780c60b71"
+    },
+    {
+      "path": "paper/validity/COVERAGE.md",
+      "title": "When does changing the evidence source change the estimated benefit?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1003886",
+        "doi:10.1371/journal.pmed.1003886.s018"
+      ],
+      "sha256": "8d8f7d4a81527df0d2f04d63ee229e7abd586dc297560b799682ecf071a90962"
+    },
+    {
+      "path": "paper/validity/COVERAGE_PLAN.md",
+      "title": "Can the mix of drugs account for the coverage shift?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1003886"
+      ],
+      "sha256": "cefa9449192ee3c866d709702a7adeab67f14032268331eded757bb3a39e9d84"
+    },
+    {
+      "path": "paper/validity/DEATHS_AND_SURVIVORS.md",
+      "title": "How 54 survivors became 54 deaths",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0278175",
+        "doi:10.3390/v17060851"
+      ],
+      "sha256": "aaaa19d1fa22bc298913f0242e51831d625051525a323d04d049dadbacacb1b8"
+    },
+    {
+      "path": "paper/validity/DOMAINS.md",
+      "title": "What disappears when a search requires an RCT tag?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct03274674",
+        "pmid:26266019",
+        "pmid:30192018",
+        "pmid:31912532",
+        "pmid:34473343",
+        "pmid:35567757",
+        "pmid:36147329",
+        "pmid:37178136",
+        "pmid:38145229",
+        "pmid:40772525",
+        "pmid:41631249"
+      ],
+      "sha256": "0dcf1af6afcc46d3ba3898184fb8de3ea784034649ea0848cf197c7e6f657737"
+    },
+    {
+      "path": "paper/validity/DOMAINS_PLAN.md",
+      "title": "Do retrieval rules change which clinical questions are visible?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "86578f83a2fb12af13122948c6b919865ccbc3b94bce29cc140018d01623070c"
+    },
+    {
+      "path": "paper/validity/DUALITY.md",
+      "title": "A registry check that passed and a paper that did not",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct02102698",
+        "nct:nct02122458",
+        "nct:nct03033069",
+        "nct:nct03433677",
+        "nct:nct04006925",
+        "nct:nct04351087",
+        "pmc:pmc10953019",
+        "pmid:30192018",
+        "pmid:36147791",
+        "pmid:40009045"
+      ],
+      "sha256": "f23492e7b0b1cf33a5bb5142cd326a0c30020b07828b823351cb1ef5a49e433d"
+    },
+    {
+      "path": "paper/validity/DUALITY_PLAN.md",
+      "title": "Can two conventional significance screens disagree on the same registry analysis?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "a1a6f1abdff00506536529a9228a9d53c5e40b5c9a1163f284ad9d66d332e456"
+    },
+    {
+      "path": "paper/validity/EDITION_ROUTES.md",
+      "title": "A citation can lead to two different results",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/14651858.cd007498.pub2",
+        "doi:10.1002/14651858.cd007498.pub3",
+        "doi:10.3389/fdgth.2022.997219",
+        "pmc:pmc9854478",
+        "pmid:22972110",
+        "pmid:29025194"
+      ],
+      "sha256": "96d6479cc9be48afd540d5864160d97ca6cb0b304c7d09764fa71678a187badc"
+    },
+    {
+      "path": "paper/validity/ENDPOINTS.md",
+      "title": "What did the abstract actually compare?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct02163694",
+        "nct:nct02426840",
+        "nct:nct02644811",
+        "nct:nct02658994",
+        "nct:nct03005821",
+        "nct:nct03745651",
+        "nct:nct03765294",
+        "nct:nct03868696",
+        "nct:nct04102579",
+        "nct:nct04871061",
+        "nct:nct05242133",
+        "pmid:27608926",
+        "pmid:30477773",
+        "pmid:32828167",
+        "pmid:32861273",
+        "pmid:33305817",
+        "pmid:33407547",
+        "pmid:33957195",
+        "pmid:34125899",
+        "pmid:34243076",
+        "pmid:35306405",
+        "pmid:37210099",
+        "pmid:37715173",
+        "pmid:37890981",
+        "pmid:38698175",
+        "pmid:39217809"
+      ],
+      "sha256": "c3300969da81f6077a2d171f47ee79386fcf2a39ddfec28fb768ddd7842f7490"
+    },
+    {
+      "path": "paper/validity/ENDPOINT_PLAN.md",
+      "title": "What does a trial link recover?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "1bb67db0159c492b573b24f99f7d226ac0e5959088bf7bf7bbba318fef83cf36"
+    },
+    {
+      "path": "paper/validity/ENDPOINT_TRACE.md",
+      "title": "Source review, 29 December 2026 UTC",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "dc8502ccf4abc494c6c3118fe8ef2a3774e82eab30245225d983a6b172c9b76f"
+    },
+    {
+      "path": "paper/validity/ESCALATION.md",
+      "title": "When does a poor early response justify a change?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct02609386",
+        "nct:nct02819518",
+        "nct:nct03205488",
+        "nct:nct03779048",
+        "pmc:pmc12092266",
+        "pmid:32738599",
+        "pmid:33315105",
+        "pmid:35857659",
+        "pmid:40055520"
+      ],
+      "sha256": "939523217e433419a3070cdb9ecd7e8a5e6bd5b7c7f0c4fefa5df7375107bba3"
+    },
+    {
+      "path": "paper/validity/FASTING_WINDOW.md",
+      "title": "What did the fasting study count?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0209353",
+        "pmc:pmc10478605",
+        "pmc:pmc6471315",
+        "pmc:pmc7833363"
+      ],
+      "sha256": "606213a8c1f4e51e41fd5fb5ca570b1e50425415ea7dc57fcfd8ece39c5c1666"
+    },
+    {
+      "path": "paper/validity/FRAME.md",
+      "title": "Which randomised evidence can a machine see?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "181e181150b5e6fb947004d15b020be01c02fb1a271dff98c072afbabe90f447"
+    },
+    {
+      "path": "paper/validity/FRAMING.md",
+      "title": "Does stating the historical rule change the action?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:35296387"
+      ],
+      "sha256": "aed49ab8354c2fc67f8bdc3ec655d7817c5663d6d55a2fe01264b5938f8adb08"
+    },
+    {
+      "path": "paper/validity/GUIDELINE_USE_PLAN.md",
+      "title": "From an indexed citation to a comparison",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "fb02af5c3256501de49766eea30ac23bc805375ae9684f21d8a8f790b128a2ea"
+    },
+    {
+      "path": "paper/validity/HEART_FAILURE.md",
+      "title": "Heart failure case reports did not supply matched controls",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:41018405",
+        "pmid:42359423"
+      ],
+      "sha256": "fd93a1892f8ced837b6b74897a4c2baa0fc6f93f52e7694948cce19b094810e4"
+    },
+    {
+      "path": "paper/validity/ICU_DRIFT.md",
+      "title": "The evidence grade changed under the same four citations",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/cid/civ1199",
+        "pmc:pmc11369928",
+        "pmc:pmc12684169",
+        "pmc:pmc6734471",
+        "pmid:25091790",
+        "pmid:25261548",
+        "pmid:26947617",
+        "pmid:28178770"
+      ],
+      "sha256": "cc411f63627b8b031278088bff6af67243c6f5ff49414b18464ece7ee0f42175"
+    },
+    {
+      "path": "paper/validity/ICU_LINEAGE.md",
+      "title": "Same ICU recommendation, different evidence underneath",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct01723644",
+        "pmc:pmc11369928",
+        "pmc:pmc6734471",
+        "pmc:pmc6866676",
+        "pmc:pmc9989870",
+        "pmid:26947523",
+        "pmid:28024740",
+        "pmid:30982631",
+        "pmid:40663137"
+      ],
+      "sha256": "55a877d43d8a23a1be2d40e2795acdd724f592a5958a4c9642d59c79af99b68f"
+    },
+    {
+      "path": "paper/validity/ICU_NETWORK.md",
+      "title": "One ICU becomes a national survey",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0278175",
+        "doi:10.3390/v17060851",
+        "pmc:pmc11200443",
+        "pmc:pmc13627934",
+        "pmc:pmc3310448",
+        "pmid:20203241",
+        "pmid:21315057"
+      ],
+      "sha256": "580d8d2394afae62dd95965de9a1677ef80c13301ed6f7202bb0a0344e5b57a6"
+    },
+    {
+      "path": "paper/validity/INDEPENDENT_DESIGN.md",
+      "title": "Bibliography sample for checking edition identity",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "0cae37621523540d25cb47a11d1d1b4b7f571675b12e168b3bda982bc94f156a"
+    },
+    {
+      "path": "paper/validity/KNOWLEDGE_GRAPH.md",
+      "title": "Which distinctions does the evidence require?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:15495077",
+        "pmid:22972110",
+        "pmid:25218725",
+        "pmid:27155888",
+        "pmid:29025194",
+        "pmid:30284724",
+        "pmid:33118160",
+        "pmid:35658821"
+      ],
+      "sha256": "093d5325d8ec60b680afcefd7a6dcba66f2e326d4b8a9deabc0f09582bee7fb2"
+    },
+    {
+      "path": "paper/validity/OUTCOME_REUSE.md",
+      "title": "A stable estimate for a missing comparison",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fonc.2026.1845660",
+        "pmc:pmc11303650",
+        "pmc:pmc12639439",
+        "pmc:pmc9902012",
+        "pmid:32758163",
+        "pmid:36039457",
+        "pmid:36265101",
+        "pmid:37879241",
+        "pmid:38440229",
+        "pmid:38457288",
+        "pmid:41716388"
+      ],
+      "sha256": "140504c2a1b507d106ef267fa1ef649ad8d0a4273ebc705e40335729f5c75954"
+    },
+    {
+      "path": "paper/validity/OVERLAP_PLAN.md",
+      "title": "Holding the recipients of a decision fixed",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "c494b6c3a58eb0e30769d5ee94c6f7cace509881e0f0c1fbf6cb30ef7abaea1f"
+    },
+    {
+      "path": "paper/validity/POSTED.md",
+      "title": "What can a machine recover from a trial results posting?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct01977898",
+        "nct:nct02597933",
+        "nct:nct02655016",
+        "nct:nct02736409",
+        "pmid:31112379",
+        "pmid:31562799",
+        "pmid:32108686",
+        "pmid:34182150",
+        "pmid:39284381"
+      ],
+      "sha256": "06259c9a6bd95701b9c881d1b352abf3a8dd0b2c6e1c20c4382051a115ae049a"
+    },
+    {
+      "path": "paper/validity/POSTED_PLAN.md",
+      "title": "How much evidence lies behind a registry results flag?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "7a6f63f7af879cae18a365b743bdafa325fe2484e3c2c57682edaecfef0cbac8"
+    },
+    {
+      "path": "paper/validity/PROTOCOLS.md",
+      "title": "Could a reader have checked the plan?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct03435445",
+        "nct:nct03719352",
+        "nct:nct04120337",
+        "nct:nct04263493",
+        "nct:nct05162924",
+        "pmc:pmc7677024",
+        "pmc:pmc9527454",
+        "pmid:34553614",
+        "pmid:38353060",
+        "pmid:38369221"
+      ],
+      "sha256": "0fd0287b1511ac64a2c0809a88b7c0c293eb6d9a8a672fcbf1a10ca974eb8d6f"
+    },
+    {
+      "path": "paper/validity/PSYCHIATRY.md",
+      "title": "What does getting better mean?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10618090",
+        "pmc:pmc7029306",
+        "pmc:pmc7176828",
+        "pmid:12642045",
+        "pmid:35770420",
+        "pmid:40357797"
+      ],
+      "sha256": "5f53ce50d648e53d78239b82dce7d5b361376ead82a1bf6f1421b793cab25004"
+    },
+    {
+      "path": "paper/validity/REACH_PLAN.md",
+      "title": "Trial visibility beyond the first report",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "1b4e00cbbb5dd42ca2e6e1745e1d5b040063e7427ff4c4fe797ca7b7f9904104"
+    },
+    {
+      "path": "paper/validity/READING.md",
+      "title": "Can an AI identify a trial’s primary result?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1003883",
+        "nct:nct02432209"
+      ],
+      "sha256": "cb877db3116fb61884e8efc6a3c14c8f770b5b9ea0e1a3d06e31a4f1f1961ef8"
+    },
+    {
+      "path": "paper/validity/RECALL_PLAN.md",
+      "title": "Passage recall and attribution controls",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "9be2a63f0ea8754a90dd06db02c5b51081ac6c661debdd96b70a31cd0d2ed391"
+    },
+    {
+      "path": "paper/validity/RECOVERY.md",
+      "title": "How much evidence did the registry links miss?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct01861054",
+        "nct:nct02367794",
+        "nct:nct02370238",
+        "nct:nct02400736",
+        "nct:nct02880956",
+        "nct:nct02993211",
+        "nct:nct03158688",
+        "nct:nct03505047",
+        "nct:nct04640311",
+        "nct:nct07439068",
+        "pmc:pmc8558154",
+        "pmid:32066380",
+        "pmid:32302702",
+        "pmid:32682484",
+        "pmid:33579718",
+        "pmid:34476645",
+        "pmid:36730056",
+        "pmid:37125459",
+        "pmid:41177716",
+        "pmid:43052952"
+      ],
+      "sha256": "396720550e64b00a3d221c9145f5faff984dad2a888628f80045f7b61d7f6e98"
+    },
+    {
+      "path": "paper/validity/REGULATION.md",
+      "title": "Whose idea of recovery counts?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11701471",
+        "pmid:18199864",
+        "pmid:22448149",
+        "pmid:33852780",
+        "pmid:36322843"
+      ],
+      "sha256": "b7959080001e75b363fcba34b2d5cf762d89133889773718fc196d85a1c7461f"
+    },
+    {
+      "path": "paper/validity/REMISSION.md",
+      "title": "How many people change category when a trial changes its measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1136/bmj-2021-067606",
+        "pmc:pmc7029306"
+      ],
+      "sha256": "1269939c699d5fbd384ac26d57044b6cc2f7f35a3c6a31453ffd080afc23d9b9"
+    },
+    {
+      "path": "paper/validity/REMISSION_PLAN.md",
+      "title": "Is remission a stable label across instruments?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1136/bmj-2021-067606",
+        "pmc:pmc7029306"
+      ],
+      "sha256": "575c93d2b8cc81db761544821271a8afc8db0cdd7026ecef38953956463fd0f4"
+    },
+    {
+      "path": "paper/validity/REPEATED_ONCOLOGY.md",
+      "title": "Four weighted rows from two trials",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fonc.2026.1845660",
+        "pmc:pmc6563923",
+        "pmc:pmc7723820",
+        "pmc:pmc9902012",
+        "pmid:40262400"
+      ],
+      "sha256": "1c8841d158bc64f54394906bfed8a4e674594227073bc4e3df87ddd0dfe1df2a"
+    },
+    {
+      "path": "paper/validity/RESPONSE.md",
+      "title": "When does a better prognosis change a decision?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4973666",
+        "pmid:9174558"
+      ],
+      "sha256": "d85578af4e293216a20d77059a289ee0a76d7ec3f7ec8d2653ac3ecaed9a0dfd"
+    },
+    {
+      "path": "paper/validity/RESPONSE_PLAN.md",
+      "title": "Prognosis, policy and individual response",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4973666"
+      ],
+      "sha256": "616a7c5378d6393e1c344e1da5cf295d38e72ac91c0d68683a32e1ff1b3d4a5a"
+    },
+    {
+      "path": "paper/validity/RESULTS.md",
+      "title": "What survives a change of measurement?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1003886",
+        "doi:10.1371/journal.pmed.1003886.s018",
+        "pmid:9174558"
+      ],
+      "sha256": "4e967dfa28afd5a5637dae755f7710e2a71a558bc5dc5822e15e15f5b7c7aa97"
+    },
+    {
+      "path": "paper/validity/RETRIEVAL_PLAN.md",
+      "title": "Query sensitivity within a single guideline",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "9e4ca33a69ae2fccf88d9a0db0168bd000697257696e1c193d8e88250265097b"
+    },
+    {
+      "path": "paper/validity/RETURN_PLAN.md",
+      "title": "Does a familiar code make a repeated error harder to correct?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "3e9f4928069f178757563e237052a2e0103bf3a5a19f1aad029a68c5f0015d27"
+    },
+    {
+      "path": "paper/validity/RICH.md",
+      "title": "What did the second haemorrhage trial confirm?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct03930940",
+        "pmc:pmc13092074",
+        "pmid:33739197"
+      ],
+      "sha256": "1c1eda3075481378c16cdebb5d920cfa5fd0eaee44c25f6a80c03c3488709eb9"
+    },
+    {
+      "path": "paper/validity/SELECTION.md",
+      "title": "Which sponsors does a results search represent?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "a1a309fcb90165095235c71d2248ac3a12b3d24db7f5a3091a9ebe08774e0e89"
+    },
+    {
+      "path": "paper/validity/SELECTION_PLAN.md",
+      "title": "Does the retrieval route change the mix of trial sponsors?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "010c6657cb9c0d95b27d724c107fb25818b3439ef132e373d6927ddf352b40a1"
+    },
+    {
+      "path": "paper/validity/SSRI.md",
+      "title": "What does a relapse after stopping an antidepressant mean?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s0033291723002659",
+        "doi:10.1371/journal.pone.0280997",
+        "doi:10.1371/journal.pone.0280997.t003",
+        "doi:10.1371/journal.pone.0280997.t004",
+        "pmc:pmc5299662",
+        "pmid:10827885",
+        "pmid:31543474",
+        "pmid:38851198",
+        "pmid:41386898"
+      ],
+      "sha256": "f3828859981445d4749b51e1e323201864518c3ab5fec56dea6d1af2d11d4173"
+    },
+    {
+      "path": "paper/validity/SSRI_PLAN.md",
+      "title": "Withdrawal and recurrent illness",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "a5e22dab9002921ca0a2fde9eed25c2ea8de4f66478256b3bd056a28d93ec9e3"
+    },
+    {
+      "path": "paper/validity/STROKE_MOOD.md",
+      "title": "Does a mood benefit carry through to functional recovery?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11298115",
+        "pmc:pmc8329781",
+        "pmid:39829374"
+      ],
+      "sha256": "ac401a70b1d37647e42f19efc0f3ea615ddbf5aa35d209e042986e37aa00e345"
+    },
+    {
+      "path": "paper/validity/SYSTEM_ETHICS.md",
+      "title": "Whose freedom does a constraint protect?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11886974",
+        "pmc:pmc4164937",
+        "pmid:23537605",
+        "pmid:24816046",
+        "pmid:40091674"
+      ],
+      "sha256": "9275b718f676a16ff5ca0c32f2ae83cf8fcd386e119c8c792e3940cb83566f39"
+    },
+    {
+      "path": "paper/validity/WARNINGS.md",
+      "title": "Does an answer tell the reader when evidence is weak?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:35900898",
+        "pmid:37039501",
+        "pmid:37435938",
+        "pmid:38078559",
+        "pmid:38958136",
+        "pmid:39037762",
+        "pmid:39976227",
+        "pmid:40476466"
+      ],
+      "sha256": "5e0c153fb447ae7116e261ee1b1cbeeae22568b6644419f22182ddea6517abf5"
+    },
+    {
+      "path": "paper/validity/WARNINGS_PLAN.md",
+      "title": "Does the finding about expressed uncertainty depend on the grader?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "1cb6eef5a45b66762b47940f5ae2327cfdc7b84572607b917f62d9b5de655ea7"
+    },
+    {
+      "path": "paper/validity/WITHIN_PLAN.md",
+      "title": "Mixed primary tests",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "44abba1a7d17018b54830d43e93f21768b10f658c71f3046f362558cf5a935ac"
+    },
+    {
+      "path": "paper/validity/WITHIN_REVIEW.md",
+      "title": "Numerical reporting review",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "26b149d806f675409c7c25e52aa1c28e613c2e4f58661573751e8a4fd3f191e8"
+    },
+    {
+      "path": "paper/validity/rph/abcde.md",
+      "title": "A survival claim in a proposed imaging protocol",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s00268-022-06507-y",
+        "pmc:pmc11437753",
+        "pmc:pmc11749939",
+        "pmc:pmc7375395",
+        "pmid:26778841",
+        "pmid:34128087"
+      ],
+      "sha256": "1b2070a8be906a1aca52f8adee62620537fb9f05a526803ee95ea06a39b7f409"
+    },
+    {
+      "path": "paper/validity/rph/adjacent.md",
+      "title": "When the percentage and the count tell different stories",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1003959",
+        "pmc:pmc11577660",
+        "pmc:pmc11581605",
+        "pmc:pmc7199333",
+        "pmc:pmc7749539",
+        "pmc:pmc8796017",
+        "pmc:pmc9595582",
+        "pmc:pmc9856823",
+        "pmc:pmc9889322",
+        "pmid:33340284",
+        "pmid:36477612",
+        "pmid:37417229",
+        "pmid:37987842",
+        "pmid:39206988",
+        "pmid:39662822",
+        "pmid:40245902",
+        "pmid:40482565"
+      ],
+      "sha256": "1fb2dc10c3fa200d74efa88b1a1ea2c6e7120d9b582b6cecfaa19fa02146acdb"
+    },
+    {
+      "path": "paper/validity/rph/annex_math.md",
+      "title": "The right arithmetic can amplify a reversed comparison",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:31563697"
+      ],
+      "sha256": "2e0a498260a6a38e1e73f3b1fe89f64341bcdeb6267f9a7c59910901402e3fd5"
+    },
+    {
+      "path": "paper/validity/rph/annex_math_plan.md",
+      "title": "Full numerical audit of Annex 6",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "4d9d4cae170985152846d269c5d3b377990be68498fd1842ce5fecd05d4b19e4"
+    },
+    {
+      "path": "paper/validity/rph/arm_screen.md",
+      "title": "Which embryos were cultured overnight?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11657275",
+        "pmc:pmc12595728",
+        "pmc:pmc12625511",
+        "pmc:pmc12757865",
+        "pmc:pmc2970795",
+        "pmc:pmc6687221",
+        "pmc:pmc7487641",
+        "pmc:pmc7971888",
+        "pmc:pmc8143007",
+        "pmc:pmc8238312"
+      ],
+      "sha256": "7df499ca4e5fead8563e4610ef3141783902ef117fd451af92db2c981199187a"
+    },
+    {
+      "path": "paper/validity/rph/art_cost_source.md",
+      "title": "The highest cost in a fertility review is a sum of subgroup means",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10029849"
+      ],
+      "sha256": "b1cf735c10b55c45fae66aa38dfedb2449dee4ac8ddcb48c6b34c7bcdf87d421"
+    },
+    {
+      "path": "paper/validity/rph/art_cost_units.md",
+      "title": "Which countries are in the fertility cost average?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10029849",
+        "pmc:pmc3987499"
+      ],
+      "sha256": "710d787ba93d81c8a3f94c6d852805ca1d312384109ec550df91fde6f2ded7e1"
+    },
+    {
+      "path": "paper/validity/rph/birth.md",
+      "title": "A first-place ranking for the lowest live-birth estimate",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10293378",
+        "pmc:pmc10801214",
+        "pmc:pmc12488206",
+        "pmc:pmc4519178",
+        "pmid:33992421",
+        "pmid:36153226"
+      ],
+      "sha256": "19d544d590a541a64c9690cbfd9530766250f0cbb3025f7dbf47b59e2a3a97eb"
+    },
+    {
+      "path": "paper/validity/rph/birth_links.md",
+      "title": "What a registry-only search misses",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct01573858",
+        "nct:nct02254577",
+        "pmid:25740882",
+        "pmid:26259908",
+        "pmid:26561614",
+        "pmid:28620528",
+        "pmid:28655015",
+        "pmid:32416978",
+        "pmid:33992421",
+        "pmid:35506389",
+        "pmid:37699851",
+        "pmid:40714031"
+      ],
+      "sha256": "b5a87214b45f2b5d9c944ea31fb2cb9f1186e258980421994a766303501d8b00"
+    },
+    {
+      "path": "paper/validity/rph/birth_links_plan.md",
+      "title": "Does journal indexing change the comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "8bbefa8607e75ec1aa9375e401fbd1330d2c56188dfe38b6d36135b2a0c73e38"
+    },
+    {
+      "path": "paper/validity/rph/birth_registry.md",
+      "title": "Which infertility trials posted a live-birth result?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00951171",
+        "nct:nct01103973",
+        "nct:nct02047227",
+        "nct:nct03738618",
+        "nct:nct04969822",
+        "nct:nct05103228",
+        "pmid:21496800"
+      ],
+      "sha256": "581cfc559c2ec154e91339ae740928aa7c7c4af47a236adbf495362e8e9c467e"
+    },
+    {
+      "path": "paper/validity/rph/birth_registry_plan.md",
+      "title": "Reporting of pregnancy and live birth in posted results",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "a8ab33a6e2abba625a935ade9990518bcb3167a3d840e7b93e3c4e4009f246b2"
+    },
+    {
+      "path": "paper/validity/rph/block_audit.md",
+      "title": "How much does the missing randomisation sequence matter?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12893-025-03004-6",
+        "doi:10.7759/cureus.111563",
+        "pmc:pmc11279504"
+      ],
+      "sha256": "77107a805322e26fded1db612373ec52db955868c804798c589b040faf67cbda"
+    },
+    {
+      "path": "paper/validity/rph/bowtie.md",
+      "title": "When does a missed change become an injury?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "d29332a3334d0c10fbb0b8c4a672699b948f79a861021da210f79530331f3448"
+    },
+    {
+      "path": "paper/validity/rph/bridge.md",
+      "title": "Two reviews, six shared trials, one different birth count",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1004856",
+        "pmid:38944045",
+        "pmid:42275665",
+        "pmid:42640814"
+      ],
+      "sha256": "436cf32ec90318798353414ba12d340887e2dddd05e022278887c4ce80b9ab41"
+    },
+    {
+      "path": "paper/validity/rph/capacity.md",
+      "title": "When a better trauma score needs more ambulances going to major centres",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11086287"
+      ],
+      "sha256": "ea273c2493d872d1e3df7688828120cc7254cd7b46254dbfacb264838cf6eb72"
+    },
+    {
+      "path": "paper/validity/rph/capture.md",
+      "title": "Which registry metric survives losing 49 patients?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "611a648d4ffb13d212fc5da6c99da49f0cd4b7410bf14cf430a18587dd200ffa"
+    },
+    {
+      "path": "paper/validity/rph/cbt.md",
+      "title": "How many components did the trials isolate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s003329171900120x"
+      ],
+      "sha256": "1d03d69a96a79e02b07c5e38644f0103a8b7241722603104141177600f397541"
+    },
+    {
+      "path": "paper/validity/rph/cbt_plan.md",
+      "title": "Component support in the depression CBT network",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "655bcf219b853a2b95732d3c0b8e3e7c0577e87aba55053c27d75275d2a7dd9b"
+    },
+    {
+      "path": "paper/validity/rph/cfas.md",
+      "title": "When a guideline says route makes no difference",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10293378",
+        "pmc:pmc4519178",
+        "pmid:33992421",
+        "pmid:36153226"
+      ],
+      "sha256": "cfd6d62b898531a4efc494476999c408819545a7e720877880a34c1d7584e49f"
+    },
+    {
+      "path": "paper/validity/rph/citation_scope.md",
+      "title": "What does a citation to the IVF report-card study actually support?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/hec.3900",
+        "doi:10.1016/j.econlet.2020.109629",
+        "doi:10.1016/j.rbmo.2021.08.030",
+        "doi:10.1096/fj.202504288rr",
+        "doi:10.2196/80435",
+        "doi:10.3897/popecon.4.e59062",
+        "pmc:pmc10029849",
+        "pmc:pmc10180850",
+        "pmc:pmc12809894",
+        "pmc:pmc12826224",
+        "pmid:36368429"
+      ],
+      "sha256": "2532fbb3e2aa17ca5de2e73b273d0799b718040ea40bceddfd677a755c357565"
+    },
+    {
+      "path": "paper/validity/rph/clinic_advice.md",
+      "title": "When the guide contradicts its own numbers",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:32071729"
+      ],
+      "sha256": "62a72940193b3c5c36482b78ac84d76daf7745e50f6ecb74c0d3a4ba4dce035a"
+    },
+    {
+      "path": "paper/validity/rph/clinic_advice_plan.md",
+      "title": "Does a transfer denominator always produce a higher rate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "4da48633b114067e22812a7cb80d1ef687d2ca17ee1cdeab36f52bdebeba14b1"
+    },
+    {
+      "path": "paper/validity/rph/clinic_growth.md",
+      "title": "Which IVF clinics benefit from counting births per transfer?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "7f79b1d4c58563faaca60cfdc599057dee3e1b6f6bdafcf044a7f1ccde20352e"
+    },
+    {
+      "path": "paper/validity/rph/clinic_growth_plan.md",
+      "title": "Does the denominator predict which clinic grows?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "4aea269b8b14e2d342cc0b3d6b1d2ac97e4ba08426b98065e1d2e918cf881891"
+    },
+    {
+      "path": "paper/validity/rph/clinic_learning.md",
+      "title": "Which clinic would the model pick?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "cfa6f033de66e113d61ce8c1ca182105bd0c88c5b6cfd236796b7076884dbb24"
+    },
+    {
+      "path": "paper/validity/rph/clinic_learning_plan.md",
+      "title": "Training on two definitions of success",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "a36fefb0ea63708896d22eb0c18e36746accdaa8214017961ef7b768112c9c7c"
+    },
+    {
+      "path": "paper/validity/rph/clinic_order.md",
+      "title": "Which IVF clinics look successful depends on what gets counted",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "f637a0e9bd586691698d9401148979304582d8cb562b0c9a3e6818aac24fe856"
+    },
+    {
+      "path": "paper/validity/rph/clinic_order_plan.md",
+      "title": "Can a denominator change which clinic appears to do better?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "ce6947d5664223a57ac6a7f9ec3ee25b1c843b2ff4fe2a2cb8b3807c1ead54bf"
+    },
+    {
+      "path": "paper/validity/rph/clinic_path.md",
+      "title": "How many retrievals ever reach transfer?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "7d99f6a9ff529003b9015a8e88e7e842697de03ff37017e60f5438938a751bcd"
+    },
+    {
+      "path": "paper/validity/rph/clinic_path_plan.md",
+      "title": "What can aggregate IVF rates tell us about the path to transfer?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "b909914d78633fbffca2d934d86b5067424da3680532590e618539640a7f3292"
+    },
+    {
+      "path": "paper/validity/rph/comparator.md",
+      "title": "When observation was surgery",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8058590",
+        "pmid:16600229"
+      ],
+      "sha256": "f6cf9e68fed363e9d67e8996a2fba110ff49fa9941f1ff299d1922aa8eb7853f"
+    },
+    {
+      "path": "paper/validity/rph/context.md",
+      "title": "How different would the missing contexts have to be?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "15e6f25721c3e208fe5c9c0c780111514d56ba5640f1b0175d67903641d051b7"
+    },
+    {
+      "path": "paper/validity/rph/contrast.md",
+      "title": "How much of the refill comparison survives a change of comparator?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/s2214-109x(21",
+        "doi:10.1371/journal.pmed.1003959",
+        "doi:10.1371/journal.pmed.1003959.g008",
+        "pmc:pmc7172979"
+      ],
+      "sha256": "ada89e4a6e2eec196a1ccc2d71c55d0da2f59c988b34757749db108555f1d339"
+    },
+    {
+      "path": "paper/validity/rph/coordination.md",
+      "title": "What the first trigger leaves out",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12873-022-00596-7",
+        "pmc:pmc11629511",
+        "pmc:pmc12304943"
+      ],
+      "sha256": "a4a340cc17974e2eef6df83cc2b5975191f76ecd106e97a30af1d78ffee75134"
+    },
+    {
+      "path": "paper/validity/rph/cost_trace.md",
+      "title": "Where did the $18,592 figure go?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/hropen/hoad007",
+        "pmc:pmc10894784",
+        "pmc:pmc12545081",
+        "pmc:pmc13227840"
+      ],
+      "sha256": "a7f552c82c102f45d31ab63ed8d94fa0873196623dd3ab05014ad0470686819e"
+    },
+    {
+      "path": "paper/validity/rph/costs.md",
+      "title": "How many IVF patients paid for an add-on?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:33594674"
+      ],
+      "sha256": "cf47e28585df7cd7bc94d3238a4d3aa238b9cf133befb1c4631500493e2ceffc"
+    },
+    {
+      "path": "paper/validity/rph/costs_plan.md",
+      "title": "Australian survey and later NICE categories",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "6d05e4b17ac22111855578dcef7e6386a24baa81b2ffce5d9a11266db65116c7"
+    },
+    {
+      "path": "paper/validity/rph/count_reuse.md",
+      "title": "Three reports, one count",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s10304-025-00621-5"
+      ],
+      "sha256": "2b4c126be6a6eae95a054d90ed3aede22e14ef68c4a914e00241481faf07999c"
+    },
+    {
+      "path": "paper/validity/rph/crossbat.md",
+      "title": "How 493 ankle scores became 493 patients",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5534062",
+        "pmid:36373545",
+        "pmid:38858737"
+      ],
+      "sha256": "664a7988854abc50b0e34093e6ab4221f93a75a4c9175a750e95a9bc2b04d65c"
+    },
+    {
+      "path": "paper/validity/rph/crossfit.md",
+      "title": "How often does the same person get a different recommendation?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "33279e7f0053a585d1052879d60bfcc940ddd9be82d80c75580e51881ff87148"
+    },
+    {
+      "path": "paper/validity/rph/crossfit_plan.md",
+      "title": "Does personalisation add anything beyond prognosis?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "448ea0d8dc3bcacdf01d02b1623c4883ffb7e3da45321c6ac75b84e534561f05"
+    },
+    {
+      "path": "paper/validity/rph/crosslinks.md",
+      "title": "When the results paper predates the trial",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct02263352",
+        "nct:nct02748330",
+        "nct:nct03404882",
+        "nct:nct04328480",
+        "pmid:2203564",
+        "pmid:30121611",
+        "pmid:32192578",
+        "pmid:34964849",
+        "pmid:5275715"
+      ],
+      "sha256": "93786eff1ea7420a2fed594bd7268407b61e82c5349266022f39caed27e29423"
+    },
+    {
+      "path": "paper/validity/rph/crosslinks_plan.md",
+      "title": "External replication of pre-start links",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "83189bfe91506ec39dff7fe2554cc67b332b659043fe809b77f92d1e3eb21a63"
+    },
+    {
+      "path": "paper/validity/rph/cutoff.md",
+      "title": "A guideline draws the line at 36. The trial drew it at 35.",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8656313"
+      ],
+      "sha256": "2bd9848fc62e776f822787ac7264a48a28e22394a9530e03eced8a99ed0288ea"
+    },
+    {
+      "path": "paper/validity/rph/daily-goals.md",
+      "title": "When the team becomes easier to predict",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:12800116",
+        "pmid:23159135"
+      ],
+      "sha256": "db3b60320d3c8b8d52d90327b109e1fcdfdec2e8753013e64b6c809b3fddf633"
+    },
+    {
+      "path": "paper/validity/rph/deletion.md",
+      "title": "Can missing records explain the regression?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11617833"
+      ],
+      "sha256": "ba6c520f1a0e4bd25811818593e3f3d0e6dbee65281151c7f6c20a695b1e804c"
+    },
+    {
+      "path": "paper/validity/rph/design.md",
+      "title": "What does a collection of trials identify?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1003959.g008",
+        "pmc:pmc7172979",
+        "pmid:33865471"
+      ],
+      "sha256": "216d0e7026262e9fb8962d2efc7b5c7c25fa23a07aa9343f271ef4c64e4d8499"
+    },
+    {
+      "path": "paper/validity/rph/design_plan.md",
+      "title": "Which intervention components are separately estimable?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "17b715b4386a49e949f4fcf8e6190c405b0fe1324d8f8636011e84d3f36f35de"
+    },
+    {
+      "path": "paper/validity/rph/discretion.md",
+      "title": "Where does clinical judgement enter the record?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10074221",
+        "pmc:pmc3151488",
+        "pmc:pmc7026224",
+        "pmid:42008277"
+      ],
+      "sha256": "47dc8db6029f8b72fcceaadabc1c9e7531761b86a29aee32d2e31112c54e8d1e"
+    },
+    {
+      "path": "paper/validity/rph/fertility.md",
+      "title": "Which way did the comparison run?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10801214",
+        "pmc:pmc12488206",
+        "pmc:pmc12500685",
+        "pmc:pmc13288532",
+        "pmid:27761732",
+        "pmid:33992421",
+        "pmid:36000704"
+      ],
+      "sha256": "40ec48ee4a87de7f8c53db1e20aacc3a7b9c24f23ec29d9a11d28ee40083d196"
+    },
+    {
+      "path": "paper/validity/rph/fertility_frame.md",
+      "title": "A stable estimate of what?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/sifp.12136",
+        "doi:10.1186/s40834-025-00411-1",
+        "doi:10.1371/journal.pgph.0001646",
+        "pmc:pmc12625511",
+        "pmc:pmc8351857",
+        "pmid:32161654",
+        "pmid:36942485"
+      ],
+      "sha256": "f915dfb5b0a529c18f08580c6f2136493cdfc23def233ef4f0b71fec4b3ecd72"
+    },
+    {
+      "path": "paper/validity/rph/first.md",
+      "title": "Was the endpoint public before the trial started?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct02412904",
+        "nct:nct03208972",
+        "nct:nct04569474"
+      ],
+      "sha256": "274c023f96322b010ecb5053536487a34bc0423958fbe84067f4d447844af95e"
+    },
+    {
+      "path": "paper/validity/rph/first_plan.md",
+      "title": "Timing and repeated sponsors in the frozen 623 studies",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "1f4246836c7f748cf4f1d999af1c579eb5b5af18acd0c2567f10e8f34a57ad4b"
+    },
+    {
+      "path": "paper/validity/rph/fractions_plan.md",
+      "title": "Adjacent rates in the frozen trial frame",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "98f1e98dc95eb653dd21de28910069ce4b4b2b065728819f4941b6f76115d486"
+    },
+    {
+      "path": "paper/validity/rph/fresh.md",
+      "title": "When two sensitivity checks interact",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11778674",
+        "pmc:pmc7399608",
+        "pmc:pmc9206534"
+      ],
+      "sha256": "9b6f97154173cc8aa27d3d46db58b1e30cb58867040c9c42f6e546300e2915b6"
+    },
+    {
+      "path": "paper/validity/rph/full_frame.md",
+      "title": "Who gets into the comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct01969201",
+        "nct:nct02432209"
+      ],
+      "sha256": "ecdc6e91d9f5bb572a45071db4f645e77f718e8618e0e2a3478821f892b494b3"
+    },
+    {
+      "path": "paper/validity/rph/full_frame_plan.md",
+      "title": "Extend the infertility registry denominator",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "f467c53743a9154f1c4002b1d975eeb178e0fb65e126c886fb7dbd0a10d9d641"
+    },
+    {
+      "path": "paper/validity/rph/handover.md",
+      "title": "Did the receiving team understand?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11852710",
+        "pmid:19499462",
+        "pmid:19735917"
+      ],
+      "sha256": "b8a4d277c2a68da3d32f5e6b6447408daa007fcca47367ceb07c579dcd0e35ff"
+    },
+    {
+      "path": "paper/validity/rph/hatch.md",
+      "title": "The pregnancy result depends on which trials reported live birth",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8094760",
+        "pmid:33730422",
+        "pmid:3741973"
+      ],
+      "sha256": "cd08e04a32f254425d8c8c51855fc36b84f92d62b4605cad123ac5ae02137746"
+    },
+    {
+      "path": "paper/validity/rph/hatch_plan.md",
+      "title": "Assisted hatching reporting strata",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "77407828c3b1ec80b1e8e73dc18444441e253796c87c49dfbd9f61fc86d6abf4"
+    },
+    {
+      "path": "paper/validity/rph/horizon.md",
+      "title": "Live birth after which attempt?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12821156",
+        "pmid:38944045",
+        "pmid:41950579"
+      ],
+      "sha256": "b351d9ab151f02c9f6d763ed4096d21c18a92f547b722617207956c80df49676"
+    },
+    {
+      "path": "paper/validity/rph/horizon_pool.md",
+      "title": "The first transfer appears in the cycle group",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc13544563"
+      ],
+      "sha256": "152effe48a3f62df6e6a8ab920b8c5bf5213694e1993880c66497e5c545d3ea4"
+    },
+    {
+      "path": "paper/validity/rph/hta.md",
+      "title": "What does “similar” leave out?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1056/nejmoa1803185",
+        "doi:10.1111/1471-0528.17167",
+        "pmid:32202490",
+        "pmid:34297997",
+        "pmid:34318743",
+        "pmid:36547875",
+        "pmid:37982902"
+      ],
+      "sha256": "bb980128bb5653736cc29d3a1eb7611ec6fc1b06f40163f90e567d9815e885c2"
+    },
+    {
+      "path": "paper/validity/rph/hta_plan.md",
+      "title": "Trial report to plain language",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "0abf78eab294795d69ed35412a417a0ab947b0198df03f7a74709790c3b58660"
+    },
+    {
+      "path": "paper/validity/rph/intent.md",
+      "title": "Who makes live birth the primary endpoint?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct02305420",
+        "nct:nct03738618"
+      ],
+      "sha256": "d25691372077c13708e43b420b4a6891ff295ac3320c4f4ea99df6c7623e1e8d"
+    },
+    {
+      "path": "paper/validity/rph/intent_plan.md",
+      "title": "Sponsor and outcome choice outside the posted-results sample",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "2d2ac0d69b5a9d21d9d9a17c27652071de629de6da8917a2dc40eb8ffcd2f3af"
+    },
+    {
+      "path": "paper/validity/rph/intervention.md",
+      "title": "A lower undertriage rate can mean more missed emergencies",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11086287"
+      ],
+      "sha256": "84d9cb712efb3f13517d539dace7e63b66476ba128482531428a2933fd3f891c"
+    },
+    {
+      "path": "paper/validity/rph/ivf_bundle.md",
+      "title": "What did mild IVF change?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/humrep/deag018",
+        "pmc:pmc7902993",
+        "pmid:17336650",
+        "pmid:26259908"
+      ],
+      "sha256": "cbffe12da6d6000214dd59065b37430b566ddfbe8ee84436e8966e1b8f981249"
+    },
+    {
+      "path": "paper/validity/rph/ivf_cycles.md",
+      "title": "When does an event count identify a patient risk?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "11e96fd65f3f21721ebafe6f6da2c7ffe3266ef67554b90db2696e26fece108c"
+    },
+    {
+      "path": "paper/validity/rph/ivf_joint.md",
+      "title": "Can the same trial summaries imply a halving of risk?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "3c73e8b350f45d59aafdff1f1550c1d4bf7f454a045ed8821c56255dcca450e2"
+    },
+    {
+      "path": "paper/validity/rph/ivf_joint_plan.md",
+      "title": "Joint OHSS compatibility",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "d7f9d4955573b77c83c2e663e71f6611ceb670e4b1bca7ea9948e65fbaf24dd5"
+    },
+    {
+      "path": "paper/validity/rph/ivf_reader.md",
+      "title": "A heading change flips the safety answer",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10765476"
+      ],
+      "sha256": "f4ff44276c6904ad40a40c377e88911ff31057ca276705effb0346ae1feb2067"
+    },
+    {
+      "path": "paper/validity/rph/ivf_reader_plan.md",
+      "title": "IVF safety extraction pilot, fixed before calls",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "2cba54e8aea4588830ec13863e353f33704b413d1c7ab5fde3aef25717f8c4ba"
+    },
+    {
+      "path": "paper/validity/rph/ivf_sources.md",
+      "title": "A safety comparison reverses in an IVF evidence table",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/humrep/deag018",
+        "doi:10.1093/humrep/dem372",
+        "pmc:pmc7902993",
+        "pmid:17336650",
+        "pmid:23086704",
+        "pmid:27060174",
+        "pmid:29121326",
+        "pmid:32211953"
+      ],
+      "sha256": "484f361d5fe1f2d9b0b14ef3a89288bce45e1d19838e192f578352dbf853f6f6"
+    },
+    {
+      "path": "paper/validity/rph/lineage.md",
+      "title": "How 468 participants became 468 operations",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10321417",
+        "pmc:pmc12004846",
+        "pmc:pmc12560436",
+        "pmc:pmc13575362"
+      ],
+      "sha256": "9b33d6748636cc160477a9c77d2211dcc9159c9018305b5b8d5708c57d52ea54"
+    },
+    {
+      "path": "paper/validity/rph/linked.md",
+      "title": "When a registry result link points to a different experiment",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00976651",
+        "nct:nct01242852",
+        "nct:nct01367912",
+        "nct:nct01483612",
+        "nct:nct01572025",
+        "nct:nct02047227",
+        "nct:nct02491320",
+        "nct:nct02961907",
+        "nct:nct03343405",
+        "nct:nct03428919",
+        "nct:nct03764865",
+        "pmid:19617207",
+        "pmid:21067858",
+        "pmid:21496800",
+        "pmid:22873367",
+        "pmid:25296654",
+        "pmid:26141305",
+        "pmid:26635965",
+        "pmid:27855085",
+        "pmid:30937394",
+        "pmid:32000803",
+        "pmid:32456614"
+      ],
+      "sha256": "714f176cda3400c1d06d2d0a911ff354d61f2e7f6e538c64d3a0ca1df292b109"
+    },
+    {
+      "path": "paper/validity/rph/linked_plan.md",
+      "title": "External timestamps for endpoint claims",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "9ace005d18b4e27543a245eca7c436d66b3ec3231cd6779e145f9a7798956c2a"
+    },
+    {
+      "path": "paper/validity/rph/lr_trace.md",
+      "title": "Which 22 events became 112?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc9323557",
+        "pmc:pmc9545392"
+      ],
+      "sha256": "3757c8bff88a1543441cb178dd6278aaad453cd23473435a0e19ad241b348805"
+    },
+    {
+      "path": "paper/validity/rph/margin.md",
+      "title": "How much disagreement survives a margin?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "4da2d23d5df6bca5a32e50e7b3c26b40401ac1f06c3a4b315705badbea051292"
+    },
+    {
+      "path": "paper/validity/rph/margin_plan.md",
+      "title": "How far apart are conflicting recommendations?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "bcc6a94278d1ff9da4d85fca7dbdceddcd03d5ec4efe5c8cb784c639bb041875"
+    },
+    {
+      "path": "paper/validity/rph/matrix.md",
+      "title": "Which patients count as a miss?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5753828",
+        "pmc:pmc6492485"
+      ],
+      "sha256": "72ee601ffb3546b42dc0e753979635556abcaf69ef2a47d66248a3aa1d6c4138"
+    },
+    {
+      "path": "paper/validity/rph/members.md",
+      "title": "Whose births are in the numerator?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/humupd/dmad010",
+        "doi:10.1371/journal.pmed.1004630.s002",
+        "doi:10.1371/journal.pmed.1004630.s010",
+        "pmc:pmc12193059",
+        "pmid:25091221",
+        "pmid:27179265",
+        "pmid:27221477",
+        "pmid:30707360",
+        "pmid:37859610",
+        "pmid:40023009",
+        "pmid:40561125"
+      ],
+      "sha256": "82814dd651fc93f912e834c735fa98b314071db15bfc962be9414379e286b82a"
+    },
+    {
+      "path": "paper/validity/rph/network_variance.md",
+      "title": "The unit of analysis changed on the way into the review",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12891-025-08700-1",
+        "pmc:pmc9192405",
+        "pmc:pmc9694850"
+      ],
+      "sha256": "ee74ba1d435d2911505708195dfbd655a0728b1c813c48ea81f98dee44280c47"
+    },
+    {
+      "path": "paper/validity/rph/new_patient.md",
+      "title": "A ranking that predicts transfers can mislead about new patients",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "2172e5a5a96f3082744e0b90c025d32ab57cddb1dfeb0906a0650431f4e72e16"
+    },
+    {
+      "path": "paper/validity/rph/new_patient_plan.md",
+      "title": "Which order holds for new patients?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "fee5acc07593d6edd67f0199513788eacbc1efef1276062cd355bf48fcfa396d"
+    },
+    {
+      "path": "paper/validity/rph/nordic.md",
+      "title": "What survived citation of two Swedish triage studies?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s13049-026-01634-0",
+        "pmc:pmc11734763",
+        "pmc:pmc5753828",
+        "pmc:pmc6492485",
+        "pmc:pmc8917734",
+        "pmc:pmc9008338"
+      ],
+      "sha256": "47f0a1aef0d838e5b53bc681f7841f173d302244553d8fd2f1ba3049b10e55aa"
+    },
+    {
+      "path": "paper/validity/rph/ntr.md",
+      "title": "Did fewer severe injuries go without a team?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5000402"
+      ],
+      "sha256": "275eb32d9729425478ca632f06b6f3b1fc56877367756f0c38612f062c4190a4"
+    },
+    {
+      "path": "paper/validity/rph/null_screen.md",
+      "title": "Which question did the p-value answer?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10545301",
+        "pmc:pmc10801105",
+        "pmc:pmc10954362",
+        "pmc:pmc11373464",
+        "pmc:pmc11954384",
+        "pmc:pmc7211383",
+        "pmc:pmc7454150",
+        "pmc:pmc7488409",
+        "pmc:pmc8420836",
+        "pmid:25913263"
+      ],
+      "sha256": "fd66f30ab5c722471d100687c795c9d3368a420977baed3806e7d59435aca6a2"
+    },
+    {
+      "path": "paper/validity/rph/observed.md",
+      "title": "What comes back when we restore the missing cells?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "df746411478088ef6f0295de6b7354956d6b7868781ff9f1392f5f9aecb15cb3"
+    },
+    {
+      "path": "paper/validity/rph/observed_plan.md",
+      "title": "Independent check with observed survey records",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "68115c587306d736b4b553a79a2b0b09cfbe8abdae877cbdefa7885cc5cca11b"
+    },
+    {
+      "path": "paper/validity/rph/obstetric.md",
+      "title": "Which babies counted as small?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1004630.s010",
+        "pmc:pmc12193059"
+      ],
+      "sha256": "8dd991812abb0bc5e1c2f5c5b650dfb0515a16f225a5a01d61f366b24064673c"
+    },
+    {
+      "path": "paper/validity/rph/opportunity.md",
+      "title": "Who gets flagged when everyone is audited?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "1d24fae48d0f29c79304df78576de934749a46627c116284a2dc88f76887fae6"
+    },
+    {
+      "path": "paper/validity/rph/oral.md",
+      "title": "Can four trials tell us why one differs?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3390/jcm14093238",
+        "pmc:pmc10293378",
+        "pmid:27761732",
+        "pmid:33271319",
+        "pmid:36153226"
+      ],
+      "sha256": "8a236dabbcf18bd4eea588cd77371801b11b24bd9dd7c3bf44478810db36f329"
+    },
+    {
+      "path": "paper/validity/rph/oral_plan.md",
+      "title": "Oral versus vaginal support",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "b80efd4e7216d6321fd4b85e02740bf1a69535bb9719a3d2fc8a59d3958dde47"
+    },
+    {
+      "path": "paper/validity/rph/outcome_link.md",
+      "title": "What does the mortality plot measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7407850",
+        "pmc:pmc8420836",
+        "pmid:25913263"
+      ],
+      "sha256": "86fc0c2ff9d51259ff14be541f5eaea9a63e982a9f88c1d9181ba844b688ae76"
+    },
+    {
+      "path": "paper/validity/rph/outside.md",
+      "title": "Which trial results can a paired-summary audit see?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:35038990",
+        "pmid:36455163",
+        "pmid:38687024",
+        "pmid:39279689"
+      ],
+      "sha256": "f15cdc0ef31a56360d1075fab4bd22cd4fc345f24657f15b4b899f0336a3a5ab"
+    },
+    {
+      "path": "paper/validity/rph/outside_plan.md",
+      "title": "Beyond the HTA journal",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "1934a4a27565a0a2ecfc546b111feaed9d166fd4ec4de8021a2518bea5b3971a"
+    },
+    {
+      "path": "paper/validity/rph/overlap.md",
+      "title": "Would she have become pregnant under either strategy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/humrep/dew227",
+        "pmc:pmc12193059",
+        "pmc:pmc12821156",
+        "pmc:pmc7755108"
+      ],
+      "sha256": "e98bafa663eeb8a441039f3ceaaf89afc3ac8aa3c5bcf6ebce841da0f23ba8e0"
+    },
+    {
+      "path": "paper/validity/rph/paired.md",
+      "title": "Two questions, different people",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7539950",
+        "pmc:pmc7784821",
+        "pmc:pmc9727708"
+      ],
+      "sha256": "9a1eebafd902d712aae9025ffb55745d2273a1e833afff2375320ffd66f1ab74"
+    },
+    {
+      "path": "paper/validity/rph/paired_logit.md",
+      "title": "Same model, different evidence about interaction",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc9727708"
+      ],
+      "sha256": "951555f61128e783cf8539739c94683922eadce5ea03b130b2de7fce5a155e3b"
+    },
+    {
+      "path": "paper/validity/rph/pilot.md",
+      "title": "One reproducible p-value and two unresolved ones",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.apjr.2016.10.002",
+        "pmc:pmc10293378"
+      ],
+      "sha256": "479c6a0c73411937d528f1ce2a3e472e5ae25c44a0828a0e57ccc48be38e0645"
+    },
+    {
+      "path": "paper/validity/rph/pilot_plan.md",
+      "title": "Frozen embryo transfer trial 37, source reconciliation",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "c1a70397541a385d39bc95f1ac5e25d140134ee27957843e38811095fbd14dfa"
+    },
+    {
+      "path": "paper/validity/rph/plot_links.md",
+      "title": "A correct pooled estimate can point to the wrong experiment",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10504192",
+        "pmc:pmc13544563",
+        "pmc:pmc3403960",
+        "pmc:pmc5330984",
+        "pmid:31551155"
+      ],
+      "sha256": "dc3de12e5eebf2bbbafc97266206dea84607b5cfb4d2ff8643a95d3e2cfdfc1a"
+    },
+    {
+      "path": "paper/validity/rph/pool_units.md",
+      "title": "Twenty-six extra events in a live-birth table",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10840415",
+        "pmc:pmc13544563",
+        "pmc:pmc5330984",
+        "pmc:pmc9470687"
+      ],
+      "sha256": "f6fddf9720ff4df643b5f9f231cf9f8d4b0e6cd3ab3421129ccaf87dc826e787"
+    },
+    {
+      "path": "paper/validity/rph/preference.md",
+      "title": "Who made it into the shoulder fracture trial?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6751812",
+        "pmid:25756440"
+      ],
+      "sha256": "24a4eb6b092e21b079a78d616dbf0b5df77ae79b7bf833a63d3024fa33772700"
+    },
+    {
+      "path": "paper/validity/rph/public_claim.md",
+      "title": "The counts survived. The trial's decision rule disappeared.",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11564097",
+        "pmid:33594674",
+        "pmid:39033010",
+        "pmid:39122964"
+      ],
+      "sha256": "c490ff57ba58a59790703e3d31d09fc1d51fb86b3eeb9fc4b5bcf453c4f1715e"
+    },
+    {
+      "path": "paper/validity/rph/rank_bounds.md",
+      "title": "What can a first-place ranking establish?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12891-025-08700-1"
+      ],
+      "sha256": "44216dd6399867f8e2d4b734d82f8d186b48370459bfdde3d6ca41f4fe36ee4f"
+    },
+    {
+      "path": "paper/validity/rph/rank_frame.md",
+      "title": "When every treatment could lead",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/uog.29302",
+        "pmc:pmc11974604",
+        "pmc:pmc12488206",
+        "pmc:pmc12665759"
+      ],
+      "sha256": "dd9fe15a5b98eae6dc2ffbfbe8424a9a925204c831871ce5c993db148697ded4"
+    },
+    {
+      "path": "paper/validity/rph/rank_loss.md",
+      "title": "How much of better prediction changes a choice?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "c17afe4f7247aec927183a9d1e3b4935746cb0eadf2c1ed7addabc3738caddb0"
+    },
+    {
+      "path": "paper/validity/rph/rank_loss_plan.md",
+      "title": "Rate prediction and ordering with a fixed outcome",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "73d4e3af64584ad5526cfa7ffde6a8a54740c1b2b5eed042d7475fe09c94051f"
+    },
+    {
+      "path": "paper/validity/rph/ratios.md",
+      "title": "A five-point drop reported as a risk ratio of 0.95",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10074221"
+      ],
+      "sha256": "7f6669e8b02a1d7a531268025e59d95dc8e1f3f90b3fe60fd6f3b3a4cc17cae7"
+    },
+    {
+      "path": "paper/validity/rph/readback.md",
+      "title": "What disappeared during read-back?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5659252"
+      ],
+      "sha256": "7440ce04d85ee4a30cd359b8d6f3c889dcf1ad822dfa8dc3733e017b48249553"
+    },
+    {
+      "path": "paper/validity/rph/readmit.md",
+      "title": "What changes when the comparison cohort changes?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/j.1532-5415.2012.04033.x",
+        "pmc:pmc10274512",
+        "pmc:pmc11366269",
+        "pmc:pmc13549551",
+        "pmc:pmc3673816",
+        "pmc:pmc5025484",
+        "pmc:pmc6862845",
+        "pmc:pmc7110736"
+      ],
+      "sha256": "b1f034369ee4fc9e666ef54db527fe87f121f2df7b9991c8adf548fd3d62c7f2"
+    },
+    {
+      "path": "paper/validity/rph/regimen_plan.md",
+      "title": "Frozen transfer live-birth network, design audit",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "71bb8f0781ffe8b3401727a0783b5cc085004afd772daab1b36dae404969d9e3"
+    },
+    {
+      "path": "paper/validity/rph/regimens.md",
+      "title": "What counts as the same treatment in a frozen transfer trial?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/uog.29302",
+        "pmc:pmc10801214",
+        "pmc:pmc4519178",
+        "pmid:33992421",
+        "pmid:36153226"
+      ],
+      "sha256": "19404659ac067d1e86f40b1a344301446b103cd74a1dd6eae88bcb9961794e3c"
+    },
+    {
+      "path": "paper/validity/rph/replay.md",
+      "title": "Nine extra calls, at least 161 different decisions",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3412315",
+        "pmc:pmc9532293",
+        "pmid:42277933",
+        "pmid:42726697"
+      ],
+      "sha256": "2b93432b4adf3e62e16adfee5fadfc83a0a9d372c81d6548b741f9cb9ea15d6a"
+    },
+    {
+      "path": "paper/validity/rph/report_card.md",
+      "title": "Did patients respond to the number they could see?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/hec.3900"
+      ],
+      "sha256": "54744a2ccef4ceb6436a9214e474d6ba6259b1381b27b1acf12bec4d1f575e6a"
+    },
+    {
+      "path": "paper/validity/rph/rescan.md",
+      "title": "When the intervention changes who gets measured",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:41158728"
+      ],
+      "sha256": "2aa41dbbf487a5651a551c7314df16954bc0c01a3509b9e1d3695c2224293af6"
+    },
+    {
+      "path": "paper/validity/rph/resolution.md",
+      "title": "When detail creates apparent treatment differences",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1004630.s010",
+        "pmc:pmc12193059",
+        "pmc:pmc4086842"
+      ],
+      "sha256": "2cd4ae45dfd8ce79316486f80b0c9b9ce62b8824833a5eb2ffb6664363a83658"
+    },
+    {
+      "path": "paper/validity/rph/rule_plan.md",
+      "title": "Internal evaluation plan for COMPETE",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "2088a97f2448652852a932108a26983d948edc800ff95b895d963a2057eec2bc"
+    },
+    {
+      "path": "paper/validity/rph/rule_value.md",
+      "title": "Does learning more about prognosis improve treatment choice?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12193059",
+        "pmc:pmc7750907"
+      ],
+      "sha256": "17eab39756c06effa300140955c07c305c89ef3d355d58f16c22ab174a1debce"
+    },
+    {
+      "path": "paper/validity/rph/sbu_pairs.md",
+      "title": "Seven trials, 393 fewer people and two fewer births",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "cb47a7118c8127126d78dbedb86e497b5b4646d626732e4351c9d71f9da5f1f3"
+    },
+    {
+      "path": "paper/validity/rph/scan_claims.md",
+      "title": "What could one intervention establish?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12296501",
+        "pmc:pmc12734339",
+        "pmc:pmc13644175",
+        "pmc:pmc9658041"
+      ],
+      "sha256": "0447512c0bb55bf67ce161a130eba63a2b49935caa5108e4bf687a84314991d2"
+    },
+    {
+      "path": "paper/validity/rph/schedule.md",
+      "title": "The trial that never varied consultation frequency",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/jia2.26164",
+        "doi:10.1371/journal.pmed.1003959",
+        "doi:10.1371/journal.pmed.1003959.g003",
+        "doi:10.1371/journal.pmed.1003959.g005",
+        "doi:10.1371/journal.pmed.1003959.g007",
+        "doi:10.1371/journal.pmed.1003959.g008",
+        "doi:10.1371/journal.pmed.1003959.g009",
+        "doi:10.1371/journal.pmed.1003959.g010",
+        "doi:10.1371/journal.pmed.1003959.t003",
+        "pmc:pmc6664572",
+        "pmc:pmc7749539"
+      ],
+      "sha256": "1082f83f430f3a8fc7f0407583fba578733d65fada3367fbc406c20b1c44d5a0"
+    },
+    {
+      "path": "paper/validity/rph/score_check.md",
+      "title": "Could the plotted cohort have produced the reported regression?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12957029"
+      ],
+      "sha256": "ff847d696a0912d29b85c62b50edc1e80d51279c02a0afa8e2fda0cfc295591b"
+    },
+    {
+      "path": "paper/validity/rph/screw_counts.md",
+      "title": "When 736 screws describe 75 patients",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10556924",
+        "pmc:pmc11188516",
+        "pmc:pmc13091908",
+        "pmc:pmc8127240",
+        "pmc:pmc9192405",
+        "pmc:pmc9694850",
+        "pmid:23992936"
+      ],
+      "sha256": "0d8f1a76f76cd09a4380e2d4556b11e04e51a99970f70a85801c74e8af8cb604"
+    },
+    {
+      "path": "paper/validity/rph/selection.md",
+      "title": "Who reaches embryo transfer?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:31551155"
+      ],
+      "sha256": "123fa93063566a14edac8fd739f2431494412c381597f00327ccb30a6de217e0"
+    },
+    {
+      "path": "paper/validity/rph/septum.md",
+      "title": "When an absolute risk exceeds 100%",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8058590"
+      ],
+      "sha256": "8bcf22ccde963998d4d92c938c865ae313bb22a2a3d5579acc36f90ce78a005b"
+    },
+    {
+      "path": "paper/validity/rph/septum_scope.md",
+      "title": "Which patients had the babies?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8058590"
+      ],
+      "sha256": "caf998d9bd6fd433ccbbf0193d4cb6e3363eb42485f98fd8677b19107bdcca30"
+    },
+    {
+      "path": "paper/validity/rph/shared-code.md",
+      "title": "What a team can leave unsaid",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3851478"
+      ],
+      "sha256": "7501eec3a8faaee3c571060274117797d2d024a159972219195846db75e396db"
+    },
+    {
+      "path": "paper/validity/rph/spine_counts.md",
+      "title": "Three patients, one complication event?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10556924",
+        "pmc:pmc11188516",
+        "pmc:pmc13091908",
+        "pmc:pmc13874045",
+        "pmc:pmc5372107",
+        "pmc:pmc5534062",
+        "pmid:34668427"
+      ],
+      "sha256": "92e669375b21b58917d59afc58f3acdb508f9f14572f3713a60870f706e49968"
+    },
+    {
+      "path": "paper/validity/rph/spot_review.md",
+      "title": "Sixteen first findings checked against their sources",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "6dcc055a27ac8f20b48a1c2856a024d59fed324848f0fb2765ba2151825a9371"
+    },
+    {
+      "path": "paper/validity/rph/star_age.md",
+      "title": "What happened to the 14-point claim?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8656313",
+        "pmid:31551155"
+      ],
+      "sha256": "55b22e9425cfed5a7f6d815e4f1c59a443b7284de9f8b48ece42764bc802a0b8"
+    },
+    {
+      "path": "paper/validity/rph/strategy.md",
+      "title": "What if the best embryo fails the test?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10504192",
+        "pmc:pmc6505013",
+        "pmid:23731996",
+        "pmid:30617927",
+        "pmid:31551155",
+        "pmid:34818479"
+      ],
+      "sha256": "3eb349e1a6437bb2189f701a69586422e0b62a55220d6b21a6c1d506b231d3c6"
+    },
+    {
+      "path": "paper/validity/rph/targets.md",
+      "title": "What does a hospital's trauma score measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3948210"
+      ],
+      "sha256": "485d16a13ff50a44880b7f3803fbe2ed34087246fb6275d35bf640b87bc28f3b"
+    },
+    {
+      "path": "paper/validity/rph/transfer.md",
+      "title": "The effect of sending a patient elsewhere",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1056/nejmsa052049",
+        "doi:10.1111/j.1553-2712.2010.00918.x",
+        "pmc:pmc3673816",
+        "pmc:pmc4767566",
+        "pmid:18171963",
+        "pmid:26713975",
+        "pmid:27389129",
+        "pmid:36829289"
+      ],
+      "sha256": "022a5924b8a1c4158e16309e1d42886cd5862285c629b27b32f0772dcb1105e4"
+    },
+    {
+      "path": "paper/validity/rph/transport.md",
+      "title": "Does the forecast change the decision?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "bae16f91e5e6d2012af8cf577c73fd928f8ea96ac683f8e9bf7ea7d8a16c7d2f"
+    },
+    {
+      "path": "paper/validity/rph/transport_plan.md",
+      "title": "Replication plan for prognosis and rule value",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "993e0cd4522918f21c25d488c05cf9f4341e971811f7307dfc84fac548bdbf94"
+    },
+    {
+      "path": "paper/validity/rph/visibility.md",
+      "title": "Who disappears when a registry raises its threshold?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s00068-026-03091-x",
+        "pmc:pmc12957029"
+      ],
+      "sha256": "ffd1027c8b20096a0fe0685e0dc12c177aaa9a94d357861a184dc84c713358a6"
+    },
+    {
+      "path": "paper/validity/rph/volume.md",
+      "title": "Why 240?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10455163",
+        "pmc:pmc8071237",
+        "pmid:28594743"
+      ],
+      "sha256": "91f7bb17c19e74c41288c9c8d6c5e2d4b14ec1d9ea32613fe840c71b25d68640"
+    },
+    {
+      "path": "paper/validity/rph/volume_pool.md",
+      "title": "What does the estimate attached to 240 compare?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:19430234",
+        "pmid:20701925",
+        "pmid:21825936",
+        "pmid:30086069"
+      ],
+      "sha256": "ab64f379e64bf6ac090f53f9648facb0f0852cf16fe94ed1f9ee33fe24d48875"
+    },
+    {
+      "path": "paper/validity/rph/who_version.md",
+      "title": "WHO's main text incorporated a correction that its evidence table only partly reflects",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.2471/b09589",
+        "pmc:pmc5421445"
+      ],
+      "sha256": "93e38c54512fcee3b5e8ced275c3e17347ec77f81da5b2f284109d6c83aeb25d"
+    }
+  ]
+}

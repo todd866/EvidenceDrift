@@ -1,0 +1,11 @@
+# How the evidence channel selects the trial population
+
+> **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20paper%2Fvalidity%2FCHANNELS_PLAN.md). Please use public evidence only.
+
+Before inspecting the extended data, use the frozen 2018–22 completion cohort. The earlier 1,000-trial sample and industry posting gap are known. Compare industry lead sponsor vs all other classes for randomised completed treatment trials. Count trials once per channel. Registry posting, RESULT reference with PMID, DERIVED reference with PMID, either reference, union with posting, intersection with posting and neither are separate observations. BACKGROUND is a negative control. Check identical NCT coverage and field drift. Compare crude and pooled-support standardised rates by year, phase, actual enrolment band, registration timing, intervention model and masking. Do not equate an attached citation with publication of the primary outcome. For a stronger link use PubMed publication type and registry identifier, retaining ambiguous and missing links. Treat external verification and further sensitivities as exploratory.
+
+A single visible trial may be reported many times and one paper may report many trials. Keep those multiplicities separate. No inference about motives, legal compliance or efficacy follows from an imbalance in observed reporting channels.
+
+## Extension decided after seeing crude channels but before the outcome fetch
+
+Among posted treatment trials, compare the fraction with a linked RCT under the single-ID rule above and below a reported primary p of .05. Restrict the main comparison to one primary outcome with exactly one analysis containing a numeric p and no other recorded analyses. Retain exact .05, inequalities, malformed and missing p separately. Sensitivities use .01 and .10 and narrow .025–.075. Report both sponsor groups and check the background-reference control. Separately assess how often multiple reported primary tests straddle .05. Do not label significance as benefit, selective reporting as intent, or a citation as a primary results paper. Trial metadata are current and cannot establish causal timing.

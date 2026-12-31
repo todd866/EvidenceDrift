@@ -1,0 +1,11 @@
+# Mixed primary tests
+
+> **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20paper%2Fvalidity%2FWITHIN_PLAN.md). Please use public evidence only.
+
+Exploratory follow-up. We knew the broad 537 cohort, 235 linked trials, 417 qualifying papers, and PANAMO before coding this screen. The registry lists reported primary tests at retrieval. It need not reflect pre-registration.
+
+Freeze one pair per trial with at least one nonempty qualifying abstract. Compare two distinct primary measures with one analysis apiece, one below .05 and the other above, both comparing the same two nonduplicated registry group IDs, ignoring order. Exclude noninferiority and equivalence. Prefer shared time and method, then choose by deterministic hash without p values or article readings. Separately evaluate lower-p-first and higher-p-first strata, industry lead versus others, one vs multiple qualifying abstracts. First use all linked nonempty abstracts. Also show results in trials with exactly one. Several analyses of one measure are a different problem. Do not mix those into the endpoint comparison.
+
+Present paired endpoint titles, time frames and group labels in randomised order with publication abstracts stripped of explicit p values. Hide trial IDs, sponsor, linkage type and registry p values. An abstract can still give clues. Ask Gemini Neon which endpoints have a numerical arm comparison in the right time window. Require short supporting text for positive calls. Include a second reading with reversed order. Check discordant pairs against unmasked source text, including timing, arms, population, metric, differences between pooled and individual results. Report positive, negative, unresolved separately. Give a matched sign test on discordant appearances, worst-case unresolved bounds and raw paired denominators. Do not infer efficacy direction, intent, causal influence, or generalise to unlinked trials.
+
+Separately examine whether exact numerical p values are printed for opposite results under a single endpoint. Treat these as retrieval signals only. Explicitly check matching precision, trial links and alternative explanations.

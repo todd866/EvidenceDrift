@@ -1,0 +1,9 @@
+# Training on two definitions of success
+
+> **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20paper%2Fvalidity%2Frph%2Fclinic_learning_plan.md). Please use public evidence only.
+
+After seeing the simple-rule results in new_patient.md, freeze this retrospective model comparison before obtaining the 2020 training features or fitting any model. The 2023 target data have been examined, so this is not an untouched validation cohort.
+
+Use CDC no-filter own-egg rates Q011, Q019, Q025, Q027 as four inputs. Predict next-release Q019 (per transfer) and Q025 (new patient after one intended retrieval) separately with otherwise identical training rows, features and hyperparameters. Use positive displayed decimals and require all four fields in both releases. Train on 2020 to 2021. Test on 2022 to 2023. Fit separately per age band, excluding the entire test state from training and excluding any shared clinic IDs. No geography or identity as predictor. Verify question meanings and identifiers before fitting.
+
+Primary model is ridge regression after training-fold standardisation with alpha 10. Secondary model is an extremely randomised tree ensemble (100 trees, minimum leaf 8, seed 2023). Compare simple carry-forward of Q019 and Q025 as benchmarks. Primary stratum under 35. Evaluate all within-state pairs, not just pairs already known to disagree. Report clinic-level RMSE, and for each target the mean difference between observed outcomes of the clinics selected by the Q025 and Q019 models. Give ties half credit, treating prediction differences below one millionth of a percentage point as ties. Also report strict discordance and performance on that subset, plus secondary Q027. Use whole-state resampling as before, describing uncertainty conditional on fitted scores. No individual referral effects. No clinical, volume or insurer weighting.

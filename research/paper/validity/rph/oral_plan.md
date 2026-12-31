@@ -1,0 +1,5 @@
+# Oral versus vaginal support
+
+> **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20paper%2Fvalidity%2Frph%2Foral_plan.md). Please use public evidence only.
+
+Exploratory audit after inspecting the text, arm sizes and forest plots of 10.3390/jcm14093238. For Figures 2–5 enumerate nonzero integer event counts compatible with printed odds ratios and both confidence limits under standard uncorrected log Wald intervals at table denominators. Include Pabuccu oral 52 as in the original abstract alongside 54. Preserve multiplicity. Check the pooled numbers and weights when unique or invariant. Where no match exists, retain the failure. Check the clinical pregnancy dose split against every other singleton partition and demonstrate the ambiguity of a trial-specific shift versus a low-dose effect. For live birth and clinical pregnancy distinguish overall test from heterogeneity. Trace any arm overlaps to the Canadian guideline without treating the two reviews as independent patient sets.

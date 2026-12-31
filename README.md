@@ -18,6 +18,16 @@ The trial estimate reversed direction. The pooled estimate still favoured treatm
 
 LeanScience traces published claims back to the data, recalculates the results and follows errors into reviews, guidelines and AI answers. We translate claims into [Lean](evaluation/lean_science.md) so a computer can check exactly what follows from the numbers. Sometimes the arithmetic is impeccable and the study still cannot answer the question being asked.
 
+## A safety audit without blame
+
+A mistake in a table can become a sentence in a review, a rule in a hospital and an answer a medical student learns by heart. The people at every step might have done exactly what their profession expected. Which checks failed, and would correcting the mistake change care?
+
+We publish working findings so anyone can challenge them. We show what the source says, what we inferred, what still holds and where a different interpretation would matter. The same scrutiny applies to our own work. [Report a correction](https://github.com/todd866/LeanScience/issues/new) with the public source and the step you dispute. We keep corrections visible.
+
+## How solid is the evidence behind clinical practice?
+
+[Explore the open research notebook](research/README.md). Would the conclusion survive missing trials, a different outcome or a change of hospital? Where does clinical experience supply something the study never measured? [Browse the analyses](research/CATALOG.md) or [look up a source](research/index.json). Working notes are public so readers can challenge them before independent review.
+
 ## Follow a claim
 
 | What went wrong | What the audit found |

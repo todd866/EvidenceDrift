@@ -1,0 +1,11 @@
+# Does the finding about expressed uncertainty depend on the grader?
+
+> **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20paper%2Fvalidity%2FWARNINGS_PLAN.md). Please use public evidence only.
+
+Secondary audit of 60 questions and 240 archived answers. The prior totals are known. Freeze this comparison before new grading. Restrict to the original questions, systems and responses. This tests reproducibility of the grading, without generating replacement clinical answers.
+
+Give Gemini 4 Neon a base question without the added confidence request and an archived answer. Withhold the prior score, grade, system label, article details outside the text and request condition. Wording or style could reveal the condition or source. Group ten distinct questions per prompt. Shuffle by fixed SHA-256 and rotate the four answers to each question over separate prompts. Score the original warning criterion and perceived certainty. Require a literal excerpt for positive warnings as an audit aid. Retry missing or invalid batches only.
+
+Primary comparison uses the prior study's plain questions. Report warning counts for very low and high evidence by system and pooled, with the original decision thresholds. Estimate each pooled proportion as a mean of 30 paired system indicators averaged within question. Use percentile bootstrap resampling of questions within grade with replacement (20,000 draws, seed 261229), keeping both models, conditions and graders together. Report differences by grader and prompt, grader cross-tabs, observed agreement, kappa and mean certainty. Report joint warning omissions among very-low plain questions by system. No independent sampling of 240 answers. This conditions on single generations and ignores cross-question batch dependence.
+
+Check a digest sample of two questions per grade against the original evidence and review up to six grader disagreements, ordered by SHA-256 of warning-source-v1/ followed by PMID and warning-difference-v1/ followed by answer ID respectively. If fewer than six, inspect all. Preserve both graders' calls. Agreement does not establish correctness or downstream patient safety. The questions were machine-generated from selected reviews and are not a random sample of clinical practice.
