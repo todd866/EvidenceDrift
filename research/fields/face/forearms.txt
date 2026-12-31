@@ -1,0 +1,13 @@
+Oldest endpoints by mound, cal BP ((279, 460), (281, 280, 284))
+dates, oldest endpoint, nominal gap to 700 BP 5 460 240
+dates, oldest endpoint, nominal gap to 700 BP 4 284 416
+same-side double involvement, bilateral ulnae, people with affected ulnae
+17 adults (14, 17) observable [(0, 1, 4), (0, 2, 3), (1, 1, 4)]
+21 adults (15, 21) observable [(1, 0, 3)]
+people with observed forearm fractures among observable adults 18.42% 24.14%
+(8, 53, 2, 51) Fisher upper and probability-ordered two-sided 0.052702 0.092987
+(2, 9, 1, 14) Fisher upper and probability-ordered two-sided 0.332016 0.537549
+(4, 17, 3, 21) Fisher upper and probability-ordered two-sided 0.375921 0.677518
+forearm prevalence ratio 2.6502403846153846
+ulna versus radius odds ratios 4.355555555555555 2.669791666666667
+interaction upper and probability-ordered two-sided 0.46970012122408533 0.6966092041227622
