@@ -1,0 +1,15 @@
+650 base 960 [18.13, 20.32]
+1300 base 579 [10.72, 12.5]
+1550 base 504 [9.28, 10.95]
+1750 base 456 [8.35, 9.95]
+2000 base 412 [7.51, 9.03]
+1300 no cap 579 [10.72, 12.5]
+1300 half shocks 4 [0.03, 0.21]
+1300 more shocks 3231 [63.28, 65.93]
+1300 no shocks 0 [0.0, 0.08]
+uncapped first census at or below 10% 1600
+shared 302 [10.86, 13.42] local only 0
+separate 29 [0.81, 1.66] local only 515
+separate plus exchange 5 [0.09, 0.47] local only 11
+half shared plus exchange 96 [3.15, 4.67] local only 37
+shared including births 417 [15.27, 18.19] local only 0

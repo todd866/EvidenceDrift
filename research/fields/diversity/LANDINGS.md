@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted audit of a published simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Sahul%20arrival%20schedules). This reconstructs the distribution of scheduled arrivals before population growth or loss.
 
+[How local losses and regional persistence can move in opposite directions](PERSISTENCE.md)
+
 **The model gives a reason to consider sustained maritime coordination. It gives little basis for a minimum boat capacity.** In its irregular schedule, just 1.28% of histories have at least 130 people in every arrival episode. Yet 99.74% have at least one episode above 310. The model puts arrivals into annual population totals. Several crossings can enter the same total.
 
 The [founding population study](https://doi.org/10.1038/s41559-019-0902-6) relates a low risk of falling below a population threshold to an estimated founding census of 1,300–1,550 people. Its [abstract](https://pubmed.ncbi.nlm.nih.gov/31209287/) describes repeated voyages of at least 130 people over roughly 700–900 years as a possibility. How closely do the two schedules in the [methods](https://globalecologyflinders.com/wp-content/uploads/2020/01/bradshaw-et-al.-2019-nat-ecol-evol.pdf) resemble that scenario?
