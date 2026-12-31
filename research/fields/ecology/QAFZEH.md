@@ -1,5 +1,7 @@
 # What travelled inland with the shells at Qafzeh?
 
+[How much can the excavated part of a cave change the story?](PANGA.md)
+
 > **Working note · open for review.** AI-assisted comparison of three published tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Qafzeh%20shells). The meaning of a perforation and the comparability of the beach samples matter here.
 
 [What did a shared style mean across Africa?](BEADS.md)

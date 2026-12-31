@@ -2623,6 +2623,18 @@
       "sha256": "82cc8753eb5b35e7522cf9e9cc1b19d0045c8d6e586cc059bf3ef8860db1b08e"
     },
     {
+      "path": "fields/ecology/PANGA.md",
+      "title": "Which part of the cave kept the evidence of a journey to the sea?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2019.102737",
+        "doi:10.1371/journal.pone.0256761",
+        "doi:10.1371/journal.pone.0256761.s005"
+      ],
+      "sha256": "12f155ba90612a985ba7a748d45ea71dc451535642286d08ab03e1bdced228c9"
+    },
+    {
       "path": "fields/ecology/PARTNERS.md",
       "title": "When several camps need the same partner",
       "review": "open",
@@ -2651,7 +2663,7 @@
         "doi:10.1371/journal.pone.0234924.s001",
         "doi:10.1371/journal.pone.0234924.t001"
       ],
-      "sha256": "b1494a9c38ae6406ac631d7c874580e8520435de7da3de8033989a03b7922ad9"
+      "sha256": "537ce28acd8dc5ee83dda1b4c26f6642661ca126ddd467b8a1898b261617690f"
     },
     {
       "path": "fields/ecology/QUADRATES.md",
