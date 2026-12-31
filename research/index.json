@@ -361,6 +361,17 @@
       "sha256": "cc6f05206061019f4e551e8443a734b18c0a5f63bae44cead1f72cc617f7c3a2"
     },
     {
+      "path": "fields/acute-response/DK_DETECT.md",
+      "title": "Can a depression severity score identify who has depression?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8105936",
+        "pmid:26242577"
+      ],
+      "sha256": "38aeac63891bb9996335e475184401495eb7233c66ddadae2c863575ff9721c3"
+    },
+    {
       "path": "fields/acute-response/ECT_POOL.md",
       "title": "Does the ECT discontinuation result survive competing counts?",
       "review": "open",
