@@ -1,0 +1,75 @@
+casts (False, False) same opposite tied
+arch-volume 22 3 3
+midline-volume 16 10 2
+arch-depth 23 1 4
+arch-width 22 3 3
+scaled 25 3 0
+modern_group 5 1 0
+other_four 3 0 3
+drop_estimates 12 2 1
+drop_absent 15 3 3
+drop_pataud 15 3 3
+within 6 1 1
+between 16 2 2
+leave_one_margin 12 18
+casts (False, True) same opposite tied
+arch-volume 22 4 2
+midline-volume 16 10 2
+arch-depth 23 2 3
+arch-width 22 4 2
+scaled 25 3 0
+modern_group 5 1 0
+other_four 4 1 1
+drop_estimates 12 2 1
+drop_absent 15 4 2
+drop_pataud 15 4 2
+within 6 2 0
+between 16 2 2
+leave_one_margin 11 17
+casts (True, False) same opposite tied
+arch-volume 22 3 3
+midline-volume 16 10 2
+arch-depth 23 1 4
+arch-width 22 3 3
+scaled 25 3 0
+modern_group 5 1 0
+other_four 3 0 3
+drop_estimates 12 2 1
+drop_absent 15 3 3
+drop_pataud 15 3 3
+within 6 1 1
+between 16 2 2
+leave_one_margin 12 18
+casts (True, True) same opposite tied
+arch-volume 22 4 2
+midline-volume 16 10 2
+arch-depth 23 2 3
+arch-width 22 4 2
+scaled 25 3 0
+modern_group 5 1 0
+other_four 4 1 1
+drop_estimates 12 2 1
+drop_absent 15 4 2
+drop_pataud 15 4 2
+within 6 2 0
+between 16 2 2
+leave_one_margin 11 17
+Irhoud minus CM1 arch, depth, width, volume 7 0.2 -6.9 -3570
+16 mm count and volume ratio 3 3.035
+error mm pct forced_same forced_opposite unresolved
+0 0 22 3 3
+0 10 22 2 4
+0 25 21 1 6
+1 0 12 3 13
+1 10 12 2 14
+1 25 12 1 15
+2 0 12 3 13
+2 10 12 2 14
+2 25 12 1 15
+error mm pct arch_orders volume_orders min_same max_same strict
+1 10 90 2 18 26
+1 25 90 12 18 27
+101/100 10 720 2 12 26
+101/100 25 720 12 12 27
+2 10 720 2 12 26
+2 25 720 12 12 27
