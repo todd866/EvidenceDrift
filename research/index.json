@@ -150,6 +150,19 @@
       "sha256": "9fcedd95a96b2434940af9ce9a213ce033320fdfb3fdb7338efa9a6609f5f345"
     },
     {
+      "path": "fields/acute-response/CGI_SCALE.md",
+      "title": "Where did the sertraline effect of −2.76 come from?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12888-025-06843-y",
+        "doi:10.1192/bjp.bp.110.077610",
+        "pmc:pmc2880930",
+        "pmid:12169073"
+      ],
+      "sha256": "29e50597585236a19b48c914c5c9565e8a396639eee44ea57cff443e03ecd75d"
+    },
+    {
       "path": "fields/acute-response/COERCION_ODDS.md",
       "title": "Did detained patients report coercion eight times as often?",
       "review": "open",
@@ -1262,7 +1275,7 @@
         "pmid:12169073",
         "pmid:21341460"
       ],
-      "sha256": "f9e17fffaaa871f6184566522d7e36a88164225127d14b212524ddf03399e193"
+      "sha256": "7ba64e33a3a7a0fdd286765d7cf28430365538e26547d8ff2fdb02d6fa999b74"
     },
     {
       "path": "fields/acute-response/WRAP_EXIT.md",
