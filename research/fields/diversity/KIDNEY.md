@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published aggregate tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Water%20and%20gene%20sets).
 
+[What part of the face does the ancient marker predict?](CREST.md)
+
 A crew leaving an estuary must decide how much fresh water to take. A hunting party heading inland must decide whether to risk the distance to the next spring. A family turned away by the people who control that spring has a third problem. All three might benefit from needing less water. They could also benefit from better containers, trusted hosts or a reliable guide.
 
 That makes the genetic question unusually interesting. Even a demonstrable improvement in water conservation could have helped people move between habitats. **The strongest evidence here concerns human water use. The genetic route to that physiology and the habitat that rewarded it are much less certain.**

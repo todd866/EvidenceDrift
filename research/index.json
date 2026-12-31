@@ -1808,6 +1808,16 @@
       "sha256": "fa34c156ae7f9f6536e113380a02a01a76e4f3c9126ec5a28e958c0d352aae56"
     },
     {
+      "path": "fields/diversity/CREST.md",
+      "title": "What part of the face does the ancient marker predict?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.6084/m9.figshare.10298396"
+      ],
+      "sha256": "86e5e7dc8f419ecdb5941101199ed390b2686f2d876923b6d3df92d558e3c58d"
+    },
+    {
       "path": "fields/diversity/KIDNEY.md",
       "title": "Does the genome tell us where people needed water?",
       "review": "open",
@@ -1816,7 +1826,7 @@
         "doi:10.1073/pnas.2508540122",
         "pmid:33675699"
       ],
-      "sha256": "6dd2ff2402446516effaab930cd4d3be9e545f7e6bd818ead4fbe125b107bd15"
+      "sha256": "fa1d873979c7adac998ece49c9ce8c109c1d6b25ad6708940ad1d736e5860836"
     },
     {
       "path": "fields/diversity/LANDFALL.md",
