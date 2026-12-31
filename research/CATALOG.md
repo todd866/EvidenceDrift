@@ -185,6 +185,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does a robust jaw take a bigger load?](fields/face/KLASIES.md)
 * [Can the brow intercept a horizontal blow?](fields/face/OFFSET.md)
 * [What can orbital fractures tell us about fighting and eye protection?](fields/face/ORBITAL.md)
+* [Was the area around the eye especially exposed in assaults?](fields/face/PAIRED.md)
 * [Does a projecting brow help more against a rounded strike than flat ground?](fields/face/PLANE.md)
 * [What kinds of life shape a jaw?](fields/face/README.md)
 * [Did the same part of the forehead replicate?](fields/face/REPLICATION.md)

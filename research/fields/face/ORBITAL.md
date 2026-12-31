@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis of published counts. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Orbital%20injury%20comparison).
 
+[What changes when the denominator is everyone with facial injury?](PAIRED.md)
+
 Among patients with an orbital fracture, assaults were associated with more eye injury than falls in two hospital series. The difference shrank when the second study counted only severe injuries. **At least 32 of 35 Bronx assault patients with traumatic retinal changes had no recorded orbital roof fracture.** Using a broken roof to find evidence of damage to the eye would miss most of these cases.
 
 The [contact simulation](RIM.md) gives a possible mechanism. In some approaches from above, projecting the upper orbital rim forward makes bone meet a rounded surface before the model eye. The roof extends behind that rim. Neither study measures brow projection, impact direction, eye position or what happens when the socket escapes fracture. Neither estimates the benefit of a prominent brow.
