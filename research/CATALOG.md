@@ -203,6 +203,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which shells travelled inland?](fields/ecology/CARRIED.md)
 * [Did people pass up stone close to home?](fields/ecology/CENTROIDS.md)
 * [Which families shared the channel?](fields/ecology/CHANNELS.md)
+* [What came back when a coastal community rebuilt?](fields/ecology/CHENEGA.md)
 * [Does a richer shore explain dense occupation?](fields/ecology/COAST.md)
 * [Did people follow the retreating shore for stone?](fields/ecology/COBBLES.md)
 * [The shore moved. What stayed in the same place?](fields/ecology/CORRIDORS.md)
