@@ -1685,6 +1685,17 @@
       "sha256": "e604cfe3c6e0a3fe142ac9aaeecf11147f392ce568efb2757645371355e2e173"
     },
     {
+      "path": "fields/selection/PHQ_REACH.md",
+      "title": "How many adolescents could screening actually reach?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1176/appi.ps.20240427",
+        "pmid:40103367"
+      ],
+      "sha256": "9dbfff48d3f177cbe9270d7ce80b143550b8fe7265b0e0ee7aa09356f6e5c2dd"
+    },
+    {
       "path": "fields/selection/PRESSURE.md",
       "title": "Does a shared answer imply a shared experience?",
       "review": "open",
