@@ -1,5 +1,7 @@
 # Who could afford to stay by the sea?
 
+[What did the hearth add to a coastal camp?](ROOTS.md)
+
 [Could you inherit a place to go?](HOSTS.md)
 
 > **Working reconstruction · open for review.** AI-assisted analysis of published experimental summaries and invented landscapes. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20patches)
