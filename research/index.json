@@ -2049,7 +2049,7 @@
       "sources": [
         "doi:10.1086/677209"
       ],
-      "sha256": "cf369b1184825dbf1be2726f8d6106b86d8629fe6a5096383d1624fc66678156"
+      "sha256": "f7cf2c0f251ef20b3d27bc8f52c2afb1287d8f8ff0d150f3520d4dc94419ad3a"
     },
     {
       "path": "fields/face/LOBES.md",
@@ -2148,6 +2148,17 @@
         "pmid:12706141"
       ],
       "sha256": "250257ddfb86a3fa2f547c89ede1f540e51dc1a31abccbf3725837db0b9d7947"
+    },
+    {
+      "path": "fields/face/RIMDEPTH.md",
+      "title": "How far does the upper rim stand behind the eye?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/archfacial.2010.102",
+        "pmid:21242432"
+      ],
+      "sha256": "35ebd2bbf82b47060476ce5fed825f05d433dc631583e1056fb2f883fe858f16"
     },
     {
       "path": "fields/face/ROLES.md",
