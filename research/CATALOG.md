@@ -76,6 +76,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does follow-up continue when the transition team leaves?](fields/acute-response/NG53_BASIS.md)
 * [How many alerts would a psychiatric note classifier generate?](fields/acute-response/NOTE_CHECK.md)
 * [Did the same people improve twice?](fields/acute-response/PAIRED.md)
+* [Same prevalence, same patients?](fields/acute-response/PAIRED_SCREEN.md)
 * [Who decides when the relationship ends?](fields/acute-response/PEER_CHOICE.md)
 * [Who disappears when the analysis requires a questionnaire?](fields/acute-response/PEER_NET.md)
 * [What supports the recommendation to offer peer support during transitions?](fields/acute-response/PEER_PANEL.md)

@@ -818,6 +818,18 @@
       "sha256": "3d6c39f7e7116dfa48173e7ccd7a4de00bfc2fbd5be0c6383e62f2280da0bb5b"
     },
     {
+      "path": "fields/acute-response/PAIRED_SCREEN.md",
+      "title": "Same prevalence, same patients?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11323773",
+        "pmc:pmc4027964",
+        "pmc:pmc4394554"
+      ],
+      "sha256": "e7f795506653e7b55ce1fc617949396e9c68dc9f5c228d0fe5e9b54480d0ed87"
+    },
+    {
       "path": "fields/acute-response/PEER_CHOICE.md",
       "title": "Who decides when the relationship ends?",
       "review": "open",
