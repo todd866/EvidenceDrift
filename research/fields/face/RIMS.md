@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted comparison of archived skull measurements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20and%20cheek%20geometry). Independent checks of restoration and landmark placement would be particularly useful.
 
+[When does the brow take shape?](GROWTH.md)
+
 [How does socket height change the interpretation?](APERTURE.md)
 
 **The earlier fossils have a more projecting brow and a shorter cheek below the eye.** Ten of the twelve comparisons between an earlier and a later specimen show both differences together. The earlier face is also wider on average. A single scale from robust to gracile loses the shape of the change.
