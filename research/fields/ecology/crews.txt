@@ -1,0 +1,26 @@
+sample pairs, same, random expected within clusters 17766 633 29.64
+sample, core, outside, strict majority, tie at half
+189 96 93 11 0
+within cluster pairs, same, different 832 237 595
+boats from core, from whole clusters, fully pooled
+3 17 20
+boat 13 pool, total operating membership 2 140
+minimum outside seats for 0..20 boats of eight 0 0 0 0 0 0 0 0 0 0 1 2 5 8 11 14 17 21 27 33 41
+size, minimum outside seats at full launch, extra people beyond 189
+8 41 0
+9 54 0
+10 70 11
+11 87 31
+12 104 51
+13 122 71
+14 141 91
+boat 13 pool, total operating membership 4 142
+minimum outside seats for 0..20 boats of eight 0 0 0 0 0 0 0 0 0 0 1 2 5 8 11 14 17 21 25 31 39
+size, minimum outside seats at full launch, extra people beyond 189
+8 39 0
+9 52 0
+10 68 11
+11 85 31
+12 102 51
+13 120 71
+14 139 91

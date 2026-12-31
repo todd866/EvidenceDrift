@@ -196,6 +196,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does a richer shore explain dense occupation?](fields/ecology/COAST.md)
 * [Did people follow the retreating shore for stone?](fields/ecology/COBBLES.md)
 * [Could people settle disputes at home and still raid their neighbours?](fields/ecology/COUNCILS.md)
+* [Who could put twenty boats to sea?](fields/ecology/CREWS.md)
 * [How many people could a narrow coast support?](fields/ecology/DENSITY.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)
 * [How many fishing communities can we compare on similar terms?](fields/ecology/FISHSTORE.md)

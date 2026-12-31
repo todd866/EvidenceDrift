@@ -1,5 +1,7 @@
 # Could you inherit a place to go?
 
+[Who could put twenty boats to sea?](CREWS.md)
+
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published aggregates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Hosts%20and%20inheritance)
 
 Imagine a family leaving a crowded landing after a quarrel. Someone across the bay knows their mother and will make space for them. The children grow up learning routes from two sets of adults. A generation later the landing still draws a skilled crew, even though different families now organise the trip.

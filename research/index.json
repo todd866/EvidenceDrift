@@ -2041,6 +2041,16 @@
       "sha256": "48afaff200d9c1bb137cc9b5679f30c7e0deece8a4c31e9c1c67bff2cc22eec7"
     },
     {
+      "path": "fields/ecology/CREWS.md",
+      "title": "Who could put twenty boats to sea?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3014574"
+      ],
+      "sha256": "25c17cc7eb7260b8e11c3a8a83473ce3f62cf8c902c3c1a9b177542735def5b7"
+    },
+    {
       "path": "fields/ecology/DENSITY.md",
       "title": "How many people could a narrow coast support?",
       "review": "open",
@@ -2158,7 +2168,7 @@
         "pmc:pmc4191796",
         "pmc:pmc9564820"
       ],
-      "sha256": "22659c880d962ab14158bf71015f12eae341e6025fc893c2e5f6ce888f99553b"
+      "sha256": "ec340befef92af35f5f5850eb706047324ee203bd8cdf1141babd7af7018c4bd"
     },
     {
       "path": "fields/ecology/INLANDFISH.md",
