@@ -2273,7 +2273,7 @@
       "sources": [
         "doi:10.1007/s00414-026-03768-3"
       ],
-      "sha256": "b93f503f9b84a48d0dc3deaa0a93250ccc5cb5752292a1899317ffce95f37d1c"
+      "sha256": "492671991edaa2c7b91fd2b7d1036dcfd49e5c4ab0f490408b64a04040e0b569"
     },
     {
       "path": "fields/face/ATLAS.md",
@@ -2285,6 +2285,16 @@
         "pmc:pmc2686534"
       ],
       "sha256": "eccc121b5b22270c78c1f4838cd5a4de947de357cd6809305795b1d9ac34c5e7"
+    },
+    {
+      "path": "fields/face/AXIS.md",
+      "title": "Which inherited differences could change the eye’s exposure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7081241"
+      ],
+      "sha256": "483b9ab2345333abc7cf17968424483a33bccca55a5172200c8bf6f4b7975230"
     },
     {
       "path": "fields/face/BACKING.md",

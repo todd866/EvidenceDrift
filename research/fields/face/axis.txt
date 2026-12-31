@@ -1,0 +1,28 @@
+matched, including blank SNP cell 41 1
+curvature cohorts paired, same sign 36 36
+both below 0.05 34
+both below 0.0012195121951219512 24
+both below 5e-08 2
+column 11 BH hits, flag differences 12 0
+column 15 BH hits, flag differences 13 2
+joint 82-test BH axial, refraction 12 13
+refraction 13 rs11181913 0.0019 0.0031707 Yes
+refraction 14 rs10663094 0.0038 0.0034146 Yes
+refraction 15 rs1548942 0.004 0.0036585 Yes
+refraction 16 rs16896276 0.0044 0.0039024 No
+refraction 17 rs3132309 0.011 0.0041463 No
+axial refraction published [(('No', 'No'), 18), (('No', 'Yes'), 11), (('Yes', 'No'), 8), (('Yes', 'Yes'), 4)]
+axial hits refraction No same direction as curvature 8
+rs11204213 RBP3 T/C +0.2670 0.0742
+rs2630445 HDAC11/FBLN2 T/G +0.0900 0.0225
+rs4074961 RSPO1 T/C +0.0821 0.0112
+rs7708378 ADAMTS19/CHSY3 T/G +0.0802 0.0252
+rs1800813 PDGFRA A/G -0.0543 0.0134
+rs7959830 HMGA2 T/G -0.0470 0.0138
+rs4620141 NHSL1 T/C -0.0374 0.0117
+rs7327381 INTS6 T/C +0.0348 0.0115
+axial hits refraction Yes same direction as curvature 4
+rs12702376 HUS1 C/G -0.0698 0.0178
+rs1548942 IGFBP5/TNP1 T/C +0.0527 0.0156
+rs9506725 FGF9 T/C +0.0476 0.0146
+rs7004112 RP11-91P17.1 T/G -0.0401 0.0113
