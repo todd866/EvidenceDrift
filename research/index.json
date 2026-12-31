@@ -2033,6 +2033,14 @@
       "sha256": "8df209f7c144efb544e803612c412425d433a8d171bcdaca2e57088d7fe2100a"
     },
     {
+      "path": "fields/ecology/BYPASS.md",
+      "title": "Could a crew walk away from a powerful host?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "14a5b906fa7811ebd460c5600d390636dc625dc3e7ee450ddf726e90ae96606f"
+    },
+    {
       "path": "fields/ecology/CAMPS.md",
       "title": "Did more people on the coast mean more teachers?",
       "review": "open",
@@ -2445,7 +2453,7 @@
         "doi:10.1016/j.quascirev.2019.07.040",
         "doi:10.25921/fd45-gt74"
       ],
-      "sha256": "b79bba8f56c53523f42ae83c83de0854da85ac666d19c6e0e314ce500b3639a2"
+      "sha256": "dc649fba3bdf407b18a788e2c3ee567b3013c0bb055d0a3013c85a085a0e9558"
     },
     {
       "path": "fields/ecology/README.md",
