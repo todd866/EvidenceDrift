@@ -1528,6 +1528,17 @@
       "sha256": "99f58105f29f75452a32c1138eff9e93f9482d8b2e14e47a88ee9bb95b2963eb"
     },
     {
+      "path": "fields/ecology/BLOMBOS.md",
+      "title": "What disappeared when shell deposits thinned at Blombos?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.quascirev.2019.07.032",
+        "doi:10.1017/qua.2020.75"
+      ],
+      "sha256": "c02d3be18b3df1546b06a84e51ec523300488be284cbe04f7c65cd066787ece0"
+    },
+    {
       "path": "fields/ecology/COAST.md",
       "title": "Does a richer shore explain dense occupation?",
       "review": "open",
@@ -1618,7 +1629,7 @@
       "sources": [
         "doi:10.1016/j.jhevol.2018.12.009"
       ],
-      "sha256": "bc47df011ad298b84434aadac604e55a0d7b8c50e1a5724c75928e39b1465a82"
+      "sha256": "6c4893cb65241b627153db502c10d5ccfced24b913db86b0c57f93fc8fc900db"
     },
     {
       "path": "fields/ecology/SELECTION.md",
