@@ -2,6 +2,8 @@
 
 [Who gets taught when the boats move?](APPRENTICES.md)
 
+[Who belonged together at a Baltic fishing settlement?](AJVIDE.md)
+
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published summary tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brittany%20coastal%20networks)
 
 Consider two settlements linked by marriage. A newcomer eats with the household that receives them. Children learn where to collect shellfish from the people who raise them. Marriages could connect the settlements for centuries while each retains a distinctive diet. A different arrangement could put a visiting family in charge of its own provisioning, preserving a dietary difference within the receiving village.

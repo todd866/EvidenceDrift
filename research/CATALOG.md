@@ -192,6 +192,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/ecology
 
+* [Who belonged together at a Baltic fishing settlement?](fields/ecology/AJVIDE.md)
 * [Who gets taught when the boats move?](fields/ecology/APPRENTICES.md)
 * [Who could eat at the next landing?](fields/ecology/BAY.md)
 * [Did a shared style travel farther than the people who made it?](fields/ecology/BEADS.md)

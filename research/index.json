@@ -1993,6 +1993,18 @@
       "sha256": "2099d55b15a4e18fae5c2e39764b593537e72bf52281ff921a03b28d6fdf0a12"
     },
     {
+      "path": "fields/ecology/AJVIDE.md",
+      "title": "Who belonged together at a Baltic fishing settlement?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.quascirev.2024.108967",
+        "doi:10.1098/rspb.2025.0813",
+        "doi:10.6084/m9.figshare.c.8175013"
+      ],
+      "sha256": "e4148ec4ea03365c9bfe4c5673f1feb847719665c2da925a3a0730c65c6e7d8d"
+    },
+    {
       "path": "fields/ecology/APPRENTICES.md",
       "title": "Who gets taught when the boats move?",
       "review": "open",
@@ -2051,7 +2063,7 @@
       "sources": [
         "pmc:pmc10927518"
       ],
-      "sha256": "8df209f7c144efb544e803612c412425d433a8d171bcdaca2e57088d7fe2100a"
+      "sha256": "f52dc65ecd5ae33ef1cfe701dbb5281e4fac8edf42c0583514e2813580a4e848"
     },
     {
       "path": "fields/ecology/BYPASS.md",
