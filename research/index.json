@@ -2037,6 +2037,16 @@
       "sha256": "f00b9447f3f361e0b6ac63381523e7ce20ed7d871c3f7ceac6b2e465be1a07ca"
     },
     {
+      "path": "fields/ecology/INLANDFISH.md",
+      "title": "Did marine fish reach inland Timor alongside the people whose teeth were tested?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fearc.2023.1201351"
+      ],
+      "sha256": "374443535e694e5ab256f4b7a5e1b6e4a7bd0257c323b31ec0ee493df53e3abd"
+    },
+    {
       "path": "fields/ecology/JACO.md",
       "title": "Was the Jaco channel open when the first fish accumulated at Asitau Kuru?",
       "review": "open",
@@ -2179,7 +2189,7 @@
         "doi:10.1038/s41467-020-15969-4",
         "doi:10.1038/s41467-025-57105-0"
       ],
-      "sha256": "314028e6db751387813774b710b8ea37a6aa1bcedc1578c9de6236356c02e5fc"
+      "sha256": "f25a3fe9d93db3ad97927ce9bac0556f8b571e9e740195b117ee8bb868ab97c4"
     },
     {
       "path": "fields/ecology/YSTER.md",

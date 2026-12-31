@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted comparison of published workbooks. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Wallacea%20isotope%20cross-check). The two parsing methods below were run in one analysis. Independent verification against laboratory records is still needed.
 
+[Which excavation squares also supplied the inland fish counts?](INLANDFISH.md)
+
 **All four human teeth listed for inland Matja Kuru 2 have exact matches for both carbon and oxygen at coastal Asitau Kuru.** One pair includes the only human tooth in the study's earliest regional phase. The workbooks establish that the values match at the precision supplied. They cannot establish why, or whether any value needs changing.
 
 This matters for the history we reconstruct. At face value, a marine contribution to one early diet is plausible. Evidence that an entire founding population depended on the sea is much thinner. The [fish remains](TUNA.md) independently document marine exploitation at the shelter. They cannot tell us how much fish any one child ate, and an enamel value cannot tell us whether a crew used the [Jaco channel](JACO.md).
