@@ -2,6 +2,8 @@
 
 [The people who could come back](RETURN.md) · [Who gets to watch the pilot?](PILOTS.md)
 
+[What if the place of assembly was somebody’s home?](GATHER.md)
+
 > **Working reconstruction · open for review.** AI-assisted comparison of historical records, sensor study aggregates and a teaching model. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Camps%20and%20learning). Repeated contact with the same skilled partners is the key missing observation.
 
 **I would put the ability to return to a teacher near the centre of the coastal hypothesis.** A learner could pick up a knot during a brief visit. Learning to repair a leaking hull or judge a crossing in changing weather could take repeated attempts with somebody who remembers what went wrong last time. A dependable landing could support that relationship even when most households travelled for much of the year.
