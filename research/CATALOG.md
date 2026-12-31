@@ -252,6 +252,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could people keep the same inland neighbours as the shore moved?](fields/ecology/NEIGHBOURS.md)
 * [What did a boat change for the crew?](fields/ecology/OARS.md)
 * [Did voyages become more frequent when imported stone became common?](fields/ecology/OBSIDIAN.md)
+* [Which part of the cave kept the evidence of a journey to the sea?](fields/ecology/PANGA.md)
 * [When several camps need the same partner](fields/ecology/PARTNERS.md)
 * [Who gets to watch the pilot?](fields/ecology/PILOTS.md)
 * [What travelled inland with the shells at Qafzeh?](fields/ecology/QAFZEH.md)

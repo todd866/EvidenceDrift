@@ -1,0 +1,46 @@
+contexts 70 Table 1 / S1 2179 2157
+layer volume cones NISP MNI oysters NISP MNI
+1 0.94 0 0 23 8
+2 0.91 0 0 33 9
+3 1.28 1 1 109 29
+4 1.35 1 1 736 273
+5 1.52 0 0 478 140
+6 1.6 0 0 61 18
+8 1.38 3 3 1 1
+9 2.03 15 15 0 0
+10 2.3 29 29 0 0
+11 2.06 1 1 3 3
+15 0.5 1 1 1 1
+16 0.79 1 1 0 0
+layers (9, 10) trench counts, positive contexts
+1 (1, 0) (1, 0)
+3 (0, 0) (0, 0)
+4 (12, 1) (3, 1)
+5 (2, 2) (1, 1)
+6 (0, 9) (0, 2)
+7 (0, 17) (0, 2)
+8 (0, 0) (0, 0)
+(1, 3, 4) (13, 1)
+(5, 6, 7, 8) (2, 28)
+(1, 3, 4, 5, 6, 7, 8) (15, 29)
+all triples [('first', 13), ('second', 21), ('tie', 1)]
+9 density 7.389 without largest context 10
+10 density 12.609 without largest context 14
+common S1 trenches [1, 4, 5] 15 3 equal density volume ratio first/second 5
+one-trench omissions first minus second [-15, -14, -25, -14, -5, 3, -14]
+layers (4, 5) trench counts, positive contexts
+1 (539, 31) (1, 1)
+3 (16, 121) (1, 1)
+4 (55, 272) (1, 2)
+5 (0, 0) (0, 0)
+6 (42, 53) (2, 1)
+7 (84, 1) (1, 1)
+8 (0, 0) (0, 0)
+(1, 3, 4) (610, 424)
+(5, 6, 7, 8) (126, 54)
+(1, 3, 4, 5, 6, 7, 8) (736, 478)
+all triples [('first', 18), ('second', 17)]
+4 density 545.185 without largest context 197
+5 density 314.474 without largest context 220
+common S1 trenches [1, 3, 4, 6, 7] 736 478 equal density volume ratio first/second 368/239
+one-trench omissions first minus second [-250, 363, 475, 258, 269, 175, 258]
