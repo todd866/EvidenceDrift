@@ -314,6 +314,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which blows could a brow do little about?](fields/face/TAILS.md)
 * [Does brow protection carry over to a second skull?](fields/face/TRANSFER.md)
 * [Which bones would a swimmer benefit from losing?](fields/face/TRIM.md)
+* [Which sailors would survive a requirement for dates?](fields/face/WHALERS.md)
 
 ## fields/fest
 

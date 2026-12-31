@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted analysis of published estimates and simulated twins. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Grip%20growth). A comparable cross-twin estimate would be especially useful.
 
+[Which sailors would survive a requirement for dates?](WHALERS.md)
+
 Imagine brothers in a settlement where families provide both boat crews and competitors for public contests. A reputation for toughness at eleven could precede years of specialised work. Perhaps the child with that reputation is recruited first. Perhaps families that encourage competition also put both sons to work early. Either history can produce strong adults who were considered tough as children. They make different predictions about the brother who was never singled out.
 
 ## What was already visible in childhood?

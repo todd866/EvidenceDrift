@@ -2996,7 +2996,7 @@
         "pmc:pmc4061497",
         "pmc:pmc4398605"
       ],
-      "sha256": "e223b70df483ec5d64f66299c216d2855d2910a06bb7d203e4139f5aec8bfcce"
+      "sha256": "8c82ddd98f7be5077ce2a3883177150e11c8e4e065f595db55f82140f37e68f1"
     },
     {
       "path": "fields/face/GROWTH.md",
@@ -3260,6 +3260,16 @@
         "pmid:8781846"
       ],
       "sha256": "52515fe1e48c68877445b805d29ef3ee53c1fc8ec1c5f817dc64bbe312402581"
+    },
+    {
+      "path": "fields/face/WHALERS.md",
+      "title": "Which sailors would survive a requirement for dates?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0347033"
+      ],
+      "sha256": "ba39311057e4fd66530c94ad24a845dfe6ef60ad06351984c5387d19b4307603"
     },
     {
       "path": "fields/fest/README.md",
