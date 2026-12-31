@@ -245,6 +245,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who gets to watch the pilot?](fields/ecology/PILOTS.md)
 * [What travelled inland with the shells at Qafzeh?](fields/ecology/QAFZEH.md)
 * [Did the people of a shellfish coast also hunt at a distance?](fields/ecology/QUADRATES.md)
+* [How many different shores do thirty dated entries represent?](fields/ecology/RANGES.md)
 * [Where could a family stay while the shore moved?](fields/ecology/REACHES.md)
 * [Which parts of an ancestral environment can medicine recover?](fields/ecology/README.md)
 * [What does a stone point lose when the shaft disappears?](fields/ecology/REFERENCE.md)

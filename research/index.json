@@ -2486,7 +2486,7 @@
         "doi:10.1371/journal.pone.0338785.s007",
         "doi:10.1371/journal.pone.0338785.s010"
       ],
-      "sha256": "8732d293bb46aa38a6cdd7ae3adab1e5c68f709af4bf66c2631ad5257224071d"
+      "sha256": "d596ef0884b54eb7ffe46b2cb3cb7911daaac37b67b541670f886fa4b240a3bd"
     },
     {
       "path": "fields/ecology/NEIGHBOURS.md",
@@ -2553,6 +2553,19 @@
         "doi:10.3389/feart.2022.1001370"
       ],
       "sha256": "25decf0a29fb3faef1683e7bfb91f5d2a2824cf57b026582e438a95b844103e1"
+    },
+    {
+      "path": "fields/ecology/RANGES.md",
+      "title": "How many different shores do thirty dated entries represent?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-025-95573-y",
+        "doi:10.1126/sciadv.abi8620",
+        "doi:10.25921/fd45-gt74",
+        "pmc:pmc8457661"
+      ],
+      "sha256": "570c724a700b63a975a64b03e3225bd84047fdec9acf5b928d8a0600719abddc"
     },
     {
       "path": "fields/ecology/REACHES.md",
