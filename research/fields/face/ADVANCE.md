@@ -1,5 +1,7 @@
 # Does a projecting brow still help if the eye moves forward too?
 
+[Which inherited differences could change the eye’s exposure?](AXIS.md)
+
 > **Working simulation · open for review.** AI-assisted comparison of two reconstructed surfaces. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20and%20eye%20advance). All changes are hypothetical and all outputs are mechanical model quantities.
 
 **A more projecting brow can help locally even while the eye becomes more exposed overall.** This matters for the [large difference between seven fossil brows](BRIDGE.md). The reference for the fossil measurement is on the forehead. What a blow encounters depends on where the eye sits relative to the surrounding face.
