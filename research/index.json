@@ -1363,6 +1363,17 @@
       "sha256": "f9554177445b05e96d38b6ab9acace8e1fa32008b605960625d86eadc3481035"
     },
     {
+      "path": "fields/acute-response/RELEASE_SD.md",
+      "title": "What happened to the three largest depression effects between releases?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1177/0306624x16687046",
+        "pmc:pmc4979825"
+      ],
+      "sha256": "0158085d2061f53e3c1db689b1a8fa400c31fa18451eb8ce1f73bedfc13aef11"
+    },
+    {
       "path": "fields/acute-response/REVIEW_SCAN.md",
       "title": "How did a diet intervention reach nearly five standard deviations?",
       "review": "open",

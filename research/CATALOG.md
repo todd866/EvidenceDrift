@@ -122,6 +122,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much independent evidence supports a faster antidepressant response?](fields/acute-response/README.md)
 * [Six recurrent heart attacks versus none. Why does the review show protection?](fields/acute-response/RECURRENT_MI.md)
 * [Does a matched trial ID mean the treatment comparison survived?](fields/acute-response/REGULATORY.md)
+* [What happened to the three largest depression effects between releases?](fields/acute-response/RELEASE_SD.md)
 * [How did a diet intervention reach nearly five standard deviations?](fields/acute-response/REVIEW_SCAN.md)
 * [Do people later agree that hospitalisation was necessary?](fields/acute-response/REVISION_PAIRS.md)
 * [How much of the guideline evidence depends on the interval calculation?](fields/acute-response/SALZER_REVIEWS.md)
