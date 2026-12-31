@@ -1,5 +1,7 @@
 # Does the part of the brow that sticks out most do the most work?
 
+[How do twin maps of the visible face compare with the contact areas?](CURVATURE.md)
+
 [What happens when the head can recoil and turn?](RECOIL.md)
 
 [How observers grade a brow](SCORES.md) · [One bridge or two arches?](ARCHES.md) · [Which blows remain dangerous?](TAILS.md)

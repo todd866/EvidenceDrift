@@ -3167,7 +3167,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "bc1acd3559c2533a21f7be5c7f5a780909bdbd882cca7c0846e0e20006015694"
+      "sha256": "306cfafd2aed43bc6817a6fd10ae593cc890b348d3957247db817bb3db978507"
     },
     {
       "path": "fields/face/CONTESTS.md",
@@ -3181,6 +3181,16 @@
         "pmid:21560982"
       ],
       "sha256": "daf81ddac5b8b84f0d562481d4ecabc085a5d27eea4137a07937019df6a36cc2"
+    },
+    {
+      "path": "fields/face/CURVATURE.md",
+      "title": "Does an inherited feature of the visible brow point to where bone could protect the eye?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/srep45885"
+      ],
+      "sha256": "bac14b015bd7c40abbcf34d1b2cd9f66d1d8f072fdcef82858ef0fd06faa6929"
     },
     {
       "path": "fields/face/DISPUTES.md",
