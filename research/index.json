@@ -2222,7 +2222,7 @@
         "pmid:21280876",
         "pmid:21744930"
       ],
-      "sha256": "651e5595aa8563eb7fe1439885f26acc4839fe8506dcf1377c88b06a45b216e3"
+      "sha256": "1ac0411a8a31816ffde75cb0fc469bcd7a4a00a04737f9ee2ad6391b23381bdb"
     },
     {
       "path": "fields/face/BAJAU.md",
@@ -2321,7 +2321,7 @@
       "sources": [
         "doi:10.1086/677209"
       ],
-      "sha256": "f7cf2c0f251ef20b3d27bc8f52c2afb1287d8f8ff0d150f3520d4dc94419ad3a"
+      "sha256": "327e80f7d4a03ca756452086c706642d930de100158d11c69ee0e9a8640d3a5e"
     },
     {
       "path": "fields/face/LOBES.md",
@@ -2376,6 +2376,16 @@
         "doi:10.5114/amsik.2015.58158"
       ],
       "sha256": "ed3f8960c48826923981ef65b946afd69513e85721994e121f2c822e7045c180"
+    },
+    {
+      "path": "fields/face/PNEUMA.md",
+      "title": "Does a bigger brow enclose a bigger sinus?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1126/sciadv.abp9767"
+      ],
+      "sha256": "04ae7d16156c02ee4966358830d6f67442bb3c8bf3f4e652d7e14032cc8afbe4"
     },
     {
       "path": "fields/face/PROFILE_BROW.md",

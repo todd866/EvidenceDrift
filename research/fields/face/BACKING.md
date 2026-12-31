@@ -1,5 +1,7 @@
 # How much support does a projecting brow need to shield the eye?
 
+[Fossil arch and sinus measurements](PNEUMA.md)
+
 > **Working note · open for review.** AI-assisted simulation on one CT. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20support). All spring constants are hypothetical.
 
 **A weak brow can still shield the eye.** In this model, moving the upper rim forward helped even when both shapes had only a tenth of the reference stiffness there. When only the projecting shape lost that much support, seven contacts got worse. Those seven outweighed 30 improvements on the reference grid. Moving the patch lower reversed the overall result again.
