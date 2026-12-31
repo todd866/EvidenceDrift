@@ -1119,6 +1119,17 @@
       "sha256": "2b223e97023a8bfe9868c3f56965c12b18d2aa58681f4c7e4b8484a1fdc28f0e"
     },
     {
+      "path": "fields/acute-response/SCORE_PRICE.md",
+      "title": "What would a more elaborate depression score buy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s0033291721000131",
+        "pmc:pmc9393567"
+      ],
+      "sha256": "cac826d8c155f1c2086e8b31ded9f15646c1f28117486ca1464eadace4282f7e"
+    },
+    {
       "path": "fields/acute-response/SDS_PAIRS.md",
       "title": "Which treatment did the registry actually compare?",
       "review": "open",
