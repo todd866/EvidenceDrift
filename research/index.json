@@ -1439,6 +1439,17 @@
       "sha256": "d60647cfbf9bd1f039bd0cfa0f8467beae6d133d5518591ccfe661349308cb3d"
     },
     {
+      "path": "fields/ecology/GRAZERS.md",
+      "title": "Could herds stay on the exposed Agulhas Plain year-round?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.quascirev.2020.106221",
+        "doi:10.17632/sbccnr2d6p.2"
+      ],
+      "sha256": "176174d704d41d4996b3be46d099881fd1e22a7fe42c25e09eba5e46635edce8"
+    },
+    {
       "path": "fields/ecology/LAGOON.md",
       "title": "Whose childhood survives at Skateholm?",
       "review": "open",
@@ -1479,7 +1490,7 @@
       "sources": [
         "doi:10.1016/j.jhevol.2018.12.009"
       ],
-      "sha256": "04aa012c74537edefd7d10bb10fe4a5289cd086cd394f4d6b8c3aacb0762971e"
+      "sha256": "bc47df011ad298b84434aadac604e55a0d7b8c50e1a5724c75928e39b1465a82"
     },
     {
       "path": "fields/ecology/SELECTION.md",

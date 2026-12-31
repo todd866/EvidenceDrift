@@ -1,0 +1,40 @@
+measured, M3 rows, M3 teeth 300 137 21
+reedbuck 6
+raw positive 2 median -0.122
+differences positive 4 median 0.35
+separation 2 3 n 6 distance |C| |O| concordant 2.526 0.346 0.920 0.440
+separation 5 8 n 6 distance |C| |O| concordant 6.296 0.423 1.071 0.595
+separation 8 12 n 4 distance |C| |O| concordant 9.517 0.527 1.384 0.450
+other 11
+raw positive 9 median 0.329
+differences positive 6 median 0.113
+separation 2 3 n 11 distance |C| |O| concordant 2.455 0.524 0.751 0.577
+separation 5 8 n 11 distance |C| |O| concordant 6.330 0.824 1.096 0.710
+separation 8 12 n 9 distance |C| |O| concordant 9.824 0.676 1.247 0.574
+label: teeth, retained >=4, mean full span mm, mean four-draw carbon and oxygen ranges
+Antidorcas 7 5 11.442 1.224 1.919
+Antidorcas? 1 1 15.75 0.465 1.385
+Connochaetes 1 1 35.37 1.896 2.157
+Damaliscus 4 2 19.695 1.884 2.173
+Hipotragus 2 2 21.89 1.107 1.822
+Redunca 6 6 13.662 0.766 2.129
+mode n | reedbuck / other / other minus reedbuck | each position (means) or span mm, carbon, oxygen
+2 21 6.262 0.410 1.170 / 6.311 0.650 1.155 / 0.049 0.239 -0.015
+3 20 9.393 0.616 1.755 / 9.857 1.006 1.848 / 0.464 0.390 0.092
+means 17 10.888 -9.358 -0.620 / 12.593 -9.497 -0.689 / 1.705 -0.139 -0.069
+label permutations 12376 two-sided 0.552 0.863 0.878
+drop one other label 0.546 -0.582 -0.261 to 5.192 0.684 0.161
+bootstrap -3.428 -1.310 -0.799 to 6.747 1.080 0.645
+full 17 13.662 0.920 2.668 / 17.409 1.668 2.506 / 3.747 0.748 -0.162
+first 17 7.483 0.631 1.665 / 7.352 1.120 1.671 / -0.132 0.490 0.007
+window 17 7.580 0.633 1.787 / 7.374 1.113 1.579 / -0.206 0.480 -0.208
+4 17 11.227 0.766 2.129 / 13.415 1.315 1.921 / 2.188 0.548 -0.209
+label permutations 12376 two-sided 0.456 0.057 0.608
+drop one other label 1.062 0.422 -0.265 to 5.417 0.633 -0.155
+bootstrap -2.652 0.153 -1.114 to 7.095 0.959 0.638
+5 11 16.852 0.907 3.191 / 17.488 1.365 2.285 / 0.636 0.458 -0.906
+6 11 18.051 0.989 3.449 / 18.714 1.471 2.468 / 0.663 0.481 -0.981
+drop uncertain genus
+4 16 11.227 0.766 2.129 / 13.479 1.400 1.974 / 2.252 0.633 -0.155
+span 6 to 20 mm
+4 12 9.808 0.774 1.781 / 10.835 1.175 2.030 / 1.027 0.401 0.249

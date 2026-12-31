@@ -4,6 +4,8 @@
 
 **At Klasies River, each of three sampled layers contains evidence for shell collection in all four seasons.** At Pinnacle Point 5–6, a later sequence shows a substantial shift from autumn towards winter collection. Both findings fit a coast that people knew and used across seasons. Neither tells us how long the same households stayed.
 
+[Herd movements on the exposed Agulhas Plain](GRAZERS.md)
+
 The [study](https://doi.org/10.1016/j.jhevol.2018.12.009) uses oxygen isotopes near the last growth edge of marine snail opercula to infer when the animal died. Interpreting that as a harvest date assumes collection of live animals. From harvest to residence there are further steps. Someone could take food back to camp, a crew could supply other households, or several visitors could leave remains in the same layer. Shell survival and collection by excavators also enter the record.
 
 ## The interval around 100,000 years ago
