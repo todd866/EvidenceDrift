@@ -1272,7 +1272,23 @@
       "sources": [
         "doi:10.1017/s2045796025000095"
       ],
-      "sha256": "4dc50d9287b17e2f689e92e486e6bf858c2434108c5c2df8dc392dc038d053bf"
+      "sha256": "582e2b6b6ab2e27c2ada17e91e59263df4adac2f35d6723601170807da9f3695"
+    },
+    {
+      "path": "fields/acute-response/RATER_CHECK.md",
+      "title": "Can the depression scales that disagree survive a source check?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jad.2012.05.018",
+        "doi:10.1017/s2045796025000095",
+        "doi:10.1080/13607860050008691",
+        "doi:10.3758/s13415-020-00819-z",
+        "doi:10.4088/jcp.15m10511",
+        "pmc:pmc3671670",
+        "pmid:32256410"
+      ],
+      "sha256": "fe3d67e3dbd227c9c7e6bcb767257d87b083e4c07c460927fa3eaa0d2626008b"
     },
     {
       "path": "fields/acute-response/RDQ_LINK.md",
