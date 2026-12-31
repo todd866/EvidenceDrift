@@ -2201,6 +2201,17 @@
       "sha256": "25c17cc7eb7260b8e11c3a8a83473ce3f62cf8c902c3c1a9b177542735def5b7"
     },
     {
+      "path": "fields/ecology/DENS.md",
+      "title": "Who had the run of a coastal cave?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8478944",
+        "pmid:25281232"
+      ],
+      "sha256": "4e0d82b7e27376e55d8e1fe858db6bf85bd56f26c67dde1eacac9914830a609d"
+    },
+    {
       "path": "fields/ecology/DENSITY.md",
       "title": "How many people could a narrow coast support?",
       "review": "open",
@@ -2378,7 +2389,7 @@
       "sources": [
         "pmc:pmc8478944"
       ],
-      "sha256": "48820c5b7a86a6c96defd9360fbe36856065278f8d332686f8d5d431933934df"
+      "sha256": "e5adcb0f6df5fe731c2b2e2ac0e45ac18a69d1c98038c94c96681ee9a5327401"
     },
     {
       "path": "fields/ecology/HOSTS.md",

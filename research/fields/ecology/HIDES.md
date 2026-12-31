@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted spatial reanalysis of published archaeological tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Contrebandiers%20hide%20working). One cave, one relevant marked bone in the tool layer.
 
+[Who had the run of this cave?](DENS.md)
+
 [What did people bring to a shellfish camp at El Mnasra?](MNASRA.md)
 
 [What did people carry inland from the Mediterranean shore?](QAFZEH.md)
