@@ -2988,6 +2988,17 @@
       "sha256": "ee8fcaad464c34249b3d356a4ac0cbbd8f73feb05f44d709a9643bbdca724287"
     },
     {
+      "path": "fields/face/GRIP.md",
+      "title": "Which brother grows stronger?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4061497",
+        "pmc:pmc4398605"
+      ],
+      "sha256": "e223b70df483ec5d64f66299c216d2855d2910a06bb7d203e4139f5aec8bfcce"
+    },
+    {
       "path": "fields/face/GROWTH.md",
       "title": "When does a projecting brow take shape?",
       "review": "open",
@@ -2996,7 +3007,7 @@
         "doi:10.1002/ar.25689",
         "pmc:pmc12803535"
       ],
-      "sha256": "ec0844fae249ff5441501b01340d6ab7bb7f96499c02ddee575b3b094e8e79a7"
+      "sha256": "d34ac4ae37c976fdd8751255f8cc7a57a9b66bde4dfdada35d9c2d973626adfe"
     },
     {
       "path": "fields/face/JOINT.md",
