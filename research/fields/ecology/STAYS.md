@@ -1,5 +1,7 @@
 # How long did people stay at Blombos?
 
+[What changed when people brought more shellfish home at Klasies River?](ESTUARY.md)
+
 [What could a coastal camp do that an inland camp could not?](INLAND.md)
 
 > **Working reconstruction · open for review.** AI-assisted comparison of stone counts and excavated floors. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Blombos%20stays)

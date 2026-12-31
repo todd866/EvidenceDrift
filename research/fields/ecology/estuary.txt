@@ -1,0 +1,17 @@
+BOS combined shell g/L | T5 stones/L | T6 stones/L | large/L | shell g/large
+37.0149 58.4511 67.0652 12.8533 2.8798
+SMONE/BOS and SMONE/SBLS shell per large 2.4299 3.8088
+shell g/L | T5 stones/L | T6 stones/L | large/L | shell g/large
+SMONE 90.3318 49.4091 49.4091 12.9091 6.9975
+BOS12 105.2568 49.1579 49.1579 16.4211 6.4099
+BOS3 13.2678 61.6850 73.2967 11.6117 1.1426
+SBLS 43.0118 291.1765 291.1765 23.4118 1.8372
+upper 94.8330 49.3333 49.3333 13.9683 6.7892
+lower 20.3299 116.1732 125.0279 14.4134 1.4105
+upper/lower 4.6647 0.4247 0.3946 0.9691 4.8134
+small share of lower minus upper stone density gap 0.9941
+smallest upper/lower shell per large across T2 and T7 3.3865
+Blombos >2cm and small 3404 14484
+upper/Blombos conditional: mixed large all | tie volume L 16.5217 4.6780 3.1440 243.6955
+tie thickness cm over five 0.25 m2 squares 19.4956
+upper/Blombos large at 150 250 500 L 0.6155 1.0259 2.0517

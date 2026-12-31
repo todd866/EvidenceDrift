@@ -201,6 +201,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could people settle disputes at home and still raid their neighbours?](fields/ecology/COUNCILS.md)
 * [Who could put twenty boats to sea?](fields/ecology/CREWS.md)
 * [How many people could a narrow coast support?](fields/ecology/DENSITY.md)
+* [What changed when people brought more shellfish home?](fields/ecology/ESTUARY.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)
 * [How many fishing communities can we compare on similar terms?](fields/ecology/FISHSTORE.md)
 * [A larger face, but which part of the brow?](fields/ecology/FRONTAL.md)
