@@ -2197,6 +2197,16 @@
       "sha256": "a60e1b202cc053cfed103ff787a44edb6a9decfcfaf19d7b4581a3887d122516"
     },
     {
+      "path": "fields/ecology/FRIENDS.md",
+      "title": "Who would stand by an old work partner?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/ehs.2021.26"
+      ],
+      "sha256": "dd89c51ec1ed8c8cc9ba1a3da870d75c04eea1b3880daeeaf169568959866728"
+    },
+    {
       "path": "fields/ecology/FRONTAL.md",
       "title": "A larger face, but which part of the brow?",
       "review": "open",
@@ -2571,7 +2581,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "c90ca34b48e9d3c91b0226051e2205c21c80ccf4a2ed6d00e58e12b914d292ea"
+      "sha256": "ec20b572129dc1f122e0bc86c2d033d848730ab57d8684799523b51fada9d1fd"
     },
     {
       "path": "fields/ecology/SPRINGS.md",

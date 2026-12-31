@@ -1,0 +1,120 @@
+year roster support cooperation close-kin both both-outside-kin support-outside-kin
+2008 89 233 542 578 105 47 160
+2009 77 339 664 468 224 85 188
+2014 82 310 260 478 145 31 161
+2017 89 344 581 520 204 69 187
+start end direction active-only senders later-with total-with later-without total-without blocks aligned crossed full-align full-cross drop-one-delta-min max
+2009 2014 work-support False 60 11 217 77 2864 10962 985 885 6 3 -83 246
+2009 2014 work-support True 47 11 160 67 2210 5767 695 476 6 3 93 273
+2009 2014 support-work False 60 6 71 36 2864 291 32 13 1 0 0 24
+2009 2014 support-work True 45 6 61 32 2108 201 28 11 1 0 1 21
+2014 2017 work-support False 73 7 42 111 4665 487 160 29 8 0 59 135
+2014 2017 work-support True 51 5 35 77 3188 354 81 22 2 0 31 62
+2014 2017 support-work False 73 16 109 186 4665 995 300 147 16 7 35 164
+2014 2017 support-work True 54 16 95 152 3393 726 253 123 16 7 37 141
+2009 2017 work-support False 58 17 210 77 2665 10178 1534 1037 38 4 219 559
+2009 2017 work-support True 45 15 162 70 2036 6025 920 667 19 3 93 311
+2009 2017 support-work False 58 5 73 102 2665 322 69 23 3 0 12 53
+2009 2017 support-work True 47 5 70 101 2132 301 66 21 3 0 13 51
+panel active, exclude reverse, roster, senders, pairs False none 56 56 2792
+work 000 to 111 2409 96 27 10 202 35 5 8
+support 000 to 111 2530 65 52 25 77 15 14 14
+work-support baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 50 2388
+0 1 2 20
+1 0 13 182
+1 1 0 5
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 6937 959 481 296 529
+support-work baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 84 2388
+0 1 8 55
+1 0 4 51
+1 1 0 11
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 169 37 12 -2 31
+panel active, exclude reverse, roster, senders, pairs False outcome 56 56 2792
+work 000 to 111 2409 96 27 10 202 35 5 8
+support 000 to 111 2530 65 52 25 77 15 14 14
+work-support baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 44 2263
+0 1 1 14
+1 0 10 155
+1 1 0 4
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 4744 606 383 78 271
+support-work baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 67 2216
+0 1 5 47
+1 0 3 40
+1 1 0 9
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 81 22 1 2 21
+panel active, exclude reverse, roster, senders, pairs False either 56 56 2792
+work 000 to 111 2409 96 27 10 202 35 5 8
+support 000 to 111 2530 65 52 25 77 15 14 14
+work-support baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 40 2134
+0 1 0 11
+1 0 6 115
+1 1 0 3
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 2057 174 159 -28 45
+support-work baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 60 2134
+0 1 4 41
+1 0 3 37
+1 1 0 4
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 75 21 1 1 20
+panel active, exclude reverse, roster, senders, pairs True none 56 36 1763
+work 000 to 111 1487 82 19 10 128 26 3 8
+support 000 to 111 1563 46 36 23 57 14 10 14
+work-support baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 36 1478
+0 1 2 16
+1 0 8 112
+1 1 0 3
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 2487 309 179 53 167
+support-work baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 72 1478
+0 1 8 44
+1 0 2 39
+1 1 0 8
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 87 3 4 -4 2
+panel active, exclude reverse, roster, senders, pairs True outcome 56 36 1763
+work 000 to 111 1487 82 19 10 128 26 3 8
+support 000 to 111 1563 46 36 23 57 14 10 14
+work-support baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 30 1373
+0 1 1 10
+1 0 6 91
+1 1 0 3
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 1510 162 140 -35 56
+support-work baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 58 1360
+0 1 5 37
+1 0 1 30
+1 1 0 7
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 38 0 1 -1 0
+panel active, exclude reverse, roster, senders, pairs True either 56 36 1763
+work 000 to 111 1487 82 19 10 128 26 3 8
+support 000 to 111 1563 46 36 23 57 14 10 14
+work-support baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 26 1289
+0 1 0 7
+1 0 4 71
+1 1 0 2
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 692 48 76 -37 -5
+support-work baseline outcome absent twice, nominated at end / possible by predictor 00 01 10 11
+0 0 51 1289
+0 1 4 32
+1 0 1 27
+1 1 0 2
+crossed 2009 prediction after two absences, no 2014 predictor
+blocks aligned crossed drop-one-delta-min max 36 0 1 -1 0
