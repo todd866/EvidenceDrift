@@ -2022,6 +2022,16 @@
       "sha256": "48afaff200d9c1bb137cc9b5679f30c7e0deece8a4c31e9c1c67bff2cc22eec7"
     },
     {
+      "path": "fields/ecology/DENSITY.md",
+      "title": "How many people could a narrow coast support?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.evolhumbehav.2022.07.003"
+      ],
+      "sha256": "de6d3b85c7394b89ec941280dfc9d9de8c480915a332af59f69949ac1d4f4d2d"
+    },
+    {
       "path": "fields/ecology/FEUDS.md",
       "title": "Did raiding communities also report duels at home?",
       "review": "open",
@@ -2218,7 +2228,7 @@
         "doi:10.1016/j.evolhumbehav.2022.07.003",
         "doi:10.1371/journal.pone.0217596"
       ],
-      "sha256": "29b6c2c01b3a8381bf8db41fdd71592b7ff3920f6664fb5e8422a9c3b6ee918d"
+      "sha256": "eefedb95f6f230cb0223c614ebad3ed24fe4358782e679d263fcf00687b92a95"
     },
     {
       "path": "fields/ecology/SPRINGS.md",

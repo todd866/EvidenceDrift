@@ -1,0 +1,23 @@
+sample km rows near_rows area_share population_share median_ratio pooled_ratio specialist_near far person_weighted_near far
+all 10 339 62.00000 0.15877 0.28510 3.45619 2.11294 0.38710 0.20217 0.69052 0.28522
+all 25 339 93.00000 0.18646 0.35933 4.99990 2.44720 0.43011 0.16260 0.69119 0.23788
+all 50 339 119.00000 0.20629 0.44243 7.55886 3.05290 0.42017 0.13636 0.65884 0.19600
+all 100 339 146.00000 0.28266 0.53060 7.98523 2.86878 0.41781 0.09845 0.60319 0.17196
+aquatic 25 117 76.00000 0.68156 0.65217 1.83154 0.87602 0.50000 0.43902 0.74461 0.48196
+other 25 222 17.00000 0.01818 0.07698 7.65544 4.50522 0.11765 0.10732 0.25489 0.14919
+strict 25 285 85.00000 0.20209 0.39675 6.19232 2.59664 0.45882 0.19500 0.70282 0.28115
+omitNW 25 267 72.00000 0.22383 0.32549 3.56552 1.67338 0.26389 0.12308 0.49837 0.19331
+near population area median pooled specialised population 206822.50000 2406274.00000 0.32399 0.08595 142954.50000
+far population area median pooled specialised population 368750.00000 10499040.00000 0.06480 0.03512 87718.00000
+['region'] cells near far ratio_above_one median_ratio positive_specialist_gap mean_gap 13 91 200 12 4.55799 6 0.22902 ties 7
+['region', 'aquatic'] cells near far ratio_above_one median_ratio positive_specialist_gap mean_gap 13 84 145 11 2.87194 5 0.13038 ties 7
+omit one region, column minima 72.00000 0.06299 0.30185 4.44574 1.76862 0.35366 0.12432 0.56493 0.17376
+omit one region, column maxima 93.00000 0.20900 0.38440 5.68344 6.43168 0.54167 0.18957 0.73795 0.26144
+omit one region person gap range 0.35517 0.51103
+area required for population majority at pooled or median ratio 0.29009 0.16667
+aquatic omit largest B007 75.00000 0.62924 0.64969 1.87196 1.09278 0.50667 0.43902 0.75278 0.48196
+aquatic omit largest B006 76.00000 0.70696 0.68766 1.74647 0.91260 0.50000 0.42500 0.74461 0.39171
+aquatic leave one region pooled range 0.65900 3.14920
+coastal fraction of specialist population weight 0.61973
+coastal specialist group population share of total 0.24837
+relative per-person transmission for near specialist groups to match all others 3.02626
