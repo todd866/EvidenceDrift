@@ -1,0 +1,54 @@
+layer large small cores retouched | small/large cores/100 retouched/100
+CH 55 162 0 3 | 2.945 0.000 5.455
+CH/CI 88 408 0 1 | 4.636 0.000 1.136
+CIA 312 485 8 5 | 1.554 2.564 1.603
+CIB 1584 8445 12 34 | 5.331 0.758 2.146
+CIBh2 1154 4481 12 30 | 3.883 1.040 2.600
+CJ 63 171 7 3 | 2.714 11.111 4.762
+CK/CL 25 37 1 0 | 1.480 4.000 0.000
+CM 12 20 1 2 | 1.667 8.333 16.667
+CN/CO 62 138 7 0 | 2.226 11.290 0.000
+CP 26 88 0 0 | 3.385 0.000 0.000
+CPA 23 49 2 1 | 2.130 8.696 4.348
+three 3050 13411 32 69 | 4.397 1.049 2.262
+rest 354 1073 18 10 | 3.031 5.085 2.825
+boundary, omitted, focal/rest rate ratios in same order
+rest none 1.451 0.206 0.801
+rest CH 1.443 0.174 0.966
+rest CH/CI 1.759 0.155 0.669
+rest CIA 1.558 0.172 0.827
+rest CIB 1.118 0.268 0.845
+rest CIBh2 1.554 0.207 0.728
+rest CJ 1.419 0.278 0.940
+rest CK/CL 1.396 0.203 0.744
+rest CM 1.428 0.211 0.967
+rest CN/CO 1.373 0.279 0.661
+rest CP 1.464 0.191 0.742
+rest CPA 1.421 0.217 0.832
+drop none 1.759 0.155 0.669
+drop CH 1.844 0.123 0.796
+drop CH/CI 1.759 0.155 0.669
+drop CIA 1.888 0.130 0.691
+drop CIB 1.355 0.202 0.706
+drop CIBh2 1.884 0.156 0.608
+drop CJ 1.807 0.194 0.765
+drop CK/CL 1.687 0.149 0.606
+drop CM 1.732 0.157 0.821
+drop CN/CO 1.702 0.195 0.513
+drop CP 1.829 0.140 0.603
+drop CPA 1.735 0.159 0.687
+include none 1.762 0.151 0.659
+include CH 1.847 0.120 0.784
+include CH/CI 1.759 0.155 0.669
+include CIA 1.887 0.126 0.680
+include CIB 1.383 0.190 0.685
+include CIBh2 1.883 0.149 0.596
+include CJ 1.810 0.188 0.755
+include CK/CL 1.690 0.145 0.597
+include CM 1.734 0.152 0.809
+include CN/CO 1.705 0.189 0.506
+include CP 1.832 0.136 0.595
+include CPA 1.737 0.155 0.678
+CIB weight, predicted CIBh2 small cores retouched 0.617 4481.000 16.737 22.363
+CIBh2 range from any endpoint mixture 1 8.742 29.590
+CIBh2 range from any endpoint mixture 2 18.494 24.770
