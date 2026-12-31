@@ -3125,7 +3125,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "0fb5674617818e0e2c376f92065ab09ed2f0a42d03e5f336b1b1d9771bfdb41b"
+      "sha256": "bc1acd3559c2533a21f7be5c7f5a780909bdbd882cca7c0846e0e20006015694"
     },
     {
       "path": "fields/face/CONTESTS.md",
@@ -3348,6 +3348,16 @@
         "pmid:18227031"
       ],
       "sha256": "9d53d0c71346a2634604a79118ac0e45aa489d54249ea7075c3ae4fd97466c26"
+    },
+    {
+      "path": "fields/face/RECOIL.md",
+      "title": "What happens to the rest of the head when the brow takes a blow?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc1725037"
+      ],
+      "sha256": "01591c13a453de24bd60211c4e381dffe3008df83e3cdf2afbba79f55b88920d"
     },
     {
       "path": "fields/face/REPLICATION.md",
