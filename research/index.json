@@ -2133,7 +2133,7 @@
       "sources": [
         "doi:10.1038/s41598-025-95573-y"
       ],
-      "sha256": "6f2a6ea97ae96ee8322e7478f401175e537eb140eaf176cb3eceedc1d1285684"
+      "sha256": "96b30d4a87357ead5ff48ab32a548b1d872dbbe9521bb37fedbc94bd0755056e"
     },
     {
       "path": "fields/ecology/COAST.md",
@@ -2350,6 +2350,14 @@
         "doi:10.1093/restud/rdab062"
       ],
       "sha256": "1e9140e9e4184db97d6106a21cbe772f25ccdea60aba2736f5b8dd10b5326070"
+    },
+    {
+      "path": "fields/ecology/HARVEST.md",
+      "title": "Did the sea provide more when the land provided less?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "f50f468558374379bbcc6a8e1856253b23263ffd636174887f22d52eb682884f"
     },
     {
       "path": "fields/ecology/HEARTHS.md",
