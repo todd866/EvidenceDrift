@@ -217,6 +217,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who could put twenty boats to sea?](fields/ecology/CREWS.md)
 * [Who had the run of a coastal cave?](fields/ecology/DENS.md)
 * [How many people could a narrow coast support?](fields/ecology/DENSITY.md)
+* [Could a family return to the same camp in both seasons?](fields/ecology/DIGGING.md)
 * [Could relatives on opposite sides of the bay eat differently?](fields/ecology/ESTATES.md)
 * [What changed when people brought more shellfish home?](fields/ecology/ESTUARY.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)

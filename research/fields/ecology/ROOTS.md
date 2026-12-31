@@ -1,5 +1,7 @@
 # What did the hearth add to a coastal camp?
 
+[Could a family return to the same camp in both seasons?](DIGGING.md)
+
 [When the reef is out of reach](TIDES.md) · [Water and possible bases](REACHES.md) · [Keeping teachers nearby](REFUGE.md)
 
 > **Working reconstruction · open for review.** AI-assisted reanalysis of an open modern Cape field survey. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20plant%20access). The ancient camp is conjectural.

@@ -2257,6 +2257,18 @@
       "sha256": "8b47a6649155dec1d470912dd998f51cf5a8033eac7bf0bd22ef1575dfdf39c2"
     },
     {
+      "path": "fields/ecology/DIGGING.md",
+      "title": "Could a family return to the same camp in both seasons?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jas.2026.106471",
+        "doi:10.1016/j.quascirev.2019.106129",
+        "doi:10.17632/kf7ftjrrhx.3"
+      ],
+      "sha256": "4a941c3fc3ccd00ff4b358dd9d58078ab42efa0fd148b1cf45688f5086321ee6"
+    },
+    {
       "path": "fields/ecology/ESTATES.md",
       "title": "Could relatives on opposite sides of the bay eat differently?",
       "review": "open",
@@ -2735,7 +2747,7 @@
         "doi:10.7717/peerj.1679/supp-2",
         "pmid:31182202"
       ],
-      "sha256": "b781f0f2b86cb9b66418e6ecd84125c517412029e0bfec3e058228889533e255"
+      "sha256": "90a4f44c0992642898e31460def11a20b25a6d43db407c2cf60a5c8f6293df21"
     },
     {
       "path": "fields/ecology/ROUTES.md",
