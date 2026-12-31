@@ -51,7 +51,7 @@ edges = [
     ('10.1016/b978-3-437-21403-5.00054-0','10.1016/B978-3-437-21403-5.00054-0_bib7270'),
     ('10.1016/j.jpsychores.2026.113065','10.1016/j.jpsychores.2026.113065_bb0035'),
 ]
-if len(sys.argv) > 1:
+if __name__ == "__main__" and len(sys.argv) > 1:
     for i,(doi,key) in enumerate(edges):
         if sys.argv[1] == '--live':
             from urllib.request import urlopen
