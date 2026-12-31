@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted analysis of published community totals. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Baffin%20harvest%20timing). I would particularly welcome corrections about the meaning of the survey counts and local accounts of how the catch was distributed.
 
+[When several camps need the same partner](PARTNERS.md)
+
 A person who can hunt on land and at sea has more ways to feed a family. Whether that protects the family in a bad month depends on what happens to the second opportunity just when the first falls short.
 
 In eleven Baffin reporting areas, **at least 60% of the annual entries for successful caribou hunters must also count as successful ringed seal hunters in the same area and year**. Yet a larger than usual seal harvest accompanied a smaller than usual caribou harvest only a little more often than when I shuffled whole years. People clearly drew on both environments. Their access to both could still leave them exposed to a common setback.
