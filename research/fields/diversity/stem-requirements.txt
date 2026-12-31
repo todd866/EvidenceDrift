@@ -1,0 +1,4 @@
+msprime==1.4.5
+demes==0.2.3
+numpy==2.6.0
+scipy==1.18.1
