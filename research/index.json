@@ -56,6 +56,18 @@
       "sha256": "9ae6b433da440aa42f897d1bc02f58e1dacaa333b6b5839bcd71d7b8908f78fa"
     },
     {
+      "path": "fields/acute-response/ALERT_PATH.md",
+      "title": "Does a psychiatric alert change care?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:34661661",
+        "pmid:38562678",
+        "pmid:39752160"
+      ],
+      "sha256": "158cf7eb798738a15ff94e003c20e18a3dcec598502cca2b859e51e2ef31bc98"
+    },
+    {
       "path": "fields/acute-response/ARM_LINKS.md",
       "title": "What reached the WHO Essential Medicines application?",
       "review": "open",
@@ -625,6 +637,17 @@
         "doi:10.1177/107839039900500204"
       ],
       "sha256": "e2ad7ada0b758b74db3a3efd2375cba9cce310dd66c230f60ef858fbf0715a27"
+    },
+    {
+      "path": "fields/acute-response/NOTE_CHECK.md",
+      "title": "How many alerts would a psychiatric note classifier generate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1192/bjp.2024.134",
+        "pmc:pmc11669470"
+      ],
+      "sha256": "bda69de65824605ad60645e37ec2a8292ac0171274349a9899ef9b7d541da85c"
     },
     {
       "path": "fields/acute-response/PAIRED.md",

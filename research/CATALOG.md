@@ -12,6 +12,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 * [Which visit supplied the sick leave estimate?](fields/acute-response/ABSENCE.md)
 * [How many patients changed their account when the group looked stable?](fields/acute-response/ADMISSION_FLOWS.md)
+* [Does a psychiatric alert change care?](fields/acute-response/ALERT_PATH.md)
 * [What reached the WHO Essential Medicines application?](fields/acute-response/ARM_LINKS.md)
 * [Which emergency visits went into the review?](fields/acute-response/BASKET_ED.md)
 * [Does the hospitalisation conclusion depend on which count we use?](fields/acute-response/BASKET_POOL.md)
@@ -61,6 +62,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can there be more remitters than responders?](fields/acute-response/NESTING.md)
 * [Does picking more winners improve the expected response?](fields/acute-response/NETWORK.md)
 * [Does follow-up continue when the transition team leaves?](fields/acute-response/NG53_BASIS.md)
+* [How many alerts would a psychiatric note classifier generate?](fields/acute-response/NOTE_CHECK.md)
 * [Did the same people improve twice?](fields/acute-response/PAIRED.md)
 * [Who decides when the relationship ends?](fields/acute-response/PEER_CHOICE.md)
 * [Who disappears when the analysis requires a questionnaire?](fields/acute-response/PEER_NET.md)
