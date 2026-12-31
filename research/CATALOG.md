@@ -196,6 +196,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the score improve when the available roles change?](fields/selection/ROLE_SHIFT.md)
 * [Can the choice of depression scale change a trial's apparent success?](fields/selection/SCALE.md)
 * [Can a hospital measure AI influence by asking clinicians?](fields/selection/SHAREDCUE.md)
+* [Did the online programme harm the people who used it?](fields/selection/SPOT_UPTAKE.md)
 * [What did the prediction buy?](fields/selection/STRATIFIED.md)
 * [Which patients would benefit from CBT?](fields/selection/STROKEGRID.md)
 * [Which improvements disappear when a trial changes its definition of response?](fields/selection/STUDY329.md)
