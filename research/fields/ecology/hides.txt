@@ -1,0 +1,16 @@
+layers [('4', 6), ('5A', 5), ('5B', 2), ('5C', 12), ('5D', 1), ('6B', 1), ('IV-2', 14), ('V-1A', 5), ('V-1B', 9), ('V-2', 7)]
+layers [('4', 2), ('7', 2), ('IV-2', 1), ('V-1A', 1), ('V-1B', 4), ('V-2', 6)]
+spatulate entries 7 of 14
+raw 3 nearest 0.4887 first other 0.9870 run 3 330 of 3432 rank sum 38 125 of 3432 matched 3 of 20
+ordering radius metres 0.120506
+order 0.489S 0.498S 0.505S 0.987O 1.008S 1.095O 1.332S 1.356S 1.524O 1.555O 1.595O 1.722S 1.753O 2.089O
+same square 4 4
+raw 2 nearest 0.4764 first other 0.9848 run 3 330 of 3432 rank sum 38 125 of 3432 matched 3 of 20
+refit 3 nearest 0.4983 first other 0.9870 run 2 330 of 1716 rank sum 31 118 of 1716 matched 3 of 20
+refit 2 nearest 0.4843 first other 0.9848 run 2 330 of 1716 rank sum 31 118 of 1716 matched 3 of 20
+other endpoint 3 nearest 0.4887 first other 0.9870 run 2 330 of 1716 rank sum 31 118 of 1716 matched 3 of 20
+other endpoint 2 nearest 0.4764 first other 0.9848 run 2 330 of 1716 rank sum 31 118 of 1716 matched 3 of 20
+drop pair 3 nearest 0.5049 first other 0.9870 run 1 330 of 792 rank sum 25 106 of 792 matched 3 of 20
+drop pair 2 nearest 0.5034 first other 0.9848 run 1 330 of 792 rank sum 25 106 of 792 matched 3 of 20
+refit and omit short 3 nearest 0.4983 first other 0.9870 run 2 210 of 924 rank sum 28 43 of 924 matched 3 of 20
+refit and omit short 2 nearest 0.4843 first other 0.9848 run 2 210 of 924 rank sum 28 43 of 924 matched 3 of 20

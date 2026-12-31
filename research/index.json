@@ -1647,6 +1647,16 @@
       "sha256": "176174d704d41d4996b3be46d099881fd1e22a7fe42c25e09eba5e46635edce8"
     },
     {
+      "path": "fields/ecology/HIDES.md",
+      "title": "Did people work carnivore skins beside the tools they left behind?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8478944"
+      ],
+      "sha256": "34b3b0c76998c2b4bff7b38ee52508266eeb9dd8e52c0f646b1a2838a78f5896"
+    },
+    {
       "path": "fields/ecology/LAGOON.md",
       "title": "Whose childhood survives at Skateholm?",
       "review": "open",
@@ -1721,7 +1731,7 @@
         "doi:10.1371/journal.pone.0270104",
         "pmid:21998386"
       ],
-      "sha256": "2c9c0a502be591638bb789243f5a260218f80c15afafddad5e223ec8d26e0deb"
+      "sha256": "b3f566434503b733314244815380957d80cb72c7578d5d3500436ccf5f350fe9"
     },
     {
       "path": "fields/face/ATLAS.md",
