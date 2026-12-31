@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted reanalysis of an open archaeological inventory. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=El%20Mnasra%20shell%20distribution). I would particularly welcome the excavation team's interpretation of surface condition and the pigment counts.
 
+[Which shells travelled inland?](CARRIED.md)
+
 Picture a visiting party dividing its time between exposed rocks, a sandy beach and a hearth. Someone carries shellfish back alive. Someone else has brought small empty shells that have already rubbed against something long enough to develop flat facets. Perhaps people arrived wearing them. Perhaps people gathered, sorted and worked them on this very trip. A meal could be over in an hour. The relationships signalled by what people wore could outlast a lifetime.
 
 At El Mnasra on Morocco's Atlantic coast, **even a place used for short visits could have been part of an elaborate social world**. I favour people bringing some already used objects to a recurring stopping place. So far I see little reason to make this cave the centre of production or political authority. People could have met here from several territories, or one mobile community could have kept returning with its own possessions.

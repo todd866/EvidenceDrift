@@ -2044,6 +2044,20 @@
       "sha256": "b92fc2cc38b7dc4d0b0af7bd335269e7f2a778fd5b03eb083532b480929d04f1"
     },
     {
+      "path": "fields/ecology/CARRIED.md",
+      "title": "Which shells travelled inland?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0338785.s007",
+        "doi:10.1371/journal.pone.0338785.s008",
+        "doi:10.1371/journal.pone.0338785.s009",
+        "pmc:pmc1891266",
+        "pmc:pmc2752514"
+      ],
+      "sha256": "f5115747e45c15ee196e17a02594dc84e6ec5cbe1f46ae5045fade05d0e972be"
+    },
+    {
       "path": "fields/ecology/CENTROIDS.md",
       "title": "Did people pass up stone close to home?",
       "review": "open",
@@ -2375,7 +2389,7 @@
         "doi:10.1371/journal.pone.0338785.s007",
         "doi:10.1371/journal.pone.0338785.s010"
       ],
-      "sha256": "329ccf725c3e94bc62cd3c443974629dad16bb9fa47572c6c559f84fa3ef061e"
+      "sha256": "8732d293bb46aa38a6cdd7ae3adab1e5c68f709af4bf66c2631ad5257224071d"
     },
     {
       "path": "fields/ecology/OBSIDIAN.md",
