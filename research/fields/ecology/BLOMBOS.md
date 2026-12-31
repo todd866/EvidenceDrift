@@ -1,5 +1,7 @@
 # What disappeared when shell deposits thinned at Blombos?
 
+[How long did people stay at Blombos in the older layers?](STAYS.md)
+
 > **Working note · open for review.** AI-assisted reanalysis of published aggregates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Blombos%20shore%20and%20cave). One cave, two phases, uncertain shoreline.
 
 [Human and carnivore access to the same prey bones](MIDSHAFTS.md)

@@ -1974,7 +1974,7 @@
         "doi:10.1016/j.quascirev.2019.07.032",
         "doi:10.1017/qua.2020.75"
       ],
-      "sha256": "f33bbc216463dbb4b5fed01d91ce363b8c6c1c7a142628bacc12db2d48ae8320"
+      "sha256": "1727937109e33c22c4b6d7748b5d42db57e93a1082c05512753e58c04b1f9ab1"
     },
     {
       "path": "fields/ecology/BRAVA.md",
@@ -2338,6 +2338,18 @@
         "pmid:21998386"
       ],
       "sha256": "b3f566434503b733314244815380957d80cb72c7578d5d3500436ccf5f350fe9"
+    },
+    {
+      "path": "fields/ecology/STAYS.md",
+      "title": "How long did people stay at Blombos?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/qua.2020.75",
+        "doi:10.1371/journal.pone.0142151",
+        "doi:10.1371/journal.pone.0142151.s001"
+      ],
+      "sha256": "d353d010e0d89a28698c256f78aa22c7b6edd6cac861cd9c869b35c321b29ca3"
     },
     {
       "path": "fields/ecology/TIDES.md",
