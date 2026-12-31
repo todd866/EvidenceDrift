@@ -1,5 +1,7 @@
 # Did carnivores have access to a shell midden at Klasies River?
 
+[Who could use the water after people arrived?](WATERHOLE.md)
+
 [Giant buffalo, other large ungulates and seals in the same sequence](GIANTPREY.md)
 
 > **Working note · open for review.** AI-assisted comparison of the 2026 article, Tables 2 and 8 and Figure 5. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Klasies%20denominators). Layer-level scoring denominators and excavation volumes would help resolve the remaining questions.
