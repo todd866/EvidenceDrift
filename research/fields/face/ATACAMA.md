@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published archaeological data. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Arica%20injury%20comparison). The most useful clarification would be which crania were assessable in each period.
 
+[Who fought whom between the beach and the springs?](AZAPA.md)
+
 A crew can trust a man with a difficult landing because he brings people back safely. A powerful household can also decide who gets a place in the crew. If young men gain standing by showing courage, the first arrangement could reward seamanship and the second could reward defending access to the beach. The same people might do both.
 
 **Along the Arica coast of northern Chile, healed head injuries become much less common in the sampled men. The change is difficult to attribute to politics because the cemeteries change almost completely.** At the one locality represented throughout, the earliest and latest proportions for both sexes combined are almost identical. The middle period has the highest proportion there.
