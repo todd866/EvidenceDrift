@@ -293,6 +293,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who fought whom between the beach and the springs?](fields/face/AZAPA.md)
 * [How much support does a projecting brow need to shield the eye?](fields/face/BACKING.md)
 * [Do the diving study’s four genetic markers predict spleen volume elsewhere?](fields/face/BAJAU.md)
+* [Who gets to fight again in a maritime polity?](fields/face/BOUTS.md)
 * [Can the rest of the face predict the fossil brow?](fields/face/BRIDGE.md)
 * [Does resource scarcity predict the injuries a brow might prevent?](fields/face/CALTRAUMA.md)
 * [Does a projecting brow come with a square chin?](fields/face/CANDELA.md)

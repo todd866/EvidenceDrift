@@ -3027,6 +3027,14 @@
       "sha256": "75df2f84a5abe0007f9c4e8a6682ec3a17a923592fb44f489c8f236d44728552"
     },
     {
+      "path": "fields/face/BOUTS.md",
+      "title": "Who gets to fight again in a maritime polity?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "a18dbcef6e06d9861192d7c9bc7b6cf9eedb0c1ce4f1793414c6b156ae064800"
+    },
+    {
       "path": "fields/face/BRIDGE.md",
       "title": "Can the rest of the face predict the fossil brow?",
       "review": "open",
@@ -3080,7 +3088,7 @@
         "pmid:14736763",
         "pmid:21560982"
       ],
-      "sha256": "9399d66a31f06a5b47a09ff8dbd3a29e765adeb75532c0c115fed5c02571e971"
+      "sha256": "daf81ddac5b8b84f0d562481d4ecabc085a5d27eea4137a07937019df6a36cc2"
     },
     {
       "path": "fields/face/DISPUTES.md",
