@@ -1218,6 +1218,17 @@
       "sha256": "42c84b84de3361ebf82bece4e93345e9b360dfeaf537c2dab30231f19ab8e6a0"
     },
     {
+      "path": "fields/acute-response/VASIUK.md",
+      "title": "Which patients did the depression screen detect?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12888-025-06843-y",
+        "pmid:21341460"
+      ],
+      "sha256": "d85e80b838ce02e541c7a49aa6952790ad0413c4929ff74f6d4d59269e3d6e21"
+    },
+    {
       "path": "fields/acute-response/VIL_SHIFT.md",
       "title": "How can a subgroup contain more cases than the whole trial pool?",
       "review": "open",
