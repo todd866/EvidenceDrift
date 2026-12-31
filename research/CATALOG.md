@@ -93,6 +93,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When does a missing interview change the funding case?](fields/acute-response/PEER_UTILITY.md)
 * [What was added when patients were offered peer support?](fields/acute-response/PEER_VERSIONS.md)
 * [Did the peer programme prevent hospital admissions?](fields/acute-response/PEER_WARD.md)
+* [Did antidepressant decision support prevent stopping or switching?](fields/acute-response/PETRUSHKA.md)
 * [What doubled in the discharge trial used by NICE?](fields/acute-response/PILOT_MEANS.md)
 * [When does counting unpaid care change the funding decision?](fields/acute-response/POMET.md)
 * [What did PoNDER save?](fields/acute-response/PONDER_COST.md)

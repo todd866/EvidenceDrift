@@ -1017,6 +1017,16 @@
       "sha256": "ace13c3e51f3630db598b713a4bda0b5aa403b597b2a070db37b64d51a7a44d9"
     },
     {
+      "path": "fields/acute-response/PETRUSHKA.md",
+      "title": "Did antidepressant decision support prevent stopping or switching?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jama.2026.1327"
+      ],
+      "sha256": "a36c4673f76e2b5c1c39331722c512bbca74e6aa2656948ea4c268cda3e07f37"
+    },
+    {
       "path": "fields/acute-response/PILOT_MEANS.md",
       "title": "What doubled in the discharge trial used by NICE?",
       "review": "open",
