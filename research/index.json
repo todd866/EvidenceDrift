@@ -1263,6 +1263,18 @@
       "sha256": "42c84b84de3361ebf82bece4e93345e9b360dfeaf537c2dab30231f19ab8e6a0"
     },
     {
+      "path": "fields/acute-response/TRIPPD.md",
+      "title": "Which postpartum depression result reached the evidence review?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jama.2015.18948",
+        "doi:10.1186/s13643-022-02022-2",
+        "pmc:pmc3392291"
+      ],
+      "sha256": "502bf84179f7696671ca53919bc73757f98fcbc8ba9590d11f4d24cfcbb13332"
+    },
+    {
       "path": "fields/acute-response/VASIUK.md",
       "title": "Which patients did the depression screen detect?",
       "review": "open",
