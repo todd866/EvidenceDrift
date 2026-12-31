@@ -1806,6 +1806,16 @@
       "sha256": "f33bbc216463dbb4b5fed01d91ce363b8c6c1c7a142628bacc12db2d48ae8320"
     },
     {
+      "path": "fields/ecology/BRAVA.md",
+      "title": "Did Neanderthals rely more on seafood as the shore moved?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1126/science.aaz7943"
+      ],
+      "sha256": "44d4a471db58bd50c1466425a8f1aed62278d5505f6535c92e26c4b384b9601c"
+    },
+    {
       "path": "fields/ecology/COAST.md",
       "title": "Does a richer shore explain dense occupation?",
       "review": "open",
@@ -1982,7 +1992,7 @@
       "sources": [
         "doi:10.1073/pnas.2020042118"
       ],
-      "sha256": "a66f0f0c96c60886c3c93b0a23c72735fdf29892f4621d8c515def3c63f89348"
+      "sha256": "54cc6bcd0eef067500fe9a4ee31dcfd8b7bbd175c851e7e5949c28d20384d615"
     },
     {
       "path": "fields/face/ATLAS.md",
