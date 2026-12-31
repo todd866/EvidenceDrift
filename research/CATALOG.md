@@ -130,6 +130,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/diversity
 
+* [Did the maternal lineages split before the crossing to Sahul?](fields/diversity/LANDFALL.md)
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
 
 ## fields/ear-canal

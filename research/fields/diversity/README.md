@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Fdiversity%2FREADME.md). Please use public evidence only.
 
+[Did the lineages split before the crossing to Sahul?](LANDFALL.md)
+
 [Table 1](https://doi.org/10.1093/molbev/msaa140) describes 25 genomes in five equally sized samples. All 18 percentages for novel sites, singletons and non-singleton novel sites round correctly using the filtered SNP count in the corresponding column. A singleton within a sample can recur elsewhere. Summing the singleton columns would change its definition.
 
 ## A constraint on shared variation

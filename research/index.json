@@ -1329,6 +1329,19 @@
       "sha256": "fa34c156ae7f9f6536e113380a02a01a76e4f3c9126ec5a28e958c0d352aae56"
     },
     {
+      "path": "fields/diversity/LANDFALL.md",
+      "title": "Did the maternal lineages split before the crossing to Sahul?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/arco.70002",
+        "doi:10.1038/nature22968",
+        "pmc:pmc12662211",
+        "pmid:39666853"
+      ],
+      "sha256": "d6c186cb186ca17ee3b15a8e3e8d1f7c7bb48a629db386d77884446134f1c22c"
+    },
+    {
       "path": "fields/diversity/README.md",
       "title": "Can contemporary variation locate a Pleistocene population source?",
       "review": "open",
@@ -1338,7 +1351,7 @@
         "doi:10.1093/molbev/msaa140",
         "pmc:pmc10208968"
       ],
-      "sha256": "411d74e0307d1bd7840ea4984a66692b2213cbd63f22339e795fc0eb621d4fe7"
+      "sha256": "633702e0cc16214335a452ea47601f2dd54876423cfc15760ebb9aa073ed7d3c"
     },
     {
       "path": "fields/ear-canal/README.md",
