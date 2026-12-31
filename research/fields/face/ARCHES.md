@@ -1,5 +1,7 @@
 # One bridge or two arches?
 
+[Does the most prominent part of the brow do the most work?](CONTACTMAP.md)
+
 [Which blows could a brow do little about?](TAILS.md)
 
 > **Working simulation · open for review.** AI-assisted comparison of two anatomical surfaces. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=One%20bridge%20or%20two%20arches). The surfaces are real reconstructions. The changes and encounters are hypothetical.
