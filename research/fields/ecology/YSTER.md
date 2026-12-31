@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis of an archived age model. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Ysterfontein%20deposition). The endpoint summaries are available. The joint age draws are missing from the worksheet.
 
+[Neanderthal coastal use at Figueira Brava](BRAVA.md)
+
 **The strongest evidence for sustained use of this shore survives a stricter choice of layers.** At Ysterfontein 1 on South Africa's west coast, the shell-rich section attributed mainly to people spans about 1,102 years on the published mean age curve. Its 1.25 metres of deposit imply **1.13 metres per thousand years**. The storm-reworked base gives an even faster rate. Thickness alone is a poor measure of human activity.
 
 The [dating study](https://doi.org/10.1073/pnas.2020042118) puts the shore within about 3 km of the shelter even under its low sea-level scenario near abandonment. The researchers describe continued access to intertidal food as the shoreline shifted and little change in the relative abundance of key shellfish. Repeated trips from a mobile camp could produce this record. So could people who lived at the coast and shifted their camps as local conditions changed. The evidence supports recurring use of a productive shore around 116,000 to 115,000 years ago. It cannot tell us whether the same households stayed through the year, controlled access or used boats.
