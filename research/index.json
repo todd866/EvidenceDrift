@@ -1954,6 +1954,14 @@
       "sha256": "2099d55b15a4e18fae5c2e39764b593537e72bf52281ff921a03b28d6fdf0a12"
     },
     {
+      "path": "fields/ecology/APPRENTICES.md",
+      "title": "Who gets taught when the boats move?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "b7514d1f487af78d3c27f3756dc9fe0847630f2b653f24ef665d50c55354d393"
+    },
+    {
       "path": "fields/ecology/BEADS.md",
       "title": "Did a shared style travel farther than the people who made it?",
       "review": "open",
@@ -1994,7 +2002,7 @@
       "sources": [
         "pmc:pmc10927518"
       ],
-      "sha256": "6dedb3c4f69706efe156b12dc25564d56103990eab6708e4e4d093613f87de23"
+      "sha256": "8df209f7c144efb544e803612c412425d433a8d171bcdaca2e57088d7fe2100a"
     },
     {
       "path": "fields/ecology/CAMPS.md",
