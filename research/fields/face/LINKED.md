@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis of archived measurements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Fossil%20brow%20crosswalk). Independent review of the specimen links and restoration histories would be particularly useful.
 
+[Measurements of rim position relative to the eye](RIMDEPTH.md)
+
 **The arch over the left eye averaged 13 mm in three earlier fossils and 8 mm in four later ones.** These seven named fossils have counterparts in both a published comparison of early modern humans and a craniometric archive. The archive separates the arch from the prominence between the eyes. Both contribute to the difference. The arch alone was larger in 11 of the 12 early versus late pairings and tied in one.
 
 This makes the arch worth including in a [mechanical account of protection](LOBES.md). There is an important distance still to measure. The arch measurement describes how far bone projects from a line across the forehead. Protection in the model depends on how far that bone stands in front of the eye along the path of a blow. Moving the eye, the reference line or the entire forehead could separate these quantities. A 5 mm difference in the archive cannot be entered as a 5 mm forward shift in the simulation.
