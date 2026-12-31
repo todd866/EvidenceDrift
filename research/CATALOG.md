@@ -152,6 +152,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the same part of the forehead replicate?](fields/face/REPLICATION.md)
 * [Who swims and who gets hit?](fields/face/ROLES.md)
 * [What might political life leave in a jaw?](fields/face/SOCIETY.md)
+* [Which bones would a swimmer benefit from losing?](fields/face/TRIM.md)
 
 ## fields/fest
 

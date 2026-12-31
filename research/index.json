@@ -1477,7 +1477,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "0273a253037d3d5681dd6df6adb3a951d1243550c61598a5fc60cc1682ce55bd"
+      "sha256": "f939d26cb22a6a4b50b46959ae9f9e92dccc8ca5589a487e4797daa8aa82f375"
     },
     {
       "path": "fields/face/SOCIETY.md",
@@ -1486,6 +1486,20 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "326cea1a93d9726b110a8f10ab5320d0ea03fb25d439f527aabcf7840cb33d65"
+    },
+    {
+      "path": "fields/face/TRIM.md",
+      "title": "Which bones would a swimmer benefit from losing?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5504181",
+        "pmc:pmc8176094",
+        "pmid:11165288",
+        "pmid:1746069",
+        "pmid:8781846"
+      ],
+      "sha256": "35d02c1736181c2e5b445f4a15ed6c7a2832f4a02b380b289e4b64cbd5004ceb"
     },
     {
       "path": "fields/fest/README.md",
