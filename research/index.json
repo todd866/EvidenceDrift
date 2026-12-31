@@ -240,6 +240,16 @@
       "sha256": "6446c5e60baa363843bdfa961c45b8c05678e7942c40083ea48528c1c9939615"
     },
     {
+      "path": "fields/acute-response/DBT_SERVICE.md",
+      "title": "Who gets counted as back in work or education after DBT?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s1754470x23000211"
+      ],
+      "sha256": "cad46f3347ccd5359d4be24394e8fd17a09c89a6b9d301b31b24b9d022671d3c"
+    },
+    {
       "path": "fields/acute-response/DEMO.md",
       "title": "Does the strength-training result survive the shared control?",
       "review": "open",
