@@ -195,6 +195,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Whose childhood survives at Skateholm?](fields/ecology/LAGOON.md)
 * [Who reached the bones at Blombos?](fields/ecology/MIDSHAFTS.md)
 * [Did voyages become more frequent when imported stone became common?](fields/ecology/OBSIDIAN.md)
+* [What travelled inland with the shells at Qafzeh?](fields/ecology/QAFZEH.md)
 * [Which parts of an ancestral environment can medicine recover?](fields/ecology/README.md)
 * [Did people stay on the South African coast all year?](fields/ecology/SEASONS.md)
 * [Who could still enter the forager sample?](fields/ecology/SELECTION.md)

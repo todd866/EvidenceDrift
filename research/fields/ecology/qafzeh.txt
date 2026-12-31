@@ -1,0 +1,17 @@
+Qafzeh natural holes by layer [('XXI', 4), ('XXII', 1), ('XXIV', 2)]
+recorded diameters 6 3.32 6.55
+fibre/colour/contact [((True, False, False), 1), ((True, True, True), 4)]
+wear-study layer counts [('XXI', 2), ('XXII', 1), ('XXIV', 2)]
+unscored among seven ['119', '73']
+height min-max Q 5 24.06 43.09
+include surface True M heights 3 12.18 25.49
+Q taller pairs 14 / 15
+tiny counts 0 Q 7 of 7 M 0 of 4 tail 1/330
+tiny counts 1 Q 7 of 7 M 1 of 4 tail 4/165
+include surface False M heights 2 12.18 15.84
+Q taller pairs 10 / 10
+tiny counts 0 Q 7 of 7 M 0 of 3 tail 1/120
+tiny counts 1 Q 7 of 7 M 1 of 3 tail 1/15
+independent draws 1 all holes at .415 0.4150000
+independent draws 3 all holes at .415 0.0714734
+independent draws 7 all holes at .415 0.0021200
