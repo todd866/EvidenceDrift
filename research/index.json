@@ -2168,7 +2168,18 @@
         "doi:10.1080/00438243.2023.2192518",
         "doi:10.1126/science.1207703"
       ],
-      "sha256": "ac7c688704368369953207b28d2f5f62e34c1c07a83714012339796833b6d2f8"
+      "sha256": "14b1bd99c2127a265c1a2e4f8d4e0b6b9771f559801fb3d2f92d820570796b79"
+    },
+    {
+      "path": "fields/ecology/WALLACEA.md",
+      "title": "What can one early tooth tell us about the first fishers of Timor?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-020-15969-4",
+        "doi:10.1038/s41467-025-57105-0"
+      ],
+      "sha256": "314028e6db751387813774b710b8ea37a6aa1bcedc1578c9de6236356c02e5fc"
     },
     {
       "path": "fields/ecology/YSTER.md",

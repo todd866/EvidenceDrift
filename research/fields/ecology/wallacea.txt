@@ -1,0 +1,16 @@
+XML shared exact pairs 4
+full matched rows 249
+Marine 105 repeated pairs 2 across sites 1
+Terrestrial 118 repeated pairs 1 across sites 0
+Human 26 repeated pairs 4 across sites 4
+tooth description differs 3
+human cross-site phases [('A', 'C'), ('C', 'C'), ('C', 'C'), ('C', 'C')]
+phase C site allocations, exact match / total 48 90090
+Asitau Kuru Terrestrial 46-29 ka 5 -14.1 -11 at or above early tooth 0
+carbon gap above local terrestrial maximum 5.4
+Asitau Kuru Marine 46-29 ka 7 -8.3 3.7 at or above early tooth 6
+Makpan Terrestrial 40-21 ka 11 -19.2 -3.2 at or above early tooth 6
+other Asitau human rows 8
+all Asitau later carbon maximum -9.8
+one per pair: (early retained, matching inland retained) counts [((0, 1), 8), ((1, 0), 8)]
+both sides withheld: human total, early, inland 18 0 0
