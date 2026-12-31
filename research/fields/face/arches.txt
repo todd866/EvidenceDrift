@@ -1,0 +1,201 @@
+surface layout height depth band D | arch then midline: earlier intercept gain spared higher_force later_gain_count
+1340 opposite side excluded 18
+1368 opposite side excluded 4
+1289 opposite side excluded 0
+1317 opposite side excluded 0
+endpoints atlas vertical 19 0 2 0.0000 7.7183 0 1 4 14
+offsets atlas vertical 19 0 2 0.0042 7.7183 0.0074 7.7183
+atlas vertical 19 0 all 2 47 10 17.1090 8 14 4 0 0 0.0000 0 1 1
+endpoints atlas vertical 19 0 4 0.0009 10.9855 0 4 0 18
+offsets atlas vertical 19 0 4 0.0214 10.9855 0.0252 10.9855
+split atlas vertical 19 0 all 0.0009 2.4317 5.0666 7.9148 10.9855
+atlas vertical 19 0 all 4 47 10 24.8051 3 18 8 0 0 0.0009 0 4 4
+endpoints atlas vertical 19 0 8 0.1048 11.7584 0 14 0 22
+offsets atlas vertical 19 0 8 0.2009 11.7584 0.2179 11.7584
+atlas vertical 19 0 all 8 47 10 25.7098 0 22 14 0 0 0.1052 0 14 14
+split atlas vertical 19 0 inner 0.0009 0.1419 0.2927 0.4538 0.6258
+atlas vertical 19 0 inner 4 11 0 1.3769 1 0 0 0 0 0.0009 0 4 4
+split atlas vertical 19 0 outer 0.0000 2.2899 4.7739 7.4609 10.3597
+atlas vertical 19 0 outer 4 36 10 23.4282 2 18 8 0 0 0.0000 0 0 0
+split atlas vertical 19 0 high 0.0002 1.9732 4.0840 6.3378 8.7407
+atlas vertical 19 0 high 4 33 0 19.0775 3 0 0 0 0 0.0002 0 2 2
+split atlas vertical 19 0 low 0.0007 0.4586 0.9826 1.5769 2.2448
+atlas vertical 19 0 low 4 14 10 5.7276 0 18 8 0 0 0.0007 0 2 2
+endpoints atlas vertical 19 native 2 0.0001 7.7584 0 2 4 14
+atlas vertical 19 native all 2 47 10 17.0757 8 13 4 0 0 0.0001 0 2 2
+endpoints atlas vertical 19 native 4 0.0012 11.0992 0 6 2 20
+split atlas vertical 19 native all 0.0012 2.4825 5.1712 8.0535 11.0992
+atlas vertical 19 native all 4 47 10 24.4774 4 18 8 0 0 0.0012 0 6 6
+endpoints atlas vertical 19 native 8 0.1063 11.8784 0 13 0 21
+atlas vertical 19 native all 8 47 10 25.6406 2 21 13 0 0 0.1067 0 13 13
+endpoints atlas vertical 25 0 2 0.0000 13.7667 0 0 8 12
+atlas vertical 25 0 all 2 48 10 26.6065 15 12 4 0 0 0.0000 0 0 0
+endpoints atlas vertical 25 0 4 0.0005 25.2610 0 4 3 20
+split atlas vertical 25 0 all 0.0005 5.7815 11.9086 18.2593 25.2610
+atlas vertical 25 0 all 4 48 10 48.8328 12 18 8 0 0 0.0005 0 4 4
+endpoints atlas vertical 25 0 8 0.1422 29.0065 0 12 0 28
+atlas vertical 25 0 all 8 48 10 63.6243 2 25 15 0 0 0.1422 0 12 12
+endpoints atlas vertical 25 native 2 0.0000 13.5984 0 2 8 12
+atlas vertical 25 native all 2 50 12 26.5272 15 12 2 0 0 0.0000 0 2 2
+endpoints atlas vertical 25 native 4 0.0006 24.9739 0 4 6 22
+split atlas vertical 25 native all 0.0006 5.8846 11.9921 18.2675 24.9739
+atlas vertical 25 native all 4 50 12 48.2711 14 18 6 0 0 0.0006 0 4 4
+endpoints atlas vertical 25 native 8 0.1457 28.6580 0 11 2 26
+atlas vertical 25 native all 8 50 12 63.3057 3 24 12 0 0 0.1457 0 11 11
+endpoints atlas across 19 0 2 0.0729 1.4250 0 4 0 5
+offsets atlas across 19 0 2 0.1014 1.4250 0.1135 1.4250
+atlas across 19 0 all 2 11 1 3.4127 2 4 3 2 0 0.0732 0 4 6
+endpoints atlas across 19 0 4 0.0956 1.4296 0 6 0 6
+offsets atlas across 19 0 4 0.1686 1.4296 0.1807 1.4296
+split atlas across 19 0 all 0.0956 0.3838 0.7015 1.0495 1.4296
+atlas across 19 0 all 4 11 1 3.4105 0 6 3 2 0 0.0959 0 6 8
+endpoints atlas across 19 0 8 0.8055 1.9716 2 16 0 15
+offsets atlas across 19 0 8 0.9310 1.9716 0.8748 1.9716
+atlas across 19 0 all 8 11 1 4.3379 1 13 8 2 0 0.8079 2 16 23
+split atlas across 19 0 inner 0.0000 0.0000 0.0000 0.0000 0.0000
+atlas across 19 0 inner 4 0 0 0.0000 0 0 0 2 0 0.0000 0 0 0
+split atlas across 19 0 outer 0.0956 0.3838 0.7015 1.0495 1.4296
+atlas across 19 0 outer 4 11 1 3.4105 0 6 3 0 0 0.0959 0 6 8
+split atlas across 19 0 high 0.0938 0.3825 0.7006 1.0491 1.4296
+atlas across 19 0 high 4 11 1 3.4105 0 6 3 2 0 0.0941 0 4 6
+split atlas across 19 0 low 0.0018 0.0013 0.0009 0.0004 0.0000
+atlas across 19 0 low 4 0 0 0.0000 0 0 0 0 0 0.0018 0 2 2
+endpoints atlas across 19 native 2 0.0826 1.6666 0 4 0 4
+atlas across 19 native all 2 11 1 3.2398 2 4 3 2 0 0.0829 0 4 6
+endpoints atlas across 19 native 4 0.1036 1.5581 0 5 0 6
+split atlas across 19 native all 0.1036 0.4203 0.7673 1.1459 1.5581
+atlas across 19 native all 4 11 1 3.6938 0 4 3 2 0 0.1039 0 5 8
+endpoints atlas across 19 native 8 0.6525 1.9458 1 16 0 12
+atlas across 19 native all 8 11 1 4.3516 0 12 8 2 0 0.6550 1 16 22
+endpoints atlas across 25 0 2 0.0061 2.6875 0 2 0 5
+atlas across 25 0 all 2 12 2 4.5390 2 4 2 0 0 0.0061 0 2 2
+endpoints atlas across 25 0 4 0.0129 2.5737 0 2 0 6
+split atlas across 25 0 all 0.0129 0.5392 1.1384 1.8145 2.5737
+atlas across 25 0 all 4 12 2 6.6273 0 6 2 0 0 0.0129 0 2 4
+endpoints atlas across 25 0 8 0.3832 3.4423 1 12 1 15
+atlas across 25 0 all 8 12 2 7.8765 1 13 7 0 0 0.3833 1 12 17
+endpoints atlas across 25 native 2 0.0071 2.5397 0 2 2 4
+atlas across 25 native all 2 12 2 4.6023 2 4 2 0 0 0.0071 0 2 2
+endpoints atlas across 25 native 4 0.0142 2.7991 0 2 0 6
+split atlas across 25 native all 0.0142 0.5920 1.2451 1.9785 2.7991
+atlas across 25 native all 4 12 2 7.1675 0 4 2 0 0 0.0142 0 2 4
+endpoints atlas across 25 native 8 0.2564 3.4320 0 12 0 12
+atlas across 25 native all 8 12 2 8.0055 0 11 7 0 0 0.2564 0 12 16
+endpoints CT1500 vertical 19 0 2 0.1872 0.1413 0 0 0 8
+offsets CT1500 vertical 19 0 2 0.5383 0.1413 0.0308 0.1413
+CT1500 vertical 19 0 all 2 4 4 1.7943 0 34 30 1 0 0.2439 0 0 0
+endpoints CT1500 vertical 19 0 4 0.4418 0.7655 0 8 0 37
+offsets CT1500 vertical 19 0 4 0.9739 0.7655 0.4151 0.7655
+split CT1500 vertical 19 0 all 0.4418 0.3941 0.4194 0.5244 0.7655
+CT1500 vertical 19 0 all 4 4 4 7.4311 0 62 58 1 0 0.5428 0 8 7
+endpoints CT1500 vertical 19 0 8 2.1485 9.4808 0 29 0 78
+offsets CT1500 vertical 19 0 8 3.0216 9.4808 2.3325 9.4808
+CT1500 vertical 19 0 all 8 4 4 31.1351 0 84 80 1 0 2.5105 0 29 28
+split CT1500 vertical 19 0 inner 0.4418 0.3941 0.4192 0.5157 0.6872
+CT1500 vertical 19 0 inner 4 4 4 3.1040 0 16 12 1 0 0.5428 0 8 7
+split CT1500 vertical 19 0 outer 0.0000 0.0000 0.0002 0.0086 0.0782
+CT1500 vertical 19 0 outer 4 0 0 4.3272 0 46 46 0 0 0.0000 0 0 0
+split CT1500 vertical 19 0 high 0.4418 0.3884 0.4056 0.4995 0.7194
+CT1500 vertical 19 0 high 4 4 4 6.2357 0 37 33 1 0 0.5428 0 8 7
+split CT1500 vertical 19 0 low 0.0000 0.0057 0.0138 0.0249 0.0461
+CT1500 vertical 19 0 low 4 0 0 1.1954 0 25 25 0 0 0.0000 0 0 0
+endpoints CT1500 vertical 25 0 2 0.2471 0.1058 0 0 0 8
+CT1500 vertical 25 0 all 2 2 2 0.8038 0 13 11 1 0 0.2561 0 0 0
+endpoints CT1500 vertical 25 0 4 0.4941 0.5657 0 8 0 25
+split CT1500 vertical 25 0 all 0.4941 0.3882 0.3666 0.4224 0.5657
+CT1500 vertical 25 0 all 4 2 2 3.4014 0 46 44 1 0 0.5062 0 8 7
+endpoints CT1500 vertical 25 0 8 2.0200 7.2597 0 28 0 73
+CT1500 vertical 25 0 all 8 2 2 21.5593 0 78 76 1 0 2.0592 0 28 27
+endpoints CT1500 across 19 0 2 0.7566 0.3729 1 6 0 10
+offsets CT1500 across 19 0 2 1.2179 0.3729 0.7142 0.3729
+CT1500 across 19 0 all 2 10 5 2.6821 0 10 3 5 0 0.9092 1 6 4
+endpoints CT1500 across 19 0 4 2.8867 0.9589 0 10 0 16
+offsets CT1500 across 19 0 4 3.2553 0.9589 2.9269 0.9589
+split CT1500 across 19 0 all 2.8867 2.1172 1.5406 1.1523 0.9589
+CT1500 across 19 0 all 4 10 5 4.6264 0 23 13 5 0 3.2773 0 10 8
+endpoints CT1500 across 19 0 8 7.6183 3.1946 1 27 0 29
+offsets CT1500 across 19 0 8 8.0033 3.1946 7.4523 3.1946
+CT1500 across 19 0 all 8 10 5 10.1766 0 34 24 5 0 8.5650 2 27 28
+split CT1500 across 19 0 inner 1.7509 1.2188 0.7549 0.3508 0.0000
+CT1500 across 19 0 inner 4 0 0 0.0285 0 2 2 2 0 1.9761 0 1 1
+split CT1500 across 19 0 outer 1.1358 0.8984 0.7857 0.8015 0.9589
+CT1500 across 19 0 outer 4 10 5 4.5979 0 21 11 3 0 1.3012 0 9 7
+split CT1500 across 19 0 high 2.8867 2.1172 1.5406 1.1523 0.9589
+CT1500 across 19 0 high 4 10 5 4.6264 0 23 13 5 0 3.2773 0 10 8
+split CT1500 across 19 0 low 0.0000 0.0000 0.0000 0.0000 0.0000
+CT1500 across 19 0 low 4 0 0 0.0000 0 0 0 0 0 0.0000 0 0 0
+endpoints CT1500 across 25 0 2 0.1402 0.1668 0 6 0 6
+CT1500 across 25 0 all 2 4 0 0.6546 0 11 7 0 0 0.1444 0 6 6
+endpoints CT1500 across 25 0 4 0.6883 0.4737 0 11 0 16
+split CT1500 across 25 0 all 0.6883 0.5277 0.4388 0.4210 0.4737
+CT1500 across 25 0 all 4 4 0 1.8512 0 16 12 0 0 0.6992 0 11 12
+endpoints CT1500 across 25 0 8 2.4629 2.0636 0 24 0 25
+CT1500 across 25 0 all 8 4 0 5.6730 0 29 25 0 0 2.4994 0 24 24
+endpoints CT1300 vertical 19 0 2 0.2042 0.2561 0 1 0 8
+offsets CT1300 vertical 19 0 2 0.5309 0.2561 0.0331 0.2561
+CT1300 vertical 19 0 all 2 5 4 2.6966 0 40 35 0 0 0.2622 0 1 2
+endpoints CT1300 vertical 19 0 4 0.3422 1.0520 0 8 0 41
+offsets CT1300 vertical 19 0 4 0.9918 1.0520 0.1144 1.0520
+split CT1300 vertical 19 0 all 0.3422 0.3548 0.4404 0.6393 1.0520
+CT1300 vertical 19 0 all 4 5 4 9.6735 0 59 54 0 0 0.4333 0 9 9
+endpoints CT1300 vertical 19 0 8 1.3328 11.1087 0 23 0 71
+offsets CT1300 vertical 19 0 8 2.2257 11.1087 1.4385 11.1087
+CT1300 vertical 19 0 all 8 5 4 34.6985 0 78 73 0 0 1.5553 0 23 23
+endpoints CT1300 vertical 25 0 2 0.2536 0.1808 0 1 0 7
+CT1300 vertical 25 0 all 2 3 3 1.0859 0 17 14 0 0 0.2592 0 1 2
+endpoints CT1300 vertical 25 0 4 0.3306 0.6816 0 9 0 31
+split CT1300 vertical 25 0 all 0.3306 0.3099 0.3492 0.4600 0.6816
+CT1300 vertical 25 0 all 4 3 3 4.2604 0 48 45 0 0 0.3371 0 9 9
+endpoints CT1300 vertical 25 0 8 1.2517 8.2105 0 21 0 70
+CT1300 vertical 25 0 all 8 3 3 23.3701 0 72 69 0 0 1.2667 0 21 21
+endpoints CT1300 across 19 0 2 0.7553 0.5444 0 5 0 12
+offsets CT1300 across 19 0 2 1.3529 0.5444 0.7587 0.5444
+CT1300 across 19 0 all 2 11 6 3.6254 0 9 3 5 0 0.9117 0 4 3
+endpoints CT1300 across 19 0 4 3.0205 1.3761 1 11 0 16
+offsets CT1300 across 19 0 4 3.1136 1.3761 3.0394 1.3761
+split CT1300 across 19 0 all 3.0205 2.2633 1.7368 1.4400 1.3761
+CT1300 across 19 0 all 4 11 6 5.9305 0 23 12 5 0 3.2134 1 11 9
+endpoints CT1300 across 19 0 8 6.4969 3.8356 0 21 0 31
+offsets CT1300 across 19 0 8 6.7648 3.8356 6.5600 3.8356
+CT1300 across 19 0 all 8 11 6 11.7441 0 33 22 5 0 7.1726 0 21 22
+endpoints CT1300 across 25 0 2 0.1303 0.2116 0 5 0 9
+CT1300 across 25 0 all 2 1 0 0.8905 0 11 10 0 0 0.1326 0 5 5
+endpoints CT1300 across 25 0 4 0.6723 0.6552 0 8 0 16
+split CT1300 across 25 0 all 0.6723 0.5474 0.5015 0.5370 0.6552
+CT1300 across 25 0 all 4 1 0 2.3620 0 17 16 0 0 0.6783 0 8 10
+endpoints CT1300 across 25 0 8 1.9445 2.3361 0 19 0 26
+CT1300 across 25 0 all 8 1 0 6.2434 0 31 30 0 0 1.9603 0 19 19
+endpoints CT1700 vertical 19 0 2 0.1468 0.0743 0 1 0 8
+offsets CT1700 vertical 19 0 2 0.4416 0.0743 0.0222 0.0743
+CT1700 vertical 19 0 all 2 4 4 1.2877 0 32 28 1 0 0.1946 0 1 0
+endpoints CT1700 vertical 19 0 4 0.7006 0.6960 0 11 0 39
+offsets CT1700 vertical 19 0 4 1.3650 0.6960 0.6362 0.6960
+split CT1700 vertical 19 0 all 0.7006 0.5462 0.4946 0.5381 0.6960
+CT1700 vertical 19 0 all 4 4 4 5.8831 0 63 59 1 0 0.8788 0 11 10
+endpoints CT1700 vertical 19 0 8 4.3811 7.9050 0 39 0 86
+offsets CT1700 vertical 19 0 8 4.9891 7.9050 4.8957 7.9050
+CT1700 vertical 19 0 all 8 4 4 27.3978 0 93 89 1 0 4.9837 0 39 38
+endpoints CT1700 vertical 25 0 2 0.2206 0.0556 0 1 0 8
+CT1700 vertical 25 0 all 2 2 2 0.6177 0 13 11 1 0 0.2334 0 1 1
+endpoints CT1700 vertical 25 0 4 0.8622 0.5409 0 11 0 23
+split CT1700 vertical 25 0 all 0.8622 0.5998 0.4741 0.4567 0.5409
+CT1700 vertical 25 0 all 4 2 2 3.0034 0 48 46 1 0 0.8990 0 11 10
+endpoints CT1700 vertical 25 0 8 3.8081 6.3924 0 36 0 82
+CT1700 vertical 25 0 all 8 2 2 20.0339 0 86 84 1 0 3.8991 0 36 35
+endpoints CT1700 across 19 0 2 0.9889 0.3124 1 6 0 9
+offsets CT1700 across 19 0 2 1.2556 0.3124 1.1688 0.3124
+CT1700 across 19 0 all 2 8 3 1.9236 0 14 6 5 0 1.1271 1 6 4
+endpoints CT1700 across 19 0 4 3.0483 0.6818 1 13 0 16
+offsets CT1700 across 19 0 4 3.3055 0.6818 3.1575 0.6818
+split CT1700 across 19 0 all 3.0483 2.2824 1.6849 1.1002 0.6818
+CT1700 across 19 0 all 4 8 3 3.3913 0 22 14 5 0 3.4259 1 12 11
+endpoints CT1700 across 19 0 8 12.8513 2.5547 2 50 0 29
+offsets CT1700 across 19 0 8 12.8710 2.5547 12.7500 2.5547
+CT1700 across 19 0 all 8 8 3 8.4216 0 39 31 5 0 14.2768 3 49 54
+endpoints CT1700 across 25 0 2 0.3409 0.1482 1 6 0 6
+CT1700 across 25 0 all 2 3 0 0.5675 0 9 6 1 0 0.3460 1 6 6
+endpoints CT1700 across 25 0 4 0.8943 0.3575 0 13 0 16
+split CT1700 across 25 0 all 0.8943 0.6318 0.4656 0.3778 0.3575
+CT1700 across 25 0 all 4 3 0 1.4094 0 17 14 1 0 0.9232 0 13 12
+endpoints CT1700 across 25 0 8 4.4473 1.7412 0 34 0 26
+CT1700 across 25 0 all 8 3 0 4.9899 0 30 27 1 0 4.5499 0 34 33
