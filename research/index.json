@@ -1640,7 +1640,7 @@
         "doi:10.1111/brv.12112",
         "pmc:pmc2686534"
       ],
-      "sha256": "7bdfd1bdb6b88d89fe1edc5b67c022f18d0b8db58713d9ba750a6ea3555784ed"
+      "sha256": "a62b241b22544f0b553527dd9166bdf2edd57d646812a23f476050aa5ba34ed9"
     },
     {
       "path": "fields/face/CALTRAUMA.md",
@@ -1719,6 +1719,17 @@
         "pmc:pmc6834889"
       ],
       "sha256": "2e53d9b1ae15241f7133e4d55045b83c861cda5d1f1be1d632da65645ccae785"
+    },
+    {
+      "path": "fields/face/PLANE.md",
+      "title": "Does a projecting brow help more against a rounded strike than flat ground?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/brv.12112",
+        "doi:10.5114/amsik.2015.58158"
+      ],
+      "sha256": "ed3f8960c48826923981ef65b946afd69513e85721994e121f2c822e7045c180"
     },
     {
       "path": "fields/face/README.md",
