@@ -1165,6 +1165,25 @@
       "sha256": "cac826d8c155f1c2086e8b31ded9f15646c1f28117486ca1464eadace4282f7e"
     },
     {
+      "path": "fields/acute-response/SDS_CLAIM.md",
+      "title": "How often did a symptom result carry over to disability?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00105196",
+        "nct:nct00876343",
+        "nct:nct00905424",
+        "nct:nct00969709",
+        "nct:nct01000805",
+        "nct:nct01153009",
+        "nct:nct01469377",
+        "nct:nct01727726",
+        "nct:nct02196506",
+        "pmc:pmc4047313"
+      ],
+      "sha256": "8565bfe4e6d07ffc3e75787108d3e84617d5af7db271dd2ae40fa9018d466881"
+    },
+    {
       "path": "fields/acute-response/SDS_PAIRS.md",
       "title": "Which treatment did the registry actually compare?",
       "review": "open",

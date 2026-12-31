@@ -107,6 +107,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Do people later agree that hospitalisation was necessary?](fields/acute-response/REVISION_PAIRS.md)
 * [How much of the guideline evidence depends on the interval calculation?](fields/acute-response/SALZER_REVIEWS.md)
 * [What would a more elaborate depression score buy?](fields/acute-response/SCORE_PRICE.md)
+* [How often did a symptom result carry over to disability?](fields/acute-response/SDS_CLAIM.md)
 * [Which treatment did the registry actually compare?](fields/acute-response/SDS_PAIRS.md)
 * [Whose functioning is available to compare with symptoms?](fields/acute-response/SDS_REGISTRY.md)
 * [What disappears when a hospital visit stands in for a year of self-harm?](fields/acute-response/SHIFT460.md)
