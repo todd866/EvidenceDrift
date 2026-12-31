@@ -1,5 +1,7 @@
 # How many people could a narrow coast support?
 
+[How many teachers might people actually meet?](CAMPS.md)
+
 > **Working reconstruction · open for review.** AI-assisted reanalysis of historical forager records. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=People%20or%20territories). The percentages below describe the weights in a sample collected across different times and places. They cannot estimate the population of a vanished coast.
 
 **The strongest case for a coastal contribution to human complexity may be how many people had access to specialists.** In 339 historical records, communities near a modern shore account for about 19% of summed territory, 36% of summed population and 62% of the population weight in communities with specialised economic roles. We know the role existed in the community. We do not know who could learn it.
