@@ -2259,7 +2259,7 @@
       "sources": [
         "pmc:pmc8478944"
       ],
-      "sha256": "f00b9447f3f361e0b6ac63381523e7ce20ed7d871c3f7ceac6b2e465be1a07ca"
+      "sha256": "48820c5b7a86a6c96defd9360fbe36856065278f8d332686f8d5d431933934df"
     },
     {
       "path": "fields/ecology/HOSTS.md",
@@ -2364,6 +2364,18 @@
         "doi:10.1016/j.jhevol.2011.01.013"
       ],
       "sha256": "c2a3adcc6d47f7d882db8404e2385610c031b5a8a8e9b39fcd2c0f6b3de60e18"
+    },
+    {
+      "path": "fields/ecology/MNASRA.md",
+      "title": "What did people bring to a shellfish camp?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0261282.s009",
+        "doi:10.1371/journal.pone.0338785.s007",
+        "doi:10.1371/journal.pone.0338785.s010"
+      ],
+      "sha256": "329ccf725c3e94bc62cd3c443974629dad16bb9fa47572c6c559f84fa3ef061e"
     },
     {
       "path": "fields/ecology/OBSIDIAN.md",
