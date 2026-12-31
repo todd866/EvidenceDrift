@@ -2325,6 +2325,16 @@
       "sha256": "326cea1a93d9726b110a8f10ab5320d0ea03fb25d439f527aabcf7840cb33d65"
     },
     {
+      "path": "fields/face/SPARRING.md",
+      "title": "Where do blows land when nobody has to report an injury?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s10439-023-03369-w"
+      ],
+      "sha256": "b1f10ba2f2a7742df6925195d1108d87d23a7ffeb9668b2163e42689223e869c"
+    },
+    {
       "path": "fields/face/TRANSFER.md",
       "title": "Does brow protection carry over to a second skull?",
       "review": "open",
@@ -2332,7 +2342,7 @@
       "sources": [
         "doi:10.1111/brv.12112"
       ],
-      "sha256": "3c248df1d2b85024a8ca9a72ecdee8e69b0d8a73d0502a9cd61e79111fc3b7d1"
+      "sha256": "750d1b6c810b68033ef102db7994fd20f6724484268f807cdae35e57910e7074"
     },
     {
       "path": "fields/face/TRIM.md",
