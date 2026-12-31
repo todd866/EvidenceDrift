@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published network data. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Work%20partners%20and%20allies).
 
+[Did the same people come back together?](RETIES.md) Only 29 of 120 support nominations outside close kin recur at the last visit despite similar totals.
+
 Imagine two households who have stopped taking a boat out together. A season passes in which neither depends on the other's catch. Then someone challenges one family's claim to a landing. Does the old crew still count for anything?
 
 A useful comparison comes from an inland community. Across eight years in one Tsimane village in Bolivia, men sometimes named an old work partner as an ally after a survey in which they named him for neither purpose. **An older report still carries information about whom someone names later.** The evidence gets much weaker when we set aside every pair where the other man also reported a connection. Who remembers the relationship matters to the reconstruction.
