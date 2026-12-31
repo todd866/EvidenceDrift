@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Fface%2FSOCIETY.md). Please use public evidence only.
 
+[Who uses force when other people settle a dispute?](DISPUTES.md)
+
 A reputation for retaliation could reduce the number of people willing to start a dispute while increasing the probability that a dispute already under way becomes violent. Councils, compensation and third-party enforcement could alter either step. A separate path runs through food access, cooking, work and childhood growth. A political explanation of skeletal change needs to account for both paths.
 
 A useful decomposition of recorded trauma is the number of disputes times the fraction escalating to contact, the fraction involving a facial blow, injury given a blow, survival to observation and ascertainment. Each factor is conditional on the earlier steps. A thousand contacts at 10% injury and two hundred at 50% give identical counts when half the injuries survive observation. [Arithmetic](Histories.lean). Neither set of numbers is a historical estimate. Protection can even hide the exposure that favoured it.
