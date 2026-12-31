@@ -2985,6 +2985,16 @@
       "sha256": "0b1418b6cec8eba2490b0f366872a6234eae1bc0501771ed0d6b721f6c9af4fd"
     },
     {
+      "path": "fields/face/CANDELA.md",
+      "title": "Does a projecting brow come with a square chin?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4874031"
+      ],
+      "sha256": "8c833ca261f1d5a8f76e96e0265fe2ae1c2b4446dec19225273a1686692332e3"
+    },
+    {
       "path": "fields/face/COMPLIANT.md",
       "title": "What happens after a blow meets the brow?",
       "review": "open",
@@ -3193,7 +3203,7 @@
         "doi:10.1093/fsr/owad011",
         "pmc:pmc10265972"
       ],
-      "sha256": "0fd405b99d5332a579648b9b661826482c2b75dd1f063702aa3d0a25876f1684"
+      "sha256": "cab231b64fbb67045f383364db5034f8fd3d5e0eeeec74581b2c1915d03c026e"
     },
     {
       "path": "fields/face/README.md",
