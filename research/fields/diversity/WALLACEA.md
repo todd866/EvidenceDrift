@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis of aggregate genetic model fits. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Wallacea%20ancestry%20models). No individual records or sequence analysis.
 
+[Inter-island movement of obsidian and evidence for recurring contact](../ecology/OBSIDIAN.md)
+
 A community can establish a crossing, pass on knowledge of currents and landing places, and leave few descendants in the next population sampled there. In Wallacea, the islands between the Asian and Australian continental shelves, later traffic from New Guinea could also leave a genetic trail pointing back along a much older route. Both processes make a modern ancestry map hard to read as a map of the [first crossings to Sahul](LANDFALL.md).
 
 **Of 14 sampled populations, 13 have at least one published fit using a proxy for early ancestry. Only five use such a proxy in every listed fit.** The eight in between matter. A model can accommodate an early connection without resolving whether the signal comes through a separate local lineage.

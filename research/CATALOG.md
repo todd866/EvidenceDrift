@@ -161,6 +161,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [A coast at 100,000 years ago and the severity of the last glaciation](fields/ecology/GLACIAL.md)
 * [Could herds stay on the exposed Agulhas Plain year-round?](fields/ecology/GRAZERS.md)
 * [Whose childhood survives at Skateholm?](fields/ecology/LAGOON.md)
+* [Did voyages become more frequent when imported stone became common?](fields/ecology/OBSIDIAN.md)
 * [Which parts of an ancestral environment can medicine recover?](fields/ecology/README.md)
 * [Did people stay on the South African coast all year?](fields/ecology/SEASONS.md)
 * [Who could still enter the forager sample?](fields/ecology/SELECTION.md)
