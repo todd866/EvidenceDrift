@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Facute-response%2FRATERS.md). Please use public evidence only.
 
+**Source check.** These are the stored workbook results. A [subsequent audit](RATER_CHECK.md) reduces the robust count to 16 after recalculation and 15 after also excluding one inconsistent report.
+
 In **17 of 91 trials**, at least one treatment comparison cleared a conventional statistical threshold on every available clinician scale and on no patient scale, or vice versa. Allowing a choice among scales raises the count to **20 trials**. No comparison produced statistically clear effects in opposing directions.
 
 We reanalysed the [open aggregate workbook](https://osf.io/download/r8n2h/) behind a [2025 meta-analysis](https://doi.org/10.1017/S2045796025000095). The review estimated how much larger effects were on clinician scales on average. We asked how often a reader using a binary rule could reach a different verdict for the same treatment arms.
