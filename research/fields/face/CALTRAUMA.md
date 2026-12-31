@@ -1,5 +1,7 @@
 # Does resource scarcity predict the injuries a brow might prevent?
 
+[Frontal bone injuries and projectiles at Jebel Sahaba](SAHABA.md)
+
 > **Working note · open for review.** AI-assisted reanalysis of published aggregates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=California%20injury%20comparison).
 
 **The clearest association in central California concerns sharp injuries.** Blunt cranial injury, the closer of the two measures to the brow protection question, gives a much less stable comparison. Neither measure identifies punches to the face.

@@ -1,0 +1,10 @@
+category any healed unhealed both
+lesion Table1 41 38 19 16 S2 41 37 20 16
+trauma Table1 38 32 16 10 S2 38 31 17 10
+projectile Table1 25 12 16 3 S2 25 11 17 3
+embedded Table1 11 4 8 1 S2 11 4 8 1
+both trauma states, unhealed projectile, both projectile, both embedded 10 10 3 1
+fractures mixed drag puncture perforation PIM embedded traumatic all
+cranial 1 4 8 6 4 18 3 23 29
+frontal None 3 4 3 1 8 1 11 14
+frontal projectile reassignments to lose strict majority 1
