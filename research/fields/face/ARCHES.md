@@ -1,5 +1,7 @@
 # One bridge or two arches?
 
+[Which blows could a brow do little about?](TAILS.md)
+
 > **Working simulation · open for review.** AI-assisted comparison of two anatomical surfaces. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=One%20bridge%20or%20two%20arches). The surfaces are real reconstructions. The changes and encounters are hypothetical.
 
 Imagine two communities with the same number of public fights. In one, most contact comes during grappling. In the other, people trade blows under rules about when to stop. A skeleton might preserve a broken arm from one encounter and nothing from a hundred others. Even a perfect count of fights would leave out how the face was loaded.
