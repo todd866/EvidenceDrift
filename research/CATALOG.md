@@ -253,6 +253,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which parts of an ancestral environment can medicine recover?](fields/ecology/README.md)
 * [What does a stone point lose when the shaft disappears?](fields/ecology/REFERENCE.md)
 * [Where could children keep learning through a drought?](fields/ecology/REFUGE.md)
+* [Who went without while the store filled?](fields/ecology/RESERVES.md)
 * [Did the same people come back together?](fields/ecology/RETIES.md)
 * [The people who could come back](fields/ecology/RETURN.md)
 * [How far did inland connections reach?](fields/ecology/ROUTES.md)
