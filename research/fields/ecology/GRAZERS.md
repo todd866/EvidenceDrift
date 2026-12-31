@@ -1,5 +1,7 @@
 # Could herds stay on the exposed Agulhas Plain year-round?
 
+[Which part of a coastal community would we find?](SHELFAREA.md)
+
 > **Working note · open for review.** AI-assisted reanalysis of open fossil measurements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Agulhas%20grazer%20movement).
 
 At Pinnacle Point 30 a hyena den preserved herbivore teeth about 151,000 years ago. The [isotope study](https://doi.org/10.1016/j.quascirev.2020.106221) places the sea about **91 km from the den**. Land now under water held grazing animals and predators. A coastal location on today's map could be a long walk inland when the teeth accumulated.
