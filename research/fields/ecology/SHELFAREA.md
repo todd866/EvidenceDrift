@@ -1,5 +1,7 @@
 # Which part of a coastal community would we find?
 
+[The shore moved. What stayed in the same place?](CORRIDORS.md)
+
 [How far was the shore from Blombos at the same water levels?](TRANSECT.md)
 
 > **Working reconstruction · open for review.** AI-assisted calculation using modern relief and a global sea-level record. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20shelf%20area). This is a landscape scenario. It does not locate settlements.
