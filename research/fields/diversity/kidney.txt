@@ -1,0 +1,10 @@
+sheet sites unique_gene_IDs N n max_abs_p_error sets union_genes repeated_set_sizes FDR_range
+11 490 421 16797 375 1.95e-13 9 21 [4, 2, 2, 2, 1, 1, 1, 1, 1] 1.0 1.0
+12 88 79 16798 71 4.73e-13 3 9 [13, 1, 1] 1.0 1.0
+renal ranks 2 3 4 5 6 7 9 10 11 12 13 14 15
+remove 0 nominal p range 0.0028562 0.0097165 below .05 13
+remove 1 nominal p range 0.0318040 0.0698879 below .05 6
+remove 2 nominal p range 0.2414317 0.3490966 below .05 0
+13 52 49 16798 42 1.44e-13 9 15 [5, 2, 2, 1, 1, 1, 1, 1, 1] 1.0 1.0
+neural crest rows 3 shared ['BMP4', 'LAMA5', 'SEMA5B'] union ['BMP4', 'LAMA5', 'SEMA5B']
+14 11 10 16798 8 2.15e-13 6 5 [5, 3, 3, 2, 1, 1] 1.0 1.0
