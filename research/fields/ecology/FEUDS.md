@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted historical comparison. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Duels%20and%20raids). The records describe practices reported for historical survey units. They do not measure approval, present behaviour or individual traits.
 
+[Central California burial evidence for sharp and blunt injuries](../face/CALTRAUMA.md)
+
 **At least 13 of 34 Northwest Coast records combine duels within the community with frequent offensive raids. At most 14 of 55 California records can do so.** Even giving every missing entry the value most favourable to reversing that comparison, the shares differ by at least 12.8 percentage points. The connection to fishing rights is much harder to establish.
 
 ## Why the definition of warfare matters
