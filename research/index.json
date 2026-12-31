@@ -1501,7 +1501,7 @@
         "doi:10.1111/1467-9655.70202",
         "doi:10.5281/zenodo.17602055"
       ],
-      "sha256": "e46c8a31d895a282ad43bc12072b2655205c5ff779b059ca71afbcdad9dc6fae"
+      "sha256": "0271e804c58e60c885e69b1a40c32b02038b8cc083f1485a418b6ca81204680d"
     },
     {
       "path": "fields/ecology/GLACIAL.md",
@@ -1581,6 +1581,16 @@
         "doi:10.1371/journal.pone.0217596"
       ],
       "sha256": "29b6c2c01b3a8381bf8db41fdd71592b7ff3920f6664fb5e8422a9c3b6ee918d"
+    },
+    {
+      "path": "fields/face/CALTRAUMA.md",
+      "title": "Does resource scarcity predict the injuries a brow might prevent?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5087046"
+      ],
+      "sha256": "cce63b4392ac6c73b23e9d104356b18476e78dd427337bd4ae443a24cde6305d"
     },
     {
       "path": "fields/face/DISPUTES.md",
