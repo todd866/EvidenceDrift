@@ -91,6 +91,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What happens after a veteran appears on a risk list?](fields/acute-response/REACH_FLOW.md)
 * [Would retraining REACH VET reach five more patients each month?](fields/acute-response/REACH_SELECTION.md)
 * [How much independent evidence supports a faster antidepressant response?](fields/acute-response/README.md)
+* [Six recurrent heart attacks versus none. Why does the review show protection?](fields/acute-response/RECURRENT_MI.md)
 * [Does a matched trial ID mean the treatment comparison survived?](fields/acute-response/REGULATORY.md)
 * [How did a diet intervention reach nearly five standard deviations?](fields/acute-response/REVIEW_SCAN.md)
 * [Do people later agree that hospitalisation was necessary?](fields/acute-response/REVISION_PAIRS.md)

@@ -972,6 +972,18 @@
       "sha256": "d9f99a01e8f09cf46482f80ac03fd5dcc27420475587a30b91589be9adcd65fa"
     },
     {
+      "path": "fields/acute-response/RECURRENT_MI.md",
+      "title": "Six recurrent heart attacks versus none. Why does the review show protection?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12888-025-06843-y",
+        "doi:10.1192/bjp.bp.106.028647",
+        "pmc:pmc12020291"
+      ],
+      "sha256": "2c1c85c6ec0619ed6bdab72379a264dbf50557bdbabf2c331cce78bc9c1d87e6"
+    },
+    {
       "path": "fields/acute-response/REGULATORY.md",
       "title": "Does a matched trial ID mean the treatment comparison survived?",
       "review": "open",
