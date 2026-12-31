@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted comparison of three published tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Qafzeh%20shells). The meaning of a perforation and the comparability of the beach samples matter here.
 
+[What did a shared style mean across Africa?](BEADS.md)
+
 [How does this compare with preserved three-ply cord?](MARAS.md)
 
 **The strongest evidence for string comes from five shells carried inland, across three Qafzeh layers.** The evidence for dating the invention of string is much weaker. The earlier comparison site has just three stratified valves of the same kind. The two with recorded heights are smaller than every measured Qafzeh example.

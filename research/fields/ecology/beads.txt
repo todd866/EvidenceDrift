@@ -1,0 +1,49 @@
+phase region rows missing diameter or hole
+1 E 25 0
+1 S 14 0
+2 E 96 1
+2 S 1 0
+3 E 39 1
+3 S 32 2
+phase I Pillai F p 0.1502 3.1803 0.0535
+I and III sites shared E ['Kisese II Rockshelter', 'Magubike Rockshelter', 'Panga ya Saidi']
+I and III sites shared S []
+phase 1 site n outer hole radial_proxy
+Enkapune ya Muto 13 6.9292 2.7177 2.1058
+Kisese II Rockshelter 10 7.5300 2.9000 2.3150
+Magubike Rockshelter 1 8.1100 2.7200 2.6950
+Panga ya Saidi 1 8.5500 3.1100 2.7200
+Border Cave 12 6.8333 2.4792 2.1771
+Varsche Rivier 003 1 5.6800 2.7900 1.4450
+White Paintings Shelter 1 5.7200 1.1500 2.2850
+bead east minus south 0.6102 0.4000 0.1051
+site east minus south 1.7020 0.7222 0.4899
+outer drop_one_site 1.4453 2.0798 tail 2 35
+hole drop_one_site 0.2273 1.0473 tail 3 35
+radial drop_one_site 0.2279 0.6479 tail 7 35
+smallest eastern minus largest southern outer mean 0.0959
+phase 3 site n outer hole radial_proxy
+Kisese II Rockshelter 3 6.3000 2.4000 1.9500
+Magubike Rockshelter 7 7.5914 2.5057 2.5429
+Mlambalasi Rockshelter 8 5.9912 2.4238 1.7837
+Mumba Rockshelter 15 7.0607 2.7233 2.1687
+Panga ya Saidi 5 7.2900 3.3720 1.9590
+Apollo 11 Cave 15 4.8147 1.9213 1.4467
+Grassridge Shelter 9 3.6956 1.7089 0.9933
+Sehonghong 5 5.0200 1.8140 1.6030
+Wonderwerk Cave 1 5.5000 2.0000 1.7500
+bead east minus south 2.3674 0.8377 0.7649
+site east minus south 2.0891 0.8239 0.6326
+outer drop_one_site 1.7351 2.3366 tail 1 126
+hole drop_one_site 0.6521 0.8951 tail 1 126
+radial drop_one_site 0.4810 0.7332 tail 2 126
+smallest eastern minus largest southern outer mean 0.4913
+weight cap, I gap, III gap, change in gap
+1 1.7020 2.0992 0.3972
+2 1.3297 2.2067 0.8769
+3 1.1247 2.2497 1.1249
+5 0.9035 2.3348 1.4313
+10 0.6852 2.3893 1.7041
+17 0.6102 2.3477 1.7375
+1all min east, max south, difference 6.9292 6.8333 0.0959
+3all min east, max south, difference 5.9933 5.5000 0.4933
