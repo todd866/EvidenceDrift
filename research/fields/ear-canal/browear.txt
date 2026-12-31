@@ -1,0 +1,18 @@
+pooled 3 10 lower pairs 20 of 30
+assignments at least this many 67 of 286
+later 3 7 lower pairs 14 of 21
+assignments at least this many 31 of 120
+within east 3 1 lower pairs 3 of 3
+assignments at least this many 1 of 4
+within west 0 9 lower pairs 0 of 0
+two sides 2 5 lower pairs 8 of 10
+omit Minatogawa 1 10 lower pairs 7 of 10
+omit Ohalo 3 9 lower pairs 17 of 27
+both positive among two sides 1 6 lower pairs 5 of 6
+grade 2+ 0 13 lower pairs 0 of 0
+means positive negative later-negative 90.267 115.04 105.729
+unlinked assignments 512 limits 38/117 31/36 fewest extra positives for reversal 2
+unseen side assignments 32 limits 19/40 6/7 fewest extra positives for reversal 2
+positive ears and limits on people affected including exclusions
+92 107 54 92
+65 2 1 17

@@ -171,6 +171,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/ear-canal
 
+* [Do fossils with ear canal growths have less projecting brows?](fields/ear-canal/BROW_EAR.md)
 * [What does an ear canal record?](fields/ear-canal/README.md)
 
 ## fields/ecology

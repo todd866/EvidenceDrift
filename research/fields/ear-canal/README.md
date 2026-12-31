@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Fear-canal%2FREADME.md). Please use public evidence only.
 
+[Which fossils also have a brow score?](BROW_EAR.md)
+
 Bony growths in the external auditory canal can develop with repeated cold water exposure. A grade measures bone growth. Fresh water, marine water and other irritation can leave overlapping evidence. A skull's resting place also need not be where the exposure occurred.
 
 ## Recount by cranium
