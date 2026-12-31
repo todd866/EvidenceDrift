@@ -1,5 +1,7 @@
 # Who could afford to stay by the sea?
 
+[Could you inherit a place to go?](HOSTS.md)
+
 > **Working reconstruction · open for review.** AI-assisted analysis of published experimental summaries and invented landscapes. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20patches)
 
 Consider two groups visiting the same reef on the Cape south coast around 100,000 years ago. Both know the tide. One has relatives across several stretches of productive ground. Its children can spend the weeks between good tides near experienced collectors. The other has to leave once the water comes back. Both could deposit shells on the same ten days.

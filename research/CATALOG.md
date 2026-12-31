@@ -206,6 +206,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could herds stay on the exposed Agulhas Plain year-round?](fields/ecology/GRAZERS.md)
 * [The harbour recovered. Who came back?](fields/ecology/HARBOUR.md)
 * [Did people work carnivore skins beside the tools they left behind?](fields/ecology/HIDES.md)
+* [Could you inherit a place to go?](fields/ecology/HOSTS.md)
 * [Did marine fish reach inland Timor alongside the people whose teeth were tested?](fields/ecology/INLANDFISH.md)
 * [Was the Jaco channel open when the first fish accumulated at Asitau Kuru?](fields/ecology/JACO.md)
 * [Did carnivores have access to a shell midden at Klasies River?](fields/ecology/KRMPREY.md)
