@@ -1954,6 +1954,18 @@
       "sha256": "2099d55b15a4e18fae5c2e39764b593537e72bf52281ff921a03b28d6fdf0a12"
     },
     {
+      "path": "fields/ecology/BEADS.md",
+      "title": "Did a shared style travel farther than the people who made it?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-021-04227-2",
+        "doi:10.1038/s41586-022-04430-9",
+        "pmid:16794076"
+      ],
+      "sha256": "c259d42bf6ecf5b98ba2236ffdb26902c207d89237387f018badb0278a372df4"
+    },
+    {
       "path": "fields/ecology/BLOMBOS.md",
       "title": "What disappeared when shell deposits thinned at Blombos?",
       "review": "open",
@@ -2163,7 +2175,7 @@
         "doi:10.1371/journal.pone.0234924.s001",
         "doi:10.1371/journal.pone.0234924.t001"
       ],
-      "sha256": "53634660b094bc3c0d337d5ba3cb3cd93f12c9bd028a4f13d299945ff0e3ea76"
+      "sha256": "b1494a9c38ae6406ac631d7c874580e8520435de7da3de8033989a03b7922ad9"
     },
     {
       "path": "fields/ecology/README.md",

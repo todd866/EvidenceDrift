@@ -188,6 +188,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/ecology
 
+* [Did a shared style travel farther than the people who made it?](fields/ecology/BEADS.md)
 * [What disappeared when shell deposits thinned at Blombos?](fields/ecology/BLOMBOS.md)
 * [Did Neanderthals rely more on seafood as the shore moved?](fields/ecology/BRAVA.md)
 * [Does a richer shore explain dense occupation?](fields/ecology/COAST.md)
