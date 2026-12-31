@@ -1,5 +1,7 @@
 # The harbour recovered. Who came back?
 
+[Which families shared the channel?](CHANNELS.md)
+
 > **Working reconstruction · open for review.** AI-assisted comparison of public aggregates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Heimaey%20harbour). No individual records were used.
 
 The night before the 1973 eruption on Heimaey, bad weather kept the fishing fleet in harbour. That put the boats in the right place for the evacuation. In the following months boats registered in the Westman Islands worked from other Icelandic ports. Back home, lava threatened the harbour entrance. People sprayed water on the flow. The harbour survived.
