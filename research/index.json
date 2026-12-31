@@ -2048,6 +2048,14 @@
       "sha256": "2099d55b15a4e18fae5c2e39764b593537e72bf52281ff921a03b28d6fdf0a12"
     },
     {
+      "path": "fields/ecology/ADVICE.md",
+      "title": "Who could still get fishing advice when the crew sailed?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "97793044eb576318527a0303356755adb8c6d79c8bc7ef4fdb36095fa56afc95"
+    },
+    {
       "path": "fields/ecology/AJVIDE.md",
       "title": "Who belonged together at a Baltic fishing settlement?",
       "review": "open",
@@ -2065,7 +2073,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "1b5e6ab48e037415d1dbcef7f000bf0bbea0194a80379b36a1dac5990c3ca3e2"
+      "sha256": "870467760683debc1f558ac1cc3bdf2677e648a5d609fe916ca0902791c848fa"
     },
     {
       "path": "fields/ecology/BAY.md",

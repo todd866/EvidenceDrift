@@ -1,5 +1,7 @@
 # Who gets taught when the boats move?
 
+[Who could still get advice when the crew sailed?](ADVICE.md)
+
 [How could a fisherman value independence and take orders at sea?](TEACHERS.md)
 
 > **Working model · open for review.** AI-assisted simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Coastal%20apprentices). Every demographic and fitness parameter below is hypothetical.
