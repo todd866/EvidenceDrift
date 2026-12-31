@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted chronology analysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Ga-Mohana%20springs). One shelter and nearby carbonate deposits.
 
+[Fox remains and hide-working tools on the Atlantic coast](HIDES.md)
+
 At Ga-Mohana Hill, about 665 km from the modern coast, the shelter contains stone tools, worked ochre, calcite and ostrich eggshell. The [excavation study](https://doi.org/10.1038/s41586-021-03419-0) dates the sediment containing these finds to 105,200 ± 3,300 years ago. Nearby deposits record water flowing down the hillside around the same broad period. An inland spring could have been a destination in its own right.
 
 I would reconstruct a **changing network of attractive places**. Reliable springs could draw repeated visits and make routes through the interior worth learning. People might carry knowledge between those places and the coast. An alternative is that groups developed similar skills independently around different reliable resources. A third possibility is that people used this shelter during relatively dry breaks. The dates leave room for all three.
