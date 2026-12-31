@@ -462,6 +462,16 @@
       "sha256": "93366caaa14376c3fe2d38edce06c64e3aecddcd058a311e07b0c932ce34be76"
     },
     {
+      "path": "fields/acute-response/EP_TRANSFER.md",
+      "title": "Does the same depression questionnaire mean the same thing in both trial arms?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7656313"
+      ],
+      "sha256": "4ae9cad56d7ca35f9ddc87f7a19b72bed7029f9daf2273987241bbd13facbb28"
+    },
+    {
       "path": "fields/acute-response/FASTER.md",
       "title": "How much extra self-harm would make a shorter therapy unacceptable?",
       "review": "open",
