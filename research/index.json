@@ -1209,6 +1209,23 @@
       "sha256": "2de197875bdef98bd75922b45ea3eae1eef4aa07adcf129aafbd90e7770e0405"
     },
     {
+      "path": "fields/acute-response/SDS_WIDTH.md",
+      "title": "What did the seven inconclusive disability results rule out?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00105196",
+        "nct:nct00969709",
+        "nct:nct01140906",
+        "nct:nct01153009",
+        "nct:nct01469377",
+        "nct:nct01727726",
+        "nct:nct02196506",
+        "pmc:pmc6403084"
+      ],
+      "sha256": "ded40716f2ff997edf9a702b631f15bc734b3428892d1393b6d8639eddbbae03"
+    },
+    {
       "path": "fields/acute-response/SHIFT460.md",
       "title": "What disappears when a hospital visit stands in for a year of self-harm?",
       "review": "open",
