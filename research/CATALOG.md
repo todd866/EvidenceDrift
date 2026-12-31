@@ -197,6 +197,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did people work carnivore skins beside the tools they left behind?](fields/ecology/HIDES.md)
 * [Did marine fish reach inland Timor alongside the people whose teeth were tested?](fields/ecology/INLANDFISH.md)
 * [Was the Jaco channel open when the first fish accumulated at Asitau Kuru?](fields/ecology/JACO.md)
+* [Did carnivores have access to a shell midden at Klasies River?](fields/ecology/KRMPREY.md)
 * [Whose childhood survives at Skateholm?](fields/ecology/LAGOON.md)
 * [How old is the cord at Abri du Maras?](fields/ecology/MARAS.md)
 * [Who reached the bones at Blombos?](fields/ecology/MIDSHAFTS.md)

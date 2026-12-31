@@ -1,5 +1,7 @@
 # Who reached the bones at Blombos?
 
+[Carnivore access in the shell midden at Klasies River](KRMPREY.md)
+
 > **Working note · open for review.** AI-assisted reanalysis of published counts. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Blombos%20shaft%20marks). The comparisons concern fragments that survived and could be scored.
 
 **People and carnivores sometimes reached the same bones.** In a selected Blombos sample, 38 of 99 tooth-marked shaft fragments also bore percussion marks. Yet the overlap is smaller than expected if tooth marks landed at random within each prey size and occupation phase. A second study finds very different amounts of tooth marking at two southern African coastal shelters.
