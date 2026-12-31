@@ -2119,7 +2119,7 @@
         "doi:10.1007/s12520-026-02470-0",
         "doi:10.1016/j.jasrep.2024.104667"
       ],
-      "sha256": "fbb8218fd5f388f79b186f1577cd6a833e4219208831b3fdb2ab47bb238cd95e"
+      "sha256": "8042fd7c363533d1efc83460ba7200da08c9f11c856cf87f1e032a7121baa1ed"
     },
     {
       "path": "fields/ecology/LAGOON.md",
@@ -2254,6 +2254,14 @@
         "doi:10.1038/s41467-025-57105-0"
       ],
       "sha256": "f25a3fe9d93db3ad97927ce9bac0556f8b571e9e740195b117ee8bb868ab97c4"
+    },
+    {
+      "path": "fields/ecology/WATERHOLE.md",
+      "title": "Who could use the water after people arrived?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "29d6309fbf88ec5c088cda93b4b4412c2ce35a4015f01f6a2ffc4dfa9e770e47"
     },
     {
       "path": "fields/ecology/YSTER.md",

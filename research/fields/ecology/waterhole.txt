@@ -1,0 +1,36 @@
+category time_bouts_lion human run_H-L_pp median_time_H/L absolute_U_departure_from_half p_time
+impala 208 206 21.3 0.2964 0.1051 < 0.001
+elephant 132 137 -8.9 0.3933 0.0853 0.016
+duiker 105 124 4.5 0.8786 0.0307 0.423
+warthog 77 79 28.6 0.2839 0.1073 0.021
+hyena 64 67 15.5 0.3917 0.1653 < 0.001
+giraffe 44 52 20.9 0.5960 0.0153 0.795
+buffalo 39 30 12.8 1.1810 0.0098 0.890
+nyala 31 34 11.5 0.9276 0.1006 0.167
+zebra 25 37 27.8 0.2718 0.1286 0.088
+rhinoceros 25 25 30.2 0.4811 0.2144 0.008
+hippopotamus 23 24 12.2 0.6462 0.0924 0.285
+kudu 21 21 33.4 0.2588 0.2528 0.004
+dog 11 13 -14.0 2.0000 0.0944 0.459
+steenbok 12 11 9.1 0.6705 0.0455 0.740
+waterbuck 16 6 3.3 0.1767 0.2396 0.098
+leopard 7 11 50.0 1.2500 0.0195 0.930
+wildebeest 6 4 16.7 0.2761 0.1250 0.610
+lion 3 4 0.0 0.4780 0.0000 1.000
+mesocarnivores 16 11 11.1 0.8764 0.0057 0.981
+group n run_more shorter both median_ratio
+all 19 16 16 14 0.4811
+other_14 14 13 13 12 0.4372
+four_carnivores 4 2 2 1 0.8640
+at_least_20_both 12 11 11 10 0.4372
+omit one median range 0.3933 0.4811
+omit one median range 0.4780 1.2500
+visits delay hours_open
+together 0 20
+together 1 19
+together 3 17
+together 5 15
+spaced 0 20
+spaced 1 16
+spaced 3 8
+spaced 5 0
