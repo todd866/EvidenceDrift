@@ -180,6 +180,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much ancestral habitat separation could recent gene flow hide?](fields/diversity/ROUTES.md)
 * [What did people take with them when Sundaland drowned?](fields/diversity/SUNDA.md)
 * [How much of the first voyage can present-day DNA recover?](fields/diversity/WALLACEA.md)
+* [Who carried the knowledge when families moved?](fields/diversity/WITNESSES.md)
 
 ## fields/ear-canal
 

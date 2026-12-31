@@ -1,5 +1,7 @@
 # Which way did families move when the shore moved?
 
+[How much can distant references recover at Oakhurst?](WITNESSES.md)
+
 > **Working reconstruction · open for review.** AI-assisted demographic thought experiment. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20lineage%20direction). All genetic quantities below are simulated or calculated from invented histories. No ancient population was fitted.
 
 Imagine three generations of settlements, each lasting many human generations. At first the busiest place is a river mouth. Later the mouth moves and a spring inland attracts more families. Their children still learn from relatives who work near the water. In the last period a productive new landing draws families back.
