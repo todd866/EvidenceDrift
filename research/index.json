@@ -2389,7 +2389,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "4524b896a1540354d869cfc61b2a3708c8e32c1a3ca60a30d2fcd69f8c827df2"
+      "sha256": "21af5ccc67b146fdc91e31fc8d4d336317ab7dda48f6500715f9d4a6b7b3d1b7"
     },
     {
       "path": "fields/ecology/RETURN.md",
@@ -2441,6 +2441,14 @@
         "doi:10.25921/rd66-5820"
       ],
       "sha256": "56fbed62392adb8b04c02b61eec53cc738b6650db5734c61bf15f5461c710622"
+    },
+    {
+      "path": "fields/ecology/SHOALS.md",
+      "title": "When everyone needs the same shore",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "aef8080940c05b6e314b08c1b15a8f25a396655b31bb7e3185c62d36df8400f7"
     },
     {
       "path": "fields/ecology/SPRINGS.md",

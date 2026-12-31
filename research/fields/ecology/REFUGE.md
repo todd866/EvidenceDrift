@@ -1,5 +1,7 @@
 # Where could children keep learning through a drought?
 
+[When everyone needs the same shore](SHOALS.md)
+
 > **Working reconstruction · open for review.** AI-assisted analysis of modern rainfall and hypothetical host networks. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20host%20networks)
 
 Suppose a family leaves a landing for a few seasons. Inland relatives can feed them. Who can teach their children to read a swell? The answer changes if a navigator travels with the family, if several households teach the same skills, or if one crew controls who may learn at a particular stretch of shore.
