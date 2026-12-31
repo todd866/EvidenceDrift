@@ -134,6 +134,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 ## fields/ecology
 
 * [Does a richer shore explain dense occupation?](fields/ecology/COAST.md)
+* [Whose childhood survives at Skateholm?](fields/ecology/LAGOON.md)
 * [Which parts of an ancestral environment can medicine recover?](fields/ecology/README.md)
 * [Who could still enter the forager sample?](fields/ecology/SELECTION.md)
 
