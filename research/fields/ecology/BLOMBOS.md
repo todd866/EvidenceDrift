@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis of published aggregates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Blombos%20shore%20and%20cave). One cave, two phases, uncertain shoreline.
 
+[Human and carnivore access to the same prey bones](MIDSHAFTS.md)
+
 At Blombos Cave in South Africa, shell density fell by **47%** from Upper M2 to M1. In the same comparison, the density of individually mapped finds **rose in 11 of 14 excavation quadrates**. People could have used the cave repeatedly while doing more shell processing elsewhere. A shift toward hunting on an expanding plain could also produce this pattern. The cave alone cannot tell us whether the population along the retreating shore grew or shrank.
 
 This comparison covers roughly 77,000 to 72,000 years ago in the [occupation study](https://doi.org/10.1017/qua.2020.75). It helps interpret how a coastal economy might disappear from one site. For an earlier window around 100,000 years ago see [the Cape harvest seasons](SEASONS.md). The site's older M3 Upper and CI counts are combined in Figure 6B, so I excluded them from this phase comparison.

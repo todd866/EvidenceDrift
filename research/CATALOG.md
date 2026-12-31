@@ -166,6 +166,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could herds stay on the exposed Agulhas Plain year-round?](fields/ecology/GRAZERS.md)
 * [Did people work carnivore skins beside the tools they left behind?](fields/ecology/HIDES.md)
 * [Whose childhood survives at Skateholm?](fields/ecology/LAGOON.md)
+* [Who reached the bones at Blombos?](fields/ecology/MIDSHAFTS.md)
 * [Did voyages become more frequent when imported stone became common?](fields/ecology/OBSIDIAN.md)
 * [Which parts of an ancestral environment can medicine recover?](fields/ecology/README.md)
 * [Did people stay on the South African coast all year?](fields/ecology/SEASONS.md)
