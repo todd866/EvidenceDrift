@@ -1,5 +1,7 @@
 # Did carnivores have access to a shell midden at Klasies River?
 
+[Giant buffalo, other large ungulates and seals in the same sequence](GIANTPREY.md)
+
 > **Working note · open for review.** AI-assisted comparison of the 2026 article, Tables 2 and 8 and Figure 5. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Klasies%20denominators). Layer-level scoring denominators and excavation volumes would help resolve the remaining questions.
 
 **The shell-rich layer contains 95 tooth-marked remains alongside 108 percussion-marked and 60 cut-marked remains.** In the middle phase of the sequence, the proportion bearing tooth marks rises toward Shell Midden One under every allocation of the 83 specimens absent from the phase denominator, assuming the scored sample is a subset of the analysed one. The marks may overlap. The figure cannot tell us whether humans and carnivores touched the same fragments.
