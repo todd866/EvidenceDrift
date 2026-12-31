@@ -1,0 +1,36 @@
+Samoa, other imports, local (2, 12, 28) (24, 5, 15)
+import shares 1/3 29/44
+Samoa within imports 1/7 24/29
+import shares after removing Samoa 3/10 1/4
+Samoa odds vs other imports 144/5
+Samoa odds vs local 112/5
+multiplier 24 expected 24 6 14 pieces to reallocate 1
+omit Heketa import share 9/14 multiplier 460/19
+omit eight Tutuila import share 7/12 multiplier 16
+all surface allocations 36 multiplier range 16/3 141/5
+max early import share 3/7
+max early Samoa among imports 3/7
+minimum later Samoa among imports from 5 contexts 1/2
+maximum earlier Samoa among imports from >=3 other contexts 2/5
+cap 1 earlier max vs later min import fraction 1/3 29/44
+cap 2 earlier max vs later min import fraction 1/2 1/2
+cap 3 earlier max vs later min import fraction 7/12 2/5
+cap 4 earlier max vs later min import fraction 2/3 8/23
+cap 5 earlier max vs later min import fraction 7/10 2/7
+cap 8 earlier max vs later min import fraction 7/9 2/7
+cap 24 earlier max vs later min import fraction 7/8 2/7
+min later contexts 1 min Samoa share of imports 1/6
+min later contexts 2 min Samoa share of imports 2/7
+min later contexts 3 min Samoa share of imports 3/8
+min later contexts 4 min Samoa share of imports 4/9
+min later contexts 5 min Samoa share of imports 1/2
+sites, high production, high time, high space, disagreements 14 9 5 5 0
+associated in high and low production 5 9 0 5
+additional low-production links 0 gap 5/9
+additional low-production links 1 gap 16/45
+additional low-production links 2 gap 7/45
+additional low-production links 3 gap -2/45
+additional low-production links 4 gap -11/45
+additional low-production links 5 gap -4/9
+exclude one high linked site 1/2
+rerate one and add two low links 2/45

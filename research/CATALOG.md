@@ -240,6 +240,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who could join a coastal community?](fields/ecology/JOMON.md)
 * [Did carnivores have access to a shell midden at Klasies River?](fields/ecology/KRMPREY.md)
 * [Whose childhood survives at Skateholm?](fields/ecology/LAGOON.md)
+* [Did the chiefs bring more ships to Tonga?](fields/ecology/LAPAHA.md)
 * [Who did the work after the tide turned?](fields/ecology/LIDS.md)
 * [How old is the cord at Abri du Maras?](fields/ecology/MARAS.md)
 * [Did food traditions follow maternal lines at Matjes River?](fields/ecology/MATERNAL.md)

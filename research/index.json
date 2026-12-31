@@ -2502,6 +2502,14 @@
       "sha256": "b517bed583c70ef992a0d0bc7adfaed156867eec5f60c2a451cb145fb8f456bb"
     },
     {
+      "path": "fields/ecology/LAPAHA.md",
+      "title": "Did the chiefs bring more ships to Tonga?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "87734b2d478e99e17c27abe8275d58dd0ef119f91ba0259e77bd9d1db381792e"
+    },
+    {
       "path": "fields/ecology/LIDS.md",
       "title": "Who did the work after the tide turned?",
       "review": "open",
@@ -2582,7 +2590,7 @@
         "doi:10.1016/j.jas.2016.10.007",
         "doi:10.1080/00438243.2023.2172072"
       ],
-      "sha256": "4a555085a34e7d6c7b42380ea4272f2c0daaf6b9f9856ebd050640eb56be58c8"
+      "sha256": "82cc8753eb5b35e7522cf9e9cc1b19d0045c8d6e586cc059bf3ef8860db1b08e"
     },
     {
       "path": "fields/ecology/PARTNERS.md",
