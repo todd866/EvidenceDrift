@@ -1998,6 +1998,17 @@
       "sha256": "b92fc2cc38b7dc4d0b0af7bd335269e7f2a778fd5b03eb083532b480929d04f1"
     },
     {
+      "path": "fields/ecology/CENTROIDS.md",
+      "title": "Did people pass up stone close to home?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2013.01.010",
+        "doi:10.1016/j.jhevol.2016.05.004"
+      ],
+      "sha256": "97eb8121274f19a2cfad74cebf7b398bb46fcf0c43bec253f5e72f3c2f1a8c6f"
+    },
+    {
       "path": "fields/ecology/CHANNELS.md",
       "title": "Which families shared the channel?",
       "review": "open",
@@ -2328,7 +2339,7 @@
         "doi:10.1016/j.jhevol.2016.05.004",
         "pmid:23453438"
       ],
-      "sha256": "de4fd015cdafa3167e3b1fe96a418ce83637fb5b2ace908c100027b602e1f958"
+      "sha256": "b4d76cf8d9eb2f446c828f7a4f621c95f1cfae950cf8e3066b7582741868972b"
     },
     {
       "path": "fields/ecology/SEASONS.md",
