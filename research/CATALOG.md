@@ -194,6 +194,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could herds stay on the exposed Agulhas Plain year-round?](fields/ecology/GRAZERS.md)
 * [Did people work carnivore skins beside the tools they left behind?](fields/ecology/HIDES.md)
 * [Whose childhood survives at Skateholm?](fields/ecology/LAGOON.md)
+* [How old is the cord at Abri du Maras?](fields/ecology/MARAS.md)
 * [Who reached the bones at Blombos?](fields/ecology/MIDSHAFTS.md)
 * [Did voyages become more frequent when imported stone became common?](fields/ecology/OBSIDIAN.md)
 * [What travelled inland with the shells at Qafzeh?](fields/ecology/QAFZEH.md)

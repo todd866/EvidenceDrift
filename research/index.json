@@ -2025,6 +2025,17 @@
       "sha256": "d5465208710d4f7a8ec77cd7106051e55a352efd5db5c6e24efcfd1180b8679d"
     },
     {
+      "path": "fields/ecology/MARAS.md",
+      "title": "How old is the cord at Abri du Maras?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-020-61839-w",
+        "doi:10.1038/s41598-024-69380-w"
+      ],
+      "sha256": "a5936128e0d80b9f5909f95edb86556b0b73c55093d4c025bf3e38ff9824eb2c"
+    },
+    {
       "path": "fields/ecology/MIDSHAFTS.md",
       "title": "Who reached the bones at Blombos?",
       "review": "open",
@@ -2056,7 +2067,7 @@
         "doi:10.1371/journal.pone.0234924.s001",
         "doi:10.1371/journal.pone.0234924.t001"
       ],
-      "sha256": "7678d19d4d515de3248ad15376d744495d25d130666f0f363caae7c1e8a267e9"
+      "sha256": "53634660b094bc3c0d337d5ba3cb3cd93f12c9bd028a4f13d299945ff0e3ea76"
     },
     {
       "path": "fields/ecology/README.md",
