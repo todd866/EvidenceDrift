@@ -1,0 +1,65 @@
+Renosterveld rows 8 richness 5 8 8 8 8 5 3 2 3 7 8 8 8 7 4 3 2 6
+persistent ['Cyphia digitata', 'Watsonia meriana']
+six-species panel coverage 18
+cut 0 omit 2 gaps []
+cut 0 omit 3 gaps []
+cut 10 omit 2 gaps []
+cut 10 omit 3 gaps []
+cut 25 omit 2 gaps ['2011-02-02']
+cut 25 omit 3 gaps ['2011-02-02']
+Limestone rows 21 richness 13 13 18 19 19 19 16 7 13 14 18 19 19 19 18 4 5 14
+persistent ['Rhoicissus digitata', 'Watsonia fergusoniae']
+six-species panel coverage 18
+cut 0 omit 2 gaps []
+cut 0 omit 3 gaps []
+cut 10 omit 2 gaps []
+cut 10 omit 3 gaps []
+cut 25 omit 2 gaps []
+cut 25 omit 3 gaps []
+Sand rows 5 richness 5 4 4 4 4 4 2 2 4 5 4 4 4 4 3 1 1 4
+persistent ['Watsonia fourcadei']
+six-species panel coverage 0
+cut 0 omit 2 gaps ['2012-02-05', '2012-03-18']
+cut 0 omit 3 gaps ['2012-02-05', '2012-03-18']
+cut 10 omit 2 gaps ['2012-02-05', '2012-03-18']
+cut 10 omit 3 gaps ['2012-02-05', '2012-03-18']
+cut 25 omit 2 gaps ['2012-02-05', '2012-03-18']
+cut 25 omit 3 gaps ['2012-02-05', '2012-03-18']
+2012-03-18 ['Watsonia fourcadei'] 2012-03-18 ['Carpobrotus edulis']
+Strandveld rows 15 richness 6 9 14 15 15 13 5 1 1 9 14 15 15 15 14 2 1 4
+persistent ['Rhoicissus digitata']
+six-species panel coverage 14
+cut 0 omit 2 gaps ['2011-03-06', '2012-03-18']
+cut 0 omit 3 gaps ['2011-03-06', '2011-04-17', '2012-03-18']
+cut 10 omit 2 gaps ['2011-03-06', '2011-04-17', '2012-03-18']
+cut 10 omit 3 gaps ['2011-03-06', '2011-04-17', '2012-03-18']
+cut 25 omit 2 gaps ['2011-03-06', '2011-04-17', '2012-02-05', '2012-03-18']
+cut 25 omit 3 gaps ['2011-03-06', '2011-04-17', '2012-02-05', '2012-03-18']
+2012-03-18 ['Rhoicissus digitata'] 2012-03-18 ['Schotia afra', 'Tetragonia decumbens']
+same dates 14
+2010-05-16 5 6 10 2
+2010-06-27 4 9 12 3
+2010-08-08 4 14 16 5
+2010-09-19 4 15 17 5
+2011-03-06 2 1 3 0
+2011-04-17 4 1 5 0
+2011-05-29 5 9 12 3
+2011-07-10 4 14 16 4
+2011-10-02 4 15 17 5
+2011-11-13 4 15 17 5
+2011-12-25 3 14 15 5
+2012-02-05 1 2 3 0
+2012-03-18 1 1 2 0
+2012-04-29 4 4 7 1
+cut 0 gap counts under all two-species deletions [(0, 152), (1, 1)]
+['Watsonia fourcadei'] gaps Sand Strandveld pooled 2 0 0
+['Rhoicissus digitata'] gaps Sand Strandveld pooled 0 2 0
+['Rhoicissus digitata', 'Watsonia fourcadei'] gaps Sand Strandveld pooled 2 2 1
+cut 10 gap counts under all two-species deletions [(0, 152), (1, 1)]
+['Watsonia fourcadei'] gaps Sand Strandveld pooled 2 0 0
+['Rhoicissus digitata'] gaps Sand Strandveld pooled 0 3 0
+['Rhoicissus digitata', 'Watsonia fourcadei'] gaps Sand Strandveld pooled 2 3 1
+cut 25 gap counts under all two-species deletions [(0, 152), (2, 1)]
+['Watsonia fourcadei'] gaps Sand Strandveld pooled 2 0 0
+['Rhoicissus digitata'] gaps Sand Strandveld pooled 0 4 0
+['Rhoicissus digitata', 'Watsonia fourcadei'] gaps Sand Strandveld pooled 2 4 2

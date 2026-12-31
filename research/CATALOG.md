@@ -261,6 +261,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who went without while the store filled?](fields/ecology/RESERVES.md)
 * [Did the same people come back together?](fields/ecology/RETIES.md)
 * [The people who could come back](fields/ecology/RETURN.md)
+* [What did the hearth add to a coastal camp?](fields/ecology/ROOTS.md)
 * [How far did inland connections reach?](fields/ecology/ROUTES.md)
 * [Did people stay on the South African coast all year?](fields/ecology/SEASONS.md)
 * [Who could still enter the forager sample?](fields/ecology/SELECTION.md)

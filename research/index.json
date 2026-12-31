@@ -2726,6 +2726,18 @@
       "sha256": "7add1ba01fe1ddfa316eecddd68f066a4be4f7f051e8ec971c37c2cd09b5ad7c"
     },
     {
+      "path": "fields/ecology/ROOTS.md",
+      "title": "What did the hearth add to a coastal camp?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.7717/peerj.1679",
+        "doi:10.7717/peerj.1679/supp-2",
+        "pmid:31182202"
+      ],
+      "sha256": "b781f0f2b86cb9b66418e6ecd84125c517412029e0bfec3e058228889533e255"
+    },
+    {
       "path": "fields/ecology/ROUTES.md",
       "title": "How far did inland connections reach?",
       "review": "open",
@@ -2825,7 +2837,7 @@
         "pmc:pmc4768670",
         "pmid:26989020"
       ],
-      "sha256": "407d4d136da4e4c222971603612e5d9bdae84ba327b73f1e16a64d28ec0d3cb8"
+      "sha256": "622f3528e61290795c61ff38316b5b73ddba19adca9ab613d5fa0f379efb6d9c"
     },
     {
       "path": "fields/ecology/TRANSECT.md",
