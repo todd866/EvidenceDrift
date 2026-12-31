@@ -23,7 +23,7 @@
         "doi:10.1126/science.aao2646",
         "doi:10.1371/journal.pone.0217596"
       ],
-      "sha256": "6901748952614c340f1ba2ce7c0529694833ed28cfb347262773f2e549e567c5"
+      "sha256": "57477bb377cfb5f7d450f7029d3dd6a8fd6f8a6054520d88c7d70394bcfa9f08"
     },
     {
       "path": "fields/HISTORY.md",
@@ -1288,6 +1288,17 @@
         "pmc:pmc6579762"
       ],
       "sha256": "12c0faaded1a4458980246d2a2989ca5d492af124ae30d8fddbb332342a62838"
+    },
+    {
+      "path": "fields/ecology/LAGOON.md",
+      "title": "Whose childhood survives at Skateholm?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s12520-022-01640-0",
+        "doi:10.1515/opar-2022-0229"
+      ],
+      "sha256": "d5465208710d4f7a8ec77cd7106051e55a352efd5db5c6e24efcfd1180b8679d"
     },
     {
       "path": "fields/ecology/README.md",
