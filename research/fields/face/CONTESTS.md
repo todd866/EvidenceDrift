@@ -1,5 +1,7 @@
 # When does a fighter still have to prove himself?
 
+[Who gets to fight again in a maritime polity?](BOUTS.md)
+
 [Who takes the risk when others stand up for you?](ESTEEM.md)
 
 [What changed in the fishing communities of Arica?](ATACAMA.md)

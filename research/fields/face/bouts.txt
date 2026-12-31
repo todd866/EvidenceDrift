@@ -1,0 +1,16 @@
+Matching lines [235, 261, 8703, 8806, 8810, 9645, 10251, 10292, 10304, 10444, 11575, 11858]
+Hapaee [8806, 8810]
+Tongataboo afternoon [10251, 10292, 10304]
+Tongataboo dances [10444]
+prince [11575]
+Eooa [11858]
+bouts retain entrants maxStarts maxWins startPairs lossPairs winLossPairs
+4 neither 8 1 1 0 0 0
+4 winner 5 3 19/8 17/4 0 17/8
+4 loser 5 3 1 17/4 17/8 17/8
+8 neither 16 1 1 0 0 0
+8 winner 9 133/32 107/32 769/64 0 769/128
+8 loser 9 133/32 1 769/64 769/128 769/128
+12 neither 24 1 1 0 0 0
+12 winner 13 2457/512 2009/512 20481/1024 0 20481/2048
+12 loser 13 2457/512 1 20481/1024 20481/2048 20481/2048
