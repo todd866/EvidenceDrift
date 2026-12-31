@@ -2085,6 +2085,16 @@
       "sha256": "eccc121b5b22270c78c1f4838cd5a4de947de357cd6809305795b1d9ac34c5e7"
     },
     {
+      "path": "fields/face/BAJAU.md",
+      "title": "Do the diving study’s four genetic markers predict spleen volume elsewhere?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.7554/elife.65554"
+      ],
+      "sha256": "75df2f84a5abe0007f9c4e8a6682ec3a17a923592fb44f489c8f236d44728552"
+    },
+    {
       "path": "fields/face/CALTRAUMA.md",
       "title": "Does resource scarcity predict the injuries a brow might prevent?",
       "review": "open",
@@ -2150,7 +2160,7 @@
         "doi:10.1007/s11657-018-0543-4",
         "pmc:pmc6244891"
       ],
-      "sha256": "d3a6e883367f6ac239d6fc166ce61977987ff733f11a1d849a806a5b1a8ead43"
+      "sha256": "611e186a97f9cd1b371be91759f79fb3e79c64be1966c5365deefb888fe60eb9"
     },
     {
       "path": "fields/face/KLASIES.md",
