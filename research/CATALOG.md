@@ -212,6 +212,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [The shore moved. What stayed in the same place?](fields/ecology/CORRIDORS.md)
 * [Could people settle disputes at home and still raid their neighbours?](fields/ecology/COUNCILS.md)
 * [Who could put twenty boats to sea?](fields/ecology/CREWS.md)
+* [Who had the run of a coastal cave?](fields/ecology/DENS.md)
 * [How many people could a narrow coast support?](fields/ecology/DENSITY.md)
 * [Could relatives on opposite sides of the bay eat differently?](fields/ecology/ESTATES.md)
 * [What changed when people brought more shellfish home?](fields/ecology/ESTUARY.md)

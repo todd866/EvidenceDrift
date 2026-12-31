@@ -1,0 +1,31 @@
+Layer n   cut37/176   percussion38/175   tooth39/174  (%)
+4A 77 5.21 5.15 16.99 16.88 0.00 0.00
+4B 40 7.44 7.58 12.41 12.43 0.00 0.00
+4C 89 1.20 1.14 7.95 7.87 0.00 0.00
+4D 75 15.90 16.14 23.98 24.07 0.00 0.00
+5A 104 17.26 17.50 15.42 15.40 0.00 0.00
+5B 74 13.42 13.56 17.71 17.68 40.65 4.07
+5C 264 13.16 13.26 16.14 15.97 49.60 4.94
+max control gap (pp) 0.24
+max control gap (pp) 0.17
+Detail tooth rows 167,172,173 (%)
+244 5.14
+247 3.97
+248 4.82
+S7 layer n cut tooth (%)
+4 1188 10.53 3.9
+5A 393 16.1 0.48
+5B 301 9.89 7.75
+5C 901 14.6 8.5
+tooth ratio 9.99
+illustrative n cuts teeth joint range 74 10 3 (0, 3)
+illustrative n cuts teeth joint range 74 10 30 (0, 10)
+tooth ratio 10.03
+illustrative n cuts teeth joint range 264 35 13 (0, 13)
+illustrative n cuts teeth joint range 264 35 131 (0, 35)
+16 of 16 in 338 of 723 4.290001e-06
+16 of 20 in 338 of 723 0.002229566
+all episodes in pool, independent equal per-fragment opportunity 2 0.218553
+all episodes in pool, independent equal per-fragment opportunity 4 0.04776542
+all episodes in pool, independent equal per-fragment opportunity 8 0.002281535
+all episodes in pool, independent equal per-fragment opportunity 16 5.205404e-06
