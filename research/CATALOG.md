@@ -162,6 +162,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 ## fields/face
 
 * [Does resource scarcity predict the injuries a brow might prevent?](fields/face/CALTRAUMA.md)
+* [What happens after a blow meets the brow?](fields/face/COMPLIANT.md)
 * [Who uses force when other people settle a dispute?](fields/face/DISPUTES.md)
 * [A face records several histories](fields/face/EVIDENCE.md)
 * [Does a robust jaw take a bigger load?](fields/face/KLASIES.md)
