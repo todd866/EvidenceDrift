@@ -1,5 +1,7 @@
 # What kind of fight left a mark?
 
+[A larger face, but which part of the brow?](FRONTAL.md)
+
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published counts. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Fuegian%20trauma). The mapping between two published counts and the cases is my reconstruction. No individual records are distributed.
 
 A man can wrestle for standing among people he knows and carry a weapon when he expects an ambush. His neighbours might admire the first and fear the second. A broken forearm, an embedded projectile and a blow that leaves no permanent trace would tell three very different histories of the same social world.
