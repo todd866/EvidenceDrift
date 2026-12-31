@@ -166,6 +166,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which parts of an ancestral environment can medicine recover?](fields/ecology/README.md)
 * [Did people stay on the South African coast all year?](fields/ecology/SEASONS.md)
 * [Who could still enter the forager sample?](fields/ecology/SELECTION.md)
+* [How wet was the inland alternative around 105,000 years ago?](fields/ecology/SPRINGS.md)
 
 ## fields/face
 
