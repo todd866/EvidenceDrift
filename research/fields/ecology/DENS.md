@@ -6,6 +6,8 @@ A hunting party could butcher animals in a sheltered spot, move on to another ca
 
 A consequential choice hides in the graphs. Depending on which summary we read, carnivore tooth marks in two layers appear about three times as common as human cut marks, or about a third as common. That changes the imagined scene. Neither ratio measures nights of occupancy.
 
+[What changes when the excavation includes the rear of the cave?](ZONES.md) The labels in the wider graph sum to 7,657. The caption gives 6,603. The follow-up varies the eligible counts.
+
 ## One square, two scales
 
 The [excavation article, p. 185](https://paleoanthro.org/media/journal/content/PA20120145.pdf#page=41) reports 723 bones from square I17, away from the back where the researchers expected more denning. The [regional volume, pp. 242–247](https://temaracity.com/docs/Prehistoire%20de%20la%20region%20de%20rabat%20temara%202012.pdf#page=244) gives seven sample sizes summing to 723. I aligned the layers and measured the bar lengths against each graph's printed axis. Across all seven, cut frequencies agree within 0.25 percentage points and hammerstone percussion within 0.2. The same fragments may underlie both accounts. I count them as one comparison.

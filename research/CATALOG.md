@@ -275,6 +275,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who could refuse the owner of the landing?](fields/ecology/WORLDS.md)
 * [Did children at the shell mound grow up eating alike?](fields/ecology/YOSHIGO.md)
 * [How quickly did people build up the shell deposit at Ysterfontein?](fields/ecology/YSTER.md)
+* [What would we miss at the cave entrance?](fields/ecology/ZONES.md)
 
 ## fields/face
 
