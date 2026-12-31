@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted reanalysis of an open archaeological inventory. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=El%20Mnasra%20shell%20distribution). I would particularly welcome the excavation team's interpretation of surface condition and the pigment counts.
 
+[How many different shores do thirty dated entries represent?](RANGES.md)
+
 [Which shells travelled inland?](CARRIED.md)
 
 Picture a visiting party dividing its time between exposed rocks, a sandy beach and a hearth. Someone carries shellfish back alive. Someone else has brought small empty shells that have already rubbed against something long enough to develop flat facets. Perhaps people arrived wearing them. Perhaps people gathered, sorted and worked them on this very trip. A meal could be over in an hour. The relationships signalled by what people wore could outlast a lifetime.
