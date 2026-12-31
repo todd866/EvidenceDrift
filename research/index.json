@@ -1008,6 +1008,17 @@
       "sha256": "a47956cfda08ebd398eea4d6ba1a3078f60ae7b73ad7d7dce1a1de31e323fde8"
     },
     {
+      "path": "fields/acute-response/VORT_MIX.md",
+      "title": "Can the same trial results point in opposite directions in two clinics?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s109285291900097x",
+        "pmc:pmc4794082"
+      ],
+      "sha256": "1c12a98c18c964ba960c4b6e46acf44afb84246b83196bd1670e272214d36a8e"
+    },
+    {
       "path": "fields/acute-response/WRAP_EXIT.md",
       "title": "Did 68 people leave the WRAP trial?",
       "review": "open",
