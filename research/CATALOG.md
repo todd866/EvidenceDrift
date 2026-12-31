@@ -99,6 +99,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did PoNDER save?](fields/acute-response/PONDER_COST.md)
 * [Did more mothers benefit from prevention than treatment?](fields/acute-response/PONDER_FLOW.md)
 * [Did telephone support prevent new cases or help existing symptoms resolve?](fields/acute-response/POST_PEER.md)
+* [Who was still well six weeks later?](fields/acute-response/PRIME_PATHS.md)
 * [Does the apparent benefit depend on which studies reach print?](fields/acute-response/PUBLICATION.md)
 * [What happens after a veteran appears on a risk list?](fields/acute-response/REACH_FLOW.md)
 * [Would retraining REACH VET reach five more patients each month?](fields/acute-response/REACH_SELECTION.md)
