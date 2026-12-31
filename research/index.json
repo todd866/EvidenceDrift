@@ -2213,6 +2213,18 @@
       "sha256": "eccc121b5b22270c78c1f4838cd5a4de947de357cd6809305795b1d9ac34c5e7"
     },
     {
+      "path": "fields/face/BACKING.md",
+      "title": "How much support does a projecting brow need to shield the eye?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3998953",
+        "pmid:21280876",
+        "pmid:21744930"
+      ],
+      "sha256": "651e5595aa8563eb7fe1439885f26acc4839fe8506dcf1377c88b06a45b216e3"
+    },
+    {
       "path": "fields/face/BAJAU.md",
       "title": "Do the diving study’s four genetic markers predict spleen volume elsewhere?",
       "review": "open",
@@ -2454,7 +2466,7 @@
       "sources": [
         "doi:10.1111/brv.12112"
       ],
-      "sha256": "750d1b6c810b68033ef102db7994fd20f6724484268f807cdae35e57910e7074"
+      "sha256": "cad198f68f81051f3273f8bf1b0974688ace3691ca14c70f84a1d40ecc83743b"
     },
     {
       "path": "fields/face/TRIM.md",
