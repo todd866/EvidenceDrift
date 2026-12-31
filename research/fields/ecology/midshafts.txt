@@ -1,0 +1,32 @@
+fire: common burned weight, minimum BBC, maximum KDS, minimum difference
+161/332 0.105422 0.019559 0.085862
+1/2 0.102339 0.018987 0.083352
+445/524 0.030858 0.005725 0.025133
+strict ordering 69/464 15575/16088 0.14870689655172414 0.9681128791645948
+size 1 denominators 62 68 16 36
+N P T joint 182 97 43 17 mean 22.9451 tails <= 0.028403 >= 0.987985
+size-only joint retention 0.4822 missing equivalents 18.254
+size 2 denominators 45 20 3 14
+N P T joint 82 44 18 6 mean 9.6476 tails <= 0.026824 >= 0.995003
+size-only joint retention 0.3421 missing equivalents 11.538
+size 3 denominators 60 45 3 33
+N P T joint 141 82 24 8 mean 13.5591 tails <= 0.010311 >= 0.997261
+size-only joint retention 0.2905 missing equivalents 19.535
+size 4 denominators 40 5 3 12
+N P T joint 60 45 14 7 mean 10.2750 tails <= 0.026806 >= 0.995501
+size-only joint retention 0.2105 missing equivalents 26.250
+all sizes, conditioning on phase and size
+N P T joint 465 268 99 38 mean 56.4268 tails <= 0.000010 >= 0.999997
+conditioning on size only
+N P T joint 465 268 99 38 mean 57.0336 tails <= 0.000009 >= 0.999997
+first overlap reaching .05 49
+omit one size, lower tail
+1 0.0000533
+2 0.0001173
+3 0.0002939
+4 0.0001069
+tilt with .05 lower tail 0.538485
+factor 0.4 mean 40.210 lower tail 0.341154
+factor 0.6 mean 47.290 lower tail 0.017941
+factor 0.8 mean 52.439 lower tail 0.000465
+factor 1.0 mean 56.427 lower tail 0.000010

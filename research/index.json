@@ -1621,7 +1621,7 @@
         "doi:10.1016/j.quascirev.2019.07.032",
         "doi:10.1017/qua.2020.75"
       ],
-      "sha256": "c02d3be18b3df1546b06a84e51ec523300488be284cbe04f7c65cd066787ece0"
+      "sha256": "f33bbc216463dbb4b5fed01d91ce363b8c6c1c7a142628bacc12db2d48ae8320"
     },
     {
       "path": "fields/ecology/COAST.md",
@@ -1693,6 +1693,16 @@
         "doi:10.1515/opar-2022-0229"
       ],
       "sha256": "d5465208710d4f7a8ec77cd7106051e55a352efd5db5c6e24efcfd1180b8679d"
+    },
+    {
+      "path": "fields/ecology/MIDSHAFTS.md",
+      "title": "Who reached the bones at Blombos?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2011.01.013"
+      ],
+      "sha256": "52e82287c209c0df9d90a1fb2744aa1773e43e4b79c9fccf213d66968586818c"
     },
     {
       "path": "fields/ecology/OBSIDIAN.md",
