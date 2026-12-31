@@ -148,6 +148,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does a robust jaw take a bigger load?](fields/face/KLASIES.md)
 * [What kinds of life shape a jaw?](fields/face/README.md)
 * [Did the same part of the forehead replicate?](fields/face/REPLICATION.md)
+* [Who swims and who gets hit?](fields/face/ROLES.md)
 * [What might political life leave in a jaw?](fields/face/SOCIETY.md)
 
 ## fields/fest
