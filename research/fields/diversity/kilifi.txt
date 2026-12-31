@@ -1,0 +1,31 @@
+Kenya_400BP Levant_ChL row p percent (SE) approximate interval
+17 0.103068473 - one source
+9 0.842 10.8 (2.9) [5.12, 16.48] positive lower limit
+12 0.560042 3.1 (2.0) [-0.82, 7.02] includes zero
+coefficient difference and possible SE range (0.077, 0.009, 0.049)
+Tanzania_Pemba_1400BP South_Africa_2000BP row p percent (SE) approximate interval
+15 0.138968056 - one source
+7 0.118 3.6 (4.8) [-5.81, 13.01] includes zero
+10 0.66306 -2.1 (3.0) [-7.98, 3.78] outside
+coefficient difference and possible SE range (0.057, 0.018, 0.078)
+Tanzania_Zanzibar_1300BP South_Africa_2000BP row p percent (SE) approximate interval
+16 5.63e-23 - low fit p
+8 0.004 19.5 (1.7) [16.17, 22.83] low fit p
+11 0.37811163 6.3 (2.0) [2.38, 10.22] positive lower limit
+coefficient difference and possible SE range (0.132, 0.003, 0.037)
+Nyarindi versus Mota alone and with southern proxy
+14 0.000809324789 - low fit p
+6 0.002 7.2 (4.0) [-0.64, 15.04] low fit p
+same references as primary Panga comparison
+Kenya_LukenyaHill_3500BP (0.261, 0.012, 0.046)
+20 0.018 36.9 (1.7) [33.57, 40.23] low fit p
+Tanzania_Luxmanda_3100BP (0.263, 0.014, 0.044)
+21 0.371 37.1 (1.5) [34.16, 40.04] positive lower limit
+Kenya_HyraxHill_2300BP (0.298, 0.013, 0.045)
+22 0.013 40.6 (1.6) [37.46, 43.74] low fit p
+Kenya_MoloCave_1500BP (0.172, 0.015, 0.043)
+23 0.26 28.0 (1.4) [25.26, 30.74] positive lower limit
+different companion reference, western Kenya
+33 0.228 11.6 (3.2) [5.33, 17.87] positive lower limit
+hypothetical baseline shift 77/969
+S1 listed contexts and 403 prefix matches 70 0

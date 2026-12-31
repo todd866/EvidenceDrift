@@ -1,5 +1,7 @@
 # Which part of the cave kept the evidence of a journey to the sea?
 
+[How closely can a burial be linked to the shell inventory?](../diversity/KILIFI.md)
+
 > **Working reanalysis · open for review.** AI-assisted comparison of published excavation tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Panga%20ya%20Saidi%20excavation%20coverage). Trench volumes by layer would help resolve the comparison.
 
 At Panga ya Saidi in Kenya, people carried marine shells inland. The cave was probably within 20 km of the sea throughout the occupation studied. Even here, where the shelf drops steeply and the coast stayed relatively close, **the part of the cave sampled changes which period looks richest in cone shells**.

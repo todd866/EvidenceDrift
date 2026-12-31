@@ -1829,6 +1829,18 @@
       "sha256": "fa1d873979c7adac998ece49c9ce8c109c1d6b25ad6708940ad1d736e5860836"
     },
     {
+      "path": "fields/diversity/KILIFI.md",
+      "title": "Did the people who brought shells inland leave descendants at the cave?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1126/sciadv.aaz0183",
+        "doi:10.1371/journal.pone.0256761",
+        "doi:10.1371/journal.pone.0256761.s005"
+      ],
+      "sha256": "25773ab4a2bcd03858b8d3fc4e682b0f0da4f234ede315ca9ce9e9bd9537a3a3"
+    },
+    {
       "path": "fields/diversity/LANDFALL.md",
       "title": "Did the maternal lineages split before the crossing to Sahul?",
       "review": "open",
@@ -2632,7 +2644,7 @@
         "doi:10.1371/journal.pone.0256761",
         "doi:10.1371/journal.pone.0256761.s005"
       ],
-      "sha256": "12f155ba90612a985ba7a748d45ea71dc451535642286d08ab03e1bdced228c9"
+      "sha256": "bfc526c4554dac57317d1cb06a993e649607c55790ffbc2002225beb2f22a2ba"
     },
     {
       "path": "fields/ecology/PARTNERS.md",
