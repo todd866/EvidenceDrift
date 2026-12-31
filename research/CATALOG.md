@@ -320,6 +320,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does a robust jaw take a bigger load?](fields/face/KLASIES.md)
 * [Did the arch over the eye itself change in the fossil comparison?](fields/face/LINKED.md)
 * [Does rotating a pair of rounded contacts change the value of a brow?](fields/face/LOBES.md)
+* [How much of the twin map does the brow model need?](fields/face/MARGINS.md)
 * [Who did the work of chewing?](fields/face/MILLING.md)
 * [Can the brow intercept a horizontal blow?](fields/face/OFFSET.md)
 * [What can orbital fractures tell us about fighting and eye protection?](fields/face/ORBITAL.md)
