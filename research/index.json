@@ -866,6 +866,17 @@
       "sha256": "9e3387dd4889f81c0dfe061807302e025851f8f6982ce3730465bc803a5a2dc4"
     },
     {
+      "path": "fields/acute-response/MED_CONTRAST.md",
+      "title": "What did the combination arm actually add?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.20906",
+        "pmc:pmc4539297"
+      ],
+      "sha256": "d93f497902719c754fec543d757cc7f1e0ec315927bf141ce42bc50bf282e327"
+    },
+    {
       "path": "fields/acute-response/METHODS.md",
       "title": "Which patients determine the drug ranking?",
       "review": "open",
