@@ -1,0 +1,36 @@
+square or pool, grams/piece grams/litre pieces/litre
+A1 4.6458 3449.5000 742.5000
+A2 2.0381 324.8800 159.4000
+A3 2.5223 389.7000 154.5000
+B1 1.5424 366.2326 237.4419
+B2 1.3511 185.2556 137.1111
+B3 1.5139 682.7500 451.0000
+C1 0.7317 90.3143 123.4286
+C2 1.0980 195.4500 178.0000
+C3 0.6957 153.4000 220.5000
+A 51634 1700 78 3.0373 661.9744 217.9487
+B 46076 3157 153 1.4595 301.1503 206.3399
+C 13206 1670 95 0.7908 139.0105 175.7895
+A/C ratio 3.8409 4.7620 1.2398
+conservative lower high, upper low
+2.0153 1.6433
+1.3413 1.2622
+full separation in either direction by axis, per metric and union out of 9! ([864, 864, 864], 2592)
+metric 0 observed split True possible ordered splits 1 of 1680
+ranks A1..C3 9 7 8 6 4 5 2 3 1
+metric 1 observed split False possible ordered splits 1 of 1680
+ranks A1..C3 9 5 7 6 3 8 1 4 2
+metric 2 observed split False possible ordered splits 1 of 1680
+ranks A1..C3 9 4 3 7 2 8 1 5 6
+all cores in A. average g after removing 11 at 73.1
+2.5810 1.4595 0.7908
+drop None required grams from 16, per hammer after 11 cores, additional weightless chips for tie or lower
+3831.7291 605.5258 4830
+drop 0 required grams from 16, per hammer after 11 cores, additional weightless chips for tie or lower
+1541.8515 147.5503 1934
+drop 1 required grams from 16, per hammer after 11 cores, additional weightless chips for tie or lower
+2837.5795 406.6959 3573
+drop 2 required grams from 16, per hammer after 11 cores, additional weightless chips for tie or lower
+3296.6796 498.5159 4153
+grams of one object to remove from A3 to equal B1, B2 to equal C2
+304.3379 313.4244
