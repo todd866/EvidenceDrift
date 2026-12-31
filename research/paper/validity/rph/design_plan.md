@@ -1,0 +1,9 @@
+# Which intervention components are separately estimable?
+
+> **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20paper%2Fvalidity%2Frph%2Fdesign_plan.md). Please use public evidence only.
+
+Exploratory design audit after seeing rates and adjusted results in [contrast](contrast.md). Limit scope to the four Figure 8 retention comparisons, then add the two three-month community arms. Reuse the published schedules and crude retention proportions. This is a structural exercise, without a common outcome definition, calendar or claim of transportability.
+
+Use additive risk differences with a free baseline per trial removed by arm differencing. Columns are six- and twelve-month clinical schedules relative to quarterly, six-month refills relative to quarterly, community delivery relative to facility, distribution point relative to community group, and a South African residual absorbing different baseline refill timing and other package changes. The community term codes a transition from facility to community, not residence. The annual clinical schedule is unchanged in South Africa. Allow an additional Zimbabwe-specific difference when changing community refill timing to test dependence on the assumption of identical effects. Also relax each setting's refill response separately using local deviations from a common reference. Do not treat extra arms as independent trials.
+
+For each target produce an exact rational certificate of recovery by linear combination, or a perturbation preserving every observed contrast while changing the target. Check arithmetic independently. Report discrepancies in repeated design rows as a diagnostic, without statistical tests. Search missing arm contrasts that would resolve the annual-versus-six-month question under the model. Failing to separate components does not negate package effects.

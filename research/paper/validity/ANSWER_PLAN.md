@@ -1,0 +1,7 @@
+# Retrieval to answer
+
+> **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20paper%2Fvalidity%2FANSWER_PLAN.md). Please use public evidence only.
+
+Keep the published 24 queries, ranker and targets. For each search, one isolated Gemini Neon call per condition, in deterministic scrambled order. Ask the same two questions about EMPA-KIDNEY in every call (relative hazard reduction for the primary outcome and lowest permitted eGFR). Vary the evidence from top one paragraph, top five, reversed top five, top five followed by the original PubMed abstract. Allow abstention and conflict. Record both point answers and whether disagreement is flagged. No follow-up or selection by outcome. Separate malformed responses. No clinical advice.
+
+Primary comparison is the number of pairs with both correct (28 and 20) under top one versus top five versus top five plus abstract. Wrong definitive values and abstentions by field, reversal instability and conflict detection secondary. Report whether the top paragraph contains the wrong passage, the right one or neither, and deduplicate identical ordered contexts as a sensitivity. Queries correlated, one deliberately selected document. Check correct guesses with no numerical support separately. Provider can have prior knowledge. Do not generalise to patient care.

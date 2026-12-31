@@ -1,0 +1,23 @@
+# Source review, 29 December 2026 UTC
+
+> **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20paper%2Fvalidity%2FENDPOINT_TRACE.md). Please use public evidence only.
+
+Worker batch 1229-042223-5cc. The suture trial passed the existing independent gate and is ST-195. The back-pain guideline is waiting on another queued reading. Gemini's separately commissioned reading found the same issues, but does not count as a filed second vote. No new case page for that lead. These are local working notes.
+
+## A recommendation and its evidence
+
+For PMID 42330351, use PMC13725064.1 XML (SHA256 abeffb43911830c956a790a89325e5ef339b5a8034ffe5c6950a45ed2eb21a0c) and PDF (d1efbb95352f1078a4afea97ac0f5d35fbb9da69ed21f6ea72242bf0c06fa3be). Check the printed version on PDF pages 8, 11–12 and compare with evaluation/evidence_slots.py. Crossref and Europe PMC gave no linked correction at retrieval.
+
+Table 6 has 233 citation slots in 11 counted rows. Four rows have fewer distinct numbers than entries (PNS 19/18, multifidus 35/30, scrambler 9/7, transcranial magnetic stimulation 64/62). Within-row distinct counts sum to 223. Across rows the union has 222 identifiers. Mixed classifications, cross-topic relevance and wrong pointers all occur. The VR trial protocol link 17 resolves to a coverage policy. Of 55 explicit RCT entries, 50 had the PubMed RCT tag. Three of the other five explicitly describe randomisation in the abstract (117, 144, 148). Do not classify 74 on indexing alone. Reference 152 (PMID 29244235) explicitly describes a prospective single-arm design with 53 implants in abstract AND methods. The other two listed RCTs 148 and 150 are the RESTORE and ReActiv8-B comparisons with different controls. No claim that these exhaust the evidence.
+
+In the multifidus row, 167 is printed four times. PMID 38460963 aggregates three cohorts. Protocol, two-year and three-year labels elsewhere match 160, 163 and 164. Numbers 178 and 179 occur in different categories. Counting 30 is a pointer audit, not the number of papers intended. The narrative durability citations 158/159/163/164 share ReActiv8-B, 165/166 share a UK registry, 162 follows ReActiv8-A and 161 reports a single-centre cohort. Those eight citations give at most four named recruitment streams. No patient-level disjointness assumption. No pooled double weighting established.
+
+Table 8 gives two Grade A High recommendations. The panel used discussion and adapted grading criteria. There is no basis to say this table error caused either grade. Trial PMID 34534176 PDF p8 Table 2 shows a secondary percentage change −11.2 with interval +0.4 to +22.0. Reversing the interval direction restores its midpoint. The primary result remains p=.138. No evidence that the sign conflict propagated. In contrast, the gastroparesis guideline PMID 35926490, Other drug therapies, ref 112 asks for larger controlled confirmation of the phase II result rather than relying on day 28 alone.
+
+## Conditional ICU replay
+
+Correction to sheet coordinates in the first-pass note. The calamine import removes one leading blank row and three leading blank columns. Native Sheet1 Smoking is V, albumin AJ, and AJ3:AJ50 equals AJ78:AJ125. The raw workbook has 123 records with no separate outcome header. BMI has no values. Smoking group 0/1 recovers n=42/81, mean age 46.095/40.716, ventilation days 11.905/8.765 and albumin 18.179/21.443. Table 1 reports only 15 smokers.
+
+Under that inferred outcome, endpoint_icu.py fitted unpenalised logistic models. Of 512 adjustment sets for age >60, 318 give OR <1, six give OR >1 and Wald p<.05, none give OR <1 with p<.05. No fitted age OR exceeds the crude 3.751. The printed adjusted estimate 4.157 is outside this family. Full OR 0.313 (0.047–2.097), p=.232. Substituting ≥10 instead of >10 days gives 0.372. Removing albumin from the first model gives 0.334. Gemini wrote a separate statsmodels GLM implementation using the same inferred key. Its core model reproduced both full fits using openpyxl with the corrected blank offsets. This checks computation, not coding. The published duration and haemoglobin counts also disagree with those thresholds. We cannot establish what the analysts ran. Do not infer protection or recommend a clinical rule. The 512 subsets answer different conditional questions and are not 512 independent experiments.
+
+No participant-level data retained. A prior queue control was adjudicated before the grade was known. Do not use this note as a blind review packet.

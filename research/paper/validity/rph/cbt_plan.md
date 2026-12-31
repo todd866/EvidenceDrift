@@ -1,0 +1,9 @@
+# Component support in the depression CBT network
+
+> **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20paper%2Fvalidity%2Frph%2Fcbt_plan.md). Please use public evidence only.
+
+Fix after reading the paper abstract, data dictionary, dimensions, missingness, treatment totals and first six design rows. Use metadat dat.lopez2019, 76 studies and 172 arms. No outcome values or effect fitting. This is an independent audit of the coded design. It does not reconstruct the original Bayesian analysis.
+
+Contrast each arm with its own study's first arm. Encode six non-reference categories (reference TAU) plus eleven content bits, then all 55 content pairs, then unrestricted effects for each delivery category and content string. Also test an intermediate model with separate content main effects per CBT delivery category alongside shared pair interactions. Ignore dose, group and tailoring initially, then include group and tailoring in package identity as sensitivity. Missing dose fields are not zeros.
+
+For each of 101 observed CBT arms and each content bit ask whether changing only that bit has a unique expected contrast across all solutions for the same fitted design means. These hypothetical packages need not be feasible clinical interventions. Report arm-weighted coverage, equal weight per distinct package and direct within-trial support. For unrestricted packages use network connectivity. Use exact rational algebra for the other models and check at least one supported and unsupported target with independent witnesses. Report behavioural activation separately because it features in the published results. No interpretation as a treatment recommendation or statistical significance.

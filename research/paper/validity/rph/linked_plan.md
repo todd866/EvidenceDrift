@@ -1,0 +1,5 @@
+# External timestamps for endpoint claims
+
+> **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20paper%2Fvalidity%2Frph%2Flinked_plan.md). Please use public evidence only.
+
+For the 459 reproductive-screen records, inspect ClinicalTrials.gov references tagged RESULT or DERIVED with PubMed IDs, and search Europe PMC titles or abstracts by NCT ID for protocol candidates. Keep separate denominators for each route. For linked papers compare first publication date with first registry posting, submission, start and primary completion, using strict interval separation. Inspect early hits manually for linkage, trial type, earlier publication of a different study, a protocol instead of results and timing uncertainty. Compare primary outcome language in unambiguous protocols published before primary completion with current titles. No attribution of switching from a mismatch alone. An absent link cannot establish non-publication. This design cannot find all publications without an identifier.
