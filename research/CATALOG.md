@@ -193,6 +193,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did people follow the retreating shore for stone?](fields/ecology/COBBLES.md)
 * [Could people settle disputes at home and still raid their neighbours?](fields/ecology/COUNCILS.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)
+* [How many fishing communities can we compare on similar terms?](fields/ecology/FISHSTORE.md)
 * [Did people at Klasies River process giant buffalo as well as seals?](fields/ecology/GIANTPREY.md)
 * [A coast at 100,000 years ago and the severity of the last glaciation](fields/ecology/GLACIAL.md)
 * [Could herds stay on the exposed Agulhas Plain year-round?](fields/ecology/GRAZERS.md)
