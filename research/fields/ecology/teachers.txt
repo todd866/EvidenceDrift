@@ -1,0 +1,20 @@
+fishing independence mentions / respondents / code sum 16 27 68
+mill independence mentions / respondents / code sum 0 29 37
+fish training independence mentions / respondents / code sum 19 27 76
+factory training independence mentions / respondents / code sum 0 34 73
+teacher mentions, father, explicitly named kin 26 12 18
+possible common rows if unique (0, 12)
+table | shares | difference pp | Fisher upper and probability-ordered two-sided
+6.2 exact trade 14/30 5/27 28.148 0.0234418 0.0287663
+6.2 include other factory 14/30 12/27 2.222 0.5391771 1.0000000
+6.7 stated 12/23 1/21 47.412 0.0005690 0.0007031
+6.7 omit choice 12/14 1/9 74.603 0.0007281 0.0007281
+6.7 possible gap pp assigning 9 and 12 choice responses -9.731 86.542
+6.7 minimum gap pp respecting two explicit factory exclusions -0.207
+common choice probability endpoints 47.412 29.400
+fishing fathers | stay exit enter | retention
+15 14 1 16 0.9333
+30 14 16 16 0.4667
+60 14 46 16 0.2333
+equal retention requires fishing/mill growth ratio 25/63
+1943 to 1970 local textile job ratio 0.2917
