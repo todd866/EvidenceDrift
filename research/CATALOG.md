@@ -126,6 +126,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How can a subgroup contain more cases than the whole trial pool?](fields/acute-response/VIL_SHIFT.md)
 * [Did younger adults have the same risk?](fields/acute-response/VIL_TRACE.md)
 * [Can the same trial results point in opposite directions in two clinics?](fields/acute-response/VORT_MIX.md)
+* [Does 20 mg improve functioning more than 10 mg?](fields/acute-response/VORT_POOL.md)
 * [How eight rows became eight randomized trials](fields/acute-response/WAN_PATH.md)
 * [Did 68 people leave the WRAP trial?](fields/acute-response/WRAP_EXIT.md)
 
