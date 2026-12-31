@@ -1,5 +1,7 @@
 # Did the people of a shellfish coast also hunt at a distance?
 
+[What disappears with the wooden shaft?](REFERENCE.md)
+
 > **Working reconstruction · open for review.** AI-assisted analysis of published aggregates and an approximate figure reading. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Klasies%20stone%20points). Individual point measurements linked to fracture observations would be especially useful.
 
 At Klasies River in South Africa, people left shellfish, animal bones and stoneworking debris in a shelter overlooking a changing coastal landscape. A household could have relied on the shore while some members followed game across the plain. Hunters passing through a place used by different shellfish collectors could leave much the same mixture. Both histories make room for skilled hunters on a productive coast.

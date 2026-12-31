@@ -2348,7 +2348,7 @@
         "doi:10.1007/s41982-024-00206-x",
         "doi:10.3389/feart.2022.1001370"
       ],
-      "sha256": "1012e23d8b637e81340f9ad7263259e035ba1923f79480e6d50c937300b11052"
+      "sha256": "54261a295e44a3e3c6c1f83eeb8a99a4a5867a024b30a6fe308710962cd6c210"
     },
     {
       "path": "fields/ecology/README.md",
@@ -2371,6 +2371,17 @@
         "pmid:35609205"
       ],
       "sha256": "1b546a5af5fb053ee5e91ef9109970a97c0ef2851cece3b7509f7d729a6be56a"
+    },
+    {
+      "path": "fields/ecology/REFERENCE.md",
+      "title": "What does a stone point lose when the shaft disappears?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s10816-023-09635-4",
+        "doi:10.1007/s41982-024-00206-x"
+      ],
+      "sha256": "1067f9ef4234bc057542bc0b665e6e8f29bf4e81f5902b0cc505b11cfad6607f"
     },
     {
       "path": "fields/ecology/RETURN.md",
