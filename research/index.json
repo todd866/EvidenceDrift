@@ -228,6 +228,24 @@
       "sha256": "1a4c14fd607e5b8b37f6d19bf9018eb0971c5c0abe52075bb68c62e6812ebb8b"
     },
     {
+      "path": "fields/acute-response/DBT_LINEAGE.md",
+      "title": "Can a defence mechanism tell us how long therapy should last?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s00787-025-02856-w",
+        "doi:10.1017/s0033291723003197",
+        "doi:10.1017/s135246582400016x",
+        "doi:10.1017/s1754470x23000211",
+        "doi:10.1080/10503307.2024.2334053",
+        "doi:10.1159/000525102",
+        "doi:10.1177/13591045231177374",
+        "doi:10.56712/latam.v7i4.6326",
+        "pmid:39470788"
+      ],
+      "sha256": "23e747ee100ca5067563a389c076e61b450e6caad9f97a00c4dd133732a87eb7"
+    },
+    {
       "path": "fields/acute-response/DBT_POOL.md",
       "title": "Which adolescents should be offered DBT-A?",
       "review": "open",

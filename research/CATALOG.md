@@ -26,6 +26,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many independent cohorts support the review of involuntary care?](fields/acute-response/COERCION_REVIEW.md)
 * [Did family relationships prevent later admissions?](fields/acute-response/CTI_MEDIATION.md)
 * [Did the benefit last after the worker left?](fields/acute-response/CTI_RETURN.md)
+* [Can a defence mechanism tell us how long therapy should last?](fields/acute-response/DBT_LINEAGE.md)
 * [Which adolescents should be offered DBT-A?](fields/acute-response/DBT_POOL.md)
 * [Who gets counted as back in work or education after DBT?](fields/acute-response/DBT_SERVICE.md)
 * [Does the strength-training result survive the shared control?](fields/acute-response/DEMO.md)
