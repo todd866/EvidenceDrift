@@ -4,6 +4,8 @@
 
 **Yes, in some configurations.** I projected the upper rim of each eye socket forward by up to four grid units. In 75 of 1,458 paired comparisons the skull then contacted a rigid rounded surface before a model eye where previously it had not. All 75 involved a surface approaching from above. No straight-on comparison changed order. These counts describe the simulation grid. They cannot estimate a percentage of injuries prevented.
 
+[Assault versus falls in orbital fracture series](ORBITAL.md)
+
 ## A mechanical prediction of the fighting hypothesis
 
 A projecting brow could protect vision by intercepting contact. This is a distinct mechanism from strengthening the bone itself. A rigid object can hit the brow first and still deform around it. The [sports impact experiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC1771996/) shows this problem even with balls much larger than the eye socket. [Orbital fracture experiments](https://pubmed.ncbi.nlm.nih.gov/12706141/) also distinguish loading through the eye from force transmitted by the rim. They involve the orbital floor and cannot establish how a larger upper rim changes injury risk.

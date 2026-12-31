@@ -1497,6 +1497,17 @@
       "sha256": "2d5ba985946118d5b513edd4f4cf2f4543e15d073fd82014a3c7ff831eec1bd4"
     },
     {
+      "path": "fields/face/ORBITAL.md",
+      "title": "What can orbital fractures tell us about fighting and eye protection?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11575742",
+        "pmc:pmc6834889"
+      ],
+      "sha256": "2e53d9b1ae15241f7133e4d55045b83c861cda5d1f1be1d632da65645ccae785"
+    },
+    {
       "path": "fields/face/README.md",
       "title": "What kinds of life shape a jaw?",
       "review": "open",
@@ -1527,7 +1538,7 @@
         "pmc:pmc1771996",
         "pmid:12706141"
       ],
-      "sha256": "e7efaa95575a8c2dae3b8ccacb68a8b3e703a60f56744e0437d30da39015f51c"
+      "sha256": "db2a0ebdfc83f3e99281e5826f39e8a4d0369165b7e23401a47f1e53777233f0"
     },
     {
       "path": "fields/face/ROLES.md",
