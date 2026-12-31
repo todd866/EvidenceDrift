@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20vault%20replication). An independent reading of the diagrams would be especially useful.
 
+[What does the UBE2O brow association measure?](PROFILE_BROW.md)
+
 A genetic association can repeat in a second population and still leave us unsure which part of the head it affects. In a [cranial vault study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10654897/), **20 of 30** lead markers replicated somewhere among their discovery regions. I count **14 of 30** in the particular region where each signal was strongest in discovery. That narrower question matters for accounts of why the human brow changed.
 
 ## What repeated

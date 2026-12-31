@@ -1967,6 +1967,17 @@
       "sha256": "ed3f8960c48826923981ef65b946afd69513e85721994e121f2c822e7045c180"
     },
     {
+      "path": "fields/face/PROFILE_BROW.md",
+      "title": "What does the UBE2O brow association measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/fsr/owad011",
+        "pmc:pmc10265972"
+      ],
+      "sha256": "0fd405b99d5332a579648b9b661826482c2b75dd1f063702aa3d0a25876f1684"
+    },
+    {
       "path": "fields/face/README.md",
       "title": "What kinds of life shape a jaw?",
       "review": "open",
@@ -1986,7 +1997,7 @@
         "pmc:pmc10654897",
         "pmid:35259542"
       ],
-      "sha256": "0c248440705e70f0c514344bfd879ceb75da5a2350cc122aa99296af2e2fc059"
+      "sha256": "803e9c49cca29ed86ce045f761a72947a60dbc1e14a7e76a36fc9fc7bdb07309"
     },
     {
       "path": "fields/face/RIM.md",
