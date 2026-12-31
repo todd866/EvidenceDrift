@@ -240,6 +240,23 @@
       "sha256": "ee65298356fca4f6ecc36094b86cfb9dc7045492ecd3050e56dde44f453d0d72"
     },
     {
+      "path": "fields/acute-response/COURSE_LINKS.md",
+      "title": "Can the evidence tell us whether a patient was offered human support?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.20701",
+        "doi:10.1002/wps.20906",
+        "pmc:pmc4539297",
+        "pmid:10965637",
+        "pmid:12527539",
+        "pmid:25089513",
+        "pmid:30006262",
+        "pmid:6372925"
+      ],
+      "sha256": "4eb8cd6c39aef6a33eed38e9eecdabc86fafd6c4e8d7a3eab4a039982d2d9bf6"
+    },
+    {
       "path": "fields/acute-response/CTI_MEDIATION.md",
       "title": "Did family relationships prevent later admissions?",
       "review": "open",
