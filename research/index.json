@@ -533,6 +533,17 @@
       "sha256": "8dc7d8a1b5a39a2dd0a34116e5f939f3b48c4b6a826b90bf2b7076b3977bcf3d"
     },
     {
+      "path": "fields/acute-response/GUIDED_POLICY.md",
+      "title": "How 78% reached a Medicare Advantage policy",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fpsyt.2024.1276410",
+        "pmid:31721487"
+      ],
+      "sha256": "454329657e630839094bc6a9c76ba30da6ddf0480c639aeacc07c8fff756c437"
+    },
+    {
       "path": "fields/acute-response/GUIDELINE.md",
       "title": "How much evidence for returning to work comes from people already absent?",
       "review": "open",

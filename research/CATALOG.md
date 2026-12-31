@@ -51,6 +51,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
 * [Can a six-point difference hide disagreement about a quarter of patients?](fields/acute-response/FIXED.md)
 * [How much does the extraction change the comparison?](fields/acute-response/GRISELDA.md)
+* [How 78% reached a Medicare Advantage policy](fields/acute-response/GUIDED_POLICY.md)
 * [How much evidence for returning to work comes from people already absent?](fields/acute-response/GUIDELINE.md)
 * [Did the same people recover, relapse and regain function?](fields/acute-response/HAP_FLOW.md)
 * [Which Helsinki patients support the return-to-work review?](fields/acute-response/HELSINKI.md)
