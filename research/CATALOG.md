@@ -245,6 +245,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who could still enter the forager sample?](fields/ecology/SELECTION.md)
 * [Which part of a coastal community would we find?](fields/ecology/SHELFAREA.md)
 * [When everyone needs the same shore](fields/ecology/SHOALS.md)
+* [Who gets remembered when a crew comes home?](fields/ecology/SKIPPERS.md)
 * [How wet was the inland alternative around 105,000 years ago?](fields/ecology/SPRINGS.md)
 * [How long did people stay at Blombos?](fields/ecology/STAYS.md)
 * [How could a fisherman value independence and take orders at sea?](fields/ecology/TEACHERS.md)
