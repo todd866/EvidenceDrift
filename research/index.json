@@ -2357,7 +2357,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "f50f468558374379bbcc6a8e1856253b23263ffd636174887f22d52eb682884f"
+      "sha256": "a25e2d6d420a4a37f5e79b66bf78d136ec1d97d87435c3c0d5b31f39585628db"
     },
     {
       "path": "fields/ecology/HEARTHS.md",
@@ -2537,6 +2537,14 @@
         "doi:10.1080/00438243.2023.2172072"
       ],
       "sha256": "4a555085a34e7d6c7b42380ea4272f2c0daaf6b9f9856ebd050640eb56be58c8"
+    },
+    {
+      "path": "fields/ecology/PARTNERS.md",
+      "title": "When several camps need the same partner",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "6ca498c06c56169c3b06e56944947a2446e555b5ec3dc0e73a1bee16df2a5705"
     },
     {
       "path": "fields/ecology/PILOTS.md",
