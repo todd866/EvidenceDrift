@@ -1582,6 +1582,17 @@
       "sha256": "66677d8312b3aa31be30929bb262bbb9b18665484f077c46b6619c208e7b7c12"
     },
     {
+      "path": "fields/acute-response/UGANDA_POLICY.md",
+      "title": "Can a clinic drop two sessions of group therapy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jama.289.23.3117",
+        "doi:10.1001/jamanetworkopen.2025.5242"
+      ],
+      "sha256": "18ed37d0b560cd90faa909f52d181e18fc4df9668481384d2cf6d615e17ea690"
+    },
+    {
       "path": "fields/acute-response/VASIUK.md",
       "title": "Which patients did the depression screen detect?",
       "review": "open",
