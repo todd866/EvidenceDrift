@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted exploratory reanalysis of published tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Matjes%20River%20lineages). Independent checks of dating, tissue history and the workbook count are welcome.
 
+[Follow-up — the dating history reproduces all three groups](FORECAST.md)
+
 **Eight people buried at Matjes River fall into three maternal branches. Grouping them by those branches gives the closest dietary resemblance of all 280 ways to divide the sample into groups of those sizes. Yet no two people in the same branch have overlapping published date intervals.**
 
 That combination changes the historical question. We cannot watch relatives sharing a meal here. We can ask whether people who came back to the same shelter centuries apart retained different ways of getting food. A family might teach its children to visit a particular stretch of shore. Another family could arrive from elsewhere with different techniques. Or people living in different centuries might simply have encountered different prey. The evidence has an unusually strong local pattern and very little power to choose among those histories.
