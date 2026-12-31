@@ -1,0 +1,70 @@
+1340 opposite side excluded 18
+1368 opposite side excluded 4
+1289 opposite side excluded 0
+1317 opposite side excluded 0
+atlas peak eye sum, relief, helped, worse, helped with higher peak reaction / spin / impulse, max angle, energy drift
+max static error fixed 7.9e-06 2.37e-05
+fixed 480.50781 10.66568 49 0 26 0 0 | 49 0 26 0 0 | 0.0 6.3e-06
+max static error slide 9.7e-06 2.18e-05
+slide 385.65305 9.21604 42 0 24 0 0 | 42 0 24 0 0 | 0.0 8.5e-06
+max refinement change eye force spin impulse 9.9e-06 4.33e-05 1.6e-06 7.7e-06
+pitch 383.46611 9.22382 42 0 24 42 0 | 42 0 24 42 0 | 0.0511 8.6e-06
+lever 10 paired median spin change 0.083567
+refinement sign class changes 0.0001 0 0 0 0
+fine improved with higher reaction / spin / impulse 42 24 42 0
+refinement sign class changes 0.001 1 0 0 0
+fine improved with higher reaction / spin / impulse 41 23 41 0
+compression median before after paired change, p10 p90 change among improved 2.578243 2.511732 -0.16664 -0.475582 -0.00975
+force median before after paired change, p10 p90 change among improved 3.761976 3.697514 0.013664 -0.492838 0.12934
+spin median before after paired change, p10 p90 change among improved 0.648022 0.727014 0.083567 0.011776 0.132228
+impulse median before after paired change, p10 p90 change among improved 5.226199 5.197747 -0.02907 -0.091218 -0.002922
+fine gain 9.22382
+spin up / down all 60 16
+light 327.66016 8.66742 41 0 23 39 2 | 40 0 22 38 1 | 0.06375 1.08e-05
+heavy 424.03557 9.86623 46 0 26 46 0 | 44 0 24 44 0 | 0.03509 7.5e-06
+level 385.84833 9.19082 42 0 24 41 1 | 42 0 24 41 1 | 0.03997 8.5e-06
+lever 0 paired median spin change 0.084586
+low 376.78843 9.20769 42 0 24 42 0 | 40 0 22 40 0 | 0.05897 8.6e-06
+lever 20 paired median spin change 0.072063
+above5 385.34572 9.15573 42 0 24 21 21 | 42 0 24 21 18 | 0.05038 8.4e-06
+lever -5 paired median spin change 0.000901
+above 383.72041 9.10894 42 0 24 16 26 | 42 0 24 15 24 | 0.0612 8.3e-06
+lever -10 paired median spin change -0.017647
+above15 381.00983 9.05137 42 0 24 10 32 | 42 0 24 10 28 | 0.07091 8.2e-06
+lever -15 paired median spin change -0.022784
+reverse 377.30486 8.98414 42 0 24 5 36 | 42 0 24 5 35 | 0.07942 8.2e-06
+lever -20 paired median spin change -0.079632
+matched 477.67267 10.6613 48 0 26 48 0 | 48 0 26 48 0 | 0.05955 8.9e-06
+CT1500 peak eye sum, relief, helped, worse, helped with higher peak reaction / spin / impulse, max angle, energy drift
+max static error fixed 9.6e-06 3.13e-05
+fixed 556.38069 6.35174 50 0 50 0 0 | 47 0 47 0 0 | 0.0 6.1e-06
+max static error slide 1.08e-05 3.01e-05
+slide 445.75153 4.98708 44 0 44 0 0 | 42 0 42 0 0 | 0.0 8.1e-06
+max refinement change eye force spin impulse 1.03e-05 3.05e-05 1.6e-06 7.7e-06
+pitch 443.51306 4.99266 43 0 43 43 0 | 42 0 42 42 0 | 0.03379 8.1e-06
+lever 10 paired median spin change 0.044163
+refinement sign class changes 0.0001 0 0 0 0
+fine improved with higher reaction / spin / impulse 43 43 43 0
+refinement sign class changes 0.001 0 0 0 0
+fine improved with higher reaction / spin / impulse 42 42 42 0
+compression median before after paired change, p10 p90 change among improved 3.160577 3.035098 -0.079178 -0.266176 -0.013241
+force median before after paired change, p10 p90 change among improved 3.583018 3.860622 0.14005 0.041882 0.364169
+spin median before after paired change, p10 p90 change among improved 0.529428 0.574807 0.044163 0.009199 0.098697
+impulse median before after paired change, p10 p90 change among improved 5.262321 5.249414 -0.012323 -0.035601 -0.002277
+fine gain 4.99266
+spin up / down all 45 0
+light 377.89321 4.2051 41 0 41 41 0 | 41 0 41 41 0 | 0.04584 1.06e-05
+heavy 491.05165 5.55669 46 0 46 46 0 | 44 0 44 43 0 | 0.02167 6.9e-06
+level 445.88101 4.97683 44 0 44 43 0 | 42 0 42 42 0 | 0.03785 8.1e-06
+lever 0 paired median spin change 0.047284
+low 435.99474 4.94149 42 0 42 42 0 | 42 0 42 42 0 | 0.05831 7.9e-06
+lever 20 paired median spin change 0.037883
+above5 445.04919 4.94407 44 0 44 7 35 | 42 0 42 7 30 | 0.04854 8.2e-06
+lever -5 paired median spin change -0.029035
+above 442.88666 4.8958 44 0 44 0 43 | 42 0 42 0 41 | 0.05828 8.3e-06
+lever -10 paired median spin change -0.047679
+above15 439.44003 4.8332 44 0 44 0 43 | 42 0 42 0 41 | 0.06698 8.2e-06
+lever -15 paired median spin change -0.046353
+reverse 434.78229 4.75778 43 0 43 0 43 | 42 0 42 0 42 | 0.07465 8.3e-06
+lever -20 paired median spin change -0.044142
+matched 553.72395 6.3406 50 0 50 50 0 | 47 0 47 47 0 | 0.03861 8.4e-06

@@ -1,5 +1,7 @@
 # Does the part of the brow that sticks out most do the most work?
 
+[What happens when the head can recoil and turn?](RECOIL.md)
+
 [How observers grade a brow](SCORES.md) · [One bridge or two arches?](ARCHES.md) · [Which blows remain dangerous?](TAILS.md)
 
 > **Working simulation · open for review.** AI-assisted comparison of two reconstructed surfaces. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20contact%20maps). Changes in shape and encounters are hypothetical. All distances, work, compression and reactions are model quantities.
