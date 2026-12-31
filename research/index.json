@@ -2973,7 +2973,7 @@
         "doi:10.1007/s00414-025-03568-1",
         "pmc:pmc5556850"
       ],
-      "sha256": "b858f28fe0463bec3ed9db4066053ce0729fac564203da13b07311885bb5be39"
+      "sha256": "9390e54ea87c29d022e8aad2731ccdddac8246838d3551fc9805e61d1917aafc"
     },
     {
       "path": "fields/face/ADVANCE.md",
@@ -3403,6 +3403,16 @@
         "pmc:pmc8159958"
       ],
       "sha256": "3d3c80fcd7f1a3434a53ab1f2530fdd504082281654853e22834e86cb75c4a03"
+    },
+    {
+      "path": "fields/face/SCORES.md",
+      "title": "Would the same brow look different in another collection?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s00414-024-03244-w"
+      ],
+      "sha256": "0a729842745b378f9e8877c775431bf977a6612f440bfc28083605aa37770213"
     },
     {
       "path": "fields/face/SOCIETY.md",

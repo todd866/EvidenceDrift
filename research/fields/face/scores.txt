@@ -1,0 +1,10 @@
+GL table BC (n = 209) same observer CT, between readers CT, bone vs CT 0.754 0.324 0.694
+AB AC BC counts by absolute score difference [(24, 20, 1, 0, 0), (30, 16, 0, 0, 0), (23, 22, 0, 0, 0)]
+45 (all agree, all different) [(16, 1)]
+44 (all agree, all different) [(15, 0), (15, 1), (16, 0), (16, 1), (17, 1)]
+43 (all agree, all different) [(14, 0), (14, 1), (15, 0), (15, 1), (16, 0), (16, 1), (17, 0), (17, 1)]
+GL (common, min and max crossing 3/4) [(43, 0, 29), (44, 0, 29), (45, 0, 29)]
+SM table BC (n = 217) same observer CT, between readers CT, bone vs CT 0.745 0.402 0.718
+AB AC BC counts by absolute score difference [(28, 17, 4, 1, 0), (32, 15, 2, 1, 0), (33, 14, 3, 0, 0)]
+50 (all agree, all different) [(22, 1), (23, 3), (24, 5), (25, 7), (26, 9)]
+SM (common, min and max crossing 3/4) [(50, 1, 28)]

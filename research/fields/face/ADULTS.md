@@ -1,5 +1,7 @@
 # Would the younger hunting party leave heavier brows?
 
+[Would another view change the brow grade?](SCORES.md)
+
 > **Working reconstruction · open for review.** AI-assisted reweighting of published skeletal scores. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Adult%20brow%20scores). Independent estimates of age and sex at actual burial sites would change this comparison most.
 
 [An Iglulik account](../ecology/RESERVES.md) describes younger men travelling inland to hunt caribou while older men often stayed near the coast or a fishing lake. That suggests a way to get different samples from one community. But does age alone give us the direction we would need to explain more prominent brows inland?
