@@ -1,0 +1,22 @@
+phase sum minus total mean, total SD minus sum of phase SDs
+swim 15 115
+football 0 248
+cycle 0 -195
+outcome sport | adjusted difference, max margin, own-baseline percentage point range
+TBLH BMC swim 71.0 95.5 4.101 4.22
+TBLH BMC football 61.0 104.0 3.871 4.009
+TBLH BMC cycle 138.0 110.5 5.553 5.688
+Leg BMC swim 46.0 37.0 5.45 5.7
+min SE, equal adverse offset at tie 12.155 448.21
+Leg BMC football 19.0 40.5 2.187 2.45
+min SE, equal adverse offset at tie 13.219 50.37
+Leg BMC cycle 61.0 42.5 4.862 5.138
+min SE, equal adverse offset at tie 13.797 424.82
+Arm BMC swim 4.0 15.0 1.586 2.357
+Arm BMC football -2.0 16.0 -1.23 -0.167
+Arm BMC cycle 9.0 17.0 0.444 1.383
+Bone stiffness swim 12.1 6.6 12.534 12.757
+Bone stiffness football 4.4 invalid 4.236 4.45
+Bone stiffness cycle 11.7 7.55 12.176 12.4
+swim minus football, max absolute z allowing rounding and nonpositive within-sport covariance
+27.0 1.6149

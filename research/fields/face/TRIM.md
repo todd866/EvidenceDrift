@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis and mechanics model. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Swimming%20and%20trim).
 
+[How land activity changed leg mineral gain in swimmers](JUMPS.md)
+
 A family can live from shellfish without everyone swimming. Even for a regular swimmer, the location of extra mass matters. A load near the feet tends to lower them. A load near the forehead pulls the other way. Both make it harder to float. For a diver the same extra weight can ease descent and make the return harder.
 
 **The strongest evidence here is for a cost of waist loading during surface swimming.** The step from that finding to selection for a smaller brow is particularly uncertain.
