@@ -1619,6 +1619,17 @@
       "sha256": "29b6c2c01b3a8381bf8db41fdd71592b7ff3920f6664fb5e8422a9c3b6ee918d"
     },
     {
+      "path": "fields/face/ATLAS.md",
+      "title": "Which blows can a projecting brow intercept?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/brv.12112",
+        "pmc:pmc2686534"
+      ],
+      "sha256": "7bdfd1bdb6b88d89fe1edc5b67c022f18d0b8db58713d9ba750a6ea3555784ed"
+    },
+    {
       "path": "fields/face/CALTRAUMA.md",
       "title": "Does resource scarcity predict the injuries a brow might prevent?",
       "review": "open",
@@ -1637,7 +1648,7 @@
         "doi:10.1111/brv.12112",
         "pmc:pmc1771996"
       ],
-      "sha256": "21c39c14cf99fe6b821ad5d11c997ace2a1a4e78bace7cee89d985a9703cd58e"
+      "sha256": "42ae698abbbd0c66c666b1501072940d67c2bb8994ddc3de9c940dbed72bf1e5"
     },
     {
       "path": "fields/face/DISPUTES.md",

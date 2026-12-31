@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted mechanical simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Compliant%20orbital%20contact). One CT, hypothetical eyes and uncalibrated springs. No injury predictions.
 
+[Contact with atlas eye surfaces](ATLAS.md)
+
 In a model where the striking surface can compress, a projecting brow can **reduce loading on the eye while increasing the total force on the face**. In one scenario, eye compression fell on 563 of 3,402 straight paths. Total reaction rose on 497 of those 563. Only 36 paths switched from positive eye compression to none.
 
 The [earlier geometry experiment](OFFSET.md) found 107 paths where projecting the upper orbital rim made bone intercept a rounded object before the eye. At the energy used above, **none of the 36 came from those 107**. In all 36, bone already intercepted the object. The projected rim let the contact surface store more energy before the object reached the eye.
