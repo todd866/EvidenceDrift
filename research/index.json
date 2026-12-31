@@ -2038,7 +2038,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "14a5b906fa7811ebd460c5600d390636dc625dc3e7ee450ddf726e90ae96606f"
+      "sha256": "645a3d3d142f32a87251705b5e298f197c1ba79037ed5d09230a28b2300fe2df"
     },
     {
       "path": "fields/ecology/CAMPS.md",
@@ -2398,6 +2398,16 @@
         "doi:10.1371/journal.pone.0338785.s010"
       ],
       "sha256": "8732d293bb46aa38a6cdd7ae3adab1e5c68f709af4bf66c2631ad5257224071d"
+    },
+    {
+      "path": "fields/ecology/OARS.md",
+      "title": "What did a boat change for the crew?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12189942"
+      ],
+      "sha256": "1da4a2326eb470e9648e7b567dd6b67e0f8a6ec803fa4b74a3ef02b9954bdd49"
     },
     {
       "path": "fields/ecology/OBSIDIAN.md",

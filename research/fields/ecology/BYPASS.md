@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted landscape analysis and hypothetical access rules. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20water%20access). The routes are modelled. No household, claim or water supply is inferred from a grid cell.
 
+[What did a boat change for the crew?](OARS.md)
+
 Imagine a family that has fallen out with the people who usually receive them near a landing. A relative offers another camp two kilometres away. The children can sleep there and the adults can still walk to the same stretch of shore. But both camps draw water from the same river. The value of that invitation depends on who can refuse access upstream, how far the family can carry water and whether the river still runs.
 
 **Local dependence and widely dispersed power can coexist on the same coast.** In a reconstruction of the southern Cape around 100,000 years ago, almost nine tenths of the reachable shore work area depends on a single modelled drainage outlet at a five-kilometre walking limit. Different stretches depend on different outlets. Removing the most consequential one disconnects just 5.2% of the region's reachable area.
