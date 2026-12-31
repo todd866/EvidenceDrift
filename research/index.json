@@ -1392,6 +1392,19 @@
       "sha256": "1c12a98c18c964ba960c4b6e46acf44afb84246b83196bd1670e272214d36a8e"
     },
     {
+      "path": "fields/acute-response/VORT_POOL.md",
+      "title": "Does 20 mg improve functioning more than 10 mg?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct01163266",
+        "nct:nct01255787",
+        "pmc:pmc5346512",
+        "pmid:26573817"
+      ],
+      "sha256": "9493607115b1e756aaec45033cc9c244a2799296e9de3f4724a9877c784f6f99"
+    },
+    {
       "path": "fields/acute-response/WAN_PATH.md",
       "title": "How eight rows became eight randomized trials",
       "review": "open",
