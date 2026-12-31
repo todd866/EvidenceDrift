@@ -1,5 +1,7 @@
 # What would the hunters leave if the wood disappeared?
 
+[Where could children keep learning through a drought?](REFUGE.md)
+
 > **Working reconstruction · open for review.** AI-assisted reanalysis of an inland lakeshore and a hypothetical recovery experiment. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Schoningen%20wood)
 
 A hunter brings a broken shaft back to the lake. Someone splits off a usable strip and works one end smooth. By evening the same piece of wood has served two purposes. A later excavation could recover a hunting implement, a small tool, both stages of the repair, or nothing. The people who knew how to do the second job might disappear from the story first.
