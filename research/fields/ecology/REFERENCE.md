@@ -1,5 +1,7 @@
 # What does a stone point lose when the shaft disappears?
 
+[What would the hunters leave if the wood disappeared?](WOODLAND.md)
+
 > **Working reconstruction · open for review.** AI-assisted comparison of two museum supplements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Spear%20reference%20sample). These are wooden spears. Their dimensions cannot calibrate a stone point directly.
 
 Imagine returning to a coastal shelter with a damaged hunting implement. The shaft could be kept, replaced or abandoned outside. A stone tip can enter the hearth debris while almost everything about the implement's balance and the skills needed to use it disappears.

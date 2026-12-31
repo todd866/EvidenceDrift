@@ -2381,7 +2381,7 @@
         "doi:10.1007/s10816-023-09635-4",
         "doi:10.1007/s41982-024-00206-x"
       ],
-      "sha256": "1067f9ef4234bc057542bc0b665e6e8f29bf4e81f5902b0cc505b11cfad6607f"
+      "sha256": "8da1894f92e7575d3d79bda43114fe87c4251c1c0aa110600db62a1c975a3dde"
     },
     {
       "path": "fields/ecology/RETURN.md",
@@ -2519,6 +2519,18 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "29d6309fbf88ec5c088cda93b4b4412c2ce35a4015f01f6a2ffc4dfa9e770e47"
+    },
+    {
+      "path": "fields/ecology/WOODLAND.md",
+      "title": "What would the hunters leave if the wood disappeared?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-022-24769-3",
+        "pmc:pmc11009636",
+        "pmc:pmc12063642"
+      ],
+      "sha256": "a91ba12491bc3342a5f5a097340f4e3f2e5cf92a74f2e97fdb04106c560ec2d0"
     },
     {
       "path": "fields/ecology/WORLDS.md",
