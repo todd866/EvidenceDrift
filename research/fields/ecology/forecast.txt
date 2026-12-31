@@ -1,0 +1,40 @@
+method, mean absolute C N, mean distance, rms distance, wins ties vs branch, range mean difference dropping one scored error
+mean 0.943 1.486 1.900 2.102 1 0 0.502 0.778
+linear 0.960 1.636 1.977 2.195 1 0 0.593 0.887
+nearest 1.550 1.012 2.015 2.040 0 2 0.611 0.848
+before during after 1.200 0.775 1.536 1.636 1 2 0.215 0.328
+middle 1.180 0.790 1.515 1.577 2 2 0.141 0.338
+regional highstand 0.940 1.444 1.838 2.070 1 0 0.431 0.684
+prior 0.725 1.275 1.552 1.847 2 3 0.134 0.374
+branch 0.875 0.787 1.273 1.406 0 8 0.000 0.000
+prior then middle 0.875 0.787 1.273 1.406 0 8 0.000 0.000
+chronological partitions | splits, total, no worse vs branch, best median worst mean error
+1 5 0 1.815 2.110 2.159
+2 6 0 1.536 2.218 2.602
+3 1 0 2.852 2.852 2.852
+prior C and period N 0.725 0.790 1.164
+period C and prior N 1.180 1.275 1.833
+exclude prior dates | number, MAE C N distance
+mean 5 0.720 1.820 1.984
+linear 5 1.038 2.841 3.059
+nearest 5 1.140 1.720 2.321
+before during after 5 1.065 0.970 1.607
+middle 5 0.960 1.040 1.539
+regional highstand 5 0.555 1.593 1.776
+prior 5 0.720 1.820 1.984
+branch 5 0.960 1.040 1.539
+prior then middle 5 0.960 1.040 1.539
+calendar window | whole intervals inside, centres inside, prior then window agrees, branch assignments changed
+4000 8000 3 3 0 1
+4000 7500 2 2 1 0
+4500 7000 2 2 1 0
+5000 7000 2 2 1 0
+5500 7000 1 2 1 0
+6000 7300 1 1 0 1
+Grave 1 | C N mean absolute errors, mean joint distance
+middle 1.650 2.050 2.839
+rest 1.650 1.350 2.205
+all 1.650 1.050 1.963
+four measurement ranges C N 3.1 3.6
+minimum conventional gap before and after 2x errors
+192.0 62.0

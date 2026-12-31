@@ -2248,6 +2248,16 @@
       "sha256": "a60e1b202cc053cfed103ff787a44edb6a9decfcfaf19d7b4581a3887d122516"
     },
     {
+      "path": "fields/ecology/FORECAST.md",
+      "title": "A dietary pattern that two histories predict equally well",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s0033822200056344"
+      ],
+      "sha256": "d89d38eb126b9d411d947a9a972e02b88f89a92e1bdb082e4f08d775ca551b96"
+    },
+    {
       "path": "fields/ecology/FRIENDS.md",
       "title": "Who would stand by an old work partner?",
       "review": "open",
@@ -2454,7 +2464,7 @@
       "sources": [
         "doi:10.1038/s41586-025-09811-4"
       ],
-      "sha256": "9e65d91c636f64daafe9cd05410f71d557b636b20a3477dc9e51335efa248f37"
+      "sha256": "1928c644f7f0ee000350248a0cef28be082b099b39a9d990524a85bd70aba9d5"
     },
     {
       "path": "fields/ecology/MIDSHAFTS.md",
