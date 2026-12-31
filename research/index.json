@@ -2160,6 +2160,25 @@
       "sha256": "d3fabdd8a241097ab74a20daaa191c9a068c41a29d4296fa982a3ca07ef94c6d"
     },
     {
+      "path": "fields/selection/SCREENMIX.md",
+      "title": "What did the eight depression screening studies test?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s13643-022-02022-2",
+        "pmc:pmc1494675",
+        "pmc:pmc3392291",
+        "pmc:pmc9328462",
+        "pmc:pmc9396828",
+        "pmid:10320115",
+        "pmid:10634337",
+        "pmid:10840264",
+        "pmid:26573817",
+        "pmid:28882876"
+      ],
+      "sha256": "ecc988a7ee52cd94c5d9f12031111016cd227560439202db36cf38ad3616dc11"
+    },
+    {
       "path": "fields/selection/SHAREDCUE.md",
       "title": "Can a hospital measure AI influence by asking clinicians?",
       "review": "open",

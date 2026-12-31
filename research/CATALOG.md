@@ -225,6 +225,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What reaches a prescriber when every trial is published?](fields/selection/ROLE_LABEL.md)
 * [Can the score improve when the available roles change?](fields/selection/ROLE_SHIFT.md)
 * [Can the choice of depression scale change a trial's apparent success?](fields/selection/SCALE.md)
+* [What did the eight depression screening studies test?](fields/selection/SCREENMIX.md)
 * [Can a hospital measure AI influence by asking clinicians?](fields/selection/SHAREDCUE.md)
 * [Could a researcher reproduce the SPOT comparison with the documented fields?](fields/selection/SPOT_FIELDS.md)
 * [Did the online programme harm the people who used it?](fields/selection/SPOT_UPTAKE.md)

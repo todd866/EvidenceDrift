@@ -41,3 +41,11 @@ if __name__ == '__main__':
     zero = wald(0,1353,0,990,.5)
     assert tuple(round(v,2) for v in zero[:3]) == (.73,.01,36.91)
     print('zero event half-cell correction',zero)
+    # Sensitivity scenario only. Equal risk r among unobserved people
+    # in both arms, with denominators allowed by the printed percentages.
+    from fractions import Fraction
+    for i,j in product(ni,nc):
+        r = Fraction(117*322-128*233, (322-i)*233-(233-j)*322)
+        assert 0 < r < 1
+        assert (128+r*(322-i))/322 == (117+r*(233-j))/233
+        print('equal-risk crossover', i, j, r, float(r))

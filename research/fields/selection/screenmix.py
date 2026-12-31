@@ -207,3 +207,13 @@ for label,group in [('combined',figure),('general',general),('remission',subset)
     retained = [r for r in group if r[0] not in {'Bergus','Jarjoura','Yawn'}]
     print(label,'retained',len(retained),sum(r[1] for r in retained),
           pool([(log(o),(log(hi/lo)/3.92)**2) for _,_,o,lo,hi in retained]))
+
+# Keep the other study estimates fixed. Do not replace adjusted effects
+# with odds ratios derived from uncertain raw denominators.
+for label, group in [('combined',figure),('postpartum',figure[9:15])]:
+    retained = [r for r in group if r[0] != 'Yawn']
+    assert len(retained) == len(group)-1
+    for variant, rows in [('with',group),('without',retained)]:
+        print(label,variant,'Yawn',sum(r[1] for r in rows),
+              pool([(log(o),(log(hi/lo)/3.92)**2) for _,_,o,lo,hi in rows]))
+assert all(r[0] != 'Yawn' for r in subset + data)
