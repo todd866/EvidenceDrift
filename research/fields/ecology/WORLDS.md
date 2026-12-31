@@ -1,5 +1,7 @@
 # Who could refuse the owner of the landing?
 
+[The harbour recovered. Who came back?](HARBOUR.md)
+
 > **Working reconstruction · open for review.** AI-assisted historical comparison and mathematical experiment. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Who%20could%20refuse). The opening histories are imagined. The numerical results describe what survives when we summarise ethnographic records.
 
 Imagine two families arriving at the same estuary a generation apart. The first can refuse the local owner's terms. They have cousins at the next inlet, a pilot willing to take them there and enough food to wait for good weather. The second family knows the same route. A marriage has joined the leading households at the two inlets. The pilot owes both households a favour. There is nowhere useful to go.

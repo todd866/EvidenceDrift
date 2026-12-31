@@ -1,0 +1,14 @@
+1968-72 average landings 109239.0
+year landings_index population_index exits entries net residual
+1971 94.71 98.64 170 142 -28 73
+1972 118.26 100.0 185 155 -30 102
+1973 28.23 92.51 563 74 -489 92
+1974 102.94 82.9 919 342 -577 67
+1975 103.52 83.37 419 408 -11 36
+1976 86.76 86.14 268 251 -17 164
+1977 144.52 87.08 244 257 13 37
+1974 relative to 1972 percent 87.05
+1973-75 exit and entry events 1901 824
+1972-75 population loss 882
+compatible tables and outside range 185406 1317 1995
+if dates align, minimum additions 435
