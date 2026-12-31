@@ -3190,7 +3190,7 @@
       "sources": [
         "doi:10.1038/srep45885"
       ],
-      "sha256": "bac14b015bd7c40abbcf34d1b2cd9f66d1d8f072fdcef82858ef0fd06faa6929"
+      "sha256": "c6abc9777863ed2c216cfb3a383d1357030e19099292fd74f8b348d21aba8b29"
     },
     {
       "path": "fields/face/DISPUTES.md",
@@ -3315,6 +3315,16 @@
         "pmc:pmc8703349"
       ],
       "sha256": "d0537cbb4f065687517e12604c3d0b7d0fc6a4726a76b292bf6cfb639d8f3fa3"
+    },
+    {
+      "path": "fields/face/MARGINS.md",
+      "title": "How much of the twin map does the brow model need?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/srep45885"
+      ],
+      "sha256": "14d5de9997c055a4f073bf5d3de4d449c0fb6c90f7740471b1cc2e2e6e16deab"
     },
     {
       "path": "fields/face/MILLING.md",

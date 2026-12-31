@@ -1,5 +1,7 @@
 # Does an inherited feature of the visible brow point to where bone could protect the eye?
 
+[Does a compact patch in the same place work as well?](MARGINS.md)
+
 > **Working comparison · open for review.** AI-assisted spatial analysis of published aggregate maps and two simulated surfaces. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20map%20alignment). The alignment across sources is approximate.
 
 A successful fisher might earn standing in a public contest and risk losing the sight needed for work. If extra bone helped protect the eye, could a study of inherited facial variation tell us where to look for it?
