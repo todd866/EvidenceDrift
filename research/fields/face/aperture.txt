@@ -1,0 +1,251 @@
+orbit cheek sum difference
+F 0 r slope -0.0705 -0.0832 sd 1.7260 2.0375 2.5758 2.7616
+F 1 r slope -0.1247 -0.1456 sd 1.6924 1.9756 2.4358 2.7570
+F 3 r slope -0.2592 -0.3156 sd 1.5609 1.9001 2.1234 2.7540
+F 4 r slope -0.2417 -0.2954 sd 1.5395 1.8812 2.1234 2.7035
+M 0 r slope -0.0145 -0.0175 sd 1.8219 2.1942 2.8315 2.8722
+M 1 r slope -0.0493 -0.0583 sd 1.8040 2.1325 2.7245 2.8603
+M 3 r slope -0.2301 -0.2724 sd 1.6641 1.9701 2.2676 2.8565
+M 4 r slope -0.2080 -0.2493 sd 1.6280 1.9514 2.2664 2.7893
+cast False means 33.6667 24.0000 57.6667 9.6667 30.7500 27.2500 58.0000 3.5000
+pair counts with taller orbit, shorter cheek, both, abs(sum gap)<=1, both and abs(sum gap)<=1
+10 11 9 3 3
+min max pair gaps 0.0000 -6.0000 -5.0000 2.0000 8.0000 0.0000 4.0000 12.0000
+0 gap 2.9167 -3.2500 -0.3333 6.1667 omit min max 1.0000 -4.5000 -2.0000 4.0000 4.0000 -2.1667 1.5000 7.8333
+1 gap 4.0013 -1.2749 2.7264 5.2761 omit min max 2.0784 -2.6185 1.0421 3.1146 5.1889 -0.0993 4.7026 7.0452
+3 gap 2.4409 -3.1424 -0.7015 5.5834 omit min max 0.4640 -4.1958 -2.6567 3.4392 3.7014 -1.9173 0.8784 7.3047
+4 gap 2.2126 -2.7886 -0.5760 5.0011 omit min max 0.3232 -4.2196 -2.6651 2.0604 3.5538 -0.8533 1.1585 6.9284
+cast True means 33.6667 23.6667 57.3333 10.0000 30.7500 27.2500 58.0000 3.5000
+pair counts with taller orbit, shorter cheek, both, abs(sum gap)<=1, both and abs(sum gap)<=1
+10 12 10 4 4
+min max pair gaps 0.0000 -6.0000 -5.0000 3.0000 8.0000 -1.0000 4.0000 12.0000
+0 gap 2.9167 -3.5833 -0.6667 6.5000 omit min max 1.0000 -4.5000 -2.5000 4.5000 4.0000 -2.6667 1.0000 7.8333
+1 gap 4.1793 -1.2839 2.8954 5.4633 omit min max 2.3455 -2.6185 1.0733 3.3953 5.4561 -0.1129 4.9561 7.0452
+3 gap 2.5077 -3.2849 -0.7772 5.7926 omit min max 0.5641 -4.4095 -2.7702 3.7530 3.7014 -2.1310 0.7649 7.3047
+4 gap 2.3260 -3.0034 -0.6773 5.3294 omit min max 0.4934 -4.5418 -2.8171 2.5529 3.5538 -1.1755 1.0065 6.9284
+series radius advance gap-expansion upper-allocation: baseline, edited, gains, losses (of 2401)
+1 20 0 0 0 0 0 0 0
+1 20 0 3 0 0 0 0 0
+1 20 0 3 1.5 0 0 0 0
+1 20 0 3 3 0 0 0 0
+1 20 1 0 0 0 0 0 0
+1 20 1 3 0 0 0 0 0
+1 20 1 3 1.5 0 0 0 0
+1 20 1 3 3 0 0 0 0
+1 20 2 0 0 0 0 0 0
+1 20 2 3 0 0 0 0 0
+1 20 2 3 1.5 0 0 0 0
+1 20 2 3 3 0 0 0 0
+1 20 4 0 0 0 228 228 0
+1 20 4 3 0 0 228 228 0
+1 20 4 3 1.5 0 153 153 0
+1 20 4 3 3 0 76 76 0
+compensating projection series radius eye aim mm 1 20 11 0 4.2495
+compensating projection series radius eye aim mm 1 20 11 6 1.7879
+compensating projection series radius eye aim mm 1 20 11 12 0.6464
+compensating projection series radius eye aim mm 1 20 12 0 5.2970
+compensating projection series radius eye aim mm 1 20 12 6 2.0400
+compensating projection series radius eye aim mm 1 20 12 12 0.8104
+compensating projection series radius eye aim mm 1 20 13 0 7.5539
+compensating projection series radius eye aim mm 1 20 13 6 2.3262
+compensating projection series radius eye aim mm 1 20 13 12 0.9816
+1 35 0 0 0 0 0 0 0
+1 35 0 3 0 0 0 0 0
+1 35 0 3 1.5 0 0 0 0
+1 35 0 3 3 0 0 0 0
+1 35 1 0 0 0 0 0 0
+1 35 1 3 0 0 0 0 0
+1 35 1 3 1.5 0 0 0 0
+1 35 1 3 3 0 0 0 0
+1 35 2 0 0 0 0 0 0
+1 35 2 3 0 0 0 0 0
+1 35 2 3 1.5 0 0 0 0
+1 35 2 3 3 0 0 0 0
+1 35 4 0 0 0 203 203 0
+1 35 4 3 0 0 203 203 0
+1 35 4 3 1.5 0 136 136 0
+1 35 4 3 3 0 68 68 0
+compensating projection series radius eye aim mm 1 35 11 0 1.5688
+compensating projection series radius eye aim mm 1 35 11 6 0.9150
+compensating projection series radius eye aim mm 1 35 11 12 0.3630
+compensating projection series radius eye aim mm 1 35 12 0 1.6955
+compensating projection series radius eye aim mm 1 35 12 6 1.0144
+compensating projection series radius eye aim mm 1 35 12 12 0.4511
+compensating projection series radius eye aim mm 1 35 13 0 1.8295
+compensating projection series radius eye aim mm 1 35 13 6 1.1170
+compensating projection series radius eye aim mm 1 35 13 12 0.5405
+1 60 0 0 0 0 0 0 0
+1 60 0 3 0 0 0 0 0
+1 60 0 3 1.5 0 0 0 0
+1 60 0 3 3 0 0 0 0
+1 60 1 0 0 0 0 0 0
+1 60 1 3 0 0 0 0 0
+1 60 1 3 1.5 0 0 0 0
+1 60 1 3 3 0 0 0 0
+1 60 2 0 0 0 0 0 0
+1 60 2 3 0 0 0 0 0
+1 60 2 3 1.5 0 0 0 0
+1 60 2 3 3 0 0 0 0
+1 60 4 0 0 0 127 127 0
+1 60 4 3 0 0 127 127 0
+1 60 4 3 1.5 0 71 71 0
+1 60 4 3 3 0 12 12 0
+compensating projection series radius eye aim mm 1 60 11 0 0.8415
+compensating projection series radius eye aim mm 1 60 11 6 0.5177
+compensating projection series radius eye aim mm 1 60 11 12 0.2106
+compensating projection series radius eye aim mm 1 60 12 0 0.8980
+compensating projection series radius eye aim mm 1 60 12 6 0.5702
+compensating projection series radius eye aim mm 1 60 12 12 0.2611
+compensating projection series radius eye aim mm 1 60 13 0 0.9554
+compensating projection series radius eye aim mm 1 60 13 6 0.6232
+compensating projection series radius eye aim mm 1 60 13 12 0.3118
+2 20 0 0 0 0 0 0 0
+2 20 0 3 0 0 0 0 0
+2 20 0 3 1.5 0 0 0 0
+2 20 0 3 3 0 0 0 0
+2 20 1 0 0 0 0 0 0
+2 20 1 3 0 0 0 0 0
+2 20 1 3 1.5 0 0 0 0
+2 20 1 3 3 0 0 0 0
+2 20 2 0 0 0 0 0 0
+2 20 2 3 0 0 0 0 0
+2 20 2 3 1.5 0 0 0 0
+2 20 2 3 3 0 0 0 0
+2 20 4 0 0 0 233 233 0
+2 20 4 3 0 0 233 233 0
+2 20 4 3 1.5 0 169 169 0
+2 20 4 3 3 0 100 100 0
+compensating projection series radius eye aim mm 2 20 11 0 3.2471
+compensating projection series radius eye aim mm 2 20 11 6 1.4349
+compensating projection series radius eye aim mm 2 20 11 12 0.3945
+compensating projection series radius eye aim mm 2 20 12 0 3.8116
+compensating projection series radius eye aim mm 2 20 12 6 1.6493
+compensating projection series radius eye aim mm 2 20 12 12 0.5506
+compensating projection series radius eye aim mm 2 20 13 0 4.6063
+compensating projection series radius eye aim mm 2 20 13 6 1.8853
+compensating projection series radius eye aim mm 2 20 13 12 0.7112
+2 35 0 0 0 0 0 0 0
+2 35 0 3 0 0 0 0 0
+2 35 0 3 1.5 0 0 0 0
+2 35 0 3 3 0 0 0 0
+2 35 1 0 0 0 0 0 0
+2 35 1 3 0 0 0 0 0
+2 35 1 3 1.5 0 0 0 0
+2 35 1 3 3 0 0 0 0
+2 35 2 0 0 0 0 0 0
+2 35 2 3 0 0 0 0 0
+2 35 2 3 1.5 0 0 0 0
+2 35 2 3 3 0 0 0 0
+2 35 4 0 0 0 151 151 0
+2 35 4 3 0 0 151 151 0
+2 35 4 3 1.5 0 101 101 0
+2 35 4 3 3 0 45 45 0
+compensating projection series radius eye aim mm 2 35 11 0 1.3788
+compensating projection series radius eye aim mm 2 35 11 6 0.7612
+compensating projection series radius eye aim mm 2 35 11 12 0.2237
+compensating projection series radius eye aim mm 2 35 12 0 1.4959
+compensating projection series radius eye aim mm 2 35 12 6 0.8566
+compensating projection series radius eye aim mm 2 35 12 12 0.3105
+compensating projection series radius eye aim mm 2 35 13 0 1.6187
+compensating projection series radius eye aim mm 2 35 13 6 0.9544
+compensating projection series radius eye aim mm 2 35 13 12 0.3981
+2 60 0 0 0 0 0 0 0
+2 60 0 3 0 0 0 0 0
+2 60 0 3 1.5 0 0 0 0
+2 60 0 3 3 0 0 0 0
+2 60 1 0 0 0 0 0 0
+2 60 1 3 0 0 0 0 0
+2 60 1 3 1.5 0 0 0 0
+2 60 1 3 3 0 0 0 0
+2 60 2 0 0 0 0 0 0
+2 60 2 3 0 0 0 0 0
+2 60 2 3 1.5 0 0 0 0
+2 60 2 3 3 0 0 0 0
+2 60 4 0 0 0 0 0 0
+2 60 4 3 0 0 0 0 0
+2 60 4 3 1.5 0 0 0 0
+2 60 4 3 3 0 0 0 0
+compensating projection series radius eye aim mm 2 60 11 0 0.7529
+compensating projection series radius eye aim mm 2 60 11 6 0.4346
+compensating projection series radius eye aim mm 2 60 11 12 0.1302
+compensating projection series radius eye aim mm 2 60 12 0 0.8081
+compensating projection series radius eye aim mm 2 60 12 6 0.4864
+compensating projection series radius eye aim mm 2 60 12 12 0.1804
+compensating projection series radius eye aim mm 2 60 13 0 0.8640
+compensating projection series radius eye aim mm 2 60 13 6 0.5386
+compensating projection series radius eye aim mm 2 60 13 12 0.2308
+n same-rank reverse-rank mean-all 15 29 -213 -61.4000
+n same-rank reverse-rank mean-all 12 144 -11 62.2500
+upper only n power radius advance up | net, previously first lost, loss vs forward alone, each min max
+15 1 20 1 1.5 (88, 458) (0, 5) (440, 573)
+15 1 20 1 3 (-316, -75) (196, 316) (837, 1124)
+15 1 20 2 1.5 (622, 1413) (0, 0) (574, 718)
+15 1 20 2 3 (94, 746) (0, 27) (1094, 1404)
+15 1 20 4 1.5 (2166, 3555) (0, 0) (868, 1020)
+15 1 20 4 3 (1292, 2630) (0, 0) (1654, 1993)
+15 1 35 1 1.5 (405, 849) (0, 0) (436, 556)
+15 1 35 1 3 (-11, 344) (44, 75) (844, 1083)
+15 1 35 2 1.5 (1327, 2247) (0, 0) (591, 727)
+15 1 35 2 3 (753, 1587) (0, 0) (1134, 1413)
+15 1 35 4 1.5 (3873, 5513) (0, 0) (929, 1089)
+15 1 35 4 3 (2943, 4512) (0, 0) (1784, 2119)
+15 1 60 1 1.5 (801, 1356) (0, 0) (462, 631)
+15 1 60 1 3 (350, 796) (0, 0) (906, 1211)
+15 1 60 2 1.5 (2271, 3425) (0, 0) (638, 856)
+15 1 60 2 3 (1653, 2662) (0, 0) (1248, 1647)
+15 1 60 4 1.5 (6107, 8406) (0, 0) (658, 1313)
+15 1 60 4 3 (5238, 7192) (0, 0) (1460, 2530)
+15 2 20 1 1.5 (185, 645) (0, 0) (443, 593)
+15 2 20 1 3 (-225, 72) (40, 229) (818, 1173)
+15 2 20 2 1.5 (915, 1800) (0, 0) (612, 767)
+15 2 20 2 3 (291, 1066) (0, 0) (1182, 1514)
+15 2 20 4 1.5 (2936, 4271) (0, 0) (958, 1117)
+15 2 20 4 3 (1914, 3244) (0, 0) (1847, 2188)
+15 2 35 1 1.5 (551, 1165) (0, 0) (433, 528)
+15 2 35 1 3 (127, 660) (0, 0) (808, 1037)
+15 2 35 2 1.5 (1783, 2873) (0, 0) (630, 775)
+15 2 35 2 3 (1135, 2175) (0, 0) (1221, 1490)
+15 2 35 4 1.5 (5090, 6755) (0, 0) (1042, 1197)
+15 2 35 4 3 (4052, 5650) (0, 0) (2009, 2307)
+15 2 60 1 1.5 (1009, 1808) (0, 0) (433, 529)
+15 2 60 1 3 (594, 1324) (0, 0) (818, 1032)
+15 2 60 2 1.5 (2998, 4403) (0, 0) (664, 830)
+15 2 60 2 3 (2297, 3627) (0, 0) (1304, 1611)
+15 2 60 4 1.5 (8189, 10422) (0, 0) (1210, 1441)
+15 2 60 4 3 (7026, 9093) (0, 0) (2338, 2774)
+12 1 20 1 1.5 (210, 357) (0, 0) (376, 443)
+12 1 20 1 3 (-174, -43) (148, 197) (750, 855)
+12 1 20 2 1.5 (809, 1149) (0, 0) (488, 536)
+12 1 20 2 3 (315, 646) (0, 3) (972, 1054)
+12 1 20 4 1.5 (2311, 2925) (0, 0) (724, 794)
+12 1 20 4 3 (1579, 2175) (0, 0) (1415, 1554)
+12 1 35 1 1.5 (447, 683) (0, 0) (383, 437)
+12 1 35 1 3 (58, 281) (38, 43) (761, 854)
+12 1 35 2 1.5 (1345, 1790) (0, 0) (505, 581)
+12 1 35 2 3 (852, 1257) (0, 0) (988, 1122)
+12 1 35 4 1.5 (3655, 4433) (0, 0) (758, 843)
+12 1 35 4 3 (2914, 3650) (0, 0) (1485, 1639)
+12 1 60 1 1.5 (784, 1021) (0, 0) (392, 489)
+12 1 60 1 3 (415, 577) (0, 0) (761, 935)
+12 1 60 2 1.5 (2180, 2689) (0, 0) (551, 642)
+12 1 60 2 3 (1652, 2105) (0, 0) (1071, 1234)
+12 1 60 4 1.5 (5474, 6672) (0, 0) (551, 1008)
+12 1 60 4 3 (4815, 5747) (0, 0) (1237, 1941)
+12 2 20 1 1.5 (342, 570) (0, 0) (403, 461)
+12 2 20 1 3 (-58, 153) (3, 87) (807, 894)
+12 2 20 2 1.5 (1146, 1554) (0, 0) (542, 580)
+12 2 20 2 3 (590, 998) (0, 0) (1083, 1144)
+12 2 20 4 1.5 (3049, 3654) (0, 0) (805, 882)
+12 2 20 4 3 (2225, 2828) (0, 0) (1568, 1722)
+12 2 35 1 1.5 (700, 1002) (0, 0) (374, 407)
+12 2 35 1 3 (331, 610) (0, 0) (712, 805)
+12 2 35 2 1.5 (1924, 2419) (0, 0) (540, 598)
+12 2 35 2 3 (1376, 1854) (0, 0) (1043, 1161)
+12 2 35 4 1.5 (4856, 5647) (0, 0) (857, 937)
+12 2 35 4 3 (4027, 4770) (0, 0) (1675, 1819)
+12 2 60 1 1.5 (1132, 1495) (0, 0) (337, 366)
+12 2 60 1 3 (788, 1146) (0, 0) (671, 722)
+12 2 60 2 1.5 (2926, 3585) (0, 0) (547, 616)
+12 2 60 2 3 (2387, 3010) (0, 0) (1075, 1195)
+12 2 60 4 1.5 (7462, 8576) (0, 0) (1015, 1147)
+12 2 60 4 3 (6500, 7523) (0, 0) (1970, 2205)
