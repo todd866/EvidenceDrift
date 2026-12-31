@@ -214,6 +214,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who would stand by an old work partner?](fields/ecology/FRIENDS.md)
 * [A larger face, but which part of the brow?](fields/ecology/FRONTAL.md)
 * [What kind of fight left a mark?](fields/ecology/FUEGIAN.md)
+* [What if the place of assembly was somebody's home?](fields/ecology/GATHER.md)
 * [Did people at Klasies River process giant buffalo as well as seals?](fields/ecology/GIANTPREY.md)
 * [A coast at 100,000 years ago and the severity of the last glaciation](fields/ecology/GLACIAL.md)
 * [Could herds stay on the exposed Agulhas Plain year-round?](fields/ecology/GRAZERS.md)
