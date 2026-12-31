@@ -4,11 +4,12 @@
 #include <cmath>
 #include <functional>
 #include <iostream>
+#include <string>
 #include <queue>
 #include <tuple>
 #include <vector>
 
-int main() {
+int main(int argc, char **argv) {
     int nr, nc;
     if (!std::cin.read(reinterpret_cast<char*>(&nr),sizeof nr) ||
         !std::cin.read(reinterpret_cast<char*>(&nc),sizeof nc) ||
@@ -58,5 +59,7 @@ int main() {
         area[parent[i]]+=area[i];
     }
     std::cout.write(reinterpret_cast<char*>(area.data()),n*sizeof(double));
+    if(argc==2 && std::string(argv[1])=="--parents")
+        std::cout.write(reinterpret_cast<char*>(parent.data()),n*sizeof(int));
     return std::cout ? 0 : 4;
 }

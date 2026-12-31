@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted terrain analysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20drainage%20and%20shore%20routes). Dated river deposits and evidence of salinity would change this reconstruction most.
 
+[Could a crew walk away from a powerful host?](BYPASS.md)
+
 Imagine a family that knows where to find water behind the dunes. The children learn to mend equipment there. A few adults go out early to gather food. They bring back what travels well. They may leave heavy waste and damaged gear beside the sea. Thousands of years later the water rises over the working ground. A researcher finds the camp and asks why people who seem to have spent so much time inland knew so much about the shore.
 
 **On the southern Cape around 100,000 years ago, a substantial part of a coastal economy could have operated from ground we can still walk on.** In one terrain model, about 113 square kilometres of potential shore work ground now under water lay within a five-kilometre walk of possible bases on surviving land. We have no measure of how much of that area anyone actually used.
