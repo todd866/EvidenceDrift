@@ -1,5 +1,7 @@
 # Did the people of a shellfish coast also hunt at a distance?
 
+[Who kept the fire going at Klasies River?](HEARTHS.md)
+
 [What disappears with the wooden shaft?](REFERENCE.md)
 
 > **Working reconstruction · open for review.** AI-assisted analysis of published aggregates and an approximate figure reading. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Klasies%20stone%20points). Individual point measurements linked to fracture observations would be especially useful.

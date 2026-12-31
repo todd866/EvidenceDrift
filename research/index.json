@@ -2213,6 +2213,17 @@
       "sha256": "1e9140e9e4184db97d6106a21cbe772f25ccdea60aba2736f5b8dd10b5326070"
     },
     {
+      "path": "fields/ecology/HEARTHS.md",
+      "title": "Who kept the fire going at Klasies River?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/gea.70005",
+        "pmid:31182202"
+      ],
+      "sha256": "70d3108f32e2a93b1c2c373c62bc656b06e7eb7ee0f13dd8c8dee469baf7eca1"
+    },
+    {
       "path": "fields/ecology/HIDES.md",
       "title": "Did people work carnivore skins beside the tools they left behind?",
       "review": "open",
@@ -2369,7 +2380,7 @@
         "doi:10.1007/s41982-024-00206-x",
         "doi:10.3389/feart.2022.1001370"
       ],
-      "sha256": "54261a295e44a3e3c6c1f83eeb8a99a4a5867a024b30a6fe308710962cd6c210"
+      "sha256": "25decf0a29fb3faef1683e7bfb91f5d2a2824cf57b026582e438a95b844103e1"
     },
     {
       "path": "fields/ecology/README.md",
