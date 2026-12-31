@@ -1,0 +1,68 @@
+all med 0 complete only 0 n 172 cells 999
+rows 45 1 orders, first DTLPFA
+cells 54 1 orders, first DTLPFA
+D without P, P without D 41 10
+all med 0 complete only 1 n 154 cells 924
+rows 41 2 orders, first DTLFPA
+cells 49 1 orders, first DTLPFA
+all med 1 complete only 0 n 172 cells 999
+rows 37 1 orders, first PDTLFA
+cells 40 1 orders, first PDTLFA
+north med 0 complete only 0 n 34 cells 204
+rows 1 12 orders, first DLTFAP
+cells 1 4 orders, first DLTFAP
+D without P, P without D 3 0
+north med 0 complete only 1 n 34 cells 204
+rows 1 12 orders, first DLTFAP
+cells 1 4 orders, first DLTFAP
+north med 1 complete only 0 n 34 cells 204
+rows 0 2 orders, first PDLTFA
+cells 0 2 orders, first PDLTFA
+California med 0 complete only 0 n 55 cells 319
+rows 15 5 orders, first DLTPFA
+cells 16 1 orders, first TDLPFA
+D without P, P without D 10 5
+California med 0 complete only 1 n 46 cells 276
+rows 15 6 orders, first DLTPFA
+cells 16 1 orders, first TDLPFA
+California med 1 complete only 0 n 55 cells 319
+rows 8 2 orders, first PDTLFA
+cells 8 1 orders, first PTDLFA
+both med 0 complete only 0 n 89 cells 523
+rows 18 3 orders, first DLTPFA
+cells 19 1 orders, first TDLPFA
+D without P, P without D 13 5
+both med 0 complete only 1 n 80 cells 480
+rows 17 4 orders, first DLTFPA
+cells 19 2 orders, first TDLFPA
+both med 1 complete only 0 n 89 cells 523
+rows 9 2 orders, first PDTLFA
+cells 9 1 orders, first PTDLFA
+both owned med 0 complete only 0 n 60 cells 356
+rows 6 2 orders, first DLTFPA
+cells 6 2 orders, first DLTFPA
+D without P, P without D 11 1
+both owned med 0 complete only 1 n 56 cells 336
+rows 4 2 orders, first DLTFPA
+cells 4 2 orders, first DLTFPA
+both owned med 1 complete only 0 n 60 cells 356
+rows 1 2 orders, first PDLTFA
+cells 1 2 orders, first PDLTFA
+north
+settlement 1 owned and zero first five 0 N 1 352 0/1 353 1/1 361 1/1
+settlement 1 owned and zero first five 1 N 1 352 0/1 353 1/1 361 1/1
+settlement 2 owned and zero first five 0 N 32 352 13/18 353 29/29 361 18/30
+settlement 2 owned and zero first five 1 N 29 352 10/15 353 26/26 361 15/27
+settlement 3 owned and zero first five 0 N 1 352 0/0 353 1/1 361 0/1
+settlement 3 owned and zero first five 1 N 0 352 0/0 353 0/0 361 0/0
+California
+settlement 1 owned and zero first five 0 N 2 352 1/1 353 1/2 361 0/2
+settlement 1 owned and zero first five 1 N 0 352 0/0 353 0/0 361 0/0
+settlement 2 owned and zero first five 0 N 26 352 1/9 353 22/22 361 2/22
+settlement 2 owned and zero first five 1 N 8 352 1/4 353 8/8 361 0/5
+settlement 3 owned and zero first five 0 N 22 352 0/4 353 19/22 361 4/17
+settlement 3 owned and zero first five 1 N 0 352 0/0 353 0/0 361 0/0
+shared form 8 frequent, missing, total 0 1 1
+shared form 8 frequent, missing, total 0 0 3
+shared form 10 frequent, missing, total 1 1 5
+shared form 10 frequent, missing, total 0 0 2

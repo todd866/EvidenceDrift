@@ -162,6 +162,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 * [What disappeared when shell deposits thinned at Blombos?](fields/ecology/BLOMBOS.md)
 * [Does a richer shore explain dense occupation?](fields/ecology/COAST.md)
+* [Could people settle disputes at home and still raid their neighbours?](fields/ecology/COUNCILS.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)
 * [A coast at 100,000 years ago and the severity of the last glaciation](fields/ecology/GLACIAL.md)
 * [Could herds stay on the exposed Agulhas Plain year-round?](fields/ecology/GRAZERS.md)
