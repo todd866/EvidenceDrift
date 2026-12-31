@@ -397,6 +397,17 @@
       "sha256": "a8d355fb77b399a539187a734db5f01e83a53543915a4af0acd7be68cee20163"
     },
     {
+      "path": "fields/acute-response/DUTCH_COURSE.md",
+      "title": "Did the depression guideline compare the treatment sequence it describes?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.20701",
+        "doi:10.1002/wps.20906"
+      ],
+      "sha256": "c3c02c2d55eefacd1b50604fac91509bc8be91d1618a8c798df2058a9131e7a2"
+    },
+    {
       "path": "fields/acute-response/EARLY_COURSE.md",
       "title": "Did early improvement last in two adolescent depression trials?",
       "review": "open",
