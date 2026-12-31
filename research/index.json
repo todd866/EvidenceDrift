@@ -2067,7 +2067,7 @@
         "doi:10.1038/s41586-022-04430-9",
         "pmid:16794076"
       ],
-      "sha256": "c259d42bf6ecf5b98ba2236ffdb26902c207d89237387f018badb0278a372df4"
+      "sha256": "e95ef9756613710ced8607f01a4b5645433b5d010487b32a48e40a3ff1b4c3a5"
     },
     {
       "path": "fields/ecology/BLOMBOS.md",
@@ -2437,6 +2437,16 @@
         "pmc:pmc8478944"
       ],
       "sha256": "e5adcb0f6df5fe731c2b2e2ac0e45ac18a69d1c98038c94c96681ee9a5327401"
+    },
+    {
+      "path": "fields/ecology/HIGHLANDS.md",
+      "title": "When could we see both the travellers and the gifts?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-022-04430-9"
+      ],
+      "sha256": "86bb12fb8c90f4afa2daaa4efa5781c56bf021487958af9fed72e6d96ddd402d"
     },
     {
       "path": "fields/ecology/HOSTS.md",

@@ -1,5 +1,7 @@
 # Did a shared style travel farther than the people who made it?
 
+[When could we see both the travellers and the gifts?](HIGHLANDS.md)
+
 > **Working reconstruction · open for review.** AI-assisted comparison of published measurements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=African%20bead%20networks). A dated production sequence between the sampled sites would be especially informative.
 
 **I would reconstruct long chains of relationships with strong local preferences.** A family visiting the coast could take home a shell. Its neighbours could copy a way of wearing it with materials available inland. A visitor might be recognised by a small difference in design even when both communities knew how to make the same object. Under that history, contact and regional distinctiveness can grow together.

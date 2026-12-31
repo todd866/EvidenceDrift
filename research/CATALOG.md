@@ -234,6 +234,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the sea provide more when the land provided less?](fields/ecology/HARVEST.md)
 * [Who kept the fire going at Klasies River?](fields/ecology/HEARTHS.md)
 * [Did people work carnivore skins beside the tools they left behind?](fields/ecology/HIDES.md)
+* [When could we see both the travellers and the gifts?](fields/ecology/HIGHLANDS.md)
 * [Could you inherit a place to go?](fields/ecology/HOSTS.md)
 * [What could a coastal camp do that an inland camp could not?](fields/ecology/INLAND.md)
 * [Did marine fish reach inland Timor alongside the people whose teeth were tested?](fields/ecology/INLANDFISH.md)
