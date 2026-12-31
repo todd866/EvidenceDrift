@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis of published aggregates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20profile%20association). Independent checks against the original association output would help resolve a separate eyelid discrepancy.
 
+[Does a projecting brow come with a square chin?](CANDELA.md)
+
 **The marker rs453116 near or in UBE2O is a candidate for a difference in facial profile.** A simple allele-count fit explains about **0.70%** of the variation in the published brow measure among those tabulated. It remains unknown whether the signal involves the bony arch above the eye.
 
 The [study](https://doi.org/10.1093/fsr/owad011) examined photographs of 4,179 Korean adults. [Supplement S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC10265972.1/supplementary_table_s1_owad011.xlsx) lists trait 25 as the horizontal separation of two profile landmarks, o and n. Height and angle have separate entries. Either endpoint can move, and both are on the visible surface. A change at the nasal root, overlying tissue or head orientation can alter such a distance. [Projection at the upper orbital rim](JOINT.md) is a different mechanical quantity.

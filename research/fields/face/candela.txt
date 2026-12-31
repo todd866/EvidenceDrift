@@ -1,0 +1,29 @@
+Pair, original, sex partial, rounding envelope
+Forehead profile Brow ridge protrusion 0.57 0.4023 (0.38408, 0.42074)
+Same-sample covariate scenario at printed values (0.38963, 0.43205)
+Brow ridge protrusion Cheekbone protrusion -0.1 0.0641 (0.05157, 0.0768)
+Same-sample covariate scenario at printed values (0.03854, 0.09316)
+Brow ridge protrusion Chin shape 0.08 0.0389 (0.02782, 0.04998)
+Same-sample covariate scenario at printed values (0.01741, 0.06207)
+Brow ridge protrusion Chin protrusion -0.01 0.0506 (0.03958, 0.06187)
+Same-sample covariate scenario at printed values (0.02067, 0.08398)
+Chin shape Chin protrusion 0.04 0.0467 (0.04085, 0.05261)
+Same-sample covariate scenario at printed values (0.01718, 0.07929)
+Cheekbone protrusion Chin protrusion 0.05 0.0318 (0.02494, 0.03869)
+Same-sample covariate scenario at printed values (-0.00493, 0.07103)
+Trait, SNP heritability and SE, covariate and extra R2 in %, extra % of residual
+Forehead profile 0.28 0.06 23.6 0.29 0.38
+Brow ridge protrusion 0.44 0.06 39.81 0.46 0.764
+Cheekbone protrusion 0.28 0.05 8.75 0.09 0.099
+Chin shape 0.31 0.06 2.77 0.14 0.144
+Chin protrusion 0.22 0.05 4.83 0.36 0.378
+Brow individual increments [0.01, 0.02, 0.02, 0.22, 0.24, 0.0, 0.0]
+Brow repeat ratings and inter-rater ICC [0.77, 0.78, 0.69]
+Brow correlation Age 0.06
+Brow correlation BMI 0.17
+Brow correlation African anc. -0.01
+Brow correlation European anc. 0.02
+Brow correlation American anc. -0.02
+rs2235371 0.0019 0.0269 across 15 0.4035
+Combined score raw, adjusted [9.91e-07, 0.079]
+Table 1 replication ['rs12644248', 'rs1852985', 'rs17640804', 'rs927833']
