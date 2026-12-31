@@ -1,0 +1,21 @@
+pairs total arch larger equal smaller scaled larger midline larger
+Howell 2524 labels 30
+exact width and sum pairs, different, >=2, maximum 653 351 50 3
+window 5 counts 9 251
+arch mean gap limits 0.034 4.111
+all 2259 2000 187 72 2188 2192
+sex 1665 1446 155 64 1611 1619
+sex+label 105 92 11 2 103 103
+sex+label+width 5 5 0 0 5 5
+window 10 counts 14 472
+arch mean gap limits -0.709 4.521
+all 6608 5876 554 178 6419 6492
+sex 4996 4359 474 163 4850 4918
+sex+label 289 262 23 4 284 285
+sex+label+width 17 16 1 0 16 17
+window 15 counts 25 706
+arch mean gap limits -1.342 4.855
+all 17650 15567 1555 528 17074 16098
+sex 12344 10775 1148 421 11911 11124
+sex+label 636 577 48 11 626 553
+sex+label+width 39 38 1 0 38 34

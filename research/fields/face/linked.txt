@@ -1,0 +1,24 @@
+two formats checked, 524 entries each
+published subset means 164.6 97.475
+Skhul V cast False SOS GLS XFB scaled_arch scaled_midline index
+early 13.000 8.667 121.333 107.547 71.749 179.296
+late 8.000 5.500 126.500 63.335 43.515 106.850
+difference 5.000 3.167 -5.167 44.212 28.234 72.446
+omit one minimum 4.000 2.333 -7.000 37.010 21.005 58.646
+omit one maximum 6.500 3.667 -2.500 57.986 32.700 90.094
+omit one each minimum 3.333 1.667 -8.167 31.898 14.500 47.030
+omit one each maximum 7.167 4.000 -1.333 63.974 36.574 100.548
+absolute gaps at least observed / 35 2 3 7 2 2 2
+early larger /12 11 12 1 11 12 12
+early tied /12 1 0 2 0 0 0
+Skhul V cast True SOS GLS XFB scaled_arch scaled_midline index
+early 13.000 9.000 121.000 107.897 74.898 182.794
+late 8.000 5.500 126.500 63.335 43.515 106.850
+difference 5.000 3.500 -5.500 44.562 31.383 75.945
+omit one minimum 4.000 2.500 -7.500 37.535 21.005 58.646
+omit one maximum 6.500 4.000 -2.500 58.510 36.832 95.342
+omit one each minimum 3.333 1.667 -8.667 32.423 14.500 47.030
+omit one each maximum 7.167 4.500 -1.333 64.499 41.297 105.796
+absolute gaps at least observed / 35 2 3 7 2 1 1
+early larger /12 11 12 1 11 12 12
+early tied /12 1 0 2 0 0 0
