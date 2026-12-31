@@ -2031,6 +2031,16 @@
       "sha256": "2d5ba985946118d5b513edd4f4cf2f4543e15d073fd82014a3c7ff831eec1bd4"
     },
     {
+      "path": "fields/face/LINKED.md",
+      "title": "Did the arch over the eye itself change in the fossil comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1086/677209"
+      ],
+      "sha256": "cf369b1184825dbf1be2726f8d6106b86d8629fe6a5096383d1624fc66678156"
+    },
+    {
       "path": "fields/face/LOBES.md",
       "title": "Does rotating a pair of rounded contacts change the value of a brow?",
       "review": "open",
@@ -2039,7 +2049,7 @@
         "doi:10.1111/brv.12112",
         "pmc:pmc8703349"
       ],
-      "sha256": "91144d24f2c8280d1ea9d92ee43faee6220b92dd17ce84d040212d7cf3842f45"
+      "sha256": "e3fb9c848b5cf46632e5b2645fb4058ee091012cf7efcf861b20d211c19468f3"
     },
     {
       "path": "fields/face/OFFSET.md",

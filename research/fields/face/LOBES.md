@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Linked%20contact). One edited anatomy. No injury estimates.
 
+[What changed in seven fossil brows?](LINKED.md)
+
 **Turning the same pair of rounded contacts upright increased the number of paths compressing a model eye from 60 to 90 out of 126. Extra brow projection then prevented compression on 16 paths, up from four with the horizontal pair.** The direction of travel, midpoint of aim and input energy stayed fixed within each comparison.
 
 The [fighting hypothesis](https://doi.org/10.1111/brv.12112) raises a question about the shape of the striking object. [Measurements of pressure during boxing](https://pmc.ncbi.nlm.nih.gov/articles/PMC8703349/) show how the centre of pressure can move during a punch. Two linked rounded lobes let us isolate the effect of orientation. Their spacing and radii are experimental choices. A real fist can roll and the fingers can move relative to one another.
