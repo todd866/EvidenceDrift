@@ -1612,6 +1612,17 @@
       "sha256": "cce63b4392ac6c73b23e9d104356b18476e78dd427337bd4ae443a24cde6305d"
     },
     {
+      "path": "fields/face/COMPLIANT.md",
+      "title": "What happens after a blow meets the brow?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/brv.12112",
+        "pmc:pmc1771996"
+      ],
+      "sha256": "21c39c14cf99fe6b821ad5d11c997ace2a1a4e78bace7cee89d985a9703cd58e"
+    },
+    {
       "path": "fields/face/DISPUTES.md",
       "title": "Who uses force when other people settle a dispute?",
       "review": "open",
@@ -1655,7 +1666,7 @@
       "sources": [
         "pmc:pmc8664317"
       ],
-      "sha256": "b21066ca64a4f721951463dea31b0a197906260eeb3adf4d53f5130121637c3b"
+      "sha256": "1d19057621eccb21b90782ae4589a46542cf3b1ffe0ec7f548e3ca6c8205a865"
     },
     {
       "path": "fields/face/ORBITAL.md",

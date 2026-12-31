@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Off-centre%20contact). One CT, hypothetical eyes, rigid contact.
 
+[What happens when the contact surface compresses?](COMPLIANT.md)
+
 **Yes, when the path passes high enough.** Our [first experiment](RIM.md) aimed every probe through the eye centre. On that grid only approaches from above gained bone-first contact from a more prominent upper rim. Allowing parallel paths that miss the centre changes the interpretation. Even a horizontal blow can reach bone first after the rim moves forward.
 
 ## Same direction, different height
