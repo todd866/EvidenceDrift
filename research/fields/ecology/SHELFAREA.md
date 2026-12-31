@@ -1,5 +1,7 @@
 # Which part of a coastal community would we find?
 
+[How far was the shore from Blombos at the same water levels?](TRANSECT.md)
+
 > **Working reconstruction · open for review.** AI-assisted calculation using modern relief and a global sea-level record. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20shelf%20area). This is a landscape scenario. It does not locate settlements.
 
 Imagine a party working beside the water and taking food uphill to a hearth. Someone repairs equipment at the water's edge. Children learn how to open the catch by the fire. The shell and charcoal could survive on land while the ground where the equipment was used now lies beneath the sea. One household could leave us a record dominated by its work away from the water.
