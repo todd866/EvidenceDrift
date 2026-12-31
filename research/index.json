@@ -1939,6 +1939,14 @@
       "sha256": "e9f84a3ac34b7583b52cb0937de71b571aa7820355373c73e7a410a1f9430bbe"
     },
     {
+      "path": "fields/diversity/SOUTH.md",
+      "title": "Could the same ancestry persist as coastal communities changed?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "4ff139459f5345b637dfdc3508a318e2aca9e191c8ee6b50b6b9d5f3c0dd7bb4"
+    },
+    {
       "path": "fields/diversity/SUNDA.md",
       "title": "What did people take with them when Sundaland drowned?",
       "review": "open",
@@ -2446,7 +2454,7 @@
       "sources": [
         "doi:10.1038/s41586-022-04430-9"
       ],
-      "sha256": "86bb12fb8c90f4afa2daaa4efa5781c56bf021487958af9fed72e6d96ddd402d"
+      "sha256": "905661c38889560189f7dcda3ef7e44dc540d2c813dae8ea3b0800c04a1d6071"
     },
     {
       "path": "fields/ecology/HOSTS.md",

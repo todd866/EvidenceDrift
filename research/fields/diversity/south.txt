@@ -1,0 +1,34 @@
+Table 1 | Cape shore / rest | entirely >2ka | smallest gap (yr) | maximum disjoint overlaps at offsets 0 200 400 600
+all [11, 17] [10, 0] 0 1 1 2 2
+no Tobias [11, 14] [10, 0] 0 1 1 2 2
+>=1x [6, 3] [6, 0] 215 0 0 1 2
+diploid [5, 1] [5, 0] 575 0 0 0 1
+Table 15 max absolute difference from arithmetic mean (years), divergence and sd 0.0 0.0
+within seven divergence range, sd range, median absolute J1-J2 difference (yr) 5841 119021 48333 83935 52435
+units | n | mean cross, mean shore, difference (yr) | labels >= observed
+all 7 94892 69342 25551 2
+new 6 92502 57494 35008 1
+sites omit none 5 91824 81758 10066 2
+sites omit Ballito Bay 4 86818 65020 21798 1
+sites omit Cape St Francis 4 93300 85989 7311 2
+sites omit Gr. Brak Riv. Cave 4 98423 82215 16208 2
+sites omit Matjes River 4 88756 93810 -5053 2
+SI Fig 5 | Matjes then recent comparison set | mean plotted f4 x1000, intervals below/above zero
+Shum +0.25 0/0 -0.97 1/0
+Yoruba -1.48 2/0 -1.89 2/0
+Mandenka -1.82 3/0 -1.90 2/0
+Bantu -1.07 1/0 -1.16 1/0
+Mbuti -0.63 0/0 -3.90 3/0
+Biaka -1.03 2/0 -3.47 3/0
+Amhara +1.30 0/1 +3.78 0/3
+Gumuz +0.02 0/0 +0.43 0/0
+Dinka -1.01 1/0 -0.35 1/0
+Hadza +7.85 0/3 +8.48 0/2
+Malawi +5.89 0/3 +4.41 0/0
+closest interval endpoint to zero 3.59e-06
+endpoint within 1e-05 of zero ['Mandenka']
+endpoint within 5e-05 of zero ['Mandenka', 'Biaka', 'Amhara']
+Reference sensitivity: number, positive, min, median, max (model years)
+omit None 19 15 -13929 10237 33398
+omit Matjes River 19 8 -24447 -2527 14073
+One Matjes genome at a time: positive, min, mean, max 3 5884 10066 13109

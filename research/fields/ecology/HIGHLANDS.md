@@ -1,6 +1,6 @@
 # When could we see both the travellers and the gifts?
 
-[Bead styles](BEADS.md) · [Southern African ancestry](../diversity/OAKFLOW.md) · [The people who kept teaching](../diversity/WITNESSES.md)
+[Bead styles](BEADS.md) · [Southern African ancestry](../diversity/SOUTH.md) · [The people who kept teaching](../diversity/WITNESSES.md)
 
 > **Working reconstruction · open for review.** AI-assisted comparison of two published records. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Lesotho%20bead%20chronology). No genetic data were linked to artefacts or people in Lesotho.
 
