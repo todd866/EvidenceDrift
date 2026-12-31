@@ -240,6 +240,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How far out did the fishers of eastern Timor have to go?](fields/ecology/TUNA.md)
 * [What can one early tooth tell us about the first fishers of Timor?](fields/ecology/WALLACEA.md)
 * [Who could use the water after people arrived?](fields/ecology/WATERHOLE.md)
+* [What would the hunters leave if the wood disappeared?](fields/ecology/WOODLAND.md)
 * [Who could refuse the owner of the landing?](fields/ecology/WORLDS.md)
 * [Did children at the shell mound grow up eating alike?](fields/ecology/YOSHIGO.md)
 * [How quickly did people build up the shell deposit at Ysterfontein?](fields/ecology/YSTER.md)
