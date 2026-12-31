@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted comparison of the cord report, later dating study and IntCal20. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Maras%20cord%20chronology). An independent check of the event model and the inputs for the level 4.1 test would help.
 
+[What would a fishing line tell us about travel at sea?](TUNA.md)
+
 **About 42,000 years ago is a reasonable shorthand for the modelled context of the cord.** The object itself has no direct date in these studies. Four radiocarbon measurements from its level give four separate calendar ranges. Even setting aside the possible intrusion discussed by the dating team, the remaining ranges require at least 1,130 years between the extreme dates if each falls inside its printed range.
 
 ## What survives of the skill

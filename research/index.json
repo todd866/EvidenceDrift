@@ -2045,7 +2045,7 @@
         "doi:10.1038/s41598-020-61839-w",
         "doi:10.1038/s41598-024-69380-w"
       ],
-      "sha256": "a5936128e0d80b9f5909f95edb86556b0b73c55093d4c025bf3e38ff9824eb2c"
+      "sha256": "12a7b676dc1e49d3bc450ee42c98c52102a469647d2565fd814beb40792c643f"
     },
     {
       "path": "fields/ecology/MIDSHAFTS.md",
@@ -2135,6 +2135,18 @@
         "pmid:21998386"
       ],
       "sha256": "b3f566434503b733314244815380957d80cb72c7578d5d3500436ccf5f350fe9"
+    },
+    {
+      "path": "fields/ecology/TUNA.md",
+      "title": "How far out did the fishers of eastern Timor have to go?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2512066123",
+        "doi:10.1080/00438243.2023.2192518",
+        "doi:10.1126/science.1207703"
+      ],
+      "sha256": "2119b884e3a23a5810c88e22ee1e231b17640137ce6c2793bddf8ad12860c6bc"
     },
     {
       "path": "fields/ecology/YSTER.md",
