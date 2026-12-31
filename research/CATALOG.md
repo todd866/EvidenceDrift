@@ -189,6 +189,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 ## fields/ecology
 
 * [Who gets taught when the boats move?](fields/ecology/APPRENTICES.md)
+* [Who could eat at the next landing?](fields/ecology/BAY.md)
 * [Did a shared style travel farther than the people who made it?](fields/ecology/BEADS.md)
 * [What disappeared when shell deposits thinned at Blombos?](fields/ecology/BLOMBOS.md)
 * [Did Neanderthals rely more on seafood as the shore moved?](fields/ecology/BRAVA.md)

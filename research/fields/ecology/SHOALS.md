@@ -1,5 +1,7 @@
 # When everyone needs the same shore
 
+[Who could eat at the next landing?](BAY.md)
+
 > **Working reconstruction · open for review.** AI-assisted comparison of modern observations and an imagined system of visiting rights. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20shoals)
 
 Imagine seventeen parties arriving in the same season. There are fish off the coast. The landing has room for five parties. Whose children eat there this year?

@@ -1,0 +1,26 @@
+n sum sumsq centred numerator in tenths 17 2207 301503 254702
+n sum sumsq centred numerator in tenths 19 2469 336163 291136
+n mean sd 17 15.524 1.711 19 12.995 2.918 gap and pooled t 2.529 3.122
+greater equal lower 242 5 76
+minimum errors over single cut (above -> Robberg) 10
+minimum gap after deleting k high Robberg and k low Matjes
+2.011 1.648 1.282 0.93 0.546 0.117
+n mean sd 16 15.631 1.707 17 12.982 3.06 gap and pooled t 2.649 3.044
+greater equal lower 203 4 65
+minimum errors over single cut (above -> Robberg) 9
+minimum gap after deleting k high Robberg and k low Matjes
+2.085 1.687 1.282 0.886 0.447 -0.055
+n mean sd 17 15.524 1.711 17 12.982 3.06 gap and pooled t 2.541 2.988
+greater equal lower 213 5 71
+minimum errors over single cut (above -> Robberg) 10
+minimum gap after deleting k high Robberg and k low Matjes
+1.981 1.587 1.186 0.792 0.358 -0.136
+n mean sd 16 15.631 1.707 19 12.995 2.918 gap and pooled t 2.637 3.181
+greater equal lower 231 4 69
+minimum errors over single cut (above -> Robberg) 9
+minimum gap after deleting k high Robberg and k low Matjes
+2.114 1.748 1.379 1.023 0.635 0.198
+minimum SD if all 19 retained among 33 2.188
+Wilton backed/double per 100 segments, Nelson Bay, Matjes
+36.99 165.17
+Matjes backed required with 89 segments to exceed 27/73 33
