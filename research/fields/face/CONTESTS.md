@@ -1,5 +1,7 @@
 # When does a fighter still have to prove himself?
 
+[Who takes the risk when others stand up for you?](ESTEEM.md)
+
 > **Working reconstruction · open for review.** AI-assisted historical synthesis with two simulations. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Contests%20and%20standing). The histories are conjectural. Neither simulation assigns a temperament or social order to a face.
 
 **A weapon can change how people kill each other without changing what young men have to do to earn respect.** A boxing match can remain a public test of composure, skill and courage long after a different technology dominates lethal encounters. The larger evolutionary question is whether a good navigator, provider or mediator can earn the same rewards without entering the ring.

@@ -223,6 +223,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What happens after a blow meets the brow?](fields/face/COMPLIANT.md)
 * [When does a fighter still have to prove himself?](fields/face/CONTESTS.md)
 * [Who uses force when other people settle a dispute?](fields/face/DISPUTES.md)
+* [Who has to fight when a community gets more powerful?](fields/face/ESTEEM.md)
 * [A face records several histories](fields/face/EVIDENCE.md)
 * [Where does extra bone projection help the eye most?](fields/face/JOINT.md)
 * [Can time on land change the skeleton of a swimmer?](fields/face/JUMPS.md)
