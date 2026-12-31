@@ -119,6 +119,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the trials measure a return to ordinary activities?](fields/acute-response/SMIT_DOMAINS.md)
 * [What disappeared when two trials became one row?](fields/acute-response/STRATA.md)
 * [What looks most closely related to coercion?](fields/acute-response/SWISS_PROJECTION.md)
+* [When the clinical team and the model disagree about depression treatment](fields/acute-response/TEAM_CHOICE.md)
 * [What counts as remission if the patient still needs care?](fields/acute-response/TEN_YEAR.md)
 * [How many citations actually compare admission with discharge?](fields/acute-response/TRAJECTORY.md)
 * [Can the earlier trials pick the winner in a later trial?](fields/acute-response/TRANSFER.md)

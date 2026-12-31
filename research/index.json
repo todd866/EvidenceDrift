@@ -1313,6 +1313,18 @@
       "sha256": "341a1b0cf37f32fc528694a4f432ed97f42180011d6571623f976b42d52153e6"
     },
     {
+      "path": "fields/acute-response/TEAM_CHOICE.md",
+      "title": "When the clinical team and the model disagree about depression treatment",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jad.2020.09.135",
+        "pmid:32964809",
+        "pmid:33049433"
+      ],
+      "sha256": "ca44659e0278946219ca1c133af7dc5dc1653c68a9b376cb10756563a33951f4"
+    },
+    {
       "path": "fields/acute-response/TEN_YEAR.md",
       "title": "What counts as remission if the patient still needs care?",
       "review": "open",
