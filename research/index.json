@@ -1810,6 +1810,17 @@
       "sha256": "321936837d2c5677db9057e5a9ec17af524040389b1b0555e40573931af32622"
     },
     {
+      "path": "fields/selection/SPOT_FIELDS.md",
+      "title": "Could a researcher reproduce the SPOT comparison with the documented fields?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct02326883",
+        "pmc:pmc8848197"
+      ],
+      "sha256": "68c7a1c35c8b4377fb86c3c832ed230c1a19a2e88ca13360dc133fd758f5e1b1"
+    },
+    {
       "path": "fields/selection/SPOT_UPTAKE.md",
       "title": "Did the online programme harm the people who used it?",
       "review": "open",
