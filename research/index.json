@@ -1995,7 +1995,7 @@
         "doi:10.1038/s41562-016-0043",
         "pmc:pmc7048420"
       ],
-      "sha256": "e2630b345bd8a13ecb0aa8b01f39c8a391cf3e336317fa11d10230fabd147f94"
+      "sha256": "b92fc2cc38b7dc4d0b0af7bd335269e7f2a778fd5b03eb083532b480929d04f1"
     },
     {
       "path": "fields/ecology/COAST.md",
@@ -2186,6 +2186,16 @@
       "sha256": "4a555085a34e7d6c7b42380ea4272f2c0daaf6b9f9856ebd050640eb56be58c8"
     },
     {
+      "path": "fields/ecology/PILOTS.md",
+      "title": "Who gets to watch the pilot?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3049092"
+      ],
+      "sha256": "6db219265c8d1244dcddf0bb8d112d525557d0162b849b5e19ef1349c3245438"
+    },
+    {
       "path": "fields/ecology/QAFZEH.md",
       "title": "What travelled inland with the shells at Qafzeh?",
       "review": "open",
@@ -2219,6 +2229,14 @@
         "pmid:35609205"
       ],
       "sha256": "1b546a5af5fb053ee5e91ef9109970a97c0ef2851cece3b7509f7d729a6be56a"
+    },
+    {
+      "path": "fields/ecology/RETURN.md",
+      "title": "The people who could come back",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "b433c6e0bbac5b7e234b8b9c8d7bf701a6b91491149c1509c25980811bc63932"
     },
     {
       "path": "fields/ecology/SEASONS.md",
