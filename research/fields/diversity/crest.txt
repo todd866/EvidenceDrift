@@ -1,0 +1,14 @@
+marker, aSA, KGP, Juhoansi frequencies rs17563 1 0.353365 0.642857
+marker, genotyped, HWE chi-square, smallest table p, below .05
+rs235768 53 11.81867 0.294 0
+rs17563 51 2.63430 0.034 1
+rs708111 53 2.25823 0.126 0
+rs1533767 38 0.10526 0.028 3
+rs1200425 50 1.02541 0.536 0
+BMP4 n means SD [24, 18, 9] 2.71 2.47 2.96 0.49 0.36 0.53
+slope fraction-between fraction-total omnibus-p additive-p departure-p
+0.0574074 0.0621770 0.1319015 0.0335472 0.5273868 0.0118792
+Tukey GG vs AG 0.029977
+min over corners 0.0514815 0.0493274 0.1241664 0.0268014 0.4809458 0.0091486
+max over corners 0.0633333 0.0765966 0.1399840 0.0415067 0.5749828 0.0152544
+WNT11 AA lip min-max mean(SD) 2.31–3.00 2.55 (0.62)
