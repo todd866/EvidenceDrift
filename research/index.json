@@ -1481,6 +1481,18 @@
       "sha256": "12c0faaded1a4458980246d2a2989ca5d492af124ae30d8fddbb332342a62838"
     },
     {
+      "path": "fields/ecology/FEUDS.md",
+      "title": "Did raiding communities also report duels at home?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2016134118",
+        "doi:10.1111/1467-9655.70202",
+        "doi:10.5281/zenodo.17602055"
+      ],
+      "sha256": "e46c8a31d895a282ad43bc12072b2655205c5ff779b059ca71afbcdad9dc6fae"
+    },
+    {
       "path": "fields/ecology/GLACIAL.md",
       "title": "A coast at 100,000 years ago and the severity of the last glaciation",
       "review": "open",
@@ -1536,7 +1548,7 @@
         "pmid:31611398",
         "pmid:35609205"
       ],
-      "sha256": "23132842aa7e8884f04aa8d9609c48b132a30a5c691657e284b1f61498512adb"
+      "sha256": "1b546a5af5fb053ee5e91ef9109970a97c0ef2851cece3b7509f7d729a6be56a"
     },
     {
       "path": "fields/ecology/SEASONS.md",
