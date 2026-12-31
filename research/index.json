@@ -1863,7 +1863,7 @@
         "pmc:pmc5515717",
         "pmc:pmc5882562"
       ],
-      "sha256": "506363917daa74694be6aa1429235d6ac9efd3a406c018427e49fb0bf353868b"
+      "sha256": "8e0bad59f2931894f68fd1a5ce0ebb20b54cf27278252d2e3330664b1ea2aba3"
     },
     {
       "path": "fields/diversity/LINEAGES.md",
@@ -1947,6 +1947,17 @@
         "pmc:pmc9899273"
       ],
       "sha256": "48e6244ebe6894f571efe71306d22a25b311631681280eda7875cd4a0dd20fc9"
+    },
+    {
+      "path": "fields/diversity/TEOUMA.md",
+      "title": "How many settlers do the skulls add?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4720332",
+        "pmc:pmc5515717"
+      ],
+      "sha256": "19fc666ea67d41f8586fc55780c17eb729241688776c33206018167dda0dfe8a"
     },
     {
       "path": "fields/diversity/VOYAGES.md",
