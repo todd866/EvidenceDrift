@@ -1,0 +1,14 @@
+Boncuklu negative / infeasible / p<.05 / total 9 9 4 9
+H 10 row mean 68.191
+T 8 row mean 49.486
+grave counts H T | mean min max gap (points) | positive total
+all 8 5 18.877 -3.930 31.370 39 40
+adult 7 4 20.549 1.250 31.370 28 28
+no AMS tag 5 3 18.449 -3.930 39.830 14 15
+genomic 3 1 17.692 5.860 27.880 3 3
+without J 7 5 20.883 7.240 31.370 35 35
+overlapping row intervals: positive total 47 50
+C minus J 13.475
+grave means x600 H T 334329 152326
+largest grave mean x600 H, smallest T 46578 27756
+gap SD independent / shared / site shared 5.141 0.287 13.665
