@@ -1472,6 +1472,16 @@
       "sha256": "23132842aa7e8884f04aa8d9609c48b132a30a5c691657e284b1f61498512adb"
     },
     {
+      "path": "fields/ecology/SEASONS.md",
+      "title": "Did people stay on the South African coast all year?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2018.12.009"
+      ],
+      "sha256": "04aa012c74537edefd7d10bb10fe4a5289cd086cd394f4d6b8c3aacb0762971e"
+    },
+    {
       "path": "fields/ecology/SELECTION.md",
       "title": "Who could still enter the forager sample?",
       "review": "open",

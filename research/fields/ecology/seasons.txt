@@ -1,0 +1,18 @@
+sample counts by level, Tables 2 and 3 [1, 5, 15, 7, 6, 12, 12, 6] [1, 5, 17, 5, 6, 12, 12, 6]
+MSA listed (33, 30, 21, 12, 19, 13, 64) summed (33, 30, 21, 12, 18, 13, 64)
+Pinnacle listed (22, 11, 9, 5, 11, 9, 34) summed (11, 22, 9, 5, 11, 9, 34)
+Klasies listed (11, 19, 12, 7, 7, 4, 30) summed (11, 19, 12, 7, 7, 4, 30)
+cool/warm site totals (22, 11) (11, 19) exact 0.023721
+Pearson p, V, Williams G p 0.017257 0.3 0.01776
+cool/warm level sums (11, 22) (11, 19) exact 0.797821
+Pearson p, V, Williams G p 0.781641 0.034922 0.784509
+quarters sites (9, 5, 11, 9) (12, 7, 7, 4) exact 0.358704
+Pearson p, V, Williams G p 0.342539 0.22834 0.354698
+Klasies oldest to youngest [(1, 3, 1, 1), (3, 3, 4, 2), (8, 1, 2, 1)]
+quarters earlier vs later (2, 1, 8, 0) (7, 3, 3, 9) exact 0.00309
+Pearson p, V, Williams G p 0.005074 0.622965 0.003392
+possible allocations 10
+autumn earlier excess 0.465385 0.719231
+winter later excess 0.196154 0.45
+exact 5.3e-05 0.0634
+years yielding all quarters 1 0
