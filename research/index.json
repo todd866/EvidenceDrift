@@ -1687,7 +1687,7 @@
       "sources": [
         "doi:10.1016/j.jhevol.2018.12.009"
       ],
-      "sha256": "6c4893cb65241b627153db502c10d5ccfced24b913db86b0c57f93fc8fc900db"
+      "sha256": "c1d0ec935185eb40815e68edba9f02b2beee405ff6200e8c3df10d9b1b18d0f4"
     },
     {
       "path": "fields/ecology/SELECTION.md",
@@ -1699,6 +1699,18 @@
         "doi:10.1371/journal.pone.0217596"
       ],
       "sha256": "29b6c2c01b3a8381bf8db41fdd71592b7ff3920f6664fb5e8422a9c3b6ee918d"
+    },
+    {
+      "path": "fields/ecology/SPRINGS.md",
+      "title": "How wet was the inland alternative around 105,000 years ago?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-021-03419-0",
+        "doi:10.1371/journal.pone.0270104",
+        "pmid:21998386"
+      ],
+      "sha256": "2c9c0a502be591638bb789243f5a260218f80c15afafddad5e223ec8d26e0deb"
     },
     {
       "path": "fields/face/ATLAS.md",
