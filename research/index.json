@@ -1962,6 +1962,16 @@
       "sha256": "1b5e6ab48e037415d1dbcef7f000bf0bbea0194a80379b36a1dac5990c3ca3e2"
     },
     {
+      "path": "fields/ecology/BAY.md",
+      "title": "Who could eat at the next landing?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1086/504163"
+      ],
+      "sha256": "fc724ee4f876e6563d6ac4fa9b2bdcda68b8981427dc0e75f96ba2b5e22051ee"
+    },
+    {
       "path": "fields/ecology/BEADS.md",
       "title": "Did a shared style travel farther than the people who made it?",
       "review": "open",
@@ -2448,7 +2458,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "aef8080940c05b6e314b08c1b15a8f25a396655b31bb7e3185c62d36df8400f7"
+      "sha256": "4fb67cd07758db60de3c74a2e02bdb85508fb5f21b9e9783eb72443a69b5868d"
     },
     {
       "path": "fields/ecology/SPRINGS.md",
