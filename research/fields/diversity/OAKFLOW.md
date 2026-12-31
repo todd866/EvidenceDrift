@@ -1,5 +1,7 @@
 # How much movement could Oakhurst’s genetic continuity conceal?
 
+[How much knowledge could survive the loss of a coastal plain?](SUNDA.md)
+
 > **Working note · open for review.** AI-assisted reanalysis of published summary statistics. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Oakhurst%20contrasts). The joint uncertainty of the estimates and the precise reference used in Figure 3b would help refine this comparison.
 
 **Southern ancestry persisted across a change in stone technology. How far people moved within that network remains open.** At Oakhurst rockshelter, about 7 km from the present South African coast, the [2024 study](https://www.nature.com/articles/s41559-024-02532-3) describes a transition to smaller Wilton stone tools around 8,000 years ago. The oldest genetic group precedes the transition. The next group in the comparison is already about 6,000 years old. The samples bracket the transition with a substantial gap.

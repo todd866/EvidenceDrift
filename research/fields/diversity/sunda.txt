@@ -1,0 +1,33 @@
+48 ages checked in both regions
+ka_start ka_end region %lost inverse_area Ne_ratio proxy_ratio
+20 11 island 40.3799 1.6773 1.7901 3.0026
+20 11 mainland 21.1360 1.2680 2.0822 2.6403
+20 10 island 44.6385 1.8063 2.2747 4.1088
+20 10 mainland 25.0146 1.3336 4.8985 6.5326
+26 6.5 island 53.5967 2.1550 4.0161 8.6547
+26 6.5 mainland 34.8014 1.5338 6.6991 10.2750
+20 6.5 island 52.4232 2.1019 2.2747 4.7811
+20 6.5 mainland 34.0275 1.5158 4.8985 7.4250
+12 9 island 23.8472 1.3131 1.2707 1.6686
+12 9 mainland 15.5771 1.1845 2.3525 2.7866
+12 8 island 28.0964 1.3908 1.2707 1.7672
+12 8 mainland 19.3383 1.2397 2.3525 2.9165
+6.5 6 island -0.2586 0.9974 0.0458 0.0457
+6.5 6 mainland -0.3455 0.9966 0.9874 0.9840
+ka island/mainland proxy ratio
+20 1.7494
+12 1.8770
+11 1.9894
+10.5 0.8550
+10 1.1003
+9 1.1239
+8 1.1373
+6.5 1.1264
+20 to 11 ka island scenario: old density multiplier, newcomer share at 25%,100% arrival
+0.25 0.0406 0.1448
+1.0 0.1448 0.4038
+4.0 0.4038 0.7304
+family outside initial after_10_generations
+0.8 0 0.4038 0.0434
+0.8 0.2 0.4038 0.2403
+0.8 0.6 0.4038 0.8252
