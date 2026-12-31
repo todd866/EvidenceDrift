@@ -171,6 +171,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 * [Did the maternal lineages split before the crossing to Sahul?](fields/diversity/LANDFALL.md)
 * [How many people had to cross to Sahul together?](fields/diversity/LANDINGS.md)
+* [Which way did families move when the shore moved?](fields/diversity/LINEAGES.md)
 * [How much movement could Oakhurst’s genetic continuity conceal?](fields/diversity/OAKFLOW.md)
 * [How much of an old coastal contrast must survive recent mixing?](fields/diversity/PAIRED.md)
 * [Does a second settlement still help when crossings cost lives?](fields/diversity/PASSAGE.md)
