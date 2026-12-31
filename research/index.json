@@ -1571,6 +1571,16 @@
       "sha256": "502bf84179f7696671ca53919bc73757f98fcbc8ba9590d11f4d24cfcbb13332"
     },
     {
+      "path": "fields/acute-response/UGANDA_CAPACITY.md",
+      "title": "How many extra people can two fewer sessions reach?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jamanetworkopen.2025.5242"
+      ],
+      "sha256": "64ed34a665ef6e2055fed4093bd732364de3dc5ec58e846b189c548966cca0c0"
+    },
+    {
       "path": "fields/acute-response/UGANDA_COURSE.md",
       "title": "What continued after group therapy ended in Uganda?",
       "review": "open",
