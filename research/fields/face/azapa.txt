@@ -1,0 +1,29 @@
+cranial counts and any, healed, around death and sex contrast
+coast M F [(8, 37), (7, 41)]
+interaction inventory and prose 0.27137 0.26646
+any 15 78 26 166 0.58203
+healed 10 78 12 166 0.15913
+around death 5 78 14 166 0.79841
+trauma inventory Quiani-7 9 2
+trauma inventory Morro-1/6D 9 1
+trauma inventory Playa Miller-7 61 12
+isotope table n, injured, median x 1e6, above land, closer to marine
+coast all 39 17 708765 38 37
+coast dental 22 14 708728.0 21 20
+coast bone 17 3 708814 17 17
+coast early 25 4
+coast late 14 13
+valley all 69 31 707536 43 2
+valley dental 58 20 707554.5 34 2
+valley bone 11 11 707536 9 0
+valley early 42 23
+valley late 27 8
+valley cutoffs 707402, 707404, 707485 43 42 40
+dental comparisons, coast and valley n, coast higher with ties split
+True True 4 15 1.0000
+True False 7 19 0.9173
+False True 10 5 0.8800
+False False 1 19 1.0000
+matched, pooled 490 524 0.9351 0.9189
+all 54 animal pair midpoints 20 20 22
+all 54 animal pair midpoints 2 26 58

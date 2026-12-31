@@ -2690,7 +2690,7 @@
       "sources": [
         "doi:10.1371/journal.pone.0290690.s001"
       ],
-      "sha256": "4024054a9e8ae83b24a0f95eedab15be6f52746a7d76656cc7afa4252becd3fd"
+      "sha256": "f01e317ae6a2fb4dbee7d0efaf825c128185d2c5a8a40790ec601b6a23421f80"
     },
     {
       "path": "fields/face/ATLAS.md",
@@ -2712,6 +2712,16 @@
         "pmc:pmc7081241"
       ],
       "sha256": "483b9ab2345333abc7cf17968424483a33bccca55a5172200c8bf6f4b7975230"
+    },
+    {
+      "path": "fields/face/AZAPA.md",
+      "title": "Who fought whom between the beach and the springs?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0290690.s001"
+      ],
+      "sha256": "83cca0ca022c3fba2f1375ac80faa3268673802e677faa1e606ccc4ff63b1382"
     },
     {
       "path": "fields/face/BACKING.md",
