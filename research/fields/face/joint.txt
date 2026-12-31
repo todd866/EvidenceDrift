@@ -1,0 +1,225 @@
+1340 opposite side excluded 18
+1368 opposite side excluded 4
+side -1 effective areas 375.177 466.235 peak shifts 4.0 3.2188
+1289 opposite side excluded 0
+1317 opposite side excluded 0
+side 1 effective areas 374.577 465.663 peak shifts 4.0 3.2176
+step 1.0 label n | baseline positive, down, up, avoided, added, down and reaction up, summed decrease
+all upper 630 247 106 0 29 0 59 114.5497
+all lower 630 247 84 0 1 0 79 24.2969
+all split 630 247 162 0 16 0 123 64.3131
+all both 630 247 174 0 30 0 122 138.7463
+pitch0yaw0 upper 126 47 19 0 6 0 10 21.2987
+pitch0yaw0 lower 126 47 14 0 0 0 14 2.9566
+pitch0yaw0 split 126 47 31 0 2 0 24 11.4312
+pitch0yaw0 both 126 47 32 0 6 0 23 24.2553
+pitch20yaw0 upper 126 39 8 0 0 0 8 0.4574
+pitch20yaw0 lower 126 39 19 0 1 0 15 13.2778
+pitch20yaw0 split 126 39 23 0 1 0 20 5.4115
+pitch20yaw0 both 126 39 27 0 1 0 23 13.7352
+pitch-20yaw0 upper 126 34 16 0 6 0 6 22.8752
+pitch-20yaw0 lower 126 34 5 0 0 0 5 0.0016
+pitch-20yaw0 split 126 34 18 0 6 0 13 12.1603
+pitch-20yaw0 both 126 34 19 0 6 0 9 22.8767
+pitch0yaw20 upper 126 110 57 0 17 0 33 60.8429
+pitch0yaw20 lower 126 110 44 0 0 0 43 7.4845
+pitch0yaw20 split 126 110 82 0 7 0 61 31.791
+pitch0yaw20 both 126 110 88 0 17 0 63 68.2272
+pitch0yaw-20 upper 126 17 6 0 0 0 2 9.0755
+pitch0yaw-20 lower 126 17 2 0 0 0 2 0.5764
+pitch0yaw-20 split 126 17 8 0 0 0 5 3.519
+pitch0yaw-20 both 126 17 8 0 0 0 4 9.6518
+aim-12 upper 90 30 0 0 0 0 0 0.0
+aim-12 lower 90 30 27 0 0 0 24 14.1141
+aim-12 split 90 30 26 0 0 0 23 4.7831
+aim-12 both 90 30 27 0 0 0 24 14.1141
+aim-8 upper 90 34 4 0 0 0 4 0.7389
+aim-8 lower 90 34 22 0 1 0 20 6.7327
+aim-8 split 90 34 22 0 1 0 21 2.6451
+aim-8 both 90 34 24 0 1 0 22 7.4357
+aim-4 upper 90 38 8 0 2 0 6 7.401
+aim-4 lower 90 38 18 0 0 0 18 2.6441
+aim-4 split 90 38 18 0 2 0 17 3.98
+aim-4 both 90 38 20 0 2 0 18 10.0006
+aim0 upper 90 38 14 0 2 0 10 7.5363
+aim0 lower 90 38 7 0 0 0 7 0.6314
+aim0 split 90 38 13 0 2 0 11 4.4023
+aim0 both 90 38 18 0 2 0 14 8.1533
+aim4 upper 90 37 16 0 0 0 13 20.6461
+aim4 lower 90 37 7 0 0 0 7 0.162
+aim4 split 90 37 19 0 0 0 19 6.6998
+aim4 both 90 37 19 0 0 0 16 20.8035
+aim8 upper 90 38 32 0 9 0 18 37.0924
+aim8 lower 90 38 3 0 0 0 3 0.0126
+aim8 split 90 38 34 0 3 0 22 17.9817
+aim8 both 90 38 34 0 9 0 20 37.1041
+aim12 upper 90 32 32 0 16 0 8 41.1349
+aim12 lower 90 32 0 0 0 0 0 0.0
+aim12 split 90 32 30 0 8 0 10 23.8211
+aim12 both 90 32 32 0 16 0 8 41.1349
+eye25D2 upper 630 209 85 0 38 0 49 107.6934
+eye25D2 lower 630 209 65 0 4 0 62 27.6103
+eye25D2 split 630 209 126 0 16 0 96 67.3097
+eye25D2 both 630 209 138 0 42 0 99 135.0586
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 9 0 5 0
+eye25D4 upper 630 247 120 0 29 0 63 197.8289
+eye25D4 lower 630 247 114 0 1 0 111 65.7552
+eye25D4 split 630 247 191 0 16 0 151 125.6719
+eye25D4 both 630 247 199 0 30 0 140 262.2037
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 18 0 4 0
+eye25D8 upper 630 300 175 0 21 0 84 287.1503
+eye25D8 lower 630 300 185 0 5 0 178 127.0969
+eye25D8 split 630 300 282 0 8 0 201 198.0682
+eye25D8 both 630 300 285 0 26 0 192 410.1384
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 58 0 3 0
+eye100D2 upper 630 209 71 0 38 0 30 60.3076
+eye100D2 lower 630 209 45 0 4 0 39 9.0045
+eye100D2 split 630 209 92 0 16 0 59 35.7063
+eye100D2 both 630 209 111 0 42 0 64 69.31
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 4 0 1 0
+eye100D4 upper 630 247 106 0 29 0 59 114.5497
+eye100D4 lower 630 247 84 0 1 0 79 24.2969
+eye100D4 split 630 247 162 0 16 0 123 64.3131
+eye100D4 both 630 247 174 0 30 0 122 138.7463
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 12 0 5 0
+eye100D8 upper 630 300 159 0 21 0 99 192.2822
+eye100D8 lower 630 300 157 0 5 0 149 57.465
+eye100D8 split 630 300 247 0 8 0 190 115.4667
+eye100D8 both 630 300 254 0 26 0 186 248.714
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 54 0 6 0
+eye400D2 upper 630 209 71 0 38 0 29 32.6493
+eye400D2 lower 630 209 36 0 4 0 25 3.8595
+eye400D2 split 630 209 70 0 16 0 33 18.1354
+eye400D2 both 630 209 104 0 42 0 51 36.5088
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 3 0 1 0
+eye400D4 upper 630 247 92 0 29 0 36 61.8246
+eye400D4 lower 630 247 65 0 1 0 55 9.464
+eye400D4 split 630 247 129 0 16 0 76 32.9648
+eye400D4 both 630 247 147 0 30 0 81 71.2861
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 6 0 2 0
+eye400D8 upper 630 300 141 0 21 0 77 105.1086
+eye400D8 lower 630 300 127 0 5 0 112 20.7065
+eye400D8 split 630 300 215 0 8 0 152 56.7682
+eye400D8 both 630 300 228 0 26 0 149 125.7597
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 33 0 7 0
+reduction above 0.01 upper lower split both 101 60 133 155
+reduction above 0.1 upper lower split both 88 41 91 130
+reduction above 0.5 upper lower split both 66 15 53 81
+reduction above 1.0 upper lower split both 48 5 22 53
+reduction above 2.0 upper lower split both 23 2 0 25
+rising fraction at tie, upper versus lower 0.64082
+1340 opposite side excluded 18
+1368 opposite side excluded 4
+side -1 effective areas 375.177 466.235 peak shifts 4.0 3.2188
+1289 opposite side excluded 0
+1317 opposite side excluded 0
+side 1 effective areas 374.577 465.663 peak shifts 4.0 3.2176
+step 0.5 label n | baseline positive, down, up, avoided, added, down and reaction up, summed decrease
+all upper 630 247 106 0 29 0 59 115.1017
+all lower 630 247 85 0 1 0 80 24.2351
+all split 630 247 162 0 16 0 124 64.3741
+all both 630 247 174 0 30 0 122 139.2361
+pitch0yaw0 upper 126 47 19 0 6 0 10 21.3051
+pitch0yaw0 lower 126 47 15 0 0 0 15 2.9406
+pitch0yaw0 split 126 47 31 0 2 0 24 11.4373
+pitch0yaw0 both 126 47 32 0 6 0 23 24.2456
+pitch20yaw0 upper 126 39 8 0 0 0 8 0.4597
+pitch20yaw0 lower 126 39 19 0 1 0 15 13.2918
+pitch20yaw0 split 126 39 23 0 1 0 20 5.4375
+pitch20yaw0 both 126 39 27 0 1 0 23 13.7515
+pitch-20yaw0 upper 126 34 16 0 6 0 6 23.3107
+pitch-20yaw0 lower 126 34 5 0 0 0 5 0.0015
+pitch-20yaw0 split 126 34 18 0 6 0 13 12.2893
+pitch-20yaw0 both 126 34 19 0 6 0 9 23.3122
+pitch0yaw20 upper 126 110 57 0 17 0 33 60.9842
+pitch0yaw20 lower 126 110 44 0 0 0 43 7.4278
+pitch0yaw20 split 126 110 82 0 7 0 61 31.7222
+pitch0yaw20 both 126 110 88 0 17 0 63 68.3114
+pitch0yaw-20 upper 126 17 6 0 0 0 2 9.042
+pitch0yaw-20 lower 126 17 2 0 0 0 2 0.5734
+pitch0yaw-20 split 126 17 8 0 0 0 6 3.4877
+pitch0yaw-20 both 126 17 8 0 0 0 4 9.6154
+aim-12 upper 90 30 0 0 0 0 0 0.0
+aim-12 lower 90 30 27 0 0 0 24 14.0911
+aim-12 split 90 30 26 0 0 0 23 4.8209
+aim-12 both 90 30 27 0 0 0 24 14.0911
+aim-8 upper 90 34 4 0 0 0 4 0.7724
+aim-8 lower 90 34 22 0 1 0 20 6.7074
+aim-8 split 90 34 22 0 1 0 21 2.6318
+aim-8 both 90 34 24 0 1 0 22 7.4437
+aim-4 upper 90 38 8 0 2 0 6 7.4721
+aim-4 lower 90 38 18 0 0 0 18 2.6372
+aim-4 split 90 38 18 0 2 0 17 3.9731
+aim-4 both 90 38 20 0 2 0 18 10.0641
+aim0 upper 90 38 14 0 2 0 10 7.5427
+aim0 lower 90 38 7 0 0 0 7 0.6263
+aim0 split 90 38 13 0 2 0 11 4.4195
+aim0 both 90 38 18 0 2 0 14 8.1549
+aim4 upper 90 37 16 0 0 0 13 20.89
+aim4 lower 90 37 7 0 0 0 7 0.1604
+aim4 split 90 37 19 0 0 0 19 6.6792
+aim4 both 90 37 19 0 0 0 16 21.0459
+aim8 upper 90 38 32 0 9 0 18 37.2699
+aim8 lower 90 38 4 0 0 0 4 0.0127
+aim8 split 90 38 34 0 3 0 23 18.0483
+aim8 both 90 38 34 0 9 0 20 37.2817
+aim12 upper 90 32 32 0 16 0 8 41.1547
+aim12 lower 90 32 0 0 0 0 0 0.0
+aim12 split 90 32 30 0 8 0 10 23.8013
+aim12 both 90 32 32 0 16 0 8 41.1547
+eye25D2 upper 630 209 85 0 38 0 49 108.1621
+eye25D2 lower 630 209 65 0 4 0 62 27.5879
+eye25D2 split 630 209 125 0 16 0 95 67.2552
+eye25D2 both 630 209 138 0 42 0 99 135.5037
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 9 0 4 0
+eye25D4 upper 630 247 121 0 29 0 64 198.9064
+eye25D4 lower 630 247 116 0 1 0 113 65.5373
+eye25D4 split 630 247 191 0 16 0 151 125.9043
+eye25D4 both 630 247 199 0 30 0 140 263.0815
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 20 0 4 0
+eye25D8 upper 630 300 176 0 21 0 86 289.5101
+eye25D8 lower 630 300 186 0 5 0 179 126.7009
+eye25D8 split 630 300 284 0 8 0 204 198.5319
+eye25D8 both 630 300 287 0 26 0 195 412.1073
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 60 0 3 0
+eye100D2 upper 630 209 71 0 38 0 30 60.4997
+eye100D2 lower 630 209 45 0 4 0 39 9.0195
+eye100D2 split 630 209 92 0 16 0 59 35.627
+eye100D2 both 630 209 111 0 42 0 64 69.5172
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 4 0 1 0
+eye100D4 upper 630 247 106 0 29 0 59 115.1017
+eye100D4 lower 630 247 85 0 1 0 80 24.2351
+eye100D4 split 630 247 162 0 16 0 124 64.3741
+eye100D4 both 630 247 174 0 30 0 122 139.2361
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 12 0 5 0
+eye100D8 upper 630 300 160 0 21 0 101 193.4693
+eye100D8 lower 630 300 160 0 5 0 153 57.1877
+eye100D8 split 630 300 247 0 8 0 192 115.4798
+eye100D8 both 630 300 254 0 26 0 188 249.6324
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 56 0 6 0
+eye400D2 upper 630 209 71 0 38 0 29 32.7466
+eye400D2 lower 630 209 40 0 4 0 29 3.8699
+eye400D2 split 630 209 73 0 16 0 36 18.1123
+eye400D2 both 630 209 107 0 42 0 54 36.6164
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 3 0 1 0
+eye400D4 upper 630 247 92 0 29 0 36 62.0676
+eye400D4 lower 630 247 67 0 1 0 57 9.4539
+eye400D4 split 630 247 129 0 16 0 76 32.9805
+eye400D4 both 630 247 147 0 30 0 81 71.5191
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 7 0 2 0
+eye400D8 upper 630 300 141 0 21 0 77 105.6728
+eye400D8 lower 630 300 128 0 5 0 113 20.6093
+eye400D8 split 630 300 215 0 8 0 153 56.7136
+eye400D8 both 630 300 228 0 26 0 149 126.2271
+both beats better single, split beats both singles, split loses to both singles, joint only elimination 34 0 7 0
+reduction above 0.01 upper lower split both 101 60 133 155
+reduction above 0.1 upper lower split both 88 41 91 130
+reduction above 0.5 upper lower split both 66 15 53 81
+reduction above 1.0 upper lower split both 48 5 24 53
+reduction above 2.0 upper lower split both 23 2 0 25
+rising fraction at tie, upper versus lower 0.64494
+max absolute difference 0.10179
+upper avoided on both grids, one grid 29 0
+lower avoided on both grids, one grid 1 0
+split avoided on both grids, one grid 16 0
+both avoided on both grids, one grid 30 0
