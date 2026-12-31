@@ -1,0 +1,41 @@
+brow only: brow gain >4, eye gain <4, both
+157 180 146
+crossings with strict margins on both sides, 0.000001 / 0.5 / 1
+107 66 42
+crossings with strict margins on both sides, 0.000001 / 0.5 / 1
+1644 1203 790
+subset | total bone-first newly-first lost deeper-only shared brow-only
+vertical slope -0.35 10206 6719 1311 0 396 1126 185
+vertical slope 0 10206 6934 431 0 1005 425 6
+vertical slope 0.35 10206 8825 9 0 474 9 0
+straight 3402 2528 107 0 235 107 0
+straight height -12 486 441 0 0 45 0 0
+straight height -8 486 404 0 0 54 0 0
+straight height -4 486 357 0 0 54 0 0
+straight height 0 486 339 0 0 27 0 0
+straight height 4 486 330 9 0 15 9 0
+straight height 8 486 321 39 0 21 39 0
+straight height 12 486 336 59 0 19 59 0
+straight lateral -8 1134 835 45 0 75 45 0
+straight lateral 0 1134 834 36 0 72 36 0
+straight lateral 8 1134 859 26 0 88 26 0
+straight cut 1300 1134 867 36 0 66 36 0
+straight cut 1500 1134 850 35 0 73 35 0
+straight cut 1700 1134 811 36 0 96 36 0
+straight side 0 1701 1219 72 0 120 72 0
+straight side 1 1701 1309 35 0 115 35 0
+straight apex 46 1134 720 6 0 122 6 0
+straight apex 50 1134 848 38 0 74 38 0
+straight apex 54 1134 960 63 0 39 63 0
+straight eye 11 1134 844 35 0 79 35 0
+straight eye 12 1134 843 36 0 78 36 0
+straight eye 13 1134 841 36 0 78 36 0
+straight probe 20 1134 516 75 0 117 75 0
+straight probe 35 1134 887 32 0 109 32 0
+straight probe 60 1134 1125 0 0 9 0 0
+straight margin >2 3402 2360 78 0 284 78 0
+straight margin >4 3402 2105 44 0 379 44 0
+straight margin >6 3402 1853 9 0 498 9 0
+straight centered 162 105 0 0 9 0 0
+all centered 1458 1018 75 0 89 64 11
+all 30618 22478 1751 0 1875 1560 191

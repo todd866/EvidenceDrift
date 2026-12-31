@@ -4,6 +4,8 @@
 
 **Yes, in some configurations.** I projected the upper rim of each eye socket forward by up to four grid units. In 75 of 1,458 paired comparisons the skull then contacted a rigid rounded surface before a model eye where previously it had not. All 75 involved a surface approaching from above. No straight-on comparison changed order. These counts describe the simulation grid. They cannot estimate a percentage of injuries prevented.
 
+**Update.** All paths here pass through the eye centre. [Shifting the paths upward](OFFSET.md) also produced gains for straight horizontal approaches.
+
 [Assault versus falls in orbital fracture series](ORBITAL.md)
 
 ## A mechanical prediction of the fighting hypothesis

@@ -1497,6 +1497,16 @@
       "sha256": "2d5ba985946118d5b513edd4f4cf2f4543e15d073fd82014a3c7ff831eec1bd4"
     },
     {
+      "path": "fields/face/OFFSET.md",
+      "title": "Can the brow intercept a horizontal blow?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8664317"
+      ],
+      "sha256": "b21066ca64a4f721951463dea31b0a197906260eeb3adf4d53f5130121637c3b"
+    },
+    {
       "path": "fields/face/ORBITAL.md",
       "title": "What can orbital fractures tell us about fighting and eye protection?",
       "review": "open",
@@ -1538,7 +1548,7 @@
         "pmc:pmc1771996",
         "pmid:12706141"
       ],
-      "sha256": "db2a0ebdfc83f3e99281e5826f39e8a4d0369165b7e23401a47f1e53777233f0"
+      "sha256": "250257ddfb86a3fa2f547c89ede1f540e51dc1a31abccbf3725837db0b9d7947"
     },
     {
       "path": "fields/face/ROLES.md",
