@@ -1839,7 +1839,7 @@
       "sources": [
         "pmc:pmc3522152"
       ],
-      "sha256": "9fbb79cabb984bbe44deb123986e6d413701decc3ff6f1abcc4716032f9700d1"
+      "sha256": "e55cc53e8a40502530976eb66c4d055808c8f8610499bb4a4c5745360b156338"
     },
     {
       "path": "fields/diversity/OAKFLOW.md",
@@ -1923,6 +1923,14 @@
         "pmc:pmc11670103"
       ],
       "sha256": "7ce023a16e518c4b7ee026d00e35019a8fe063c3ee56175b3a2bd943d2b6ff78"
+    },
+    {
+      "path": "fields/diversity/WITNESSES.md",
+      "title": "Who carried the knowledge when families moved?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "faf41119e024d77e2aaaa81c2f7d198ccfae10298f5092a69a6be12ddce37c90"
     },
     {
       "path": "fields/ear-canal/BROW_EAR.md",
