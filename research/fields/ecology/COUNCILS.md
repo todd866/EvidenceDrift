@@ -1,5 +1,7 @@
 # Could people settle disputes at home and still raid their neighbours?
 
+[Matching fishing rights, salmon and storage across two regions](FISHSTORE.md)
+
 > **Working note · open for review.** AI-assisted historical analysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Political%20authority). The units are historical survey records. They give no basis for judging individuals or present communities.
 
 **Third-party mediation coexisted with local feuds and frequent raids.** In the Northwest Coast survey region, 29 records describe mediation or arbitration, ownership of fishing sites and no wider political role on five other measures defined below. All 26 with information on feuds include feuding between local kin groups. Fifteen of 27 with information on offensive raids report more than four per year.

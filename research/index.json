@@ -1997,7 +1997,7 @@
       "sources": [
         "doi:10.5281/zenodo.17602055"
       ],
-      "sha256": "097f2f9bfb9f618dc2817f9e539b662371b579a304d7711e1b2be1a180a57bb2"
+      "sha256": "48afaff200d9c1bb137cc9b5679f30c7e0deece8a4c31e9c1c67bff2cc22eec7"
     },
     {
       "path": "fields/ecology/FEUDS.md",
@@ -2010,6 +2010,17 @@
         "doi:10.5281/zenodo.17602055"
       ],
       "sha256": "67f638c5ba4468d218e27d5d140bde9c3b7c83c98ccc177837fa3e6d731e427e"
+    },
+    {
+      "path": "fields/ecology/FISHSTORE.md",
+      "title": "How many fishing communities can we compare on similar terms?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2016134118",
+        "doi:10.5281/zenodo.17602055"
+      ],
+      "sha256": "a60e1b202cc053cfed103ff787a44edb6a9decfcfaf19d7b4581a3887d122516"
     },
     {
       "path": "fields/ecology/GIANTPREY.md",
