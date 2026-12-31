@@ -206,6 +206,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What came back when a coastal community rebuilt?](fields/ecology/CHENEGA.md)
 * [Does a richer shore explain dense occupation?](fields/ecology/COAST.md)
 * [Did people follow the retreating shore for stone?](fields/ecology/COBBLES.md)
+* [When different childhoods lead to similar meals](fields/ecology/COBERN.md)
 * [The shore moved. What stayed in the same place?](fields/ecology/CORRIDORS.md)
 * [Could people settle disputes at home and still raid their neighbours?](fields/ecology/COUNCILS.md)
 * [Who could put twenty boats to sea?](fields/ecology/CREWS.md)

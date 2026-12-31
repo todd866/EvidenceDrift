@@ -2008,7 +2008,7 @@
       "sources": [
         "doi:10.1086/504163"
       ],
-      "sha256": "0fbcd11885042a4b0fe4b0f5fa50afa5f35c966c369106c8e1fc47085d0c3fca"
+      "sha256": "9690b7ae83fb1cea6aa5077e38a68e28b3a951c7b330494411ad0c37ceb87451"
     },
     {
       "path": "fields/ecology/BEADS.md",
@@ -2137,6 +2137,16 @@
         "doi:10.1371/journal.pone.0174051.s005"
       ],
       "sha256": "722ee7dc76c089a1ca5f36d16ecd8ceb8977ab751c62c0266f8a49e24ceaee6a"
+    },
+    {
+      "path": "fields/ecology/COBERN.md",
+      "title": "When different childhoods lead to similar meals",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0157750"
+      ],
+      "sha256": "8e65c55ee050dde7f48165dfe1f40998b99187eda4a41efc5b63374b7c45be90"
     },
     {
       "path": "fields/ecology/CORRIDORS.md",

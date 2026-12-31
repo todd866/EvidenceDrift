@@ -2,6 +2,8 @@
 
 [Could relatives on opposite sides of the bay eat differently?](ESTATES.md)
 
+[What if people at one burial ground had very different childhoods?](COBERN.md)
+
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published aggregates and isotope measurements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Plettenberg%20Bay%20comparison)
 
 Two neighbours on a productive shore could attend the same gatherings, marry into one another's families and still eat different food most days. They could also defend separate hunting grounds. The difficult case is a community that welcomes visitors **when its neighbours are in trouble** and otherwise keeps the best catch for residents. The visits that matter most for survival might account for very little of a lifetime's protein.
