@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Atlas%20orbital%20contact). One edited anatomy, no injury estimates.
 
+[Flat ground and rounded strikes](PLANE.md)
+
 For a straight blow aimed high on the socket, extra projection above the eye can take up enough energy to spare the eye entirely in this model. **Aim lower and the advantage switches sides.** This makes the distribution of impact locations important to any [fighting account](https://doi.org/10.1111/brv.12112). The model cannot distinguish a punch from an accidental collision with the same contact geometry and energy.
 
 The [previous CT calculation](COMPLIANT.md) placed spherical eyes in a skull. Here the corneas, sclerae and bones come from the same [MRI-based atlas with manual anatomical editing](https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/). This changes both the skull geometry and how the eye sits in the socket. The two sides share one reconstruction.

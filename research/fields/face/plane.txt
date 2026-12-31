@@ -1,0 +1,66 @@
+1340 opposite side excluded 18
+1368 opposite side excluded 4
+switch u h depth window 0 8 -0.4747 3.4932
+radius 20 eye first before/after 11 10 switches 1 0
+depth -2 switch bounds 1 1
+depth -1 switch bounds 1 1
+depth 0 switch bounds 1 1
+depth 1 switch bounds 2 2
+depth 2 switch bounds 2 2
+robust +/-1 0
+switch u h depth window -8 4 -0.0542 3.9438
+switch u h depth window -8 8 -3.2044 0.7936
+radius 35 eye first before/after 3 1 switches 2 0
+depth -2 switch bounds 1 1
+depth -1 switch bounds 1 1
+depth 0 switch bounds 2 2
+depth 1 switch bounds 1 1
+depth 2 switch bounds 1 1
+robust +/-1 0
+radius 60 eye first before/after 0 0 switches 0 0
+depth -2 switch bounds 0 0
+depth -1 switch bounds 0 0
+depth 0 switch bounds 0 0
+depth 1 switch bounds 0 0
+depth 2 switch bounds 0 0
+robust +/-1 0
+base 2.04522 -0.6335 -0.7669 -0.1028
+rear4 1.40261 -0.6285 -0.7739 -0.0773
+forward4 3.53416 -0.6629 -0.7331 -0.1521
+delete_patch 1.19255 -0.6302 -0.7736 -0.0668
+omit_nasals 2.04522 -0.6335 -0.7669 -0.1028
+omit_frontal 1.08597 -0.6310 -0.7733 -0.0614
+omit_zygomas 1.93755 -0.6852 -0.7166 -0.1301
+1289 opposite side excluded 0
+1317 opposite side excluded 0
+switch u h depth window 0 8 -0.4618 3.5362
+radius 20 eye first before/after 11 10 switches 1 0
+depth -2 switch bounds 1 1
+depth -1 switch bounds 1 1
+depth 0 switch bounds 1 1
+depth 1 switch bounds 2 2
+depth 2 switch bounds 2 2
+robust +/-1 0
+switch u h depth window 8 4 -0.1225 3.8755
+switch u h depth window 8 8 -3.2872 0.7108
+radius 35 eye first before/after 4 2 switches 2 0
+depth -2 switch bounds 1 1
+depth -1 switch bounds 1 1
+depth 0 switch bounds 2 2
+depth 1 switch bounds 1 1
+depth 2 switch bounds 1 1
+robust +/-1 0
+radius 60 eye first before/after 0 0 switches 0 0
+depth -2 switch bounds 0 0
+depth -1 switch bounds 0 0
+depth 0 switch bounds 0 0
+depth 1 switch bounds 0 0
+depth 2 switch bounds 0 0
+robust +/-1 0
+base 2.04167 0.5987 -0.7964 -0.0857
+rear4 1.29423 0.6203 -0.7803 -0.0800
+forward4 3.53017 0.6648 -0.7313 -0.1528
+delete_patch 1.26899 0.6224 -0.7785 -0.0805
+omit_nasals 2.04167 0.5987 -0.7964 -0.0857
+omit_frontal 0.44848 0.5930 -0.8037 -0.0494
+omit_zygomas 1.92401 0.7018 -0.6985 -0.1400
