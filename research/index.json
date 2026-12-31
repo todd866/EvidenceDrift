@@ -1390,6 +1390,14 @@
       "sha256": "29b6c2c01b3a8381bf8db41fdd71592b7ff3920f6664fb5e8422a9c3b6ee918d"
     },
     {
+      "path": "fields/face/DISPUTES.md",
+      "title": "Who uses force when other people settle a dispute?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "c02e889719fa64279736ff8942ef4d1184c611bb3aa8ffa841d8753e58f5b8df"
+    },
+    {
       "path": "fields/face/EVIDENCE.md",
       "title": "A face records several histories",
       "review": "open",
@@ -1445,7 +1453,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "b78959473da640140672da0f01a3f1704297f80f8326623702fdbdb631a0b5fe"
+      "sha256": "326cea1a93d9726b110a8f10ab5320d0ea03fb25d439f527aabcf7840cb33d65"
     },
     {
       "path": "fields/fest/README.md",

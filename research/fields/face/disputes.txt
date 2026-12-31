@@ -1,0 +1,76 @@
+predictor level | n | frequent force | assault >= moderate | both yes, force only, assault only, neither (joint)
+769 1 31 19/31 13/24 8 7 5 4
+769 2 27 10/27 16/20 9 0 7 4
+769 3 30 5/30 9/20 4 1 5 10
+771 1 57 18/57 25/40 12 3 13 12
+771 2 19 11/19 9/16 5 5 4 2
+771 3 12 4/12 4/8 3 0 1 4
+772 1 27 9/27 11/19 7 1 4 7
+772 2 21 5/21 9/14 4 0 5 5
+772 3 41 20/41 18/32 10 7 8 7
+776 1 23 7/23 10/17 5 1 5 6
+776 2 32 13/32 14/26 8 3 6 9
+776 3 35 14/35 15/23 8 4 7 4
+763 1 24 7/24 12/19 6 1 6 6
+763 2 26 8/26 11/20 5 2 6 7
+763 3 37 18/37 15/25 10 4 5 6
+766 1 13 5/13 5/9 4 1 1 3
+766 2 31 13/31 12/24 7 4 5 8
+766 3 24 6/24 15/18 6 0 9 3
+766 4 16 6/16 4/11 3 2 1 5
+mode 1 assault (missing then 1..9) 7 5 1 4 1 5 0 1 2 5
+mode 1 leader style 1/2/3/missing 6 5 17 3
+primary fishing 6/10 3/9
+majority fishing 4/6 2/6
+other 13/21 10/15
+boat 13/23 10/18
+mode 2 assault (missing then 1..9) 7 4 0 0 0 5 2 2 2 5
+mode 2 leader style 1/2/3/missing 5 6 16 0
+primary fishing 3/5 5/5
+majority fishing 2/3 3/3
+other 7/22 11/15
+boat 5/11 9/9
+mode 3 assault (missing then 1..9) 10 7 2 2 0 2 0 1 2 4
+mode 3 leader style 1/2/3/missing 13 13 4 0
+primary fishing 0/1 0/1
+majority fishing absent absent
+other 5/29 9/19
+boat 2/13 5/9
+all force 88 gap 0.446
+omit one region 0.413 0.489
+region 7 strata 13 vs 9 equal-stratum gap 0.405
+region x fish 6 strata 12 vs 8 equal-stratum gap 0.472
+region x fishing code 7 strata 8 vs 7 equal-stratum gap 0.571
+joint force 64 gap 0.375
+omit one region 0.331 0.414
+region 4 strata 7 vs 6 equal-stratum gap 0.375
+region x fish 3 strata 6 vs 5 equal-stratum gap 0.500
+region x fishing code 5 strata 5 vs 5 equal-stratum gap 0.400
+joint assault 64 gap 0.092
+omit one region 0.012 0.183
+region 4 strata 7 vs 6 equal-stratum gap -0.042
+region x fish 3 strata 6 vs 5 equal-stratum gap -0.056
+region x fishing code 5 strata 5 vs 5 equal-stratum gap -0.400
+agreement force 43 gap 0.567
+omit one region 0.485 0.642
+region 3 strata 5 vs 4 equal-stratum gap 0.833
+region x fish 3 strata 5 vs 4 equal-stratum gap 0.833
+region x fishing code 3 strata 3 vs 3 equal-stratum gap 0.667
+agreement assault 43 gap 0.033
+omit one region -0.045 0.171
+region 3 strata 5 vs 4 equal-stratum gap -0.222
+region x fish 3 strata 5 vs 4 equal-stratum gap -0.222
+region x fishing code 3 strata 3 vs 3 equal-stratum gap -0.333
+assault cut | observed gap | minimum maximum over completions
+2 0.142 -0.154 0.405
+3 0.200 -0.119 0.440
+4 0.133 -0.182 0.377
+5 0.092 -0.214 0.345
+6 -0.017 -0.309 0.251
+7 -0.017 -0.309 0.251
+8 -0.008 -0.308 0.252
+9 0.008 -0.305 0.254
+force at least sometimes 0.369
+assumed other/often rate 0 contact multiplier at parity 3.677
+assumed other/often rate 0.25 contact multiplier at parity 1.892
+assumed other/often rate 0.75 contact multiplier at parity 1.141
