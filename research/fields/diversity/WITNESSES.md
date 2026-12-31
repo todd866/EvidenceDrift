@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published aggregates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Oakhurst%20reference%20weights).
 
+[Does the genome tell us where people needed water?](KIDNEY.md)
+
 A family returns to a shelter its grandparents knew. The family's cousins now control access to a productive stretch of shore. Some children grow up with those cousins, others visit long enough to learn the work. Over generations the centre of expertise can move faster than the centre of population. Or a new community can take over a landing and learn its routines from a handful of residents. These imagined histories give different answers to who built coastal expertise, even if they leave similar regional ancestry.
 
 **My best working reconstruction for this part of southern Africa is a persistent regional population with room for substantial changes in which communities mattered locally.** What tips the balance is the combination of [long ancestry continuity across technological change](OAKFLOW.md) and evidence of geographic structure within that ancestry. The amount of local turnover remains unresolved. A stable population with occasional visitors is also viable. The local signal below could already have been present long before the youngest burial.

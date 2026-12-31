@@ -1808,6 +1808,17 @@
       "sha256": "fa34c156ae7f9f6536e113380a02a01a76e4f3c9126ec5a28e958c0d352aae56"
     },
     {
+      "path": "fields/diversity/KIDNEY.md",
+      "title": "Does the genome tell us where people needed water?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2508540122",
+        "pmid:33675699"
+      ],
+      "sha256": "6dd2ff2402446516effaab930cd4d3be9e545f7e6bd818ead4fbe125b107bd15"
+    },
+    {
       "path": "fields/diversity/LANDFALL.md",
       "title": "Did the maternal lineages split before the crossing to Sahul?",
       "review": "open",
@@ -1930,7 +1941,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "faf41119e024d77e2aaaa81c2f7d198ccfae10298f5092a69a6be12ddce37c90"
+      "sha256": "557345e8712b021e0d4fef5a386675c2761e75e75eda2127a1292bba3f91f5bc"
     },
     {
       "path": "fields/ear-canal/BROW_EAR.md",

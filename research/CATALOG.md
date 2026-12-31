@@ -169,6 +169,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/diversity
 
+* [Does the genome tell us where people needed water?](fields/diversity/KIDNEY.md)
 * [Did the maternal lineages split before the crossing to Sahul?](fields/diversity/LANDFALL.md)
 * [How many people had to cross to Sahul together?](fields/diversity/LANDINGS.md)
 * [Which way did families move when the shore moved?](fields/diversity/LINEAGES.md)
