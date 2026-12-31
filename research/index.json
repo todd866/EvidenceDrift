@@ -2150,6 +2150,17 @@
       "sha256": "f00b9447f3f361e0b6ac63381523e7ce20ed7d871c3f7ceac6b2e465be1a07ca"
     },
     {
+      "path": "fields/ecology/HOSTS.md",
+      "title": "Could you inherit a place to go?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4191796",
+        "pmc:pmc9564820"
+      ],
+      "sha256": "22659c880d962ab14158bf71015f12eae341e6025fc893c2e5f6ce888f99553b"
+    },
+    {
       "path": "fields/ecology/INLANDFISH.md",
       "title": "Did marine fish reach inland Timor alongside the people whose teeth were tested?",
       "review": "open",
@@ -2327,7 +2338,7 @@
         "pmc:pmc4768670",
         "pmid:26989020"
       ],
-      "sha256": "17aaa71c1bd37b32eb6b1486b596402285fbc5eaf84d25d6ac685f1b92cef835"
+      "sha256": "407d4d136da4e4c222971603612e5d9bdae84ba327b73f1e16a64d28ec0d3cb8"
     },
     {
       "path": "fields/ecology/TUNA.md",
