@@ -1969,7 +1969,7 @@
       "sources": [
         "doi:10.1086/504163"
       ],
-      "sha256": "fc724ee4f876e6563d6ac4fa9b2bdcda68b8981427dc0e75f96ba2b5e22051ee"
+      "sha256": "0fbcd11885042a4b0fe4b0f5fa50afa5f35c966c369106c8e1fc47085d0c3fca"
     },
     {
       "path": "fields/ecology/BEADS.md",
@@ -2098,6 +2098,17 @@
         "doi:10.1016/j.evolhumbehav.2022.07.003"
       ],
       "sha256": "8b47a6649155dec1d470912dd998f51cf5a8033eac7bf0bd22ef1575dfdf39c2"
+    },
+    {
+      "path": "fields/ecology/ESTATES.md",
+      "title": "Could relatives on opposite sides of the bay eat differently?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1086/504163",
+        "pmc:pmc12872451"
+      ],
+      "sha256": "8b932afc02c5f8a4c913721bbce9163976ef362f140bd4075dabfbd122911644"
     },
     {
       "path": "fields/ecology/ESTUARY.md",
