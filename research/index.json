@@ -628,6 +628,22 @@
       "sha256": "50c79da08a462fbbfc5257e22b77ce9b340f3bc0151fb3532e10f0cbe46e4ac9"
     },
     {
+      "path": "fields/acute-response/HUS_VERSIONS.md",
+      "title": "What counted as remission in the Pakistan depression trial?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jamanetworkopen.2026.26785",
+        "doi:10.1038/s41386-026-02338-w",
+        "doi:10.1080/09540261.2025.2597411",
+        "doi:10.2147/dddt.s609327",
+        "doi:10.31083/ap51115",
+        "doi:10.3389/fphar.2026.1819237",
+        "nct:nct05431374"
+      ],
+      "sha256": "8799a160ce6168a07951e00a64dc161c20fa991ed88ab941a2d8e3079cd9fd8b"
+    },
+    {
       "path": "fields/acute-response/IBBIS.md",
       "title": "What counts as a successful return to work?",
       "review": "open",
