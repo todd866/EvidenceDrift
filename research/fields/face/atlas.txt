@@ -1,0 +1,34 @@
+1340 opposite side excluded 18
+1368 opposite side excluded 4
+1289 opposite side excluded 0
+1317 opposite side excluded 0
+model depth D exposed spared reduced reduced+higher spared+flip max_reduction
+atlas -4 4.0 62 6 24 19 0 2.6176
+atlas -2 4.0 52 4 21 12 0 2.7567
+atlas -1 4.0 51 6 21 12 0 2.5315
+atlas 0 0.5 35 4 8 4 2 0.5000
+atlas 0 1.0 38 6 12 6 2 0.9998
+atlas 0 2.0 41 8 14 6 2 1.9212
+atlas 0 4.0 47 7 19 10 0 2.6032
+atlas 0 8.0 58 4 31 19 0 3.0121
+atlas 0 12.0 78 3 44 26 0 2.7249
+atlas 1 4.0 42 4 16 8 0 2.8721
+atlas 2 4.0 40 6 14 8 0 2.3995
+atlas 4 4.0 35 4 14 8 0 2.5652
+fine 0 4.0 47 6 19 10 0 2.6260
+phase 0 4.0 47 6 19 10 0 2.6191
+low 0 4.0 47 4 19 10 0 1.7622
+lower 0 4.0 47 0 12 12 0 1.1148
+sphere 0 4.0 47 5 19 10 0 2.7818
+atlas D=4 counts by height from -12 through 12
+0 0 0 0 0 3 4
+0 0 0 2 2 9 6
+0 0 0 2 2 6 0
+lower D=4 counts by height from -12 through 12
+0 0 0 0 0 0 0
+6 4 2 0 0 0 0
+6 4 2 0 0 0 0
+spared throughout +/- 0 4 6 8 7 4 3
+spared throughout +/- 1 2 4 4 2 2 0
+spared throughout +/- 2 0 0 0 0 0 0
+spared throughout +/- 4 0 0 0 0 0 0
