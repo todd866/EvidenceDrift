@@ -2384,6 +2384,14 @@
       "sha256": "8da1894f92e7575d3d79bda43114fe87c4251c1c0aa110600db62a1c975a3dde"
     },
     {
+      "path": "fields/ecology/REFUGE.md",
+      "title": "Where could children keep learning through a drought?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "4524b896a1540354d869cfc61b2a3708c8e32c1a3ca60a30d2fcd69f8c827df2"
+    },
+    {
       "path": "fields/ecology/RETURN.md",
       "title": "The people who could come back",
       "review": "open",
@@ -2530,7 +2538,7 @@
         "pmc:pmc11009636",
         "pmc:pmc12063642"
       ],
-      "sha256": "a91ba12491bc3342a5f5a097340f4e3f2e5cf92a74f2e97fdb04106c560ec2d0"
+      "sha256": "6961d001a00d7a399a55b6488a8b93db2d22901b6dad772e64340d52c9b7212f"
     },
     {
       "path": "fields/ecology/WORLDS.md",
