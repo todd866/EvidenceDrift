@@ -2198,7 +2198,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "9b1044cb90dd28c648d353028a3c2edf08e01c6fd6b843c8ef18f25d80dcb28d"
+      "sha256": "5b819efa7623eeeb4abacdb3f9cf1890e3bbfd44e4a4edb4bd602c78c423567f"
     },
     {
       "path": "fields/ecology/MARAS.md",
@@ -2317,6 +2317,17 @@
         "pmid:21998386"
       ],
       "sha256": "b3f566434503b733314244815380957d80cb72c7578d5d3500436ccf5f350fe9"
+    },
+    {
+      "path": "fields/ecology/TIDES.md",
+      "title": "Who could afford to stay by the sea?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4768670",
+        "pmid:26989020"
+      ],
+      "sha256": "17aaa71c1bd37b32eb6b1486b596402285fbc5eaf84d25d6ac685f1b92cef835"
     },
     {
       "path": "fields/ecology/TUNA.md",

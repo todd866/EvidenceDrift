@@ -1,5 +1,7 @@
 # Who did the work after the tide turned?
 
+[Who could afford to stay by the sea between good tides?](TIDES.md)
+
 > **Working reconstruction · open for review.** AI-assisted comparison of experimental batches and archaeological summaries. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Klasies%20processing). This analysis uses published totals. The household below is imagined.
 
 At Klasies River around 100,000 years ago, imagine a party returning from the rocks. They have a short window to collect food and a much longer job getting it ready to eat. Some people know where to go in rough water. Others have fuel ready and can show a child how to release the meat. The next party to arrive can use the fire, but only if someone has tended it.

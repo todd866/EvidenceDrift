@@ -221,6 +221,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did people stay on the South African coast all year?](fields/ecology/SEASONS.md)
 * [Who could still enter the forager sample?](fields/ecology/SELECTION.md)
 * [How wet was the inland alternative around 105,000 years ago?](fields/ecology/SPRINGS.md)
+* [Who could afford to stay by the sea?](fields/ecology/TIDES.md)
 * [How far out did the fishers of eastern Timor have to go?](fields/ecology/TUNA.md)
 * [What can one early tooth tell us about the first fishers of Timor?](fields/ecology/WALLACEA.md)
 * [Who could use the water after people arrived?](fields/ecology/WATERHOLE.md)
