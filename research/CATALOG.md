@@ -226,6 +226,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What travelled inland with the shells at Qafzeh?](fields/ecology/QAFZEH.md)
 * [Did the people of a shellfish coast also hunt at a distance?](fields/ecology/QUADRATES.md)
 * [Which parts of an ancestral environment can medicine recover?](fields/ecology/README.md)
+* [What does a stone point lose when the shaft disappears?](fields/ecology/REFERENCE.md)
 * [The people who could come back](fields/ecology/RETURN.md)
 * [How far did inland connections reach?](fields/ecology/ROUTES.md)
 * [Did people stay on the South African coast all year?](fields/ecology/SEASONS.md)
