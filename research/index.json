@@ -290,6 +290,18 @@
       "sha256": "59f9195808adcb9534a020740e6ab4d8860b77570fd13201b2a10fb54dde64b9"
     },
     {
+      "path": "fields/acute-response/DEPACS.md",
+      "title": "Did randomization show that antidepressants saved lives after acute coronary syndrome?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:30043065",
+        "pmid:31633746",
+        "pmid:31907104"
+      ],
+      "sha256": "c45b3cb2dd6f73b07eced60220d0f745245d618d95f11b2a3f6913c7a8b3cd93"
+    },
+    {
       "path": "fields/acute-response/DEPRESSION_NEGATIVES.md",
       "title": "Did the depression review miss funding reversals?",
       "review": "open",

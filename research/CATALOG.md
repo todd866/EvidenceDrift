@@ -31,6 +31,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which adolescents should be offered DBT-A?](fields/acute-response/DBT_POOL.md)
 * [Who gets counted as back in work or education after DBT?](fields/acute-response/DBT_SERVICE.md)
 * [Does the strength-training result survive the shared control?](fields/acute-response/DEMO.md)
+* [Did randomization show that antidepressants saved lives after acute coronary syndrome?](fields/acute-response/DEPACS.md)
 * [Did the depression review miss funding reversals?](fields/acute-response/DEPRESSION_NEGATIVES.md)
 * [How often does including costs outside health care change a depression decision?](fields/acute-response/DEPRESSION_PERSPECTIVE.md)
 * [Which of the nine depression funding reversals survive source tracing?](fields/acute-response/DEPRESSION_SOURCES.md)
