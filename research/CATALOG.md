@@ -19,6 +19,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which emergency visits went into the review?](fields/acute-response/BASKET_ED.md)
 * [Does the hospitalisation conclusion depend on which count we use?](fields/acute-response/BASKET_POOL.md)
 * [Which Welcome Basket participants went back into hospital?](fields/acute-response/BASKET_RETURN.md)
+* [Did an acute remission count enter a long-term depression estimate?](fields/acute-response/BE_TIMING.md)
 * [Whose costs fell?](fields/acute-response/BREX_COST.md)
 * [Did patients function better at work?](fields/acute-response/BREX_DOMAINS.md)
 * [Where did the sertraline effect of −2.76 come from?](fields/acute-response/CGI_SCALE.md)

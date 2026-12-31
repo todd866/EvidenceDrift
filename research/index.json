@@ -132,6 +132,17 @@
       "sha256": "71cf2b75f0645b65aa4d20969d74906c2c52c9d1522bc18ab555a55c71cc3115"
     },
     {
+      "path": "fields/acute-response/BE_TIMING.md",
+      "title": "Did an acute remission count enter a long-term depression estimate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.20906",
+        "pmc:pmc4342721"
+      ],
+      "sha256": "274c04a5ce347caf16c7c9c0747c3656f08c8e5401d07482055627073c1dc54c"
+    },
+    {
       "path": "fields/acute-response/BREX_COST.md",
       "title": "Whose costs fell?",
       "review": "open",
