@@ -1,0 +1,35 @@
+full survey 259 [(1, 170), (3, 2)]
+strict False n rank descent office both office_access1 office_accessNA scarcity2 scarcityNA visiting redistribution
+Northwest 34 29 29 5 4 5 0 2 0 16 0
+slavery codes 2-3, also office, also office and no rank 33 4 1
+leadership [(1, 6), (2, 23), (3, 5)]
+access allocation [(1, 34)]
+high production without trapped weir 0 dominant fish missing team 2
+Inland 15 1 3 10 0 9 1 3 1 11 0
+slavery codes 2-3, also office, also office and no rank 11 7 7
+leadership [(1, 2), (2, 3), (3, 10)]
+access allocation [(1, 14), (None, 1)]
+high production without trapped weir 0 dominant fish missing team 1
+California 17 1 4 6 0 6 0 5 0 9 0
+slavery codes 2-3, also office, also office and no rank 5 0 0
+leadership [(1, 3), (2, 6), (3, 6), (6, 2)]
+access allocation [(1, 17)]
+high production without trapped weir 0 dominant fish missing team 0
+crew completions 8 ranges ('151/217', '191/264') ('-125/264', '-89/217')
+rate differences and rank weight at equality 401/510 -53/102 265/666
+delete one language 47 ranges ('373/480', '29/34') ('-135/238', '-59/119') weight range 85/219 45/107
+strict True n rank descent office both office_access1 office_accessNA scarcity2 scarcityNA visiting redistribution
+Northwest 31 26 26 5 4 5 0 2 0 16 0
+slavery codes 2-3, also office, also office and no rank 30 4 1
+leadership [(1, 6), (2, 20), (3, 5)]
+access allocation [(1, 31)]
+Inland 7 1 3 4 0 3 1 0 1 6 0
+slavery codes 2-3, also office, also office and no rank 6 3 3
+leadership [(1, 2), (2, 1), (3, 4)]
+access allocation [(1, 6), (None, 1)]
+California 6 1 1 0 0 0 0 0 0 5 0
+slavery codes 2-3, also office, also office and no rank 4 0 0
+leadership [(1, 2), (2, 4)]
+access allocation [(1, 6)]
+rate differences and rank weight at equality 151/217 -89/217 89/240
+delete one language 37 ranges ('125/186', '26/31') ('-47/93', '-21/62') weight range 63/188 94/219

@@ -1,5 +1,7 @@
 # Could people settle disputes at home and still raid their neighbours?
 
+[Who could stop the fishing?](RUNS.md)
+
 [Matching fishing rights, salmon and storage across two regions](FISHSTORE.md)
 
 > **Working note · open for review.** AI-assisted historical analysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Political%20authority). The units are historical survey records. They give no basis for judging individuals or present communities.
