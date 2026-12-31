@@ -1,0 +1,19 @@
+random series | census equivalents assume one male per female
+mean first census 381.24962
+first below 130 0.119601
+last remainder 0, 1..24, 25 0.0486313 0.9289073 0.0224614
+mean census admitted 1423.87693
+count probabilities 2 to 10, 11+ 0.0031481 0.0633883 0.2131955 0.3055171 0.2421432 0.1203914 0.040512 0.0097193 0.0017259 0.0002591
+mean count, small last, omitted 25, all >=130, all <=310 5.3041353 0.9289073 0.0224614 0.0127692 0.0025696
+direct check 5.30119 0.92877 0.0228033 0.01252 0.00263 305.4449167 0.0002367 391.45656 0.0105967
+among >=90% retained, all >=130 upper, some >310 lower 0.014188 0.997145
+among >=90% retained, span >=700 upper 0.0002095
+include 25 False interval 70 mean span, q05 median q95, P(700..900), P(>=700) 305.594 148 292 470 0.0001884 0.0001886
+among >=90% retained, span >=700 upper 0.0117799
+include 25 False interval 90 mean span, q05 median q95, P(700..900), P(>=700) 391.676 190 375 602 0.0104266 0.0106019
+include 25 True interval 70 mean span, q05 median q95, P(700..900), P(>=700) 307.188 151 293 471 0.0001899 0.00019
+include 25 True interval 90 mean span, q05 median q95, P(700..900), P(>=700) 393.72 194 375 604 0.0105266 0.0107032
+regular interval 70 events 10 span 638 exact ten at equal spacing 630
+regular interval 90 events 10 span 818 exact ten at equal spacing 810
+regular interval 110 events 10 span 998 exact ten at equal spacing 990
+regular interval 120 events 10 span 1088 exact ten at equal spacing 1080
