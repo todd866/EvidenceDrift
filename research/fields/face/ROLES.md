@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Role%20allocation%20model). All parameters are illustrative.
 
+[Swimming costs by body region and diving task](TRIM.md)
+
 Imagine ten households using a landing. Nine rely on people from the tenth to keep boats and catches secure. The guards face most of the blows. Now ask whether the same families also spend the most time in the water. In a simple selection model, changing that division of labour can change the direction of selection in the population even with **the same mean impact hazard and the same mean cost of carrying extra bone**.
 
 [Historical dispute ratings](DISPUTES.md) motivated the question. They explicitly omit institutional force from one outcome. They supply none of the numerical parameters here. The [jaw calculation](KLASIES.md) also leaves the fitness value of protection unknown.
