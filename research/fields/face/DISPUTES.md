@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Dispute%20settlement%20and%20force).
 
+[Simulation of the division of labour and selection](ROLES.md)
+
 A fishing crew might entrust a quarrel over access to someone both parties respect. An authority could also enforce the settlement by force. Those histories could spare the disputants the same number of fights while exposing other people to very different risks. For the evolution of facial protection the question is who still gets hit, how, and how often over a lifetime.
 
 ## A contrast that changes with the outcome
