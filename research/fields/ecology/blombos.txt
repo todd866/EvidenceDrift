@@ -1,0 +1,23 @@
+sums 3177 1882 M1 higher 11
+density ratios shell, plots, shell/plots 0.52699 1.68810 0.31218
+1 of 14, min sum difference -30 positive 11 of 14
+2 of 14, min sum difference -48 positive 86 of 91
+3 of 14, min sum difference -57 positive 358 of 364
+4 of 14, min sum difference -40 positive 995 of 1001
+5 of 14, min sum difference 2 positive 2002 of 2002
+6 of 14, min sum difference 49 positive 3003 of 3003
+7 of 14, min sum difference 102 positive 3432 of 3432
+8 of 14, min sum difference 156 positive 3003 of 3003
+9 of 14, min sum difference 211 positive 2002 of 2002
+10 of 14, min sum difference 291 positive 1001 of 1001
+11 of 14, min sum difference 413 positive 364 of 364
+12 of 14, min sum difference 678 positive 91 of 91
+13 of 14, min sum difference 962 positive 14 of 14
+14 of 14, min sum difference 1295 positive 1 of 1
+top three H5d H5b H6b 882 of 1295
+half-steps 0 max matched index ratio 0.73502
+shared H7a split G7b H6d min TV 7834/32327 0.24234
+gaps x denominator 31336 -97972
+half-steps 1 max matched index ratio 0.74615
+shared H7a split G7b H6d min TV 4964/21601 0.22980
+gaps x denominator 29784 -99822

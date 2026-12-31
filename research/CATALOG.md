@@ -152,6 +152,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/ecology
 
+* [What disappeared when shell deposits thinned at Blombos?](fields/ecology/BLOMBOS.md)
 * [Does a richer shore explain dense occupation?](fields/ecology/COAST.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)
 * [A coast at 100,000 years ago and the severity of the last glaciation](fields/ecology/GLACIAL.md)
