@@ -12,6 +12,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 * [Which visit supplied the sick leave estimate?](fields/acute-response/ABSENCE.md)
 * [How many patients changed their account when the group looked stable?](fields/acute-response/ADMISSION_FLOWS.md)
+* [When two scales agree on the gain, do they agree on the patients?](fields/acute-response/ADOPT_JOINT.md)
 * [What would a suicide screening service gain from a better ranking?](fields/acute-response/ALERT_CUT.md)
 * [Does a psychiatric alert change care?](fields/acute-response/ALERT_PATH.md)
 * [What reached the WHO Essential Medicines application?](fields/acute-response/ARM_LINKS.md)

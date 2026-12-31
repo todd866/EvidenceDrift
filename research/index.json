@@ -56,6 +56,16 @@
       "sha256": "9ae6b433da440aa42f897d1bc02f58e1dacaa333b6b5839bcd71d7b8908f78fa"
     },
     {
+      "path": "fields/acute-response/ADOPT_JOINT.md",
+      "title": "When two scales agree on the gain, do they agree on the patients?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc13150636"
+      ],
+      "sha256": "de480d79225317f3644c02f053ba09dad93941d3f94ed7b18a7cde4937c59eed"
+    },
+    {
       "path": "fields/acute-response/ALERT_CUT.md",
       "title": "What would a suicide screening service gain from a better ranking?",
       "review": "open",
