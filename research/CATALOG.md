@@ -199,6 +199,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many people could a narrow coast support?](fields/ecology/DENSITY.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)
 * [How many fishing communities can we compare on similar terms?](fields/ecology/FISHSTORE.md)
+* [A larger face, but which part of the brow?](fields/ecology/FRONTAL.md)
 * [What kind of fight left a mark?](fields/ecology/FUEGIAN.md)
 * [Did people at Klasies River process giant buffalo as well as seals?](fields/ecology/GIANTPREY.md)
 * [A coast at 100,000 years ago and the severity of the last glaciation](fields/ecology/GLACIAL.md)
