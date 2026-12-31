@@ -2148,7 +2148,7 @@
         "doi:10.1016/j.quascirev.2020.106221",
         "doi:10.17632/sbccnr2d6p.2"
       ],
-      "sha256": "176174d704d41d4996b3be46d099881fd1e22a7fe42c25e09eba5e46635edce8"
+      "sha256": "9b39207278c304973253531535f7bff1b3371354b7902543443ce34ab3d72a6c"
     },
     {
       "path": "fields/ecology/HARBOUR.md",
@@ -2361,6 +2361,17 @@
         "doi:10.1371/journal.pone.0217596"
       ],
       "sha256": "eefedb95f6f230cb0223c614ebad3ed24fe4358782e679d263fcf00687b92a95"
+    },
+    {
+      "path": "fields/ecology/SHELFAREA.md",
+      "title": "Which part of a coastal community would we find?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820"
+      ],
+      "sha256": "3b337c897b9615e78d2ed8d30e13ce7428b127fb13b77853041026bcab2c3189"
     },
     {
       "path": "fields/ecology/SPRINGS.md",
