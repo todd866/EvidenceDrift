@@ -328,6 +328,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the whole face become more gracile together?](fields/face/RIMS.md)
 * [Who swims and who gets hit?](fields/face/ROLES.md)
 * [What struck the forehead at Jebel Sahaba?](fields/face/SAHABA.md)
+* [Would the same brow look different in another collection?](fields/face/SCORES.md)
 * [What might political life leave in a jaw?](fields/face/SOCIETY.md)
 * [Where do blows land when nobody has to report an injury?](fields/face/SPARRING.md)
 * [Which blows could a brow do little about?](fields/face/TAILS.md)
