@@ -697,6 +697,17 @@
       "sha256": "bc44f085f51dff1511ee88d3980e2c3042dc87fe82626c388b8df6ae398042fd"
     },
     {
+      "path": "fields/acute-response/MIND_CARE.md",
+      "title": "Who counted as treated in MIND-IT?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1161/jaha.120.018686",
+        "pmid:23272985"
+      ],
+      "sha256": "fe0d5e7a9b5a84fc4ef58a2369c566ddf3d3bc52c9ada3da8df4fb3968172581"
+    },
+    {
       "path": "fields/acute-response/MI_ORDER.md",
       "title": "Which group was in the numerator?",
       "review": "open",
