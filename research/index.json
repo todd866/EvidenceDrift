@@ -2070,6 +2070,16 @@
       "sha256": "722ee7dc76c089a1ca5f36d16ecd8ceb8977ab751c62c0266f8a49e24ceaee6a"
     },
     {
+      "path": "fields/ecology/CORRIDORS.md",
+      "title": "The shore moved. What stayed in the same place?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.25921/fd45-gt74"
+      ],
+      "sha256": "2215c75efa3db776c325108e0218074f57741b89ed56e6d909f3d2174b39f791"
+    },
+    {
       "path": "fields/ecology/COUNCILS.md",
       "title": "Could people settle disputes at home and still raid their neighbours?",
       "review": "open",
@@ -2472,7 +2482,7 @@
         "doi:10.25921/fd45-gt74",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "56fbed62392adb8b04c02b61eec53cc738b6650db5734c61bf15f5461c710622"
+      "sha256": "274793e0e43977b65b930e12b77d8e9f2c74ac56d52468b2167ba18894fd9a72"
     },
     {
       "path": "fields/ecology/SHOALS.md",
