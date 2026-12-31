@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Linked%20contact). One edited anatomy. No injury estimates.
 
+[What carried over to a second skull?](TRANSFER.md)
+
 [What changed in seven fossil brows?](LINKED.md)
 
 **Turning the same pair of rounded contacts upright increased the number of paths compressing a model eye from 60 to 90 out of 126. Extra brow projection then prevented compression on 16 paths, up from four with the horizontal pair.** The direction of travel, midpoint of aim and input energy stayed fixed within each comparison.

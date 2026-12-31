@@ -224,6 +224,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How far does the upper rim stand behind the eye?](fields/face/RIMDEPTH.md)
 * [Who swims and who gets hit?](fields/face/ROLES.md)
 * [What might political life leave in a jaw?](fields/face/SOCIETY.md)
+* [Does brow protection carry over to a second skull?](fields/face/TRANSFER.md)
 * [Which bones would a swimmer benefit from losing?](fields/face/TRIM.md)
 
 ## fields/fest
