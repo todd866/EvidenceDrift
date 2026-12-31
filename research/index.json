@@ -1477,6 +1477,18 @@
       "sha256": "ded40716f2ff997edf9a702b631f15bc734b3428892d1393b6d8639eddbbae03"
     },
     {
+      "path": "fields/acute-response/SD_PATH.md",
+      "title": "Why do four depression effects shrink by roughly the square root of group size?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1177/0306624x16687046",
+        "pmc:pmc10980371",
+        "pmc:pmc9575794"
+      ],
+      "sha256": "e3d32b77ead715eed697b2adc0cd0bac6111f585bd2ce3322d07a5bf32cbca78"
+    },
+    {
       "path": "fields/acute-response/SHIFT460.md",
       "title": "What disappears when a hospital visit stands in for a year of self-harm?",
       "review": "open",

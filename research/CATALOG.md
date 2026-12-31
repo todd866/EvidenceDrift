@@ -131,6 +131,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which treatment did the registry actually compare?](fields/acute-response/SDS_PAIRS.md)
 * [Whose functioning is available to compare with symptoms?](fields/acute-response/SDS_REGISTRY.md)
 * [What did the seven inconclusive disability results rule out?](fields/acute-response/SDS_WIDTH.md)
+* [Why do four depression effects shrink by roughly the square root of group size?](fields/acute-response/SD_PATH.md)
 * [What disappears when a hospital visit stands in for a year of self-harm?](fields/acute-response/SHIFT460.md)
 * [Can the same NICE table show both a health gain and a loss?](fields/acute-response/SHIFT_COST.md)
 * [Does the evidence support improved functioning in serious mental illness?](fields/acute-response/SMIT.md)
