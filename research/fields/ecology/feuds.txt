@@ -1,0 +1,124 @@
+frequent 19 assignments 32768 nonpositive 1 nonpositive counts [(13, 11)]
+frequent 20 assignments 65536 nonpositive 12 nonpositive counts [(13, 10), (14, 10)]
+frequent 21 assignments 32768 nonpositive 7 nonpositive counts [(13, 9), (14, 9)]
+regional joint bounds 34 13/28 [13,19] 55 0/41 [0,14]
+regional joint bounds 39 13/33 [13,19] 50 0/36 [0,14]
+regional joint bounds 29 13/26 [13,16] 60 0/43 [0,17]
+north 34 war absent 34
+duel 13/19 [13,28]
+out 19/32 [19,21]
+in 22/32 [22,24]
+poaching 17/22 [17,29]
+out without duel 2/28 [2,8]
+out and duel 13/28 [13,19]
+in or out 25/32 [25,27]
+duel x frequent offence 00 01 10 11 4 2 0 13
+war absent and frequent in or out 25/32 [25,27]
+language clusters 33
+duel equal cluster weights 36.36 81.82
+out equal cluster weights 54.55 60.61
+out and duel equal cluster weights 36.36 54.55
+in or out equal cluster weights 72.73 78.79
+California 55 war absent 54
+duel 2/14 [2,43]
+out 6/44 [6,17]
+in 9/44 [9,20]
+poaching 36/48 [36,43]
+out without duel 3/41 [3,17]
+out and duel 0/41 [0,14]
+in or out 9/44 [9,20]
+duel x frequent offence 00 01 10 11 9 3 2 0
+war absent and frequent in or out 9/44 [9,19]
+language clusters 41
+duel equal cluster weights 3.66 81.3
+out equal cluster weights 8.54 34.15
+out and duel equal cluster weights 0 31.3
+in or out equal cluster weights 13.41 39.02
+regional 89 war absent 88
+duel 15/33 [15,71]
+out 25/76 [25,38]
+in 31/76 [31,44]
+poaching 53/70 [53,72]
+out without duel 5/69 [5,25]
+out and duel 13/69 [13,33]
+in or out 34/76 [34,47]
+duel x frequent offence 00 01 10 11 13 5 2 13
+war absent and frequent in or out 34/76 [34,46]
+language clusters 73
+duel equal cluster weights 18.49 81.96
+out equal cluster weights 28.77 45.89
+out and duel equal cluster weights 16.44 41.55
+in or out equal cluster weights 39.73 56.85
+full 172 war absent 168
+duel 25/70 [25,127]
+out 44/157 [44,59]
+in 53/156 [53,69]
+poaching 87/144 [87,115]
+out without duel 8/138 [8,42]
+out and duel 17/139 [17,50]
+in or out 68/156 [68,84]
+duel x frequent offence 00 01 10 11 36 8 8 17
+war absent and frequent in or out 65/153 [65,80]
+language clusters 132
+duel equal cluster weights 14.71 71.84
+out equal cluster weights 22.85 33.84
+out and duel equal cluster weights 11.24 29.55
+in or out equal cluster weights 38.32 50.06
+north 361 3 0 -7.326 (13/21 vs 9/13) 90.476 (19/21 vs 0/13)
+north 361 3 1 -15.909 (13/22 vs 9/12) 95.238 (20/21 vs 0/13)
+north 361 2 0 -35.172 (13/29 vs 4/5) 83.871 (26/31 vs 0/3)
+north 362 3 0 -25.000 (11/22 vs 9/12) 69.697 (19/22 vs 2/12)
+California 361 3 0 -81.633 (0/6 vs 40/49) 77.090 (14/17 vs 2/38)
+California 361 3 1 -83.673 (0/6 vs 41/49) 82.972 (15/17 vs 2/38)
+California 361 2 0 -82.011 (1/27 vs 24/28) 73.065 (30/38 vs 1/17)
+California 362 3 0 -80.435 (0/9 vs 37/46) 79.286 (17/20 vs 2/35)
+regional 361 3 0 -40.299 (13/38 vs 38/51) 82.921 (33/38 vs 2/51)
+regional 361 3 1 -42.931 (12/38 vs 38/51) 85.552 (34/38 vs 2/51)
+regional 361 2 0 -59.848 (14/56 vs 28/33) 76.159 (56/69 vs 1/20)
+regional 362 3 0 -48.333 (11/44 vs 33/45) 77.475 (38/44 vs 4/45)
+north plus 35-39 361 3 0 0.794 (13/21 vs 11/18) 84.921 (19/21 vs 1/18)
+north plus 35-39 361 3 1 -5.615 (13/22 vs 11/17) 90.909 (20/22 vs 0/17)
+north plus 35-39 361 2 0 -40.909 (14/33 vs 5/6) 77.143 (27/35 vs 0/4)
+north plus 35-39 362 3 0 -14.706 (11/22 vs 11/17) 68.717 (19/22 vs 3/17)
+north minus 30-34 361 3 0 8.586 (13/18 vs 7/11) 88.889 (16/18 vs 0/11)
+north minus 30-34 361 3 1 -1.579 (13/19 vs 7/10) 94.444 (17/18 vs 0/11)
+north minus 30-34 361 2 0 -1.852 (13/27 vs 1/2) 81.481 (22/27 vs 0/2)
+north minus 30-34 362 3 0 -7.143 (11/22 vs 4/7) 57.792 (19/22 vs 2/7)
+delete one case 34 lowest -0.13095238095238096 nonpositive 34
+delete one language 33 lowest -0.13095238095238096 nonpositive 33
+fishing site rights False 27 1/2 [1,26] 1/22 [1,6] 2/22 [2,7] 20/26 [20,21] 0/21 [0,6] 0/21 [0,6] 2/22 [2,7]
+fishing site rights True 61 14/31 [14,44] 24/54 [24,31] 29/54 [29,36] 33/44 [33,50] 5/48 [5,18] 13/48 [13,26] 32/54 [32,39]
+271 duel 15 pairs, mean bounds -90.56 56.11, count extremes -14 13
+271 out 15 pairs, mean bounds -6.11 31.11, count extremes -4 8
+271 in 15 pairs, mean bounds 1.11 38.33, count extremes -4 10
+271 poaching 15 pairs, mean bounds -12.78 11.67, count extremes -6 5
+271 out without duel 15 pairs, mean bounds -11.67 31.11, count extremes -4 8
+271 out and duel 15 pairs, mean bounds -21.11 21.67, count extremes -4 7
+271 in or out 15 pairs, mean bounds 1.11 38.33, count extremes -4 10
+269 duel 21 pairs, mean bounds -60.94 73.19, count extremes -16 20
+269 out 21 pairs, mean bounds -3.29 28.52, count extremes -6 13
+269 in 21 pairs, mean bounds 3.39 35.20, count extremes -6 14
+269 poaching 21 pairs, mean bounds -35.34 14.65, count extremes -17 7
+269 out without duel 21 pairs, mean bounds -23.58 24.78, count extremes -6 13
+269 out and duel 21 pairs, mean bounds -5.78 42.58, count extremes -4 17
+269 in or out 21 pairs, mean bounds 0.67 32.47, count extremes -6 13
+270 duel 27 pairs, mean bounds -59.71 59.60, count extremes -24 21
+270 out 27 pairs, mean bounds -6.09 23.43, count extremes -9 14
+270 in 27 pairs, mean bounds 12.51 42.03, count extremes -2 17
+270 poaching 27 pairs, mean bounds -17.12 34.51, count extremes -11 14
+270 out without duel 27 pairs, mean bounds -26.96 19.73, count extremes -11 10
+270 out and duel 27 pairs, mean bounds -12.35 34.34, count extremes -10 16
+270 in or out 27 pairs, mean bounds 1.40 30.92, count extremes -5 14
+jointly coded duel 2 pairs, mean bounds -41.67 -41.67, count extremes -1 0
+without mixed duel 15 pairs, mean bounds -90.56 58.23, count extremes -14 13
+jointly coded out 2 pairs, mean bounds 25.00 25.00, count extremes 0 2
+without mixed out 15 pairs, mean bounds -10.00 27.93, count extremes -4 7
+jointly coded out without duel 2 pairs, mean bounds 25.00 25.00, count extremes 0 2
+without mixed out without duel 15 pairs, mean bounds -15.56 27.93, count extremes -4 7
+jointly coded out and duel 2 pairs, mean bounds 0.00 0.00, count extremes 0 0
+without mixed out and duel 15 pairs, mean bounds -21.11 22.37, count extremes -4 7
+settlement 1 3 1/2 [1,2] 1/3 [1,1] 0/3 [0,0]
+settlement 2 58 14/27 [14,45] 20/52 [20,26] 13/46 [13,25]
+settlement 3 22 0/4 [0,18] 4/17 [4,9] 0/16 [0,6]
+settlement 4 1 0/0 [0,1] 0/1 [0,0] 0/1 [0,0]
+north duel codes [(0, 15), (1, 6), (2, 13)]

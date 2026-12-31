@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Fecology%2FREADME.md). Please use public evidence only.
 
+[Duels and raids in historical Pacific fishing regions](FEUDS.md)
+
 The landscape people inherit can be a product of earlier human activity.
 A productive beach may attract settlement. People who settle can also build a
 more productive beach. An animal community sampled later may already have
