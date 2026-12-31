@@ -372,6 +372,21 @@
       "sha256": "38aeac63891bb9996335e475184401495eb7233c66ddadae2c863575ff9721c3"
     },
     {
+      "path": "fields/acute-response/DOSE_PATH.md",
+      "title": "Would the patient have improved on the same dose?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11351064",
+        "pmid:11981594",
+        "pmid:18830236",
+        "pmid:25540076",
+        "pmid:28903107",
+        "pmid:35944378"
+      ],
+      "sha256": "a8d355fb77b399a539187a734db5f01e83a53543915a4af0acd7be68cee20163"
+    },
+    {
       "path": "fields/acute-response/ECT_POOL.md",
       "title": "Does the ECT discontinuation result survive competing counts?",
       "review": "open",
