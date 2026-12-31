@@ -1,5 +1,7 @@
 # What happens to the rest of the head when the brow takes a blow?
 
+[Follow-up on posture and the location of the centre of mass](PITCH.md)
+
 [Where the brow carries the load](CONTACTMAP.md) · [Who was expected to fight?](BOUTS.md)
 
 > **Working simulation · open for review.** AI-assisted comparison of two reconstructed surfaces under assumed loads. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20and%20recoil). All magnitudes are in model units. Neither head has a measured centre of mass in this analysis.
