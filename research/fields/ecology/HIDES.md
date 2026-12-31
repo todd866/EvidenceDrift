@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted spatial reanalysis of published archaeological tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Contrebandiers%20hide%20working). One cave, one relevant marked bone in the tool layer.
 
+[What did people bring to a shellfish camp at El Mnasra?](MNASRA.md)
+
 [What did people carry inland from the Mediterranean shore?](QAFZEH.md)
 
 At Contrebandiers Cave on Morocco’s Atlantic coast, the three bone-tool fragments closest to a cut-marked sand fox jaw in layer IV-2 are all spatulate pieces, a form associated with working hides. They lie **0.49–0.51 metres from the jaw**. Two pieces fit together. A local concentration survives that correction, but the case for a dedicated work area depends on how we compare locations.
