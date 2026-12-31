@@ -1,5 +1,7 @@
 # Did the arch over the eye itself change in the fossil comparison?
 
+[Can the rest of the face predict the fossil brow?](BRIDGE.md)
+
 [Arch projection and sinus volume in eight fossils](PNEUMA.md)
 
 > **Working note · open for review.** AI-assisted reanalysis of archived measurements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Fossil%20brow%20crosswalk). Independent review of the specimen links and restoration histories would be particularly useful.

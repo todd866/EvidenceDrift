@@ -221,6 +221,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which blows can a projecting brow intercept?](fields/face/ATLAS.md)
 * [How much support does a projecting brow need to shield the eye?](fields/face/BACKING.md)
 * [Do the diving study’s four genetic markers predict spleen volume elsewhere?](fields/face/BAJAU.md)
+* [Can the rest of the face predict the fossil brow?](fields/face/BRIDGE.md)
 * [Does resource scarcity predict the injuries a brow might prevent?](fields/face/CALTRAUMA.md)
 * [What happens after a blow meets the brow?](fields/face/COMPLIANT.md)
 * [When does a fighter still have to prove himself?](fields/face/CONTESTS.md)

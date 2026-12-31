@@ -1,0 +1,44 @@
+arch training range 3.000 11.000
+Skhul cast False training 1368 collections 30 observed arch midline 5.000 3.167
+size predicted -0.126 -0.447 remaining 5.126 3.614 inside early late 3 4
+  distance range 0.000 0.000 group mean distances 0.000 0.000
+face predicted -0.033 -0.114 remaining 5.033 3.280 inside early late 0 0
+  distance range 0.976 4.278 group mean distances 1.391 1.621
+frontal predicted -0.124 -0.126 remaining 5.124 3.292 inside early late 0 0
+  distance range 1.324 4.574 group mean distances 1.450 1.736
+  tolerance 2 early late gap 5.258 8.406 4.916 8.338 -3.080 3.490
+  tolerance 3 early late gap 4.519 9.411 4.187 9.595 -5.075 5.224
+  remaining means early late 5.116 4.127 -0.008 0.835
+  drop one each min max 3.768 1.994 7.183 4.183
+  omit collection min max 5.061 3.202 5.184 3.383
+  held collection pooled RMSE 1.202 1.305
+  remaining arch with measured midline 4.468
+profile predicted -1.174 0.013 remaining 6.174 3.154 inside early late 0 0
+  distance range 1.833 6.513 group mean distances 2.305 2.415
+  remaining means early late 6.022 3.431 -0.152 0.277
+  drop one each min max 5.094 2.032 8.104 4.247
+  omit collection min max 5.978 2.986 6.260 3.300
+  held collection pooled RMSE 1.155 1.265
+  remaining arch with measured midline 5.517
+arch training range 3.000 11.000
+Skhul cast True training 1368 collections 30 observed arch midline 5.000 3.500
+size predicted -0.147 -0.520 remaining 5.147 4.020 inside early late 3 4
+  distance range 0.000 0.000 group mean distances 0.000 0.000
+face predicted -0.083 -0.186 remaining 5.083 3.686 inside early late 0 0
+  distance range 0.976 4.278 group mean distances 1.226 1.621
+frontal predicted -0.160 -0.218 remaining 5.160 3.718 inside early late 0 0
+  distance range 1.324 4.574 group mean distances 1.282 1.736
+  tolerance 2 early late gap 5.024 8.551 4.916 8.338 -3.314 3.635
+  tolerance 3 early late gap 4.444 9.438 4.187 9.595 -5.151 5.251
+  remaining means early late 5.153 4.553 -0.008 0.835
+  drop one each min max 3.823 1.994 7.238 4.822
+  omit collection min max 5.094 3.619 5.222 3.822
+  held collection pooled RMSE 1.202 1.305
+  remaining arch with measured midline 4.420
+profile predicted -1.127 -0.081 remaining 6.127 3.581 inside early late 0 0
+  distance range 1.833 6.513 group mean distances 2.047 2.415
+  remaining means early late 5.975 3.858 -0.152 0.277
+  drop one each min max 5.023 2.032 8.033 4.888
+  omit collection min max 5.965 3.420 6.218 3.734
+  held collection pooled RMSE 1.155 1.265
+  remaining arch with measured midline 5.381
