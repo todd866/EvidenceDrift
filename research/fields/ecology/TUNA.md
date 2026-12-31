@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted comparison of published counts. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Asitau%20Kuru%20fish). The Square C calculations use the UCL manuscript version. A check against the excavation catalogue would help resolve the phase totals.
 
+[Was the modern fishing channel open during the earliest phase?](JACO.md)
+
 **At Asitau Kuru, formerly called Jerimalai, people could have needed considerable skill to catch fish close to land.** Deep water approaches the coast. In the first two phases of one excavation, the share of pelagic fish rises when counting specimens and falls when counting the minimum number of individuals. Neither measure gives the distance travelled to catch them.
 
 ## Two histories for the same catch
