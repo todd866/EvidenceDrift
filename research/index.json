@@ -1137,6 +1137,19 @@
       "sha256": "89923eb514b801fdf141810afe4991fbabc741c7fd51c17b4b420a2aaa5f7670"
     },
     {
+      "path": "fields/acute-response/RDQ_LINK.md",
+      "title": "A recovery questionnaire can agree with a clinician today and tell us little about six months from now",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12888-016-1067-3",
+        "pmc:pmc5069830",
+        "pmid:22569085",
+        "pmid:22887476"
+      ],
+      "sha256": "5eec00ac358f930fe08de7fed4e8c53116483a0c77ef41c53ae51e6e2bbfaa25"
+    },
+    {
       "path": "fields/acute-response/REACH_FLOW.md",
       "title": "What happens after a veteran appears on a risk list?",
       "review": "open",
