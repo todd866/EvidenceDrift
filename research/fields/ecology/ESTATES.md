@@ -1,5 +1,7 @@
 # Could relatives on opposite sides of the bay eat differently?
 
+[Who did the work of chewing?](../face/MILLING.md)
+
 > **Working reconstruction · open for review.** AI-assisted comparison of published isotope and ancient DNA study tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20burial%20dates)
 
 Suppose two households have relatives across the estuary. A marriage gives someone a place to stay and an obligation to help with a catch. It might still take years to acquire the right to hunt at a particular colony. Children could inherit kin on both sides and learn a different way of making a living on each.

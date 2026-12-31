@@ -1,0 +1,34 @@
+plant / meat treatments | meat fraction 1/4, 1/3, 1/2: chews and N s per kcal
+raw raw 18.150 779.225 17.500 745.200 16.200 677.150
+sliced sliced 18.075 771.400 17.133 723.033 15.250 626.300
+pounded pounded 18.375 765.250 17.767 749.333 16.550 717.500
+roasted roasted 14.200 560.550 13.800 548.100 13.000 523.200
+pounded sliced 17.550 693.775 16.667 654.033 14.900 574.550
+sliced pounded 18.900 842.875 18.233 818.333 16.900 769.250
+percent difference half meat vs quarter, crossed -3.704 10.879
+fraction meat in second meal for equality 0.419 0.756
+CT training minus control, point and 95% limits, then Bonferroni limits
+width 0.050 -0.208 0.308 -0.309 0.409
+body L -0.020 -0.575 0.535 -0.794 0.754
+body R 0.010 -0.382 0.402 -0.537 0.557
+ramus L -0.380 -1.131 0.371 -1.429 0.669
+ramus R -0.160 -0.544 0.224 -0.695 0.375
+angle L -0.050 -0.538 0.438 -0.733 0.633
+angle R 0.100 -0.261 0.461 -0.404 0.604
+force at six months only 246.800 73.570 420.030
+rho and differences in changes with 95% limits
+force 0 192.200 -82.964 467.364
+force 0.5 192.200 -4.517 388.917
+force 0.8 192.200 63.796 320.604
+force 0.95 192.200 118.826 265.574
+rest 0 0.070 -1.669 1.809
+rest 0.5 0.070 -1.160 1.300
+rest 0.8 0.070 -0.709 0.849
+rest 0.95 0.070 -0.323 0.463
+bite 0 -0.040 -1.889 1.809
+bite 0.5 -0.040 -1.350 1.270
+bite 0.8 -0.040 -0.874 0.794
+bite 0.95 -0.040 -0.470 0.390
+film training, control: change in force, area term, pressure term, remainder
+219.600 182.085 45.435 -7.920
+27.400 8.955 26.685 -8.240
