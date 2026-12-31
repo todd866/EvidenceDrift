@@ -1998,6 +1998,14 @@
       "sha256": "b92fc2cc38b7dc4d0b0af7bd335269e7f2a778fd5b03eb083532b480929d04f1"
     },
     {
+      "path": "fields/ecology/CHANNELS.md",
+      "title": "Which families shared the channel?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "53d8d93e79f8b0c5080efed711d3d01aa5042eeed3f365ad7025025512106937"
+    },
+    {
       "path": "fields/ecology/COAST.md",
       "title": "Does a richer shore explain dense occupation?",
       "review": "open",
@@ -2108,7 +2116,7 @@
       "sources": [
         "doi:10.1093/restud/rdab062"
       ],
-      "sha256": "f799141c72aac315ac2d7351f73c6852ca1a7316c53eaeea0bc67dfa17abf3b9"
+      "sha256": "1e9140e9e4184db97d6106a21cbe772f25ccdea60aba2736f5b8dd10b5326070"
     },
     {
       "path": "fields/ecology/HIDES.md",

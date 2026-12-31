@@ -1,0 +1,30 @@
+B: positive toward first reference; f4 in millionths
+PuntaSantaAna LaArcillosa2
+n1 n2 wins pairs gap 9 8 6 72 -2625
+mixed with canoe 11 6 15 66 -1804
+exclude mission and expedition 7 8 4 56 -2625
+canoe Z min max above3 absAbove3 -1.636 0.093 0 0
+other Z min max above3 absAbove3 -0.521 1.257 0 0
+median gap, splits at least as large, total -1916.0 10 10
+Ayayema PuntaSantaAna
+n1 n2 wins pairs gap 9 8 72 72 1840
+mixed with canoe 11 6 61 66 -1593
+exclude mission and expedition 7 8 56 56 1840
+canoe Z min max above3 absAbove3 2.802 5.751 7 7
+other Z min max above3 absAbove3 -2.848 0.107 0 0
+median gap, splits at least as large, total 2957.5 1 10
+Ayayema LaArcillosa2
+n1 n2 wins pairs gap 9 8 72 72 447
+mixed with canoe 11 6 64 66 -336
+exclude mission and expedition 7 8 56 56 447
+canoe Z min max above3 absAbove3 0.678 4.985 3 3
+other Z min max above3 absAbove3 -2.347 0.096 0 0
+median gap, splits at least as large, total 1754.5 1 10
+C: direct cross-category contrasts, positive toward canoe
+PuntaSantaAna 6 1 0 [-3.602, -2.698, -2.053, -1.071, -0.388, 0.474]
+LaArcillosa2 6 4 2 [-3.148, -1.049, 0.005, 0.345, 3.006, 3.265]
+Ayayema 6 6 4 [1.132, 1.957, 3.028, 3.456, 3.812, 5.037]
+H: outside canoe labels toward Punta Santa Maria 5 4.216 7.69
+I: Haush target, first and second proxies, f3, SE, Z
+Selknam Kawéskar 0.000191 0.00201 0.095
+Selknam Yamana -0.010798 0.001642 -6.575
