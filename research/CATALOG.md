@@ -205,6 +205,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did people pass up stone close to home?](fields/ecology/CENTROIDS.md)
 * [Which families shared the channel?](fields/ecology/CHANNELS.md)
 * [What came back when a coastal community rebuilt?](fields/ecology/CHENEGA.md)
+* [How much could one misplaced cave change the history of climate?](fields/ecology/CLIMATE.md)
 * [Does a richer shore explain dense occupation?](fields/ecology/COAST.md)
 * [Did people follow the retreating shore for stone?](fields/ecology/COBBLES.md)
 * [When different childhoods lead to similar meals](fields/ecology/COBERN.md)
