@@ -1,5 +1,7 @@
 # Who swims and who gets hit?
 
+[When public contests still pay after weapons change](CONTESTS.md)
+
 > **Working note · open for review.** AI-assisted simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Role%20allocation%20model). All parameters are illustrative.
 
 [Swimming costs by body region and diving task](TRIM.md)
