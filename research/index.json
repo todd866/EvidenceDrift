@@ -712,6 +712,23 @@
       "sha256": "9366ef3024afdcfa15616fb1aef30f9056f1d4d0a4c15a876ab234f8af99f97c"
     },
     {
+      "path": "fields/acute-response/MI_UNITS.md",
+      "title": "How many trials supplied the eight depression estimates?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12888-025-06843-y",
+        "doi:10.1192/bjp.bp.106.028647",
+        "doi:10.1192/bjp.bp.110.077610",
+        "pmc:pmc5796757",
+        "pmc:pmc7389312",
+        "pmid:11138997",
+        "pmid:12169073",
+        "pmid:26991975"
+      ],
+      "sha256": "75e9418ba0e9943f16ed2c6dbc82593e5819191125dfcee819d5a3363e2f0cd9"
+    },
+    {
       "path": "fields/acute-response/NEED_CITATION.md",
       "title": "What changed when other papers cited Gardner?",
       "review": "open",
