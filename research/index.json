@@ -1987,6 +1987,16 @@
       "sha256": "44d4a471db58bd50c1466425a8f1aed62278d5505f6535c92e26c4b384b9601c"
     },
     {
+      "path": "fields/ecology/BRITTANY.md",
+      "title": "Could two fishing communities exchange partners and keep eating differently?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10927518"
+      ],
+      "sha256": "6dedb3c4f69706efe156b12dc25564d56103990eab6708e4e4d093613f87de23"
+    },
+    {
       "path": "fields/ecology/CAMPS.md",
       "title": "Did more people on the coast mean more teachers?",
       "review": "open",
@@ -2221,7 +2231,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "fbffa0ffa02e588015baf88f59adb50e9eb80c107cbb1db96fb0beeb52022b9f"
+      "sha256": "2c8530f9c75cdf0ae04140a1f1da702fb1900e7e278cb7bc97f8a162f661e56e"
     },
     {
       "path": "fields/ecology/KRMPREY.md",

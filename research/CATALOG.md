@@ -191,6 +191,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did a shared style travel farther than the people who made it?](fields/ecology/BEADS.md)
 * [What disappeared when shell deposits thinned at Blombos?](fields/ecology/BLOMBOS.md)
 * [Did Neanderthals rely more on seafood as the shore moved?](fields/ecology/BRAVA.md)
+* [Could two fishing communities exchange partners and keep eating differently?](fields/ecology/BRITTANY.md)
 * [Did more people on the coast mean more teachers?](fields/ecology/CAMPS.md)
 * [Did people pass up stone close to home?](fields/ecology/CENTROIDS.md)
 * [Which families shared the channel?](fields/ecology/CHANNELS.md)

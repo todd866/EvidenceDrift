@@ -1,5 +1,7 @@
 # Who could join a coastal community?
 
+[Could two fishing communities exchange partners and keep eating differently?](BRITTANY.md)
+
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published burial counts. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Odake%20burials)
 
 A bay could support generations of skilled divers even if few local children grew up diving. People might arrive already trained, acquire rights through marriage, teach relatives and eventually be buried among them. Equally, a few households might supply divers locally while trading with inland partners. Both histories could leave a shell mound with distant goods, varied diets and a single report of bone growth in an ear canal.
