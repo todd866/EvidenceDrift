@@ -1077,6 +1077,17 @@
       "sha256": "8ede40df72b4da3b01304f1a261de7d2754904aa87bcc4bfaa3752d5dca2506b"
     },
     {
+      "path": "fields/acute-response/PRIME_PATHS.md",
+      "title": "Who was still well six weeks later?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fphar.2025.1658616",
+        "pmc:pmc9277497"
+      ],
+      "sha256": "f82f60f4af454b9f07f636f10b17c424124e316b8bc0c9f7d57ee083fa757db7"
+    },
+    {
       "path": "fields/acute-response/PUBLICATION.md",
       "title": "Does the apparent benefit depend on which studies reach print?",
       "review": "open",
