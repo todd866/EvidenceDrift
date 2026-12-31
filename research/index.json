@@ -1539,6 +1539,16 @@
       "sha256": "0e1c73cf0aac0e0385e8a91237d21272513a083b6ed64d2c2582e6b1c36cd3b0"
     },
     {
+      "path": "fields/acute-response/STUDENT_COURSE.md",
+      "title": "How many students had lower depression scores at both visits?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc9575794"
+      ],
+      "sha256": "ed51fe1a5a5984cf0b1b09e30aaed50ba6bf03761aa74fc675f800074424c30d"
+    },
+    {
       "path": "fields/acute-response/SUSTAINED_FRAME.md",
       "title": "How much of the evidence for sustained response tracked who stayed well?",
       "review": "open",
