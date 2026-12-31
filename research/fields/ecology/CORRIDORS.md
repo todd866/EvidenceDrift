@@ -1,5 +1,7 @@
 # The shore moved. What stayed in the same place?
 
+[Which way did families move when the shore moved?](../diversity/LINEAGES.md)
+
 > **Working reconstruction · open for review.** AI-assisted landscape analysis and historical synthesis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20moving%20shore). The households are imagined. The map calculations describe possible locations.
 
 On the southern African coast around 100,000 years ago, imagine a family returning to a familiar shelter. The route to the water their grandparents knew still works. Much later, people come back to the same rock overhang and find the collecting ground a long walk away. Some relatives spend the night near the water. Others stay behind, repair equipment and prepare food for children. An inland visitor might learn the craft at the shelter without ever seeing the place where it was used.
