@@ -1416,6 +1416,16 @@
       "sha256": "0e1c73cf0aac0e0385e8a91237d21272513a083b6ed64d2c2582e6b1c36cd3b0"
     },
     {
+      "path": "fields/acute-response/SUSTAINED_FRAME.md",
+      "title": "How much of the evidence for sustained response tracked who stayed well?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.20906"
+      ],
+      "sha256": "432c7d2230c33130f60e11c775ef3c955e5ed67ca39316c10ba6a4f647f857b4"
+    },
+    {
       "path": "fields/acute-response/SWISS_PROJECTION.md",
       "title": "What looks most closely related to coercion?",
       "review": "open",
