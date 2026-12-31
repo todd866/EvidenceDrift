@@ -221,6 +221,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Do the diving study’s four genetic markers predict spleen volume elsewhere?](fields/face/BAJAU.md)
 * [Does resource scarcity predict the injuries a brow might prevent?](fields/face/CALTRAUMA.md)
 * [What happens after a blow meets the brow?](fields/face/COMPLIANT.md)
+* [When does a fighter still have to prove himself?](fields/face/CONTESTS.md)
 * [Who uses force when other people settle a dispute?](fields/face/DISPUTES.md)
 * [A face records several histories](fields/face/EVIDENCE.md)
 * [Where does extra bone projection help the eye most?](fields/face/JOINT.md)
