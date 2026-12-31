@@ -1,5 +1,7 @@
 # Who gets taught when the boats move?
 
+[How could a fisherman value independence and take orders at sea?](TEACHERS.md)
+
 > **Working model · open for review.** AI-assisted simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Coastal%20apprentices). Every demographic and fitness parameter below is hypothetical.
 
 A crew teaches a few young people each year. Some come from families that spend most days on the water. Others grew up with the people who defend access to the landing. Inland relatives take in children when the shore shifts. Imagine that an alliance changes who gets taught, while the numbers who move inland and back stay the same.

@@ -231,6 +231,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which part of a coastal community would we find?](fields/ecology/SHELFAREA.md)
 * [How wet was the inland alternative around 105,000 years ago?](fields/ecology/SPRINGS.md)
 * [How long did people stay at Blombos?](fields/ecology/STAYS.md)
+* [How could a fisherman value independence and take orders at sea?](fields/ecology/TEACHERS.md)
 * [Who could afford to stay by the sea?](fields/ecology/TIDES.md)
 * [When did the shore become a separate camp?](fields/ecology/TRANSECT.md)
 * [How far out did the fishers of eastern Timor have to go?](fields/ecology/TUNA.md)

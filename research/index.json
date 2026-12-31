@@ -1959,7 +1959,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "b7514d1f487af78d3c27f3756dc9fe0847630f2b653f24ef665d50c55354d393"
+      "sha256": "1b5e6ab48e037415d1dbcef7f000bf0bbea0194a80379b36a1dac5990c3ca3e2"
     },
     {
       "path": "fields/ecology/BEADS.md",
@@ -2422,6 +2422,14 @@
         "doi:10.1371/journal.pone.0142151.s001"
       ],
       "sha256": "70e38e1d6ffe234361aa1d5bf0b721a52aeaff4042df19f4cd290e203a5ad61a"
+    },
+    {
+      "path": "fields/ecology/TEACHERS.md",
+      "title": "How could a fisherman value independence and take orders at sea?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "c7ec778af1e6369962a03d07e5577ec7ff2117d35f8465527ee8d33372a0a824"
     },
     {
       "path": "fields/ecology/TIDES.md",
