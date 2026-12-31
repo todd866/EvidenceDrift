@@ -3032,7 +3032,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "a18dbcef6e06d9861192d7c9bc7b6cf9eedb0c1ce4f1793414c6b156ae064800"
+      "sha256": "a65cfa213e05327828aaf41c18dceedbcf6a1640f8f3c4b42d29ff4175e6b04c"
     },
     {
       "path": "fields/face/BRIDGE.md",
@@ -3126,6 +3126,17 @@
         "pmid:9266031"
       ],
       "sha256": "ee8fcaad464c34249b3d356a4ac0cbbd8f73feb05f44d709a9643bbdca724287"
+    },
+    {
+      "path": "fields/face/FOREARMS.md",
+      "title": "Whose violence survives in a lagoon cemetery?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1086/676477",
+        "pmc:pmc4378966"
+      ],
+      "sha256": "aa7b425fb4b94b1c5b9daeff9cf7f178fab93fce4a0689c91f6d5f4e297a518c"
     },
     {
       "path": "fields/face/GRIP.md",

@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+tmp=$(mktemp)
+trap 'rm -f "$tmp"' EXIT
+python3 -B forearms.py > "$tmp"
+diff -u forearms.txt "$tmp"
+python3 -B -m unittest test_forearms
+lean +leanprover/lean4:v4.36.0 Forearms.lean

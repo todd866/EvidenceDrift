@@ -1,5 +1,7 @@
 # Who gets to fight again in a maritime polity?
 
+[Whose violence survives in a lagoon cemetery?](FOREARMS.md)
+
 [Contests and standing](CONTESTS.md) · [Labour and ocean exchange at Lapaha](../ecology/LAPAHA.md)
 
 > **Working reconstruction · open for review.** AI-assisted reading of two historical accounts and an exact enumeration of imagined contest schedules. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Tongan%20contests).
