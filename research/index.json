@@ -315,6 +315,19 @@
       "sha256": "5e54a6d26ac53be479e640869ae11837eae4c406398e3f4a8cbeaadd1297d87d"
     },
     {
+      "path": "fields/acute-response/EDSAFE2.md",
+      "title": "Did emergency care prevent crises or change which ones appeared in the record?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jamapsychiatry.2023.1304",
+        "nct:nct02453243",
+        "pmc:pmc10193260",
+        "pmc:pmc7484364"
+      ],
+      "sha256": "b32a6d44793a692f320dd4867d67262b7ae7b01b62eab745a0e469fcbb308c1b"
+    },
+    {
       "path": "fields/acute-response/EMPLOYED.md",
       "title": "A trial about functioning had more power to detect symptom change",
       "review": "open",
