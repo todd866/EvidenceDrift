@@ -50,6 +50,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much evidence for returning to work comes from people already absent?](fields/acute-response/GUIDELINE.md)
 * [Did the same people recover, relapse and regain function?](fields/acute-response/HAP_FLOW.md)
 * [Which Helsinki patients support the return-to-work review?](fields/acute-response/HELSINKI.md)
+* [Who reached psychiatric care after a positive depression screen?](fields/acute-response/HK_ROUTE.md)
 * [What counts as a successful return to work?](fields/acute-response/IBBIS.md)
 * [Could both Italian tables describe the same patient scores?](fields/acute-response/ITALY_MOMENTS.md)
 * [Who recovered and kept working?](fields/acute-response/JOB_TIME.md)
