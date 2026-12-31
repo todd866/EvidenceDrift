@@ -1,5 +1,7 @@
 # Does brow protection carry over to a second skull?
 
+[How much stiffness can the projected brow lose?](BACKING.md)
+
 > **Working note · open for review.** AI-assisted simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Two%20orbital%20surfaces). Two reconstructions, hypothetical edits and no injury probabilities.
 
 [What did video coders see over 115 sparring rounds?](SPARRING.md)
