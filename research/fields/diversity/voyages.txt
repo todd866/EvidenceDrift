@@ -1,0 +1,52 @@
+Denisovan
+Papuan mean, smallest donor mean 5.517333 39.402
+regional means 4.886 6.174 5.492
+slack 0 ceiling 0.126592
+slack 0.005 ceiling 0.126734
+integer witness target, minimum, weights (1267351560, 10000033480, [('CHB', 32852), ('CHS', 34179), ('BEB', 170452), ('STU', 15711)])
+split count, min, max 1000 0.127549 0.144244
+without CHB 0.113509
+without CEU 0.126734
+without GIH 0.080413
+holdouts among the 15 (Papuan excluded throughout)
+CHB 0.953995
+CHS 0.957851
+JPT 0.97946
+CDX 0.973146
+KHV 0.977141
+CEU 1
+GBR 1
+IBS 1
+TSI 1
+FIN 0.994171
+GIH 0.987468
+PJL 0.98323
+BEB 0.951272
+ITU 0.953039
+STU 0.913784
+Neanderthal
+Papuan mean, smallest donor mean 3.921333 5.844667
+regional means 4.672 3.048 4.044
+slack 0 ceiling 0.62821
+slack 0.005 ceiling 0.629667
+integer witness target, minimum, weights (6296679420, 10000011460, [('CHS', 304952), ('JPT', 125756), ('TSI', 1119755), ('STU', 231525)])
+split count, min, max 1000 0.656416 0.682145
+without CHB 0.557423
+without CEU 0.634986
+without GIH 0.531879
+holdouts among the 15 (Papuan excluded throughout)
+CHB 1
+CHS 0.99933
+JPT 0.962863
+CDX 0.993376
+KHV 0.992298
+CEU 0.993466
+GBR 0.998217
+IBS 0.982318
+TSI 0.980271
+FIN 0.992925
+GIH 0.986661
+PJL 0.996585
+BEB 0.981569
+ITU 0.986538
+STU 0.969815
