@@ -197,6 +197,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did Neanderthals rely more on seafood as the shore moved?](fields/ecology/BRAVA.md)
 * [Could two fishing communities exchange partners and keep eating differently?](fields/ecology/BRITTANY.md)
 * [Did more people on the coast mean more teachers?](fields/ecology/CAMPS.md)
+* [Which shells travelled inland?](fields/ecology/CARRIED.md)
 * [Did people pass up stone close to home?](fields/ecology/CENTROIDS.md)
 * [Which families shared the channel?](fields/ecology/CHANNELS.md)
 * [Does a richer shore explain dense occupation?](fields/ecology/COAST.md)
