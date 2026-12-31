@@ -1,5 +1,7 @@
 # Who could still enter the forager sample?
 
+[How does counting people change the coastal comparison?](DENSITY.md)
+
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Fecology%2FSELECTION.md). Please use public evidence only.
 
 [Singh and Glowacki, §2.1](https://doi.org/10.1016/j.evolhumbehav.2022.07.003) identify a problem on both sides of earlier habitat comparisons. Restricting the farmers as well as the foragers to nonindustrial populations drops productive valleys and deltas from the comparison. Terrestrial net primary production also includes wood and misses aquatic returns. A null comparison can survive both mistakes.
