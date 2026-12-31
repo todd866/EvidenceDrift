@@ -2299,6 +2299,18 @@
       "sha256": "75df2f84a5abe0007f9c4e8a6682ec3a17a923592fb44f489c8f236d44728552"
     },
     {
+      "path": "fields/face/BRIDGE.md",
+      "title": "Can the rest of the face predict the fossil brow?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41559-018-0528-0",
+        "doi:10.1086/677209",
+        "doi:10.1111/brv.12112"
+      ],
+      "sha256": "b904b6435cc3a936f8509e99427374fb9803cde1dcb73e5903399c09136dc639"
+    },
+    {
       "path": "fields/face/CALTRAUMA.md",
       "title": "Does resource scarcity predict the injuries a brow might prevent?",
       "review": "open",
@@ -2410,7 +2422,7 @@
       "sources": [
         "doi:10.1086/677209"
       ],
-      "sha256": "327e80f7d4a03ca756452086c706642d930de100158d11c69ee0e9a8640d3a5e"
+      "sha256": "2a8d9cb69a71ff5b93b5395bcf5a1abebc38c4b4098c7de80b4934b478393eec"
     },
     {
       "path": "fields/face/LOBES.md",
