@@ -23,7 +23,7 @@
         "doi:10.1126/science.aao2646",
         "doi:10.1371/journal.pone.0217596"
       ],
-      "sha256": "57477bb377cfb5f7d450f7029d3dd6a8fd6f8a6054520d88c7d70394bcfa9f08"
+      "sha256": "96d07d8094fc9937d9123ec7431e9e0dbb486b1b0cdc1628e35f5fa392447358"
     },
     {
       "path": "fields/HISTORY.md",
@@ -1313,6 +1313,20 @@
         "pmc:pmc6579762"
       ],
       "sha256": "12c0faaded1a4458980246d2a2989ca5d492af124ae30d8fddbb332342a62838"
+    },
+    {
+      "path": "fields/ecology/GLACIAL.md",
+      "title": "A coast at 100,000 years ago and the severity of the last glaciation",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1029/2010gl043985",
+        "doi:10.5194/cp-12-1079-2016",
+        "pmid:21998386",
+        "pmid:22442481",
+        "pmid:41313774"
+      ],
+      "sha256": "d60647cfbf9bd1f039bd0cfa0f8467beae6d133d5518591ccfe661349308cb3d"
     },
     {
       "path": "fields/ecology/LAGOON.md",
