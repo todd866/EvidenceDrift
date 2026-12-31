@@ -201,6 +201,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did people at Klasies River process giant buffalo as well as seals?](fields/ecology/GIANTPREY.md)
 * [A coast at 100,000 years ago and the severity of the last glaciation](fields/ecology/GLACIAL.md)
 * [Could herds stay on the exposed Agulhas Plain year-round?](fields/ecology/GRAZERS.md)
+* [The harbour recovered. Who came back?](fields/ecology/HARBOUR.md)
 * [Did people work carnivore skins beside the tools they left behind?](fields/ecology/HIDES.md)
 * [Did marine fish reach inland Timor alongside the people whose teeth were tested?](fields/ecology/INLANDFISH.md)
 * [Was the Jaco channel open when the first fish accumulated at Asitau Kuru?](fields/ecology/JACO.md)

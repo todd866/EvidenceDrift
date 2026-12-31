@@ -2101,6 +2101,16 @@
       "sha256": "176174d704d41d4996b3be46d099881fd1e22a7fe42c25e09eba5e46635edce8"
     },
     {
+      "path": "fields/ecology/HARBOUR.md",
+      "title": "The harbour recovered. Who came back?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/restud/rdab062"
+      ],
+      "sha256": "f799141c72aac315ac2d7351f73c6852ca1a7316c53eaeea0bc67dfa17abf3b9"
+    },
+    {
       "path": "fields/ecology/HIDES.md",
       "title": "Did people work carnivore skins beside the tools they left behind?",
       "review": "open",
@@ -2310,7 +2320,7 @@
       "sources": [
         "doi:10.1073/pnas.2016134118"
       ],
-      "sha256": "bef1736ebe863da9e1476ccb9ca4403e0d8f76018cb7f18129f8633728d202fc"
+      "sha256": "b72dff271e8cedc10ea80f72935645b47617cc4ccf91a1863bccbf06df27aea4"
     },
     {
       "path": "fields/ecology/YSTER.md",
