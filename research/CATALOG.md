@@ -192,6 +192,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What disappeared when shell deposits thinned at Blombos?](fields/ecology/BLOMBOS.md)
 * [Did Neanderthals rely more on seafood as the shore moved?](fields/ecology/BRAVA.md)
 * [Did more people on the coast mean more teachers?](fields/ecology/CAMPS.md)
+* [Did people pass up stone close to home?](fields/ecology/CENTROIDS.md)
 * [Which families shared the channel?](fields/ecology/CHANNELS.md)
 * [Does a richer shore explain dense occupation?](fields/ecology/COAST.md)
 * [Did people follow the retreating shore for stone?](fields/ecology/COBBLES.md)

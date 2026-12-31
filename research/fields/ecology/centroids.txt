@@ -1,0 +1,88 @@
+below detection zero
+nearest region agreements, median absolute squared-distance difference 64 3.107
+rows published, columns refit. Boteti Ngami Okavango Xaudum unassigned
+[[11  0  0  0  0]
+ [ 3  3  0  0  1]
+ [ 0  0  0  0  0]
+ [ 0  0  0  0  0]
+ [ 2  0  0  0 48]]
+southern matches per site in each refit: code, rocks removed, Corner, Gi, Rhino
+BOT11/1 4 10 1 2
+BOT11/10 3 9 1 7
+BOT11/11 2 7 2 3
+BOT11/12 3 6 1 1
+BOT11/2 3 11 1 1
+BOT11/3 5 14 1 5
+BOT11/31 2 10 4 6
+BOT11/32 3 12 1 8
+BOT11/33 3 13 2 7
+BOT11/34 3 14 2 6
+BOT11/35 3 11 1 3
+BOT11/36 3 11 2 0
+BOT11/37 3 9 3 10
+BOT11/38 3 14 2 5
+BOT11/39 3 10 1 3
+BOT11/4 8 3 0 5
+BOT11/40 4 1 2 3
+BOT11/41 3 14 1 5
+BOT11/42 3 14 2 4
+BOT11/43 3 13 1 6
+BOT11/44 1 12 1 5
+BOT11/5 7 6 1 8
+BOT11/7 4 3 1 0
+BOT11/8 1 11 2 3
+NAM11/1 6 2 1 8
+site, published southern, refit southern, both, southern across full refit and every omission, min-max over folds
+Corner Cave 13 12 12 0 1 14
+Gi 2 2 2 0 0 4
+Rhino Cave 3 5 3 0 0 10
+withheld rocks, rows actual area, columns predicted
+[[14  1  0  0  5]
+ [ 4 18  0  2 23]
+ [ 0  0  1  0 10]
+ [ 0  0  2  0  6]]
+CC-24 nearest squared distance 68.76
+below detection half
+nearest region agreements, median absolute squared-distance difference 56 33.888
+rows published, columns refit. Boteti Ngami Okavango Xaudum unassigned
+[[ 6  0  0  0  5]
+ [ 5  1  0  0  1]
+ [ 0  0  0  0  0]
+ [ 0  0  0  0  0]
+ [ 2  0  0  0 48]]
+southern matches per site in each refit: code, rocks removed, Corner, Gi, Rhino
+BOT11/1 4 3 1 1
+BOT11/10 3 4 0 4
+BOT11/11 2 5 1 0
+BOT11/12 3 6 0 1
+BOT11/2 3 10 1 2
+BOT11/3 5 10 1 2
+BOT11/31 2 10 1 2
+BOT11/32 3 11 1 5
+BOT11/33 3 10 1 2
+BOT11/34 3 11 1 2
+BOT11/35 3 8 1 2
+BOT11/36 3 7 1 0
+BOT11/37 3 13 4 8
+BOT11/38 3 11 1 2
+BOT11/39 3 10 1 1
+BOT11/4 8 6 0 2
+BOT11/40 4 1 1 5
+BOT11/41 3 11 1 1
+BOT11/42 3 8 1 2
+BOT11/43 3 9 1 1
+BOT11/44 1 11 1 2
+BOT11/5 7 11 1 2
+BOT11/7 4 1 1 0
+BOT11/8 1 6 1 1
+NAM11/1 6 1 1 3
+site, published southern, refit southern, both, southern across full refit and every omission, min-max over folds
+Corner Cave 13 11 11 0 1 13
+Gi 2 1 1 0 0 4
+Rhino Cave 3 2 0 0 0 8
+withheld rocks, rows actual area, columns predicted
+[[13  2  0  0  5]
+ [ 4 19  0  1 23]
+ [ 0  0  0  0 11]
+ [ 0  0  2  0  6]]
+CC-24 nearest squared distance 64.86

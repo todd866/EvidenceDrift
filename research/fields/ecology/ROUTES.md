@@ -1,5 +1,7 @@
 # How far did inland connections reach?
 
+[Follow-up using the earlier paper’s 41 variables](CENTROIDS.md) recovers 17 of the 18 broad matches. The all-variable fit below remains a sensitivity check.
+
 > **Working reconstruction · open for review.** AI-assisted reanalysis of geological samples and published source distances. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Kalahari%20silcrete). The independent fit below did **not** reproduce the published distances.
 
 Picture a worker in the Tsodilo Hills finishing a stone point. The discarded flake may have come from rock collected more than 200 km away. A family could have picked it up on a seasonal circuit. A succession of hosts could have exchanged partly worked stone. The first history gives one family knowledge of a large territory. The second lets people stay close to home while their relationships carry things far beyond it.
