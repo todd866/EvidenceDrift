@@ -1,0 +1,34 @@
+rocks, locations, flakes 86 25 68
+CC-24 region, distance, runner-up, distance 2.0 98.691 1.0 217.527
+site, limit, accepted, also second, second outside southern pair
+Corner Cave 7.815 10 0 0
+Corner Cave 11.34 13 8 0
+Gi 7.815 1 0 0
+Gi 11.34 2 1 0
+Rhino Cave 7.815 0 0 0
+Rhino Cave 11.34 3 0 0
+half False ridge 0 nearest right, accepted right, accepted wrong, rejected 56 12 0 74
+published distances within .001 0
+Corner Cave 0 0 0 0 26 agree 13
+Gi 0 0 0 0 24 agree 22
+Rhino Cave 0 0 0 0 18 agree 15
+half False ridge 0.1 nearest right, accepted right, accepted wrong, rejected 58 37 15 34
+Corner Cave 6 1 1 0 18 agree 12
+Gi 1 1 0 0 22 agree 20
+Rhino Cave 12 0 0 0 6 agree 7
+half False ridge 1 nearest right, accepted right, accepted wrong, rejected 58 47 22 17
+Corner Cave 10 1 2 0 13 agree 13
+Gi 10 1 0 0 13 agree 15
+Rhino Cave 13 0 0 0 5 agree 6
+half True ridge 0 nearest right, accepted right, accepted wrong, rejected 60 11 2 73
+Corner Cave 0 0 1 0 25 agree 12
+Gi 0 1 0 0 23 agree 21
+Rhino Cave 0 0 0 0 18 agree 15
+half True ridge 0.1 nearest right, accepted right, accepted wrong, rejected 59 35 14 37
+Corner Cave 6 0 0 0 20 agree 14
+Gi 0 0 0 0 24 agree 22
+Rhino Cave 10 1 0 0 7 agree 6
+half True ridge 1 nearest right, accepted right, accepted wrong, rejected 58 46 23 17
+Corner Cave 11 0 0 0 15 agree 13
+Gi 9 1 0 0 14 agree 16
+Rhino Cave 12 0 0 0 6 agree 7
