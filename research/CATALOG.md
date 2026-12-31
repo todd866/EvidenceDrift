@@ -229,6 +229,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How wet was the inland alternative around 105,000 years ago?](fields/ecology/SPRINGS.md)
 * [How long did people stay at Blombos?](fields/ecology/STAYS.md)
 * [Who could afford to stay by the sea?](fields/ecology/TIDES.md)
+* [When did the shore become a separate camp?](fields/ecology/TRANSECT.md)
 * [How far out did the fishers of eastern Timor have to go?](fields/ecology/TUNA.md)
 * [What can one early tooth tell us about the first fishers of Timor?](fields/ecology/WALLACEA.md)
 * [Who could use the water after people arrived?](fields/ecology/WATERHOLE.md)

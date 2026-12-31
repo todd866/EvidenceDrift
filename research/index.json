@@ -2371,7 +2371,7 @@
         "doi:10.25921/fd45-gt74",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "3b337c897b9615e78d2ed8d30e13ce7428b127fb13b77853041026bcab2c3189"
+      "sha256": "56fbed62392adb8b04c02b61eec53cc738b6650db5734c61bf15f5461c710622"
     },
     {
       "path": "fields/ecology/SPRINGS.md",
@@ -2407,6 +2407,18 @@
         "pmid:26989020"
       ],
       "sha256": "407d4d136da4e4c222971603612e5d9bdae84ba327b73f1e16a64d28ec0d3cb8"
+    },
+    {
+      "path": "fields/ecology/TRANSECT.md",
+      "title": "When did the shore become a separate camp?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.quascirev.2019.07.032",
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820"
+      ],
+      "sha256": "1c3930aff79a1c7c411a4d2e67ca8049aa8816d69fc6486037cbe1c2e3f28248"
     },
     {
       "path": "fields/ecology/TUNA.md",
