@@ -2058,6 +2058,17 @@
       "sha256": "de864e6a7f774e04e8458364e4d05cb113af05b8a4ef03c25a322b508c619381"
     },
     {
+      "path": "fields/ecology/KRMPREY.md",
+      "title": "Did carnivores have access to a shell midden at Klasies River?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s12520-026-02470-0",
+        "doi:10.1016/j.jasrep.2024.104667"
+      ],
+      "sha256": "bd16e588f9dfc69dcfdd60bd94dbebb97a1de9cb2a082bccca492ad19cfe43fa"
+    },
+    {
       "path": "fields/ecology/LAGOON.md",
       "title": "Whose childhood survives at Skateholm?",
       "review": "open",
@@ -2087,7 +2098,7 @@
       "sources": [
         "doi:10.1016/j.jhevol.2011.01.013"
       ],
-      "sha256": "52e82287c209c0df9d90a1fb2744aa1773e43e4b79c9fccf213d66968586818c"
+      "sha256": "c2a3adcc6d47f7d882db8404e2385610c031b5a8a8e9b39fcd2c0f6b3de60e18"
     },
     {
       "path": "fields/ecology/OBSIDIAN.md",
