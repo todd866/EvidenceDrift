@@ -415,6 +415,19 @@
       "sha256": "93366caaa14376c3fe2d38edce06c64e3aecddcd058a311e07b0c932ce34be76"
     },
     {
+      "path": "fields/acute-response/FASTER.md",
+      "title": "How much extra self-harm would make a shorter therapy unacceptable?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1159/000525102",
+        "doi:10.1186/s12888-018-1802-z",
+        "doi:10.6084/m9.figshare.20132258",
+        "nct:nct02387736"
+      ],
+      "sha256": "660bde52e76731a4ad69f01fe1cd90d64e156289ae8d79a2d4298a1c7c132bc4"
+    },
+    {
       "path": "fields/acute-response/FIXED.md",
       "title": "Can a six-point difference hide disagreement about a quarter of patients?",
       "review": "open",
