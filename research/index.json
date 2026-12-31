@@ -2192,7 +2192,7 @@
         "doi:10.1111/brv.12112",
         "pmc:pmc8703349"
       ],
-      "sha256": "e3fb9c848b5cf46632e5b2645fb4058ee091012cf7efcf861b20d211c19468f3"
+      "sha256": "d0537cbb4f065687517e12604c3d0b7d0fc6a4726a76b292bf6cfb639d8f3fa3"
     },
     {
       "path": "fields/face/OFFSET.md",
@@ -2307,6 +2307,16 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "326cea1a93d9726b110a8f10ab5320d0ea03fb25d439f527aabcf7840cb33d65"
+    },
+    {
+      "path": "fields/face/TRANSFER.md",
+      "title": "Does brow protection carry over to a second skull?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/brv.12112"
+      ],
+      "sha256": "3c248df1d2b85024a8ca9a72ecdee8e69b0d8a73d0502a9cd61e79111fc3b7d1"
     },
     {
       "path": "fields/face/TRIM.md",
