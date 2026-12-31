@@ -1,5 +1,7 @@
 # What could a coastal camp do that an inland camp could not?
 
+[How far did inland connections reach?](ROUTES.md)
+
 > **Working reconstruction · open for review.** AI-assisted comparison of published stone counts. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Inland%20comparison). The two shelters may have been used thousands of years apart.
 
 **I would put skilled inland communities into the starting picture of southern Africa.** At Bushman Rock Shelter in Limpopo, people made blades and used scrapers on several materials. At Blombos on the southern Cape coast, people reused substantial fires and worked stone and ochre. Both settings offered opportunities to learn difficult tasks. The distinctive opportunity at the coast may have been what people could do together once they had those skills.
