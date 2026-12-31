@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Two%20orbital%20surfaces). Two reconstructions, hypothetical edits and no injury probabilities.
 
+[What did video coders see over 115 sparring rounds?](SPARRING.md)
+
 **The brow helped most for high blows on both skulls. Across the whole grid the preferred location for extra projection reversed.** A patch above the eye gave more total relief on the atlas. A patch below it gave more on the CT. A general claim that a projecting brow is the best place to spend additional bone would miss that reversal.
 
 The [fighting hypothesis](https://doi.org/10.1111/brv.12112) gains a specific mechanism here. An upper rim can catch part of a rounded impact before it compresses the eye. A fall or collision with the same geometry could do so too. To reconstruct a population living with frequent fights we need the distribution of blows it faced and the anatomy it started with. Less frequent fighting in a coastal settlement could relax one pressure while falls on rock or boat accidents maintained another. The model supplies no historical frequencies.
