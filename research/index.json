@@ -23,7 +23,7 @@
         "doi:10.1126/science.aao2646",
         "doi:10.1371/journal.pone.0217596"
       ],
-      "sha256": "96d07d8094fc9937d9123ec7431e9e0dbb486b1b0cdc1628e35f5fa392447358"
+      "sha256": "d9f60f582ddc457d0a4d1ddd913a1798ed1be86515a8bb9db063226fd69c5db8"
     },
     {
       "path": "fields/HISTORY.md",
@@ -1388,6 +1388,17 @@
         "pmid:9266031"
       ],
       "sha256": "ee8fcaad464c34249b3d356a4ac0cbbd8f73feb05f44d709a9643bbdca724287"
+    },
+    {
+      "path": "fields/face/KLASIES.md",
+      "title": "Does a robust jaw take a bigger load?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:19382177",
+        "pmid:37660505"
+      ],
+      "sha256": "2d5ba985946118d5b513edd4f4cf2f4543e15d073fd82014a3c7ff831eec1bd4"
     },
     {
       "path": "fields/face/README.md",

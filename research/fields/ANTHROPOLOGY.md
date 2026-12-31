@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2FANTHROPOLOGY.md). Please use public evidence only.
 
+[Does a robust jaw take a bigger load?](face/KLASIES.md)
+
 [Shifting coasts and the severity of the last glaciation](ecology/GLACIAL.md)
 
 [Whose childhood survives in the lagoon cemeteries?](ecology/LAGOON.md)

@@ -143,6 +143,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 ## fields/face
 
 * [A face records several histories](fields/face/EVIDENCE.md)
+* [Does a robust jaw take a bigger load?](fields/face/KLASIES.md)
 * [What kinds of life shape a jaw?](fields/face/README.md)
 * [Did the same part of the forehead replicate?](fields/face/REPLICATION.md)
 * [What might political life leave in a jaw?](fields/face/SOCIETY.md)

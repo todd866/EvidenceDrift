@@ -1,0 +1,20 @@
+KRM | height breadth | 100*b/h | solid area | Z0 Z90
+13400 30.5 18 59.02 431.18 1643.89 970.16
+13400 31 18.5 59.68 450.43 1745.4 1041.61
+16424 22 12 54.55 207.35 570.2 311.02
+41815 33 16 48.48 414.69 1710.6 829.38
+41815 33 17 51.52 440.61 1817.51 936.29
+13400 vs 16424 | endpoint perturbation mm 0 | equal area False | cases 342 | range 1.971 4.899
+13400 vs 16424 | endpoint perturbation mm 0 | equal area True | cases 342 | range 0.405 2.471
+13400 vs 16424 | endpoint perturbation mm 1 | equal area False | cases 5472 | range 1.471 7.005
+13400 vs 16424 | endpoint perturbation mm 1 | equal area True | cases 5472 | range 0.363 2.754
+13400 vs 16424 | endpoint perturbation mm 2 | equal area False | cases 5472 | range 1.06 10.144
+13400 vs 16424 | endpoint perturbation mm 2 | equal area True | cases 5472 | range 0.325 3.077
+41815 vs 16424 | endpoint perturbation mm 0 | equal area False | cases 342 | range 1.823 4.663
+41815 vs 16424 | endpoint perturbation mm 0 | equal area True | cases 342 | range 0.399 2.506
+41815 vs 16424 | endpoint perturbation mm 1 | equal area False | cases 5472 | range 1.266 6.342
+41815 vs 16424 | endpoint perturbation mm 1 | equal area True | cases 5472 | range 0.357 2.798
+41815 vs 16424 | endpoint perturbation mm 2 | equal area False | cases 5472 | range 0.883 9.242
+41815 vs 16424 | endpoint perturbation mm 2 | equal area True | cases 5472 | range 0.32 3.125
+41815 vs 16424 | first available dimensions, equal area, common q, 0 and 90 degrees
+1.061 0.943
