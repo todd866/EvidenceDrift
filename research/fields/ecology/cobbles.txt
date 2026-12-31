@@ -1,0 +1,54 @@
+S4 totals and source counts match. Table 3 class counts match.
+Silcrete MIS5 N cobble outcrop chatterRecorded roundnessRecorded | cobble/typed %, cobble/all %
+all 777 34 22 164 126 60.714 4.376
+largest 92 10 7 0 0 58.824 10.87
+others 685 24 15 164 126 61.538 3.504
+shared elevation weight and typed % 69 19.589 1.152
+flakes cobble/typed 8/12 17/27
+visible cobble/typed 9/16 22/33
+Silcrete MIS4 N cobble outcrop chatterRecorded roundnessRecorded | cobble/typed %, cobble/all %
+all 5421 102 598 234 162 14.571 1.882
+largest 4262 85 572 0 0 12.938 1.994
+others 1159 17 26 234 162 39.535 1.467
+shared elevation weight and typed % 1100 12.647 3.545
+flakes cobble/typed 65/450 11/24
+visible cobble/typed 77/617 14/39
+Silcrete MIS3 N cobble outcrop chatterRecorded roundnessRecorded | cobble/typed %, cobble/all %
+all 1483 22 44 209 138 33.333 1.483
+largest 108 7 13 0 0 35.0 6.481
+others 1375 15 31 209 138 32.609 1.091
+shared elevation weight and typed % 108 18.519 5.863
+flakes cobble/typed 5/15 10/25
+visible cobble/typed 6/19 12/38
+equal weight across all six % 65.012 23.4 34.967
+number increasing across six 1 3
+MIS3 minus MIS4 pp, largest and others 22.062 -6.926
+common largest weight at tie 900090/3767201 23.893
+weight 1/6 standardized % 61.086 35.102 33.007
+weight 1/2 standardized % 60.181 26.236 33.804
+Quartzite MIS5 N cobble outcrop chatterRecorded roundnessRecorded | cobble/typed %, cobble/all %
+all 2010 506 16 298 252 96.935 25.174
+largest 1028 298 11 0 0 96.44 28.988
+others 982 208 5 298 252 97.653 21.181
+shared elevation weight and typed % 549 29.46 21.74
+flakes cobble/typed 249/255 162/166
+visible cobble/typed 247/257 174/178
+Quartzite MIS4 N cobble outcrop chatterRecorded roundnessRecorded | cobble/typed %, cobble/all %
+all 1642 323 51 120 97 86.364 19.671
+largest 1228 250 46 0 0 84.459 20.358
+others 414 73 5 120 97 93.59 17.633
+shared elevation weight and typed % 357 32.389 18.068
+flakes cobble/typed 205/240 59/61
+visible cobble/typed 158/198 54/56
+Quartzite MIS3 N cobble outcrop chatterRecorded roundnessRecorded | cobble/typed %, cobble/all %
+all 341 77 4 99 73 95.062 22.581
+largest 86 32 2 0 0 94.118 37.209
+others 255 45 2 99 73 95.745 17.647
+shared elevation weight and typed % 70 39.196 29.399
+flakes cobble/typed 29/30 34/36
+visible cobble/typed 20/21 31/32
+equal weight across all six % 97.077 94.427 96.242
+number increasing across six 1 2
+MIS3 minus MIS4 pp, largest and others 9.658 2.155
+weight 1/6 standardized % 97.451 92.068 95.474
+weight 1/2 standardized % 97.046 89.025 94.931
