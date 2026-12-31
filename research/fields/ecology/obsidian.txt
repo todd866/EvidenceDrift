@@ -1,0 +1,52 @@
+scale 1114.0 layer, group1 %, group2 %, all obsidian width
+2 14.27 57.18 -
+3 50.00 20.02 -
+4 25.58 25.58 42.0
+5 23.79 47.67 63.0
+6 27.02 44.43 76.0
+7 29.53 51.71 169.0
+8 8.80 56.64 155.0
+9 7.45 66.70 54
+10 20.56 40.48 235.0
+11 7.27 27.02 129
+12 4.04 8.08 40.0
+layers 3 max common sampling fraction 0.79914
+common shares 0.23601 0.45265 0.31133
+selection range 0.26000 0.09691 0.32535
+selection range 0.79914 0.29787 1.00000
+layers 11 max common sampling fraction 0.48881
+common shares 0.24441 0.32602 0.42957
+selection range 0.26000 0.04297 0.53190
+selection range 0.48881 0.08079 1.00000
+7 8 source ratio 3.6777 3.5585 3.8023
+7 8 scaled quantity 3.6604 3.4783 3.8536
+10 8 source ratio 3.2694 3.1519 3.3923
+10 8 scaled quantity 3.5428 3.3689 3.7273
+7 10 source ratio 1.1249 1.0996 1.1508
+7 10 scaled quantity 1.0332 0.9975 1.0701
+scale 252 layer, group1 %, group2 %, all obsidian width
+2 14.29 57.14 -
+3 50.00 20.24 -
+4 25.40 25.79 10
+5 23.81 47.62 15
+6 26.98 44.44 17
+7 29.37 51.59 38.0
+8 8.73 56.75 36
+9 7.54 66.67 13
+10 20.63 40.48 54
+11 7.54 26.98 30.0
+12 3.97 7.94 9
+layers 3 max common sampling fraction 0.80000
+common shares 0.23492 0.45397 0.31111
+selection range 0.26000 0.09662 0.32500
+selection range 0.80000 0.29730 1.00000
+layers 11 max common sampling fraction 0.48837
+common shares 0.24419 0.32558 0.43023
+selection range 0.26000 0.04225 0.53238
+selection range 0.48837 0.07937 1.00000
+7 8 source ratio 3.7000 3.2045 4.3047
+7 8 scaled quantity 3.5505 2.8421 4.4706
+10 8 source ratio 3.3137 2.8245 3.9150
+10 8 scaled quantity 3.5455 2.8509 4.4471
+7 10 source ratio 1.1166 1.0101 1.2350
+7 10 scaled quantity 1.0014 0.8571 1.1692

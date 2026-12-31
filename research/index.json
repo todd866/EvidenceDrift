@@ -1549,7 +1549,7 @@
       "sources": [
         "pmc:pmc11670103"
       ],
-      "sha256": "cf898054d91df67e2010a86b463e3ea67338a470370f1578161d42d3d303ff42"
+      "sha256": "7ce023a16e518c4b7ee026d00e35019a8fe063c3ee56175b3a2bd943d2b6ff78"
     },
     {
       "path": "fields/ear-canal/README.md",
@@ -1635,6 +1635,17 @@
         "doi:10.1515/opar-2022-0229"
       ],
       "sha256": "d5465208710d4f7a8ec77cd7106051e55a352efd5db5c6e24efcfd1180b8679d"
+    },
+    {
+      "path": "fields/ecology/OBSIDIAN.md",
+      "title": "Did voyages become more frequent when imported stone became common?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jas.2016.10.007",
+        "doi:10.1080/00438243.2023.2172072"
+      ],
+      "sha256": "4a555085a34e7d6c7b42380ea4272f2c0daaf6b9f9856ebd050640eb56be58c8"
     },
     {
       "path": "fields/ecology/README.md",
