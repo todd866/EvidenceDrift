@@ -1,5 +1,7 @@
 # Which families shared the channel?
 
+[What kind of fight left a mark?](FUEGIAN.md)
+
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published ancient DNA summaries. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Patagonian%20channels). Historical names below follow the study's regional assignments. The calculations concern its samples and cannot establish anyone's identity or abilities.
 
 **Two populations could both depend on sea canoes and have very different ties to the same neighbours.** In southern Patagonia the strongest clue comes from the households in between. The Haush of the Mitre Peninsula hunted marine and terrestrial prey. Historical accounts used by the genetic study distinguish their way of life from that of the canoe users along the Beagle Channel and in the western archipelagos.
