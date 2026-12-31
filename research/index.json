@@ -1212,6 +1212,31 @@
       "sha256": "1c12a98c18c964ba960c4b6e46acf44afb84246b83196bd1670e272214d36a8e"
     },
     {
+      "path": "fields/acute-response/WAN_PATH.md",
+      "title": "How eight rows became eight randomized trials",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/978-3-662-72452-1_1",
+        "doi:10.1016/b978-3-437-21403-5.00054-0",
+        "doi:10.1016/j.jpsychores.2026.113065",
+        "doi:10.1016/j.pnpbp.2026.111801",
+        "doi:10.1016/j.psychres.2026.117329",
+        "doi:10.1038/s44161-026-00822-6",
+        "doi:10.1093/eurjpc/zwag144",
+        "doi:10.1186/s12888-025-06843-y",
+        "doi:10.1192/bjp.bp.110.077610",
+        "doi:10.3389/fphar.2025.1572578",
+        "doi:10.3390/jcdd13070301",
+        "doi:10.3390/jcm15186967",
+        "doi:10.4103/jmedsci.jmedsci_159_25",
+        "pmc:pmc5796757",
+        "pmid:12169073",
+        "pmid:21341460"
+      ],
+      "sha256": "f9e17fffaaa871f6184566522d7e36a88164225127d14b212524ddf03399e193"
+    },
+    {
       "path": "fields/acute-response/WRAP_EXIT.md",
       "title": "Did 68 people leave the WRAP trial?",
       "review": "open",
