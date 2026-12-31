@@ -1673,6 +1673,18 @@
       "sha256": "12c0faaded1a4458980246d2a2989ca5d492af124ae30d8fddbb332342a62838"
     },
     {
+      "path": "fields/ecology/COBBLES.md",
+      "title": "Did people follow the retreating shore for stone?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0174051",
+        "doi:10.1371/journal.pone.0174051.s004",
+        "doi:10.1371/journal.pone.0174051.s005"
+      ],
+      "sha256": "722ee7dc76c089a1ca5f36d16ecd8ceb8977ab751c62c0266f8a49e24ceaee6a"
+    },
+    {
       "path": "fields/ecology/COUNCILS.md",
       "title": "Could people settle disputes at home and still raid their neighbours?",
       "review": "open",
@@ -1791,7 +1803,7 @@
       "sources": [
         "doi:10.1016/j.jhevol.2018.12.009"
       ],
-      "sha256": "c1d0ec935185eb40815e68edba9f02b2beee405ff6200e8c3df10d9b1b18d0f4"
+      "sha256": "e26365430047ca7255dc48a977098ec6cb2ddbf1540bbd80c11b6c61dce90f01"
     },
     {
       "path": "fields/ecology/SELECTION.md",

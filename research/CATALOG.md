@@ -164,6 +164,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 * [What disappeared when shell deposits thinned at Blombos?](fields/ecology/BLOMBOS.md)
 * [Does a richer shore explain dense occupation?](fields/ecology/COAST.md)
+* [Did people follow the retreating shore for stone?](fields/ecology/COBBLES.md)
 * [Could people settle disputes at home and still raid their neighbours?](fields/ecology/COUNCILS.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)
 * [A coast at 100,000 years ago and the severity of the last glaciation](fields/ecology/GLACIAL.md)

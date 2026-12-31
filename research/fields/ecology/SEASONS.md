@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis of an accepted manuscript. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20harvest%20seasons). We checked two archival formats of the same study. The final typeset tables and individual shell supplement remain unverified.
 
+[Stone procurement as the Pinnacle Point shore moved](COBBLES.md)
+
 [Inland springs and technical activity around 105,000 years ago](SPRINGS.md)
 
 [Shell density and cave use as the Blombos shoreline moved](BLOMBOS.md)
