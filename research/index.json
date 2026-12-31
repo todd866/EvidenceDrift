@@ -954,6 +954,16 @@
       "sha256": "728a10c3bcb0613b5ff78920b007fbbf803486fb0cf4c9d85b18eca840382970"
     },
     {
+      "path": "fields/acute-response/SHIFT_COST.md",
+      "title": "Can the same NICE table show both a health gain and a loss?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3310/hta22120"
+      ],
+      "sha256": "a6bf5f709fed75fba8728150375de01ab7310def374782d465ab9514997f17e3"
+    },
+    {
       "path": "fields/acute-response/SMIT.md",
       "title": "Does the evidence support improved functioning in serious mental illness?",
       "review": "open",
