@@ -962,6 +962,19 @@
       "sha256": "e2ad7ada0b758b74db3a3efd2375cba9cce310dd66c230f60ef858fbf0715a27"
     },
     {
+      "path": "fields/acute-response/NODE_AUDIT.md",
+      "title": "Did grouping different kinds of support change the depression comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.20906",
+        "pmc:pmc4539297",
+        "pmid:25089513",
+        "pmid:30006262"
+      ],
+      "sha256": "324b2ab56359602a24cad2ccbcaaf4070d3e7e695b6c1012fc2834a76c42fc5d"
+    },
+    {
       "path": "fields/acute-response/NOTE_CHECK.md",
       "title": "How many alerts would a psychiatric note classifier generate?",
       "review": "open",
