@@ -1,0 +1,17 @@
+sample N positive Z>3 Z<=3 mean_F4 max_mean_SE lower_ratio min_omit_ratio
+Oakhurst 9 9 7 [2.542, 2.95] 0.00176533 0.00044989 3.9185 3.6465
+published 4 4 4 [] 0.00178450 0.00027375 6.5050 6.0506
+all 13 13 11 [2.542, 2.95] 0.00177123 0.00039569 4.4694 4.2770
+Oakhurst Z<=3 among two smallest SNP counts 2
+workbook p cells equal to zero 6
+family n min_p max_p nominal_1% nominal_5% Holm36_5%
+same_site 3 0.03732175 0.07187267 0 1 0
+across_time_site 6 0.01642257 0.03493182 0 6 0
+east_west 1 0.02974959 0.02974959 0 1 0
+older 10 0.01642257 0.07187267 0 8 0
+older_recent 20 0 0.004198743 20 20 19
+recent 6 0 0.06370092 5 5 5
+largest adjusted older_recent 0.050384915999999995
+pooled groups and total individuals 5 13
+independent tail 1.605078125e-09
+dependent construction 1/20 1/16
