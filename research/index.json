@@ -2841,7 +2841,7 @@
         "doi:10.1086/677209",
         "doi:10.1111/brv.12112"
       ],
-      "sha256": "b904b6435cc3a936f8509e99427374fb9803cde1dcb73e5903399c09136dc639"
+      "sha256": "72aab3bb4640bf1de1e3e09ef6697260166a80c760302482e1474bf12e27370a"
     },
     {
       "path": "fields/face/CALTRAUMA.md",
@@ -3085,6 +3085,17 @@
         "pmid:21242432"
       ],
       "sha256": "35ebd2bbf82b47060476ce5fed825f05d433dc631583e1056fb2f883fe858f16"
+    },
+    {
+      "path": "fields/face/RIMS.md",
+      "title": "Did the whole face become more gracile together?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1086/677209",
+        "doi:10.1111/brv.12112"
+      ],
+      "sha256": "9e1a5c6ea8eecc53a6c4baa8237465b45945e03ec768e21ac776ac4e7883455e"
     },
     {
       "path": "fields/face/ROLES.md",
