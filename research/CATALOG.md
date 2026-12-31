@@ -196,6 +196,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Where does extra bone projection help the eye most?](fields/face/JOINT.md)
 * [Can time on land change the skeleton of a swimmer?](fields/face/JUMPS.md)
 * [Does a robust jaw take a bigger load?](fields/face/KLASIES.md)
+* [Does rotating a pair of rounded contacts change the value of a brow?](fields/face/LOBES.md)
 * [Can the brow intercept a horizontal blow?](fields/face/OFFSET.md)
 * [What can orbital fractures tell us about fighting and eye protection?](fields/face/ORBITAL.md)
 * [Was the area around the eye especially exposed in assaults?](fields/face/PAIRED.md)
