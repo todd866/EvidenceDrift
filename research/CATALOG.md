@@ -45,6 +45,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What counts as a successful return to work?](fields/acute-response/IBBIS.md)
 * [Could both Italian tables describe the same patient scores?](fields/acute-response/ITALY_MOMENTS.md)
 * [Who recovered and kept working?](fields/acute-response/JOB_TIME.md)
+* [What did the patient and clinician know beyond the risk category?](fields/acute-response/JUDGE483.md)
 * [Which trial arms did the exercise review compare?](fields/acute-response/KALDO.md)
 * [Did voluntary admission mean the patient felt free to choose?](fields/acute-response/KARACHI_COERCION.md)
 * [Did the trial count response and remission separately?](fields/acute-response/LEICESTER.md)

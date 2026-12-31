@@ -453,6 +453,18 @@
       "sha256": "61c93c56d15d488832c9beef0d045f54627c323e6cbc8b3a1a93db1b088f327c"
     },
     {
+      "path": "fields/acute-response/JUDGE483.md",
+      "title": "What did the patient and clinician know beyond the risk category?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5451643",
+        "pmc:pmc5734608",
+        "pmid:33261707"
+      ],
+      "sha256": "5694193549b877c058bb100547d268ae00bf6dbe684a3f5b92ea692ba747f124"
+    },
+    {
       "path": "fields/acute-response/KALDO.md",
       "title": "Which trial arms did the exercise review compare?",
       "review": "open",
