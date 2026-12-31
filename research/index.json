@@ -2090,6 +2090,19 @@
       "sha256": "8b47a6649155dec1d470912dd998f51cf5a8033eac7bf0bd22ef1575dfdf39c2"
     },
     {
+      "path": "fields/ecology/ESTUARY.md",
+      "title": "What changed when people brought more shellfish home?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/15564894.2020.1774444",
+        "doi:10.1371/journal.pone.0142151",
+        "doi:10.1371/journal.pone.0142151.s001",
+        "doi:10.3389/feart.2022.1001370"
+      ],
+      "sha256": "d5d09be5d028e783100fccd18bf30ac2767ec6821a727e2fb57a1d51143d0ba1"
+    },
+    {
       "path": "fields/ecology/FEUDS.md",
       "title": "Did raiding communities also report duels at home?",
       "review": "open",
@@ -2421,7 +2434,7 @@
         "doi:10.1371/journal.pone.0142151",
         "doi:10.1371/journal.pone.0142151.s001"
       ],
-      "sha256": "70e38e1d6ffe234361aa1d5bf0b721a52aeaff4042df19f4cd290e203a5ad61a"
+      "sha256": "b5fa219ab9be046a375622de41a3bbe311cbd74a8c6e3bc62372722be9a40aa3"
     },
     {
       "path": "fields/ecology/TEACHERS.md",
