@@ -2683,6 +2683,16 @@
       "sha256": "9972266493fffe324d6ea741355c11b646ac2fde547f82205a3f9d0a97338e01"
     },
     {
+      "path": "fields/face/ATACAMA.md",
+      "title": "Did fishing communities change what men had to risk?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0290690.s001"
+      ],
+      "sha256": "4024054a9e8ae83b24a0f95eedab15be6f52746a7d76656cc7afa4252becd3fd"
+    },
+    {
       "path": "fields/face/ATLAS.md",
       "title": "Which blows can a projecting brow intercept?",
       "review": "open",
@@ -2769,7 +2779,7 @@
         "pmid:14736763",
         "pmid:21560982"
       ],
-      "sha256": "fe3d55cea46a0ce917685eadcaa41ac0460d83f3fdad0b0101729578cad2c3df"
+      "sha256": "9399d66a31f06a5b47a09ff8dbd3a29e765adeb75532c0c115fed5c02571e971"
     },
     {
       "path": "fields/face/DISPUTES.md",
