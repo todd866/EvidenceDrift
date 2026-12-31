@@ -1,0 +1,59 @@
+workbook [('L0a', 2), ('L0d', 23), ('L0g', 1), ('L3d', 2)]
+pairs, matching, calibrated overlaps, matching overlaps
+28 2 1 0
+C14 gap, gap with 2x errors, calibrated interval gap, abs C N differences tenths
+600 380 322 2 5
+700 580 680 19 10
+matching and other mean gaps
+650.000 480.000 501.000 10.500 7.500 13.428 18.000 28.500 25.500
+2797.500 2653.346 3064.577 11.500 20.500 25.867 32.000 43.500 52.500
+threshold, retained, matches
+0 8 2
+20 6 2
+30 6 2
+50 4 0
+100 4 0
+null, placements | as small or smaller sums: date, with errors, calibrated gap, C, N, Euclidean, absolute, C double, N double
+all 210 7 7 7 84 22 15 21 30 21
+period 30 6 6 6 10 5 7 8 7 6
+as close 7 7 7 7 2 2 2 2 2 2
+period and as close 6 6 6 6 2 2 2 2 2 2
+prefix length, matches, same period, C N tenths mean, calibrated overlaps
+3 28 13 11.429 19.571 1
+4 7 3 7.857 7.714 0
+5 2 2 10.500 7.500 0
+6 2 2 10.500 7.500 0
+7 2 2 10.500 7.500 0
+8 2 2 10.500 7.500 0
+broad branches | nine sums as above, plus cross-period C N Euclidean
+observed 21090.000 20042.000 23047.000 55.000 54.000 87.535 109.000 164.000 163.000 30.000 39.000 56.679
+all 280 198 192 190 34 4 1 1 1 1 55 46 40
+period 90 70 70 70 10 3 1 1 1 1 9 3 1
+as close 198 198 192 190 21 4 1 1 1 1 54 46 40
+period and as close 70 70 70 70 8 3 1 1 1 1 8 3 1
+omit one ranges of unmatched minus matched mean distance in tenths
+3 2.412 7.733
+4 10.000 20.725
+5 13.295 18.479
+common shifts to previously dated rows, tenths C N maximum, grids, first, worst rank, minimum other minus same
+3 5 77 77 1 1.348
+6 10 273 257 3 1.084
+10 10 441 364 6 0.980
+20 20 1681 1293 10 0.855
+full, prior dates held, depth cutoffs | retained, same-label pairs, mean matched unmatched, rank with ties, alternatives incl observed
+0 False 8 7 1.250 2.914 1 280
+0 True 8 7 1.250 2.914 1 10
+10 False 7 5 1.281 3.033 1 105
+20 False 6 3 1.029 2.949 1 15
+30 False 6 3 1.029 2.949 1 15
+50 False 4 1 0.400 2.484 1 6
+runner-up margin, all and fixed, per mil
+2.1762 3.2633
+jitter x | all and fixed: first, top tenth, median rank | lower within-group mean
+0.5 20000 20000 1.0 20000 20000 1.0 20000
+1 19447 20000 1.0 20000 20000 1.0 20000
+2 11173 19978 1.0 16657 16657 1.0 20000
+outside Matjes minimum conventional age | n group sizes | same other pairs, means | rank of within sum, placements
+0 14 5 8 1 38 53 5.862 5.409 10948 18018
+500 9 2 7 0 22 14 6.140 5.540 16 36
+1300 5 1 4 0 6 4 8.591 6.528 5 5

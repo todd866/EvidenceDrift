@@ -235,6 +235,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Whose childhood survives at Skateholm?](fields/ecology/LAGOON.md)
 * [Who did the work after the tide turned?](fields/ecology/LIDS.md)
 * [How old is the cord at Abri du Maras?](fields/ecology/MARAS.md)
+* [Did food traditions follow maternal lines at Matjes River?](fields/ecology/MATERNAL.md)
 * [Who reached the bones at Blombos?](fields/ecology/MIDSHAFTS.md)
 * [What did people bring to a shellfish camp?](fields/ecology/MNASRA.md)
 * [Could people keep the same inland neighbours as the shore moved?](fields/ecology/NEIGHBOURS.md)
