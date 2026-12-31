@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted geographic reanalysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Moroccan%20shore%20distances). Independent checks against local seabed geology and the Bizmoune location would be especially useful.
 
+[How much can the Bizmoune location change the regional climate result?](CLIMATE.md)
+
 Imagine several families returning to a short stretch of Atlantic shore. They might carry news, worn shells and techniques for working hides between camps. With access to several caves they could leave an impressive sequence of hearths, tools and meals even if their neighbours along hundreds of kilometres of coast organised life differently. What would let us distinguish a particularly important meeting ground from a widespread way of life?
 
 **In one Moroccan inventory, 22 of 30 entries lie within ten kilometres of the modelled sea around 100,000 years ago. Every one of those 22 comes from the same small area.** The five named sites span 9.74 km at most using the archived locations. Take out that area and none of the remaining eight entries passes the ten-kilometre test.

@@ -2126,6 +2126,16 @@
       "sha256": "3caa288d6eb6b955ece85588acec7bcea430e9e7eec65965956a0180e017482a"
     },
     {
+      "path": "fields/ecology/CLIMATE.md",
+      "title": "How much could one misplaced cave change the history of climate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-025-95573-y"
+      ],
+      "sha256": "6f2a6ea97ae96ee8322e7478f401175e537eb140eaf176cb3eceedc1d1285684"
+    },
+    {
       "path": "fields/ecology/COAST.md",
       "title": "Does a richer shore explain dense occupation?",
       "review": "open",
@@ -2565,7 +2575,7 @@
         "doi:10.25921/fd45-gt74",
         "pmc:pmc8457661"
       ],
-      "sha256": "570c724a700b63a975a64b03e3225bd84047fdec9acf5b928d8a0600719abddc"
+      "sha256": "a51770deb98b58954956a720fea12127e6560f2302afc0245bfd362bd358d959"
     },
     {
       "path": "fields/ecology/REACHES.md",
