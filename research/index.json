@@ -1571,6 +1571,17 @@
       "sha256": "502bf84179f7696671ca53919bc73757f98fcbc8ba9590d11f4d24cfcbb13332"
     },
     {
+      "path": "fields/acute-response/UGANDA_COURSE.md",
+      "title": "What continued after group therapy ended in Uganda?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jama.289.23.3117",
+        "doi:10.1002/wps.20906"
+      ],
+      "sha256": "66677d8312b3aa31be30929bb262bbb9b18665484f077c46b6619c208e7b7c12"
+    },
+    {
       "path": "fields/acute-response/VASIUK.md",
       "title": "Which patients did the depression screen detect?",
       "review": "open",

@@ -140,6 +140,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many citations actually compare admission with discharge?](fields/acute-response/TRAJECTORY.md)
 * [Can the earlier trials pick the winner in a later trial?](fields/acute-response/TRANSFER.md)
 * [Which postpartum depression result reached the evidence review?](fields/acute-response/TRIPPD.md)
+* [What continued after group therapy ended in Uganda?](fields/acute-response/UGANDA_COURSE.md)
 * [Which patients did the depression screen detect?](fields/acute-response/VASIUK.md)
 * [How can a subgroup contain more cases than the whole trial pool?](fields/acute-response/VIL_SHIFT.md)
 * [Did younger adults have the same risk?](fields/acute-response/VIL_TRACE.md)
