@@ -462,6 +462,17 @@
       "sha256": "93366caaa14376c3fe2d38edce06c64e3aecddcd058a311e07b0c932ce34be76"
     },
     {
+      "path": "fields/acute-response/EP_SCALE.md",
+      "title": "Did the questionnaire and interview show different treatment effects?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc2628301",
+        "pmc:pmc3733102"
+      ],
+      "sha256": "9e5575c5f719acddb097eeecdaa42b6028db6e2261d790c2a079a7519ea24b33"
+    },
+    {
       "path": "fields/acute-response/EP_TRANSFER.md",
       "title": "Does the same depression questionnaire mean the same thing in both trial arms?",
       "review": "open",
