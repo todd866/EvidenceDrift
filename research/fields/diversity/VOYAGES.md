@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted reanalysis of two published aggregate matrices. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Sahul%20ancestry%20sharing). An independent set of island reference populations scored with the same method would be particularly valuable.
 
+[A comparison from Vanuatu where stone, enamel and ancient DNA survive together](LAPITA.md)
+
 If people were already living in Sahul 60,000 years ago, could later travellers have brought much of the Neanderthal ancestry found in New Guinea today? The question matters because a [study of ancient genomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC12184710/) places most shared Neanderthal gene flow around 50,500 to 43,500 years ago. A community that remained isolated after an earlier arrival would miss that exchange. The [maternal chronology](LANDFALL.md) leaves room for more than one crossing.
 
 I tested a narrow version of renewed contact. Suppose travellers carried exactly the geographic pattern along the genome that we see in one or more of 15 sampled Eurasian populations, and it survived unchanged. **Those patterns alone cannot account for the Papuan sample in either published matrix.** The limit is much tighter for Denisovan-like segments.

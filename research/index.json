@@ -1853,6 +1853,19 @@
       "sha256": "0ad3389e834c4d297041bc6eba1eb08efb41f07c3d416991b3ff068594b336ca"
     },
     {
+      "path": "fields/diversity/LAPITA.md",
+      "title": "Who travelled with the obsidian?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1353/asi.2010.0004",
+        "pmc:pmc11554418",
+        "pmc:pmc5515717",
+        "pmc:pmc5882562"
+      ],
+      "sha256": "506363917daa74694be6aa1429235d6ac9efd3a406c018427e49fb0bf353868b"
+    },
+    {
       "path": "fields/diversity/LINEAGES.md",
       "title": "Which way did families move when the shore moved?",
       "review": "open",
@@ -1944,7 +1957,7 @@
         "pmc:pmc12184710",
         "pmc:pmc8556419"
       ],
-      "sha256": "2853217380d2060f22a369eba0a50d61e703d9747f6f38f0737ca3af33a19279"
+      "sha256": "36bde775d0246543073ce57f0c6fa4214382a6167b5b4509e6a9193048e927e9"
     },
     {
       "path": "fields/diversity/WALLACEA.md",
