@@ -1,0 +1,12 @@
+M M? F F? stones examples both 36 3 10 5 8 5 2
+all five male incl tentative 4921/27030
+examples | match | observed expected P(at least observed)
+five () 2 40/39 22018/82251
+five (2,) 2 4/3 727/1827
+five (0, 1, 2) 2 1 2/9
+four () 1 32/39 50786/82251
+four (2,) 1 1 62/87
+four (0, 1, 2) 1 2/3 5/9
+three () 1 8/13 4644/9139
+three (2,) 1 2/3 47/87
+three (0, 1, 2) 1 2/3 5/9
