@@ -86,6 +86,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did more mothers benefit from prevention than treatment?](fields/acute-response/PONDER_FLOW.md)
 * [Did telephone support prevent new cases or help existing symptoms resolve?](fields/acute-response/POST_PEER.md)
 * [Does the apparent benefit depend on which studies reach print?](fields/acute-response/PUBLICATION.md)
+* [Would retraining REACH VET reach five more patients each month?](fields/acute-response/REACH_SELECTION.md)
 * [How much independent evidence supports a faster antidepressant response?](fields/acute-response/README.md)
 * [Does a matched trial ID mean the treatment comparison survived?](fields/acute-response/REGULATORY.md)
 * [How did a diet intervention reach nearly five standard deviations?](fields/acute-response/REVIEW_SCAN.md)
