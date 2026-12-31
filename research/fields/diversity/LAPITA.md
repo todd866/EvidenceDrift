@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted comparison of published archaeological summaries. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Teouma%20sample%20overlap). I would particularly welcome corrections to the links between excavation contexts. This comparison uses published classifications and no individual genetic data.
 
+[How many settlers do the skulls add?](TEOUMA.md)
+
 About 3,000 years ago at Teouma on Efate, Vanuatu, people buried a man with three crania on his chest. [The tooth enamel study](https://www.cambridge.org/core/journals/american-antiquity/article/abs/lapita-migrants-in-the-pacifics-oldest-cemetery-isotopic-analysis-at-teouma-vanuatu/2C27F94211462E600EAA4785CA0B8A14) places him among four possible immigrants. The crania fell in the larger cluster consistent with childhood on Efate. Whoever arranged the burial made a connection between people whose childhood diets and environments may have differed. Kinship, rank and the terms on which newcomers joined the community remain open.
 
 At the same site, most early obsidian came from West New Britain. The eight Teouma genomes in a [2020 synthesis, pp. 5–9](https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/Vanuatu_2020_published_online.pdf#page=5) show broadly similar ancestry, overwhelmingly related to the first sampled settlers of Remote Oceania. **A community can receive distant goods and people from other islands while retaining a broadly similar ancestry profile.** The three records concern different movements. We can check how often they actually meet.

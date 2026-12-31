@@ -1,0 +1,40 @@
+series counts [101 110  83  42  57 100 108  20  86]
+published exact, broad blocks 196 96 155
+LOO then training rates, 5th 50th 95th percentiles, five groups and two blocks
+[[0.6037 0.9    0.6667 0.9185]
+ [0.6444 0.9222 0.7    0.937 ]
+ [0.6815 0.9444 0.737  0.9556]]
+collection eligible then excluded, exact and broad
+MOKAPU [0.4788 0.9781 0.3337 0.9803]
+MORIORI [0.642  0.945  0.5074 0.9334]
+MAORI [0.5945 0.8935 0.5845 0.892 ]
+EASTER I [0.3865 0.6693 0.2368 0.5931]
+draws at least 196 correct, min max accuracy 0 0.5407407407407407 0.7222222222222222
+held-out RMSE mm, arch midline
+[[1.2247 1.3055]
+ [1.243  1.3184]
+ [1.0993 1.075 ]
+ [1.0905 1.108 ]]
+fractional squared error reduction vs sex only
+[[ 0.      0.    ]
+ [-0.0302 -0.0199]
+ [ 0.1942  0.3219]
+ [ 0.2071  0.2796]]
+without orbit vs sex only [0.2039 0.3037]
+without face vs sex only [0.1885 0.2756]
+face only vs sex only [0.0632 0.0669]
+change adding shape to sex and size, by series
+AUSTRALI [0.3935 0.5336]
+TOLAI [0.1595 0.2152]
+HAINAN [0.0056 0.6407]
+ANYANG [0.3825 0.4854]
+GUAM [-0.0018  0.3026]
+MOKAPU [0.1822 0.0178]
+MORIORI [0.2627 0.0581]
+MAORI [0.0673 0.2695]
+EASTER I [0.1934 0.0756]
+leave one whole five-way group out, vs sex only
+[[ 0.      0.    ]
+ [-0.0428 -0.0414]
+ [ 0.1785  0.2896]
+ [ 0.2004  0.2359]]
