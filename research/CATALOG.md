@@ -39,6 +39,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which of the nine depression funding reversals survive source tracing?](fields/acute-response/DEPRESSION_SOURCES.md)
 * [Can a depression severity score identify who has depression?](fields/acute-response/DK_DETECT.md)
 * [Would the patient have improved on the same dose?](fields/acute-response/DOSE_PATH.md)
+* [Did early improvement last in two adolescent depression trials?](fields/acute-response/EARLY_COURSE.md)
 * [Does the ECT discontinuation result survive competing counts?](fields/acute-response/ECT_POOL.md)
 * [Can admission scores tell clinicians which measure to choose?](fields/acute-response/ECT_RANKING.md)
 * [Would people who responded to ECT choose another course?](fields/acute-response/ECT_RETURN.md)

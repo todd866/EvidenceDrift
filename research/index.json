@@ -397,6 +397,19 @@
       "sha256": "a8d355fb77b399a539187a734db5f01e83a53543915a4af0acd7be68cee20163"
     },
     {
+      "path": "fields/acute-response/EARLY_COURSE.md",
+      "title": "Did early improvement last in two adolescent depression trials?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc2277341",
+        "pmc:pmc2843506",
+        "pmc:pmc3070064",
+        "pmc:pmc3257891"
+      ],
+      "sha256": "20da55919c5d7ea26f59f9e449af72de21a29a75a1b4c7de7df3c1ea5d941c95"
+    },
+    {
       "path": "fields/acute-response/ECT_POOL.md",
       "title": "Does the ECT discontinuation result survive competing counts?",
       "review": "open",
