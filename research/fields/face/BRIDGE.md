@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted reanalysis of archived measurements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Fossil%20brow%20prediction). A larger series with reconstructed landmarks and independent measurements would be especially valuable.
 
+[Did the whole face become more gracile together?](RIMS.md)
+
 **The earlier fossils average 13 mm of projection over the eye. The largest value in the entire male reference sample is 11 mm.** A model using skull size, facial proportions and forehead shape comes close to the later fossil mean of 8 mm. It misses the earlier mean by about 5 mm.
 
 This is why I would keep the arch itself in a reconstruction of facial evolution. It is tempting to explain the contrast by saying that larger faces simply needed more bone above the eyes. The relationships in this reference collection do little to support that account for these seven fossils. The earlier and later faces both combine dimensions that lie outside the reference data, so a different relationship during growth remains a serious possibility.

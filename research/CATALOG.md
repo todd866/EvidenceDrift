@@ -297,6 +297,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the same part of the forehead replicate?](fields/face/REPLICATION.md)
 * [Can the brow intercept contact before it reaches the eye?](fields/face/RIM.md)
 * [How far does the upper rim stand behind the eye?](fields/face/RIMDEPTH.md)
+* [Did the whole face become more gracile together?](fields/face/RIMS.md)
 * [Who swims and who gets hit?](fields/face/ROLES.md)
 * [What struck the forehead at Jebel Sahaba?](fields/face/SAHABA.md)
 * [What might political life leave in a jaw?](fields/face/SOCIETY.md)
