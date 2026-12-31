@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Sahul%20chronology).
 
+[Later movement through Wallacea and traces of the first crossing](WALLACEA.md)
+
 People could have learned to maintain boats, ferry children and revisit islands for thousands of years before a community established itself in Sahul, the landmass that included Australia and New Guinea. The first landing, the arrival of the ancestors of surviving communities and the oldest shared maternal ancestor are three different events.
 
 ## Reconstructing the long chronology

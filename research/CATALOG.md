@@ -146,6 +146,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much of an old coastal contrast must survive recent mixing?](fields/diversity/PAIRED.md)
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
 * [How much ancestral habitat separation could recent gene flow hide?](fields/diversity/ROUTES.md)
+* [How much of the first voyage can present-day DNA recover?](fields/diversity/WALLACEA.md)
 
 ## fields/ear-canal
 
