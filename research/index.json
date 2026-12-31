@@ -2001,7 +2001,7 @@
       "sources": [
         "pmc:pmc8478944"
       ],
-      "sha256": "34b3b0c76998c2b4bff7b38ee52508266eeb9dd8e52c0f646b1a2838a78f5896"
+      "sha256": "f00b9447f3f361e0b6ac63381523e7ce20ed7d871c3f7ceac6b2e465be1a07ca"
     },
     {
       "path": "fields/ecology/LAGOON.md",
@@ -2034,6 +2034,19 @@
         "doi:10.1080/00438243.2023.2172072"
       ],
       "sha256": "4a555085a34e7d6c7b42380ea4272f2c0daaf6b9f9856ebd050640eb56be58c8"
+    },
+    {
+      "path": "fields/ecology/QAFZEH.md",
+      "title": "What travelled inland with the shells at Qafzeh?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2008.10.005",
+        "doi:10.1371/journal.pone.0234924",
+        "doi:10.1371/journal.pone.0234924.s001",
+        "doi:10.1371/journal.pone.0234924.t001"
+      ],
+      "sha256": "7678d19d4d515de3248ad15376d744495d25d130666f0f363caae7c1e8a267e9"
     },
     {
       "path": "fields/ecology/README.md",
