@@ -56,6 +56,17 @@
       "sha256": "9ae6b433da440aa42f897d1bc02f58e1dacaa333b6b5839bcd71d7b8908f78fa"
     },
     {
+      "path": "fields/acute-response/ALERT_CUT.md",
+      "title": "What would a suicide screening service gain from a better ranking?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jamanetworkopen.2022.12095",
+        "doi:10.3389/fpsyt.2026.2006747"
+      ],
+      "sha256": "8d413eee2626f9a1b8c5f7b43c638919bf9ad5da533b06543c11f53ff77c9602"
+    },
+    {
       "path": "fields/acute-response/ALERT_PATH.md",
       "title": "Does a psychiatric alert change care?",
       "review": "open",
