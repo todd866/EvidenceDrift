@@ -319,6 +319,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the brow intercept a horizontal blow?](fields/face/OFFSET.md)
 * [What can orbital fractures tell us about fighting and eye protection?](fields/face/ORBITAL.md)
 * [Was the area around the eye especially exposed in assaults?](fields/face/PAIRED.md)
+* [Can the rules of a contest change what a brow does?](fields/face/PITCH.md)
 * [Does a projecting brow help more against a rounded strike than flat ground?](fields/face/PLANE.md)
 * [Does a bigger brow enclose a bigger sinus?](fields/face/PNEUMA.md)
 * [What does the UBE2O brow association measure?](fields/face/PROFILE_BROW.md)

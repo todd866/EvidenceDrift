@@ -3307,6 +3307,14 @@
       "sha256": "fc117108cbe6a89ccde58022dac34400ab592fa727a6ca1b9fac0d826a91c60e"
     },
     {
+      "path": "fields/face/PITCH.md",
+      "title": "Can the rules of a contest change what a brow does?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "7377f9e6b49a2b284d119dfb22bafd3cffc543bf7b4623ddbeeb874ee6008c93"
+    },
+    {
       "path": "fields/face/PLANE.md",
       "title": "Does a projecting brow help more against a rounded strike than flat ground?",
       "review": "open",
@@ -3357,7 +3365,7 @@
       "sources": [
         "pmc:pmc1725037"
       ],
-      "sha256": "01591c13a453de24bd60211c4e381dffe3008df83e3cdf2afbba79f55b88920d"
+      "sha256": "f18f3c9f0a7232e2fa0f058428c5b10684658b1f078f4d77cd20d4ec6d653eac"
     },
     {
       "path": "fields/face/REPLICATION.md",
