@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted network reanalysis and simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Which%20partners%20returned).
 
+[What returned when a coastal community rebuilt?](CHENEGA.md)
+
 A landing could fill with people again after a long interruption. Three histories might leave much the same debris. An old crew returned. Relatives took the places of missing members. Or people assembled a new crew around a few familiar organisers. Even knowing that the gatherings were equally large would do little to choose among them.
 
 [The comparison across a flood](FRIENDS.md) raises exactly this problem. In one inland Tsimane village, the same 56 men made 120 nominations for support outside close kin in 2009 and 119 in 2017. **Only 29 of the original pairs appeared at both ends.** Of those, 14 appeared in the intervening survey too. The apparent stability of the total hides the disappearance of 91 reports and the appearance of 90 others.

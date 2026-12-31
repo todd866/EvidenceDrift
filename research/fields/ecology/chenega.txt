@@ -1,0 +1,29 @@
+n 14 both, add clam harvest, also clam use, ignore crustacean harvest, ignore crustacean use [(0, 3), (0, 3), (0, 3), (0, 3), (12, 13)]
+n 15 both, add clam harvest, also clam use, ignore crustacean harvest, ignore crustacean use [(9, 11), (8, 11), (7, 11), (13, 14), (9, 11)]
+new core plus receipt both (1, 10)
+new used without harvest or receipt, king and shrimp (0, 2) (1, 5)
+profile 1 minimum observed gap 67/210
+old frame 19 8/19 8/17 min difference 16/323
+old frame 20 9/20 8/17 min difference 7/340
+old frame 21 10/21 8/17 min difference -2/357
+old frame 22 1/2 8/17 min difference -1/34
+old frame 23 12/23 8/17 min difference -20/391
+old frame 24 13/24 8/17 min difference -29/408
+old frame 25 14/25 8/17 min difference -38/425
+minimum changed household profiles to erase observed ordering 5
+profile 2 minimum observed gap 53/210
+old frame 19 8/19 7/17 min difference -3/323
+old frame 20 9/20 7/17 min difference -13/340
+old frame 21 10/21 7/17 min difference -23/357
+old frame 22 1/2 7/17 min difference -3/34
+old frame 23 12/23 7/17 min difference -43/391
+old frame 24 13/24 7/17 min difference -53/408
+old frame 25 14/25 7/17 min difference -63/425
+minimum changed household profiles to erase observed ordering 4
+former resident harvest/use gaps 300 105 fraction retained 7/20 rounding interval 104/301 106/299
+commercial fishing harvest/use gaps 320 25 fraction retained 5/64 rounding interval 8/107 26/319
+king harvest minus use lb -207.0 max fraction same-year harvest could cover 1/6
+shrimp harvest minus use lb -429.7 max fraction same-year harvest could cover 555/4852
+both harvest minus use lb -636.7 max fraction same-year harvest could cover 969/7336
+halibut harvest minus use lb 876.0 max fraction same-year harvest could cover 1
+all three harvest minus use lb 239.3 max fraction same-year harvest could cover 1

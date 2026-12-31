@@ -2106,6 +2106,14 @@
       "sha256": "2e1bb6ea90583d10d6616e4a030b592e4dfefebe89418867d897ca00c7853303"
     },
     {
+      "path": "fields/ecology/CHENEGA.md",
+      "title": "What came back when a coastal community rebuilt?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "3caa288d6eb6b955ece85588acec7bcea430e9e7eec65965956a0180e017482a"
+    },
+    {
       "path": "fields/ecology/COAST.md",
       "title": "Does a richer shore explain dense occupation?",
       "review": "open",
@@ -2553,7 +2561,7 @@
       "sources": [
         "doi:10.1017/ehs.2021.26"
       ],
-      "sha256": "d5e7b45fdb06fb52cf6ba96e45f49eb92968c1741de84dc4199d8325a0cc5647"
+      "sha256": "b0764cce4315413de10bf4584fd15dd7e7973b141c14b6487ad9ed1f555b57a1"
     },
     {
       "path": "fields/ecology/RETURN.md",
