@@ -697,6 +697,21 @@
       "sha256": "bc44f085f51dff1511ee88d3980e2c3042dc87fe82626c388b8df6ae398042fd"
     },
     {
+      "path": "fields/acute-response/MI_ORDER.md",
+      "title": "Which group was in the numerator?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/eurjpc/zwag144",
+        "doi:10.1186/s12888-025-06843-y",
+        "pmc:pmc5796757",
+        "pmid:23272985",
+        "pmid:30043065",
+        "pmid:30704672"
+      ],
+      "sha256": "9366ef3024afdcfa15616fb1aef30f9056f1d4d0a4c15a876ab234f8af99f97c"
+    },
+    {
       "path": "fields/acute-response/NEED_CITATION.md",
       "title": "What changed when other papers cited Gardner?",
       "review": "open",
