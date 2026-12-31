@@ -234,6 +234,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What can one early tooth tell us about the first fishers of Timor?](fields/ecology/WALLACEA.md)
 * [Who could use the water after people arrived?](fields/ecology/WATERHOLE.md)
 * [Who could refuse the owner of the landing?](fields/ecology/WORLDS.md)
+* [Did children at the shell mound grow up eating alike?](fields/ecology/YOSHIGO.md)
 * [How quickly did people build up the shell deposit at Ysterfontein?](fields/ecology/YSTER.md)
 
 ## fields/face

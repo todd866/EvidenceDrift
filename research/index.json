@@ -2235,7 +2235,7 @@
         "doi:10.1007/s12520-022-01640-0",
         "doi:10.1515/opar-2022-0229"
       ],
-      "sha256": "d5465208710d4f7a8ec77cd7106051e55a352efd5db5c6e24efcfd1180b8679d"
+      "sha256": "b517bed583c70ef992a0d0bc7adfaed156867eec5f60c2a451cb145fb8f456bb"
     },
     {
       "path": "fields/ecology/LIDS.md",
@@ -2460,6 +2460,16 @@
         "doi:10.1073/pnas.2016134118"
       ],
       "sha256": "b72dff271e8cedc10ea80f72935645b47617cc4ccf91a1863bccbf06df27aea4"
+    },
+    {
+      "path": "fields/ecology/YOSHIGO.md",
+      "title": "Did children at the shell mound grow up eating alike?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/ajpa.22775"
+      ],
+      "sha256": "c83f6c4c416d69089ffdd0dc82b4bcdc0a76ed2bc45ae0dc25c41d00ad35626a"
     },
     {
       "path": "fields/ecology/YSTER.md",

@@ -1,0 +1,12 @@
+above, within, difference, descriptive standard error (per mil)
+enamel 14 24 -11.343 -10.850 -0.493 0.418
+enamel paired 11 14 -11.655 -10.907 -0.747 0.489
+bone carbon 11 14 -16.827 -15.979 -0.849 0.750
+bone nitrogen 11 14 10.282 11.229 -0.947 0.890
+enamel correlation with collagen carbon, nitrogen
+pooled 0.624 0.638
+above 0.743 0.769
+within 0.391 0.391
+group means removed 0.595 0.613
+cross product retained after centering (%) 88.0
+cross product retained after centering (%) 88.9

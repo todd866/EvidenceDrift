@@ -1,5 +1,7 @@
 # Whose childhood survives at Skateholm?
 
+[Childhood diet and possible movement at Yoshigo](YOSHIGO.md)
+
 > **Working note · open for review.** AI-assisted analysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Skateholm%20sampling). Especially welcome are updated excavation reports and comparisons with known childhood residence.
 
 **The human enamel came from two cemeteries on islands in a coastal lagoon in southern Sweden.** The [comparison on pp. 58–59](https://d-nb.info/1262944198/34#page=5) reports strontium ratios for 21 people at Skateholm I and 18 at Skateholm II, around 5200–4800 cal BCE. The means and standard deviations were 0.7107 ± 0.0004 and 0.7106 ± 0.0003. That is a narrow spread in one chemical measurement. It says little directly about adult travel, genetic diversity, political organisation or communities absent from both cemeteries.
