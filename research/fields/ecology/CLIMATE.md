@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted comparison of published climate estimates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Climate%20rank%20comparison). The unrounded midpoint file used for the published tests would help resolve the differences below.
 
+[Did the sea provide more when the land provided less?](HARVEST.md)
+
 A household could depend on visitors for news of rain far inland while knowing exactly when the local tide would turn. Another could find plenty of food in an average year but be stranded when flood, surf and poor hunting coincided. For either household, it matters whether alternatives fail together. A regional average tells us only part of that story.
 
 After finding a [location discrepancy at Bizmoune](RANGES.md), I asked how much that cave could influence the contrast between eastern and northwestern African Middle Stone Age occupations. **Changing all five of its climate estimates for each variable to any values whatsoever cannot reverse the direction of any of the five full-sample rank comparisons.** That leaves considerable uncertainty about the cave itself and about conditions at a particular time.

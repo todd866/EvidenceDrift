@@ -226,6 +226,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [A coast at 100,000 years ago and the severity of the last glaciation](fields/ecology/GLACIAL.md)
 * [Could herds stay on the exposed Agulhas Plain year-round?](fields/ecology/GRAZERS.md)
 * [The harbour recovered. Who came back?](fields/ecology/HARBOUR.md)
+* [Did the sea provide more when the land provided less?](fields/ecology/HARVEST.md)
 * [Who kept the fire going at Klasies River?](fields/ecology/HEARTHS.md)
 * [Did people work carnivore skins beside the tools they left behind?](fields/ecology/HIDES.md)
 * [Could you inherit a place to go?](fields/ecology/HOSTS.md)

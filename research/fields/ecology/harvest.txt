@@ -1,0 +1,20 @@
+estimated harvest season, monthly anomaly, annual
+negative 6 median/min/max -0.258 -0.595 0.499
+negative 5 median/min/max 0.041 -0.153 0.203
+negative 4 median/min/max 0.281 -0.757 0.981
+below caribou, above seal among these, expected above under year shifts 353.0 167.0 158.2
+Year assignments min/mean/max, at least observed 141 158.2 175 19
+Excess leaving one area out min/max 2.2 11.4
+Negative seasonal but positive annual 3
+successful hunters season, monthly anomaly, annual
+negative 5 median/min/max 0.141 -0.641 0.477
+negative 2 median/min/max 0.114 -0.102 0.513
+negative 3 median/min/max 0.659 -0.537 0.943
+below caribou, above seal among these, expected above under year shifts 347.0 171.0 182.2
+Year assignments min/mean/max, at least observed 162 182.2 201 111
+Excess leaving one area out min/max -14.4 -5.8
+Negative seasonal but positive annual 4
+Low caribou estimates and high seal hunter counts, observed and shift mean 190 184.6
+Annual overlap floor using months, necessarily separate months 2083 0
+monthly both possible, forced, min/max both, caribou, seal, any 500 172 2110 7962 9674 18302 31413
+annual both possible, forced, min/max both, caribou, seal, any 55 41 2067 3397 3459 5217 6978
