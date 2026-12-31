@@ -1647,6 +1647,16 @@
       "sha256": "12c0faaded1a4458980246d2a2989ca5d492af124ae30d8fddbb332342a62838"
     },
     {
+      "path": "fields/ecology/COUNCILS.md",
+      "title": "Could people settle disputes at home and still raid their neighbours?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.5281/zenodo.17602055"
+      ],
+      "sha256": "097f2f9bfb9f618dc2817f9e539b662371b579a304d7711e1b2be1a180a57bb2"
+    },
+    {
       "path": "fields/ecology/FEUDS.md",
       "title": "Did raiding communities also report duels at home?",
       "review": "open",
@@ -1656,7 +1666,7 @@
         "doi:10.1111/1467-9655.70202",
         "doi:10.5281/zenodo.17602055"
       ],
-      "sha256": "0271e804c58e60c885e69b1a40c32b02038b8cc083f1485a418b6ca81204680d"
+      "sha256": "67f638c5ba4468d218e27d5d140bde9c3b7c83c98ccc177837fa3e6d731e427e"
     },
     {
       "path": "fields/ecology/GLACIAL.md",
