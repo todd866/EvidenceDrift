@@ -1993,7 +1993,7 @@
         "doi:10.1111/brv.12112",
         "pmc:pmc2686534"
       ],
-      "sha256": "899b8e15fddd311f1e308e8e8a75010429a10c04f879b67f05cb433dda5feec3"
+      "sha256": "d6817c7f09f1c8e98683f7bac22fe4dba0e400d72681ae4ed2271ee0b985f6ff"
     },
     {
       "path": "fields/face/JUMPS.md",
@@ -2016,6 +2016,17 @@
         "pmid:37660505"
       ],
       "sha256": "2d5ba985946118d5b513edd4f4cf2f4543e15d073fd82014a3c7ff831eec1bd4"
+    },
+    {
+      "path": "fields/face/LOBES.md",
+      "title": "Does rotating a pair of rounded contacts change the value of a brow?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/brv.12112",
+        "pmc:pmc8703349"
+      ],
+      "sha256": "91144d24f2c8280d1ea9d92ee43faee6220b92dd17ce84d040212d7cf3842f45"
     },
     {
       "path": "fields/face/OFFSET.md",

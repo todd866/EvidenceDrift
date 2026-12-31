@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted contact simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Joint%20rim%20simulation). One edited anatomy. The model predicts compression in atlas units. It has no injury thresholds.
 
+[What changes when two rounded contacts rotate together?](LOBES.md)
+
 **The brow gave the largest total reduction in eye compression for a fixed projection allowance. Splitting the allowance above and below the eye gave more paths with at least a tiny improvement.** The ranking changed with the minimum size of improvement that counted. It also changed with the direction of travel.
 
 I compared the upper rim with a patch on the lower rim and upper cheek. The comparison matters for the [fighting hypothesis](https://doi.org/10.1111/brv.12112) because a lighter skeleton could still concentrate material around the eye. The [injury comparison](PAIRED.md) cannot tell us how often the upper rim took a direct hit. Here I vary that exposure explicitly.
