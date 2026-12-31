@@ -1987,6 +1987,17 @@
       "sha256": "44d4a471db58bd50c1466425a8f1aed62278d5505f6535c92e26c4b384b9601c"
     },
     {
+      "path": "fields/ecology/CAMPS.md",
+      "title": "Did more people on the coast mean more teachers?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41562-016-0043",
+        "pmc:pmc7048420"
+      ],
+      "sha256": "e2630b345bd8a13ecb0aa8b01f39c8a391cf3e336317fa11d10230fabd147f94"
+    },
+    {
       "path": "fields/ecology/COAST.md",
       "title": "Does a richer shore explain dense occupation?",
       "review": "open",
@@ -2029,7 +2040,7 @@
       "sources": [
         "doi:10.1016/j.evolhumbehav.2022.07.003"
       ],
-      "sha256": "de6d3b85c7394b89ec941280dfc9d9de8c480915a332af59f69949ac1d4f4d2d"
+      "sha256": "8b47a6649155dec1d470912dd998f51cf5a8033eac7bf0bd22ef1575dfdf39c2"
     },
     {
       "path": "fields/ecology/FEUDS.md",
