@@ -1,0 +1,30 @@
+extra zygoma outside orbit 0 0
+face 47 22 of 78
+paired exact p range 0.00000006 0.00354481
+left orbit 17 7 of 78
+paired exact p range 0.00195312 0.06391466
+exact both orbital if p rounds to .03 [3]
+gap with 22 face pairs -4 10
+normal both orbital if p rounds to .03 [1, 2]
+gap with 22 face pairs -6 10
+gap with 22 face pairs -5 10
+corrected both orbital if p rounds to .03 [3]
+gap with 22 face pairs -4 10
+within face 17/47 7/22
+percentage points total, face frequency, site share 12.821 10.198 2.622
+reverse reference 11.593 1.227
+both face 1 site count difference -1 1
+both face 10 site count difference -7 10
+both face 20 site count difference -7 12
+both face 22 site count difference -7 10
+left cheek 17 2 of 78
+paired exact p range 0.00006104 0.00072861
+within face 17/47 1/11
+percentage points total, face frequency, site share 19.231 2.914 16.317
+reverse reference 11.593 7.638
+both face 1 site count difference -1 1
+both face 10 site count difference -2 10
+both face 20 site count difference -2 17
+both face 22 site count difference -2 15
+hand/fist with left orbital site among 100 0 17
+supra-orbit count difference -7 17

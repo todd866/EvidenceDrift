@@ -1877,7 +1877,18 @@
         "pmc:pmc11575742",
         "pmc:pmc6834889"
       ],
-      "sha256": "2e53d9b1ae15241f7133e4d55045b83c861cda5d1f1be1d632da65645ccae785"
+      "sha256": "1dcf604847c003b2b6dbc4d88e8912ec8f1fd21f61e8e5b87f8952125e2acb7a"
+    },
+    {
+      "path": "fields/face/PAIRED.md",
+      "title": "Was the area around the eye especially exposed in assaults?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.annemergmed.2020.03.020",
+        "pmc:pmc7924666"
+      ],
+      "sha256": "fc117108cbe6a89ccde58022dac34400ab592fa727a6ca1b9fac0d826a91c60e"
     },
     {
       "path": "fields/face/PLANE.md",
