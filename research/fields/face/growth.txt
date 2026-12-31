@@ -1,0 +1,10 @@
+Brow ridge cell sums [15, 16, 15] printed [15, 16, 15]
+Mid/upper face cell sums [12, 16, 7] printed [12, 12, 7]
+Lower Face cell sums [15, 8, 15] printed [14, 6, 15]
+Table only, synthetic [16.5, 12.4, 7.1, 10.6, 18.5] 15.1 11.3 changes [-3.62, -2.92, -2.52]
+Table only, synthetic [16.5, 12.4, 7.1, 10.6, 18.5] 15.1 11.3 changes [4.21, 4.08, 4.15]
+Minimum collections with high adult 2
+Minimum strict majorities 1
+Ranges equal-weight lower bound -1.4055555555555554
+Quartiles equal-weight lower bound 3.316666666666667
+Squared deviations, minimum contribution 6087.0475 maximum budget 5925.835
