@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted measurements of a published chart and a selection model. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Wallacea%20obsidian). No new chemical assignments.
 
+[Did the chiefs bring more ships to Tonga?](LAPAHA.md)
+
 Obsidian with the same chemical signature occurs on Alor, Timor, Atauro and Kisar. If it came from one island source and people transported it, **at least three islands received material across water**. The [regional synthesis](https://doi.org/10.1080/00438243.2023.2172072) and [Kisar analysis](https://www.sciencedirect.com/science/article/pii/S235222671930025X) make movement credible even without locating the outcrop. The identity of the exporting island matters. Alor itself could be a source or a recipient.
 
 A single voyage with several stops could distribute material. Several households could pass it along a chain. A stock of stone can supply flakes to later occupations. A large number of flakes could even come from a single core. I would include maritime connections in a reconstruction of this region by the end of the Pleistocene, while leaving their frequency and political organisation open.
