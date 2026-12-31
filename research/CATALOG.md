@@ -267,6 +267,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 ## fields/face
 
 * [Does a projecting brow still help if the eye moves forward too?](fields/face/ADVANCE.md)
+* [What else changed when the brow projected farther?](fields/face/APERTURE.md)
 * [One bridge or two arches?](fields/face/ARCHES.md)
 * [Did fishing communities change what men had to risk?](fields/face/ATACAMA.md)
 * [Which blows can a projecting brow intercept?](fields/face/ATLAS.md)
