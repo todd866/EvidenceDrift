@@ -1,0 +1,40 @@
+Melikane 1 (150, 300) 1 0 0 0 0
+Melikane 2 (150, 3300) 10 8 3 3 1
+Sehonghong DC (980, 1260) 5 3 0 0 0
+Sehonghong ALP (7670, 8300) 5 5 2 1 0
+Sehonghong BARF (12600, 13400) 1 1 1 1 1
+Sehonghong RF (13700, 15000) 3 3 1 0 0
+Sehonghong RBL-CRBLF (15200, 15700) 1 0 0 0 0
+Sehonghong n/a (31900, 33700) 1 1 1 1 1
+713680 n, n after subtracting 2SE, contexts, years spanned by intervals 21 21 6 7680 [(150, 3300), (7670, 8300), (12600, 13400), (13700, 15000), (31900, 33700)]
+phases left after worst single context loss 2
+716000 n, n after subtracting 2SE, contexts, years spanned by intervals 8 8 5 7680 [(150, 3300), (7670, 8300), (12600, 13400), (13700, 15000), (31900, 33700)]
+phases left after worst single context loss 2
+716230 n, n after subtracting 2SE, contexts, years spanned by intervals 6 6 4 6380 [(150, 3300), (7670, 8300), (12600, 13400), (31900, 33700)]
+phases left after worst single context loss 2
+717320 n, n after subtracting 2SE, contexts, years spanned by intervals 3 3 3 5750 [(150, 3300), (12600, 13400), (31900, 33700)]
+phases left after worst single context loss 1
+shore younger by 0 all [(505, 550)] [] [(505, 550)]
+shore younger by 0 diploid [] [] []
+shore younger by 200 all [(305, 320), (325, 350)] [] [(305, 320), (325, 350)]
+shore younger by 200 diploid [] [] []
+shore younger by 400 all [(150, 150), (1725, 1890)] [(150, 150)] [(150, 150), (1725, 1890)]
+shore younger by 400 diploid [] [] []
+shore younger by 600 all [(1500, 1525), (1725, 1755)] [] [(1500, 1525), (1725, 1755)]
+shore younger by 600 diploid [(1500, 1525)] [] [(1500, 1525)]
+minimum spread all Melikane 1 205
+minimum spread all Melikane 2 0
+minimum spread all Sehonghong DC 430
+minimum spread all Sehonghong ALP 5780
+minimum spread all Sehonghong BARF 10710
+minimum spread all Sehonghong RF 11810
+minimum spread all Sehonghong RBL-CRBLF 13310
+minimum spread all Sehonghong n/a 30010
+minimum spread diploid Melikane 1 1800
+minimum spread diploid Melikane 2 575
+minimum spread diploid Sehonghong DC 840
+minimum spread diploid Sehonghong ALP 6145
+minimum spread diploid Sehonghong BARF 11075
+minimum spread diploid Sehonghong RF 12175
+minimum spread diploid Sehonghong RBL-CRBLF 13675
+minimum spread diploid Sehonghong n/a 30375
