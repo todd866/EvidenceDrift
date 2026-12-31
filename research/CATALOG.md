@@ -224,6 +224,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did voyages become more frequent when imported stone became common?](fields/ecology/OBSIDIAN.md)
 * [Who gets to watch the pilot?](fields/ecology/PILOTS.md)
 * [What travelled inland with the shells at Qafzeh?](fields/ecology/QAFZEH.md)
+* [Did the people of a shellfish coast also hunt at a distance?](fields/ecology/QUADRATES.md)
 * [Which parts of an ancestral environment can medicine recover?](fields/ecology/README.md)
 * [The people who could come back](fields/ecology/RETURN.md)
 * [How far did inland connections reach?](fields/ecology/ROUTES.md)
