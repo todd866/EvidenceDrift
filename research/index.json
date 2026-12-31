@@ -2236,7 +2236,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "b433c6e0bbac5b7e234b8b9c8d7bf701a6b91491149c1509c25980811bc63932"
+      "sha256": "7add1ba01fe1ddfa316eecddd68f066a4be4f7f051e8ec971c37c2cd09b5ad7c"
     },
     {
       "path": "fields/ecology/SEASONS.md",
@@ -2301,6 +2301,16 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "29d6309fbf88ec5c088cda93b4b4412c2ce35a4015f01f6a2ffc4dfa9e770e47"
+    },
+    {
+      "path": "fields/ecology/WORLDS.md",
+      "title": "Who could refuse the owner of the landing?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2016134118"
+      ],
+      "sha256": "bef1736ebe863da9e1476ccb9ca4403e0d8f76018cb7f18129f8633728d202fc"
     },
     {
       "path": "fields/ecology/YSTER.md",

@@ -1,5 +1,7 @@
 # The people who could come back
 
+[Who could refuse the owner of the landing?](WORLDS.md)
+
 > **Working historical reconstruction · open for review.** AI-assisted synthesis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Returning%20to%20the%20shore). The family below is imagined. The linked observations come from different times and places. No single excavation documents this history.
 
 A family has spent the dry season inland. By the time they reach the estuary the channel has shifted. The place where a child learnt to cross last year is dangerous now. A woman who has been gathering along the bank knows where the bottom drops away. Her brother thinks the party should leave before the wind turns. The person whose relatives can feed them on the far side is still angry about a division of food months ago.
