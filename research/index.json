@@ -2284,7 +2284,7 @@
       "sources": [
         "pmc:pmc5087046"
       ],
-      "sha256": "cce63b4392ac6c73b23e9d104356b18476e78dd427337bd4ae443a24cde6305d"
+      "sha256": "0b1418b6cec8eba2490b0f366872a6234eae1bc0501771ed0d6b721f6c9af4fd"
     },
     {
       "path": "fields/face/COMPLIANT.md",
@@ -2491,6 +2491,17 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "f939d26cb22a6a4b50b46959ae9f9e92dccc8ca5589a487e4797daa8aa82f375"
+    },
+    {
+      "path": "fields/face/SAHABA.md",
+      "title": "What struck the forehead at Jebel Sahaba?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-021-89386-y",
+        "pmc:pmc8159958"
+      ],
+      "sha256": "3d3c80fcd7f1a3434a53ab1f2530fdd504082281654853e22834e86cb75c4a03"
     },
     {
       "path": "fields/face/SOCIETY.md",

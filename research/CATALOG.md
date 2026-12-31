@@ -239,6 +239,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the brow intercept contact before it reaches the eye?](fields/face/RIM.md)
 * [How far does the upper rim stand behind the eye?](fields/face/RIMDEPTH.md)
 * [Who swims and who gets hit?](fields/face/ROLES.md)
+* [What struck the forehead at Jebel Sahaba?](fields/face/SAHABA.md)
 * [What might political life leave in a jaw?](fields/face/SOCIETY.md)
 * [Where do blows land when nobody has to report an injury?](fields/face/SPARRING.md)
 * [Does brow protection carry over to a second skull?](fields/face/TRANSFER.md)
