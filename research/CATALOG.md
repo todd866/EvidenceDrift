@@ -235,6 +235,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How old is the cord at Abri du Maras?](fields/ecology/MARAS.md)
 * [Who reached the bones at Blombos?](fields/ecology/MIDSHAFTS.md)
 * [What did people bring to a shellfish camp?](fields/ecology/MNASRA.md)
+* [Could people keep the same inland neighbours as the shore moved?](fields/ecology/NEIGHBOURS.md)
 * [What did a boat change for the crew?](fields/ecology/OARS.md)
 * [Did voyages become more frequent when imported stone became common?](fields/ecology/OBSIDIAN.md)
 * [Who gets to watch the pilot?](fields/ecology/PILOTS.md)
