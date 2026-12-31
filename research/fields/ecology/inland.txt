@@ -1,0 +1,23 @@
+large small printed combined cores blades bladelets 1586 11873 15045 13459 9 282 288
+printed minus combined equals large 12
+site small/large cores/100
+interior 7.486 0.567
+Cape 4.397 1.049
+first small count removed to erase excess 4900
+k, subsets, higher small ratio, lower core share, both
+1 12 11 10 9
+2 66 66 56 56
+3 220 220 198 198
+4 495 495 470 470
+5 792 792 780 780
+6 924 924 923 923
+7 792 792 792 792
+8 495 495 495 495
+9 220 220 220 220
+10 66 66 66 66
+11 12 12 12 12
+12 1 1 1 1
+individual Cape layer, inland units with higher small ratio, lower core share, both
+CIA 12 11 11
+CIB 11 9 8
+CIBh2 12 10 10

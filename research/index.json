@@ -2171,6 +2171,19 @@
       "sha256": "ec340befef92af35f5f5850eb706047324ee203bd8cdf1141babd7af7018c4bd"
     },
     {
+      "path": "fields/ecology/INLAND.md",
+      "title": "What could a coastal camp do that an inland camp could not?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/qua.2020.75",
+        "doi:10.1371/journal.pone.0142151",
+        "doi:10.1371/journal.pone.0202853",
+        "doi:10.1371/journal.pone.0202853.t008"
+      ],
+      "sha256": "ee50961ead3c201132880e6a53d8afa22736137d30d337369ad1493d7daa554f"
+    },
+    {
       "path": "fields/ecology/INLANDFISH.md",
       "title": "Did marine fish reach inland Timor alongside the people whose teeth were tested?",
       "review": "open",
@@ -2349,7 +2362,7 @@
         "doi:10.1371/journal.pone.0142151",
         "doi:10.1371/journal.pone.0142151.s001"
       ],
-      "sha256": "d353d010e0d89a28698c256f78aa22c7b6edd6cac861cd9c869b35c321b29ca3"
+      "sha256": "70e38e1d6ffe234361aa1d5bf0b721a52aeaff4042df19f4cd290e203a5ad61a"
     },
     {
       "path": "fields/ecology/TIDES.md",

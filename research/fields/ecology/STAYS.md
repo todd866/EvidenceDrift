@@ -1,5 +1,7 @@
 # How long did people stay at Blombos?
 
+[What could a coastal camp do that an inland camp could not?](INLAND.md)
+
 > **Working reconstruction · open for review.** AI-assisted comparison of stone counts and excavated floors. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Blombos%20stays)
 
 **I would put a camp where people sometimes settled in for a stretch ahead of a succession of brief collecting stops.** At Blombos Cave on the South African coast, people reused substantial fires, worked stone and ochre, brought in shellfish and left heavily trodden surfaces. There is room in that history for children to watch a task several times, try it and return to the same teacher. We cannot tell whether the same people came back the following year.
