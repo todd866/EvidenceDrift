@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted comparison of reported harvests and hypothetical arrangements for sharing them. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Harvest%20partners). Evidence about actual destinations, harvest locations and reserves would be particularly useful.
 
+[What changes when earlier reserves carry forward?](RESERVES.md)
+
 The [Nunavut Wildlife Harvest Study, printed page 409](https://storage.googleapis.com/public.assets.arcticeider.com/education/edu_uploads/nunavut-wildlife-harvest-survey.pdf#page=404) records an important decision at Resolute Bay. The local hunters' and trappers' organisation had banned community hunts of Peary caribou for conservation in 1994. The community reported ordering caribou from elsewhere. Some animals in its figures came from other areas. A low count could reflect a rule that people chose to respect while they still wanted the meat.
 
 That account makes outside access part of the history. It also makes the arithmetic harder. An apparent local harvest may already include the benefit of a distant connection. Here I use the survey to ask how much room there was for **additional** sharing, taking the recorded distribution as the starting point. I cannot recover who actually helped whom.
