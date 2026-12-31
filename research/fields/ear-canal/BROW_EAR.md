@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted comparison of published measurements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20and%20ear%20links). The small overlap and specimen matches need independent review.
 
+[What do the leg bones of Minatogawa I and IV add?](MINATO.md)
+
 **The three positives have lower brow scores on average, but the apparent comparison rests heavily on geography.** Among 13 linked early modern humans, all three positives come from the eastern Eurasian paper. Two are from Minatogawa. All are grade 1, the mildest positive grade. Only one eastern fossil with a brow score supplies a negative comparison. None of the linked western fossils supplies a positive one.
 
 This is a way to ask whether signs of repeated water exposure and facial gracility occur in the same remains. The ear growth is a response acquired during life. Neither swimming ability nor an inherited adaptation can be read directly from it. The brow index combines arch and midline projection relative to forehead breadth. It leaves out [the eye's position relative to bone](../face/RIMDEPTH.md).

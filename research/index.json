@@ -1826,7 +1826,18 @@
         "pmid:20066729",
         "pmid:32485536"
       ],
-      "sha256": "926729ebf17d443c26387d229b43b6f13be6c548a18998859c8efc6410fad3b0"
+      "sha256": "c1001febce72e2c3e15b2f40e164e34c90005ad52b3ee6c39f770e93a589d712"
+    },
+    {
+      "path": "fields/ear-canal/MINATO.md",
+      "title": "Did the Minatogawa people with ear growths have lighter skeletons?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0189390.s001",
+        "pmc:pmc5056111"
+      ],
+      "sha256": "6c61992e3669369897e61439e28133f27e4684e6ca0648962641eb879a5dfb1d"
     },
     {
       "path": "fields/ear-canal/README.md",
