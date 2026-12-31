@@ -23,7 +23,7 @@
         "doi:10.1126/science.aao2646",
         "doi:10.1371/journal.pone.0217596"
       ],
-      "sha256": "b756b7c5576b9da439d148ea9b3f04c6dbbd19129c346538fb35cea500ebbce9"
+      "sha256": "6901748952614c340f1ba2ce7c0529694833ed28cfb347262773f2e549e567c5"
     },
     {
       "path": "fields/HISTORY.md",
@@ -1349,6 +1349,17 @@
         "pmid:18227031"
       ],
       "sha256": "c09e67ac78298933aef2b0a96150134d00d64c4dec3329c65bcde17cc5b42941"
+    },
+    {
+      "path": "fields/face/REPLICATION.md",
+      "title": "Did the same part of the forehead replicate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10654897",
+        "pmid:35259542"
+      ],
+      "sha256": "0c248440705e70f0c514344bfd879ceb75da5a2350cc122aa99296af2e2fc059"
     },
     {
       "path": "fields/face/SOCIETY.md",

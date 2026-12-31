@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2FANTHROPOLOGY.md). Please use public evidence only.
 
+[Which forehead associations replicated?](face/REPLICATION.md)
+
 [Start with the reconstruction](HISTORY.md) · [Facial mechanics and group dynamics](face/README.md) · Interactive scenarios
 
 The strongest result here is that **where we recover evidence changes what we can infer about behaviour**. The coastal source hypothesis in manuscript 97, considered alongside the alternative histories in 82, needs several more links to establish that coastal technologies drove the evolution of modern humans. Each link has a different test.
