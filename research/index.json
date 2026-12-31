@@ -944,6 +944,16 @@
       "sha256": "2de197875bdef98bd75922b45ea3eae1eef4aa07adcf129aafbd90e7770e0405"
     },
     {
+      "path": "fields/acute-response/SHIFT460.md",
+      "title": "What disappears when a hospital visit stands in for a year of self-harm?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5835764"
+      ],
+      "sha256": "728a10c3bcb0613b5ff78920b007fbbf803486fb0cf4c9d85b18eca840382970"
+    },
+    {
       "path": "fields/acute-response/SMIT.md",
       "title": "Does the evidence support improved functioning in serious mental illness?",
       "review": "open",
