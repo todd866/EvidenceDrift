@@ -2193,6 +2193,14 @@
       "sha256": "d5465208710d4f7a8ec77cd7106051e55a352efd5db5c6e24efcfd1180b8679d"
     },
     {
+      "path": "fields/ecology/LIDS.md",
+      "title": "Who did the work after the tide turned?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "9b1044cb90dd28c648d353028a3c2edf08e01c6fd6b843c8ef18f25d80dcb28d"
+    },
+    {
       "path": "fields/ecology/MARAS.md",
       "title": "How old is the cord at Abri du Maras?",
       "review": "open",
@@ -2285,7 +2293,7 @@
       "sources": [
         "doi:10.1016/j.jhevol.2018.12.009"
       ],
-      "sha256": "bbc71353f2d9a3c6502a776957ad78593563e14654671bbd1a16c2bb6617700c"
+      "sha256": "c5435fb2bbdb128b318cdb881b4e108917061f3369354086677c38b346772acf"
     },
     {
       "path": "fields/ecology/SELECTION.md",
