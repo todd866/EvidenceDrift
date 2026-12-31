@@ -1,0 +1,22 @@
+enamel crania, matched early, matched later, unmatched (4, 2, 2, 0)
+midden 13 2 0.8667
+burial fill 12 1 0.9231
+max pieces per West New Britain parent, min parents, min share vs 3 Banks parents
+1 25 0.8929
+2 13 0.8125
+4 7 0.7000
+8 4 0.5714
+9 3 0.5000
+13 2 0.4000
+25 1 0.2500
+hypothetical uniform draw, probability of missing all four
+2 39/68 0.5735
+4 143/476 0.3004
+8 9/170 0.0529
+9 1/34 0.0294
+fixed four, relative weight per flagged inclusion, miss probability
+1/4 0.6935
+1/2 0.5069
+1 0.3004
+2 0.1347
+4 0.0437
