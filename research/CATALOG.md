@@ -203,6 +203,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did people stay on the South African coast all year?](fields/ecology/SEASONS.md)
 * [Who could still enter the forager sample?](fields/ecology/SELECTION.md)
 * [How wet was the inland alternative around 105,000 years ago?](fields/ecology/SPRINGS.md)
+* [How far out did the fishers of eastern Timor have to go?](fields/ecology/TUNA.md)
 * [How quickly did people build up the shell deposit at Ysterfontein?](fields/ecology/YSTER.md)
 
 ## fields/face

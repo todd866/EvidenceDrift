@@ -1,0 +1,20 @@
+B: specimens/minimum individuals, then shares in percent
+scombrids 1 62 18 104 53 59.62 33.96
+scombrids 2 181 23 282 89 64.18 25.84
+scombrids 3 716 52 1423 324 50.32 16.05
+scombrids 4 299 39 1013 330 29.52 11.82
+pelagic 1 72 26 104 53 69.23 49.06
+pelagic 2 218 41 282 89 77.30 46.07
+pelagic 3 932 111 1423 324 65.50 34.26
+pelagic 4 403 84 1013 330 39.78 25.45
+C: phase scombrid jack skipjack all indeterminate | scombrid % all / assigned / minimum
+P 30 19 1 476 398 6.30 38.46 1/9=11.11
+H 776 396 86 13860 11439 5.60 32.05 3/77=3.90
+N 83 102 4 2264 1717 3.67 15.17 2/46=4.35
+review 889 102 P+H 806 P+H jacks 415
+P minus H all, percentage points 0.7037
+additional H assignments for H>P, no extra P 98
+common fraction 0 P-H points 0.7037 extra H fraction points at tie 0.8526 attainable True
+common fraction 1/4 P-H points 0.9739 extra H fraction points at tie 1.18 attainable True
+common fraction 1/2 P-H points 1.2442 extra H fraction points at tie 1.5075 attainable True
+common fraction 1 P-H points 1.7847 extra H fraction points at tie 2.1624 attainable False
