@@ -1,0 +1,38 @@
+Gla age, high/observed and missing (women then men)
+20 [(3, 60, 0), (15, 60, 0)]
+40 [(2, 60, 0), (23, 60, 2)]
+60 [(3, 60, 0), (14, 58, 2)]
+ordinal, young and comparison male shares 1/2 1/2 0.478 0.4642
+ordinal, young and comparison male shares 3/4 1/2 0.5356 0.5296
+ordinal, young and comparison male shares 1 1 0.4238 0.5274
+cut 2 young male share for parity vs middle, older (half male) 1/2 1
+cut 3 young male share for parity vs middle, older (half male) 27/50 438/725
+cut 4 young male share for parity vs middle, older (half male) 19/24 111/232
+young share 1/2 high % young, middle, older 15.0 20.83 14.57
+young share 3/4 high % young, middle, older 20.0 20.83 14.57
+young share 1 high % young, middle, older 25.0 20.83 14.57
+n, fraction young higher, tied 10 0.3712 0.2217
+n, fraction young higher, tied 30 0.4047 0.1274
+n, fraction young higher, tied 100 0.4074 0.0693
+missing bounds, difference pp 1 -1.828 -0.215
+missing bounds, difference pp 2 4.167 5.833
+cut 5 young male share for parity vs middle, older (half male) none none
+Or age, high/observed and missing (women then men)
+20 [(4, 59, 1), (26, 60, 0)]
+40 [(2, 60, 0), (28, 60, 2)]
+60 [(8, 59, 1), (20, 58, 2)]
+ordinal, young and comparison male shares 1/2 1/2 0.4524 0.4707
+ordinal, young and comparison male shares 3/4 1/2 0.5172 0.5341
+ordinal, young and comparison male shares 1 1 0.4744 0.5464
+cut 2 young male share for parity vs middle, older (half male) 907/1320 867/1276
+cut 3 young male share for parity vs middle, older (half male) 631/690 497/667
+cut 4 young male share for parity vs middle, older (half male) 645/1294 8850/18763
+young share 1/2 high % young, middle, older 25.06 25.0 24.02
+young share 3/4 high % young, middle, older 34.19 25.0 24.02
+young share 1 high % young, middle, older 43.33 25.0 24.02
+n, fraction young higher, tied 10 0.5837 0.1756
+n, fraction young higher, tied 30 0.7403 0.083
+n, fraction young higher, tied 100 0.9121 0.0223
+missing bounds, difference pp 1 8.306 10.336
+missing bounds, difference pp 2 8.333 11.25
+cut 5 young male share for parity vs middle, older (half male) 3/4 3525/3422

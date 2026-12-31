@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published summaries. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20development). An independent reading of Figure 3 and clarification of the pooling rules would be particularly helpful.
 
+[Would a younger hunting party leave heavier brows?](ADULTS.md)
+
 [Which brother grows stronger?](GRIP.md)
 
 Imagine two children growing up in the same fishing settlement. One learns to handle boats through relatives and eventually wins standing by organising crews. The other gains standing in public fights. Both may have shared food, childhood work and relatives for years before those paths diverged. And if size helps decide who gets encouraged to fight, their faces could already differ when the first bout begins.
