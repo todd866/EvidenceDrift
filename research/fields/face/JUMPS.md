@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis of published trial summaries. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Swimming%20and%20leg%20mineral). A check against the original training logs would help resolve the totals below.
 
+[What did a later MRI study find for the diving markers?](BAJAU.md)
+
 **Among adolescent swimmers, those assigned extra jumping gained an estimated 46 g more leg bone mineral over nine months.** Both groups kept swimming. That makes land activity a plausible source of skeletal differences even among people who spend substantial time in the water.
 
 Consider two coastal settlements living off the same fishing ground. In one, adolescents haul gear across steep ground. In the other, older crew members land the catch close to home. Their leg bones could develop differently without any change in inherited buoyancy or in seafood consumption. This is a possible mechanism. The trial tested jumping, and its numerical effect cannot be assigned to hauling.
