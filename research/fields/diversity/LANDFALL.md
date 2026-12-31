@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted reanalysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Sahul%20chronology).
 
+[What could a later crossing bring to Sahul?](VOYAGES.md)
+
 [Group size and the time between arrivals](LANDINGS.md)
 
 [Later movement through Wallacea and traces of the first crossing](WALLACEA.md)
