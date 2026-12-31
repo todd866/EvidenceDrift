@@ -103,6 +103,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did more mothers benefit from prevention than treatment?](fields/acute-response/PONDER_FLOW.md)
 * [Did telephone support prevent new cases or help existing symptoms resolve?](fields/acute-response/POST_PEER.md)
 * [Who was still well six weeks later?](fields/acute-response/PRIME_PATHS.md)
+* [Did recording a depression score change prescribing?](fields/acute-response/PROMDEP.md)
 * [Does the apparent benefit depend on which studies reach print?](fields/acute-response/PUBLICATION.md)
 * [A recovery questionnaire can agree with a clinician today and tell us little about six months from now](fields/acute-response/RDQ_LINK.md)
 * [What happens after a veteran appears on a risk list?](fields/acute-response/REACH_FLOW.md)

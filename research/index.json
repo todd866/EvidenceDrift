@@ -1125,6 +1125,19 @@
       "sha256": "f82f60f4af454b9f07f636f10b17c424124e316b8bc0c9f7d57ee083fa757db7"
     },
     {
+      "path": "fields/acute-response/PROMDEP.md",
+      "title": "Did recording a depression score change prescribing?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jamanetworkopen.2025.29427",
+        "doi:10.1001/jamanetworkopen.2026.26785",
+        "pmc:pmc11221421",
+        "pmid:26315978"
+      ],
+      "sha256": "859669db0a51a6606831ad73b7b2be5b674c1368e4f2fb55000b5cafd015338b"
+    },
+    {
       "path": "fields/acute-response/PUBLICATION.md",
       "title": "Does the apparent benefit depend on which studies reach print?",
       "review": "open",
