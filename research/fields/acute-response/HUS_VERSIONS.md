@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Facute-response%2FHUS_VERSIONS.md). Please use public evidence only.
 
+**Update after reconstructing Figure 2.** All four conference rates match the proportions who appear to have crossed the threshold at least once by week 24. The journal table reports who met it at week 24. These can both be correct. The difference matters to anyone asking whether improvement lasted.
+
 The same 154-person trial appears in a registry, a meeting abstract and a journal report. The reports disagree about the threshold for remission and the proportion who reached it. These differences affect how to interpret a claim about *when* recovery occurs versus *who is well at the end*.
 
 | Source | Response | Remission | Reported week-24 remission, measurement-based vs standard care |
@@ -24,7 +26,28 @@ Assume the meeting percentages are ordinary counts rounded to one decimal, with 
 | Measurement-based | 97.1, 91.3 | (69, 67, 63) |
 | Standard | 90.4, 71.2 | (52, 47, 37) or (73, 66, 52) |
 
-Neither journal denominator fits. Adding five people to the 64 observed intervention participants could raise 47 remitters to at most 52, short of 63. A simple expansion of the same endpoint sample therefore fails too. Possible explanations include ever reaching remission by 24 weeks, estimated survival probabilities, different analysis populations or revised data. The percentages do not identify which explanation applies. The count argument does not apply to model-based percentages.
+Neither journal denominator fits. Adding five people to the 64 observed intervention participants could raise 47 remitters to at most 52, short of 63. A simple expansion of the same endpoint sample therefore fails too. The count argument does not apply to model-based percentages.
+
+## What the survival curves recover
+
+The starting risk sets in [Figure 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC12406064.1/jamanetwopen-e2529427-g002.jpg) are 69 and 73. Those are exactly the two larger denominators identified above. The article describes full intention-to-treat analysis. The figure starts 7 and 5 below the randomized totals. The effect of any time-zero exclusions or censoring needs clarification.
+
+| Outcome and arm | Reconstructed first events at weeks 2, 4, 8, 12, 24 | Ever observed / starting risk set | Conference | At week 24, Table 3 |
+|---|---|---|---|---|
+| Response, measurement-based | 35, 21, 7, 2, 2 | 67/69 | 97.1% | 57/64 |
+| Response, standard | 30, 9, 12, 6, 9 | 66/73 | 90.4% | 58/67 |
+| Remission, measurement-based | 14, 23, 16, 7, 3 | 63/69 | 91.3% | 47/64 |
+| Remission, standard | 21, 10, 6, 8, 7 | 52/73 | 71.2% | 42/67 |
+
+[Reconstruction code](hus_curve.py) enumerates integer events d at each visit using the plotted pre-visit risk n and survival multiplier (n − d)/n. It assumes no delayed entry, no unplotted events and censoring after tied events. Week 2 uses the starting risk. The conference percentages are checked only after fitting. Two AI readers separately recovered the same event counts. No human verification is claimed.
+
+The vertical scale spans 800 pixels. Allowing 8 pixels of error at each reading gives two paths for measurement-based remission. The reported log-rank test selects one. Reconstructed response and remission χ² values are 10.21075 and 11.07987 against 10.21 and 11.08. At 10 pixels both solutions remain unique after matching the tests. At 12 pixels six pairs per outcome fit, and at 5 pixels no guided remission path fits. These are approximate image readings. The tests constrain the fit, so their agreement is partly by construction.
+
+The crude first-event fractions reproduce all four conference percentages. Adjusting for censoring gives different estimates, approximately 96.8% and 73.6% for cumulative remission. This is strong evidence for an endpoint explanation. It cannot establish how the conference team coded scores of seven or reconcile every reported time summary.
+
+### How many people improved and later missed the threshold?
+
+Assume the reconstructed counts are correct, the final sample belongs to the starting cohort and the same remission rule applies throughout. Of 63 guided participants ever meeting it, 47 met it at week 24 and at most five lacked final scores. **At least 11 were assessed and no longer met it.** The corresponding lower bound in standard care is 52 − 42 − 6 = 4. [Lean](VisitStatus.lean) verifies the conditional bounds of 11–16 and 4–10. A score crossing alone cannot diagnose clinical relapse. Comparing these counts as a treatment effect would also ignore differences in how many people entered remission and how long they had to lose it.
 
 ## Could one point matter in the journal sample?
 
