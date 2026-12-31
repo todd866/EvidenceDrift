@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Atlas%20orbital%20contact). One edited anatomy, no injury estimates.
 
+[Sharing projection between the upper and lower rims](JOINT.md)
+
 [Flat ground and rounded strikes](PLANE.md)
 
 For a straight blow aimed high on the socket, extra projection above the eye can take up enough energy to spare the eye entirely in this model. **Aim lower and the advantage switches sides.** This makes the distribution of impact locations important to any [fighting account](https://doi.org/10.1111/brv.12112). The model cannot distinguish a punch from an accidental collision with the same contact geometry and energy.

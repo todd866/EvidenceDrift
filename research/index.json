@@ -1812,7 +1812,7 @@
         "doi:10.1111/brv.12112",
         "pmc:pmc2686534"
       ],
-      "sha256": "a62b241b22544f0b553527dd9166bdf2edd57d646812a23f476050aa5ba34ed9"
+      "sha256": "eccc121b5b22270c78c1f4838cd5a4de947de357cd6809305795b1d9ac34c5e7"
     },
     {
       "path": "fields/face/CALTRAUMA.md",
@@ -1859,6 +1859,17 @@
         "pmid:9266031"
       ],
       "sha256": "ee8fcaad464c34249b3d356a4ac0cbbd8f73feb05f44d709a9643bbdca724287"
+    },
+    {
+      "path": "fields/face/JOINT.md",
+      "title": "Where does extra bone projection help the eye most?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/brv.12112",
+        "pmc:pmc2686534"
+      ],
+      "sha256": "899b8e15fddd311f1e308e8e8a75010429a10c04f879b67f05cb433dda5feec3"
     },
     {
       "path": "fields/face/KLASIES.md",
