@@ -2003,7 +2003,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "53d8d93e79f8b0c5080efed711d3d01aa5042eeed3f365ad7025025512106937"
+      "sha256": "2e1bb6ea90583d10d6616e4a030b592e4dfefebe89418867d897ca00c7853303"
     },
     {
       "path": "fields/ecology/COAST.md",
@@ -2072,6 +2072,17 @@
         "doi:10.5281/zenodo.17602055"
       ],
       "sha256": "a60e1b202cc053cfed103ff787a44edb6a9decfcfaf19d7b4581a3887d122516"
+    },
+    {
+      "path": "fields/ecology/FUEGIAN.md",
+      "title": "What kind of fight left a mark?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/oa.1211",
+        "doi:10.1016/j.quaint.2017.04.035"
+      ],
+      "sha256": "a98e803f8cbfafa2097a4c99fc4b21b672c7f3fd381f63432a5aa74903db837a"
     },
     {
       "path": "fields/ecology/GIANTPREY.md",
