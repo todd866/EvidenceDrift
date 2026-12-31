@@ -2100,7 +2100,7 @@
         "doi:10.1371/journal.pone.0142151.s001",
         "doi:10.3389/feart.2022.1001370"
       ],
-      "sha256": "d5d09be5d028e783100fccd18bf30ac2767ec6821a727e2fb57a1d51143d0ba1"
+      "sha256": "cd4d55ca92451f7bc028afa65b61a4c244f66dc6be0e48a8592915a34ae275fc"
     },
     {
       "path": "fields/ecology/FEUDS.md",
@@ -2338,6 +2338,17 @@
         "doi:10.1371/journal.pone.0234924.t001"
       ],
       "sha256": "b1494a9c38ae6406ac631d7c874580e8520435de7da3de8033989a03b7922ad9"
+    },
+    {
+      "path": "fields/ecology/QUADRATES.md",
+      "title": "Did the people of a shellfish coast also hunt at a distance?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s41982-024-00206-x",
+        "doi:10.3389/feart.2022.1001370"
+      ],
+      "sha256": "1012e23d8b637e81340f9ad7263259e035ba1923f79480e6d50c937300b11052"
     },
     {
       "path": "fields/ecology/README.md",

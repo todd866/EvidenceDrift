@@ -1,0 +1,22 @@
+figure error px 2 ranks at or below 80, 90 [(12, 12), (14, 14)]
+figure error px 4 ranks at or below 80, 90 [(12, 12), (14, 15)]
+35 covered
+allocations 20
+ranged bands only 12 12
+both families 0 4
+any ranged band 12 16
+multiple bands 7 11
+allow unassigned
+allocations 60
+ranged bands only 9 12
+both families 0 7
+any ranged band 9 16
+multiple bands 7 14
+fractured points, event rows 27 29
+stepped, spin-off or burination: minimum maximum distinct 9 11
+retouch only + both 99 of 891
+count from squares, including nine outside single squares 6536
+pieces/L, nine squares 742.5 159.4 154.5 237.4 137.1 451.0 123.4 178.0 220.5
+sum rates, pooled assigned, pooled all, pooled large 2403.882 200.215 200.491 27.331
+omit one assigned square 183.824 224.280
+prior C1 all and large per litre 291.176 23.412

@@ -1,5 +1,7 @@
 # What changed when people brought more shellfish home?
 
+[What did a nine-square excavation sample reveal about hunting?](QUADRATES.md)
+
 > **Working reconstruction · open for review.** AI-assisted comparison of published tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Klasies%20stone%20and%20shell). A volume matched to the Blombos stone sample would improve the comparison.
 
 At Klasies River on the southern African coast, imagine two uses of a shelter. A party makes stone tools, takes the useful pieces away and leaves thousands of chips. Later, people carry in shellfish and work with tools near the place where they eat. In the first history the cave could have more pieces of stone per litre even if the second drew more people together.
