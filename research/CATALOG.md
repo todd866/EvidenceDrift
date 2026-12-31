@@ -171,6 +171,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 * [What part of the face does the ancient marker predict?](fields/diversity/CREST.md)
 * [Does the genome tell us where people needed water?](fields/diversity/KIDNEY.md)
+* [Did the people who brought shells inland leave descendants at the cave?](fields/diversity/KILIFI.md)
 * [Did the maternal lineages split before the crossing to Sahul?](fields/diversity/LANDFALL.md)
 * [How many people had to cross to Sahul together?](fields/diversity/LANDINGS.md)
 * [Who travelled with the obsidian?](fields/diversity/LAPITA.md)
