@@ -1265,6 +1265,16 @@
       "sha256": "89923eb514b801fdf141810afe4991fbabc741c7fd51c17b4b420a2aaa5f7670"
     },
     {
+      "path": "fields/acute-response/RATERS.md",
+      "title": "Would the same depression trial look positive on a different scale?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s2045796025000095"
+      ],
+      "sha256": "4dc50d9287b17e2f689e92e486e6bf858c2434108c5c2df8dc392dc038d053bf"
+    },
+    {
       "path": "fields/acute-response/RDQ_LINK.md",
       "title": "A recovery questionnaire can agree with a clinician today and tell us little about six months from now",
       "review": "open",

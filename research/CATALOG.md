@@ -114,6 +114,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who was still well six weeks later?](fields/acute-response/PRIME_PATHS.md)
 * [Did recording a depression score change prescribing?](fields/acute-response/PROMDEP.md)
 * [Does the apparent benefit depend on which studies reach print?](fields/acute-response/PUBLICATION.md)
+* [Would the same depression trial look positive on a different scale?](fields/acute-response/RATERS.md)
 * [A recovery questionnaire can agree with a clinician today and tell us little about six months from now](fields/acute-response/RDQ_LINK.md)
 * [What happens after a veteran appears on a risk list?](fields/acute-response/REACH_FLOW.md)
 * [Would retraining REACH VET reach five more patients each month?](fields/acute-response/REACH_SELECTION.md)
