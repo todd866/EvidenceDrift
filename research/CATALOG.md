@@ -211,6 +211,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What changed when people brought more shellfish home?](fields/ecology/ESTUARY.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)
 * [How many fishing communities can we compare on similar terms?](fields/ecology/FISHSTORE.md)
+* [Who would stand by an old work partner?](fields/ecology/FRIENDS.md)
 * [A larger face, but which part of the brow?](fields/ecology/FRONTAL.md)
 * [What kind of fight left a mark?](fields/ecology/FUEGIAN.md)
 * [Did people at Klasies River process giant buffalo as well as seals?](fields/ecology/GIANTPREY.md)

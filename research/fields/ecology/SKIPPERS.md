@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted reading of a field study and exact checks of aggregate statistics. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Meriam%20hunt%20roles).
 
+[Who would stand by an old work partner?](FRIENDS.md)
+
 A young man jumps from a boat onto a swimming turtle. Someone else decided where to take the boat, organised the trip and will answer for its failure. At the feast, whose name travels with the meat?
 
 [Smith, Bliege Bird and Bird, 2003, pp. 117 and 124](https://faculty.washington.edu/easmith/Benefits.pdf#page=9) report that people at feasts on Mer in Torres Strait generally knew who led the successful hunt and had much less idea who jumped. **Every leader had once been a jumper.** The same person could spend years taking the physical risk before becoming the one whose judgement the public remembered.
