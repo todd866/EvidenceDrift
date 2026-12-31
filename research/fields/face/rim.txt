@@ -1,0 +1,31 @@
+group n | positive clearance for shifts -4 0 2 4 6 | gain at +4 min median max | improved, crossed up, crossed down
+all 1458 994 1018 1060 1093 1151 0.0 0.0 6.05 273 75 0
+minimum sampled eye to bone gap 2.395
+no overlap 1458 994 1018 1060 1093 1151 0.0 0.0 6.05 273 75 0
+middle apex n, baseline, +4 brow, +4 deeper eye 486 338 378 400
+baseline nonpositive: brow alone, deeper alone, either works, neither
+0 22 40 86
+deeper eye lost 0
+reserve 0 baseline, projected, added 1018 1093 75
+reserve 2 baseline, projected, added 934 1008 74
+reserve 4 baseline, projected, added 849 903 54
+reserve 6 baseline, projected, added 771 795 24
+cut=1300 486 343 354 365 378 392 0.0 0.0 5.75 87 24 0
+cut=1500 486 333 340 353 364 383 0.0 0.0 5.67 91 24 0
+cut=1700 486 318 324 342 351 376 0.0 0.0 6.05 95 27 0
+orbit=0 729 498 512 540 551 592 0.0 0.0 5.5 158 39 0
+orbit=1 729 496 506 520 542 559 0.0 0.0 6.05 115 36 0
+apex=46 486 280 280 280 280 305 0.0 0.0 6.05 86 0 0
+apex=50 486 338 338 353 378 405 0.0 0.0 5.42 92 40 0
+apex=54 486 376 400 427 435 441 0.0 0.0 5.05 95 35 0
+radius=11 486 331 337 352 362 383 0.0 0.0 6.05 89 25 0
+radius=12 486 330 339 352 364 382 0.0 0.0 5.89 92 25 0
+radius=13 486 333 342 356 367 386 0.0 0.0 5.72 92 25 0
+vertical=-0.35 486 267 291 333 366 418 0.0 0.19 6.05 246 75 0
+vertical=0 486 292 292 292 292 298 0.0 0.0 4.38 27 0 0
+vertical=0.35 486 435 435 435 435 435 0.0 0.0 0.0 0 0 0
+probe=20 486 229 234 257 270 294 0.0 0.0 6.05 135 36 0
+probe=35 486 352 366 376 387 412 0.0 0.0 4.44 84 21 0
+probe=60 486 413 418 427 436 445 0.0 0.0 4.06 54 18 0
+straight 162 105 105 105 105 105 0.0 0.0 0.0 0 0 0
+central 54 37 37 38 41 44 0.0 0.0 5.23 10 4 0

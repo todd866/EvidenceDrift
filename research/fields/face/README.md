@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Fface%2FREADME.md). Please use public evidence only.
 
+[Can the brow intercept contact before it reaches the eye?](RIM.md)
+
 [Biological anthropology](../ANTHROPOLOGY.md) · [Historical reconstruction](../HISTORY.md) · [Trauma, diet and genetics](EVIDENCE.md) · [Social evidence](SOCIETY.md)
 
 A face develops while its owner eats, grows and interacts with others. Across generations, a form useful under one load can be inherited alongside traits under different selection pressures. I would currently put the greatest weight on **development and feeding as recurrent influences, with protection from impact a plausible additional benefit that varies by load and anatomy**. The simulation changes how I interpret that benefit. An apparent local improvement can transfer stress elsewhere. Relatively rare impacts can still matter if the consequences for survival or reproduction are large. These data do not establish the size of that contribution.

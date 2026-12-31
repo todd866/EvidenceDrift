@@ -1494,7 +1494,7 @@
         "doi:10.17632/vb9ggffgdp.2",
         "pmid:18227031"
       ],
-      "sha256": "c09e67ac78298933aef2b0a96150134d00d64c4dec3329c65bcde17cc5b42941"
+      "sha256": "9d53d0c71346a2634604a79118ac0e45aa489d54249ea7075c3ae4fd97466c26"
     },
     {
       "path": "fields/face/REPLICATION.md",
@@ -1506,6 +1506,17 @@
         "pmid:35259542"
       ],
       "sha256": "0c248440705e70f0c514344bfd879ceb75da5a2350cc122aa99296af2e2fc059"
+    },
+    {
+      "path": "fields/face/RIM.md",
+      "title": "Can the brow intercept contact before it reaches the eye?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc1771996",
+        "pmid:12706141"
+      ],
+      "sha256": "e7efaa95575a8c2dae3b8ccacb68a8b3e703a60f56744e0437d30da39015f51c"
     },
     {
       "path": "fields/face/ROLES.md",
