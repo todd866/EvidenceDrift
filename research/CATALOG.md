@@ -80,6 +80,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did anyone ask whether the patient wanted admission?](fields/acute-response/LIDZ_PRESSURE.md)
 * [Can a symptom trajectory stand in for functional response?](fields/acute-response/LINKED.md)
 * [Who recovered when the work question did not apply?](fields/acute-response/LUR_JOINT.md)
+* [How much of the Mayuge treatment gap changed with the interview?](fields/acute-response/MAYUGE.md)
 * [What did the combination arm actually add?](fields/acute-response/MED_CONTRAST.md)
 * [Which patients determine the drug ranking?](fields/acute-response/METHODS.md)
 * [Who counted as treated in MIND-IT?](fields/acute-response/MIND_CARE.md)
