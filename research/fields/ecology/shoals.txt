@@ -1,0 +1,93 @@
+Table 3 sum vs Table 2, >5 percent relative to Table 2, year index species 0/1/2 difference t
+1984 0 -188280
+2016 2 757238
+2017 2 725171
+2018 2 1098380
+window sha256 dd14e71c28376261055f1c150612778ec677cd4f1574df6bb64107240f817240
+columns: eastern anchovy sardine herring anchovy+sardine all | western all
+inland 5 105 13.82 19 31 23 15 20 22
+inland 9 189 44.76 52 63 66 67 56 51
+individual sites min/max 1 0 1 2 1 2 / 4 5 5 5 4 3
+inland 10 210 55.26 70 68 81 70 61 54
+inland 14 294 108.32 103 138 118 122 136 97
+shore 5 105 13.82 11 22 17 14 17 12
+shore 9 189 44.76 49 57 57 65 49 45
+shore 10 210 55.26 67 60 65 67 52 46
+shore 14 294 108.32 118 135 102 134 132 94
+previous inland 5 105 13.82 7 35 33 32 32 16
+previous inland 9 189 44.76 52 68 55 44 48 32
+previous inland 10 210 55.26 57 75 60 49 54 37
+previous inland 14 294 108.32 121 120 113 111 126 103
+next inland 5 105 13.82 4 6 17 8 6 6
+next inland 9 189 44.76 44 79 46 63 47 23
+next inland 10 210 55.26 73 97 59 83 66 39
+next inland 14 294 108.32 140 160 110 134 125 115
+equal weight placements 163011640 2.5/50/97.5 percentiles
+12 44 81
+placements >= observed 56280878 26810279 21066133 19315672 44082678 59331450
+cyclic shifts >= observed (includes observed) 17 10 8 6 12 13
+individual stock flags all/any low, joint inland counts, no low stock
+4 23
+15 102
+23 87
+both east and west summed biomass low 33
+local first 74 remaining 115 peak 17
+capacity, additional admissions with eastern total qualifying: all sites / only after local option / best possible every year after local
+1 15 9 12
+3 38 24 33
+5 59 36 50
+10 96 63 87
+15 121 82 112
+21 133 85 115
+capacity 5 after local by stock rule 36 35 31 31 36 36
+remaining need by year
+1984 14 1
+1987 12 1
+1991 7 0
+1994 4 1
+1998 1 0
+2008 3 0
+2010 17 0
+2014 2 0
+2016 12 0
+2017 13 0
+2019 16 0
+2020 14 0
+sample size, cutoff, joint need, unlimited, cap 5, cap 5 all years open
+38 5 50 42 28 35
+38 9 115 85 36 50
+38 10 124 94 40 54
+38 14 188 91 41 75
+19 5 54 31 16 27
+19 5 73 36 15 30
+34 8 92 71 28 37
+year with any dry inland sites, number dry, low stock flags
+1984 19 0 1 1 0 1 1
+1986 5 0 1 1 0 1 0
+1987 18 1 1 1 1 1 0
+1990 5 1 1 1 1 1 1
+1991 10 0 0 1 0 0 0
+1992 2 0 0 0 0 0 0
+1994 9 1 0 1 1 1 1
+1997 6 0 0 0 0 0 0
+1998 4 0 0 0 0 0 0
+2000 5 0 0 0 0 0 0
+2003 1 0 0 0 0 0 0
+2008 8 0 0 0 0 0 0
+2010 18 0 0 0 0 0 1
+2014 8 0 0 0 0 0 0
+2015 1 0 0 0 0 0 0
+2016 15 0 1 0 1 0 0
+2017 19 0 0 0 0 0 0
+2018 1 0 1 0 0 0 0
+2019 20 1 0 0 1 0 0
+2020 15 0 0 0 0 0 0
+period, starts, reference, overlaps
+1984 2002 19 105 27.63 31 46 38 28 37 35
+2003 2022 19 105 27.63 51 33 60 69 52 41
+1984 2022 35 189 48.6 58 67 78 58 65 58
+1985 2022 34 168 39.53 38 48 59 58 46 39
+drop one year and rerank nine lows, min/max
+50 49 61 50 42 34 / 67 68 72 70 61 54
+coincident sites at coast and inland, ocean and coastal rain low among inland dry by stock
+115 32 38 37 44 30 35
