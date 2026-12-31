@@ -1,0 +1,41 @@
+# Derived from Elzanne Singels (2025), https://doi.org/10.17632/kf7ftjrrhx.3
+# https://creativecommons.org/licenses/by/4.0/ — new spatial and deletion summaries.
+South
+Autumn [2017] 35 zeros 9 median/mean kJ/m2, top three share 3.695 48.356 0.769
+Spring [2011] 35 zeros 4 median/mean kJ/m2, top three share 6.027 67.534 0.723
+radius_km pairs best_kcal discounted_best worst_deletion disjoint_pairs_at_141_500_1000
+1 8 134.35 127.63 29.71 0 0 0
+2.5 30 249.78 195.65 142.13 2 0 0
+5 60 744.51 579.57 355.63 3 1 0
+7 89 2402.5 2282.38 355.63 3 1 1
+10 170 2402.5 2282.38 355.63 3 1 1
+20 422 3678.0 3494.1 2402.5 5 2 2
+inf 1225 3678.0 3494.1 2402.5 8 4 3
+first radius for 1000 kcal 6.896
+at 7 km and 500 kcal, pairs and distinct autumn/spring plots 2 1 2
+West
+Autumn [2017] 42 zeros 36 median/mean kJ/m2, top three share 0.0 6.558 0.852
+Spring [2015, 2016, 2017] 42 zeros 4 median/mean kJ/m2, top three share 10.663 30.346 0.487
+radius_km pairs best_kcal discounted_best worst_deletion disjoint_pairs_at_141_500_1000
+1 31 940.55 893.52 299.6 2 1 0
+2.5 45 940.55 893.52 299.6 2 1 0
+5 89 940.55 893.52 299.6 2 1 0
+7 132 940.55 893.52 299.6 2 1 0
+10 228 940.55 893.52 299.6 2 1 0
+20 628 940.55 893.52 299.6 3 1 0
+inf 1764 940.55 893.52 299.6 3 1 0
+first radius for 1000 kcal inf
+at 7 km and 500 kcal, pairs and distinct autumn/spring plots 1 1 1
+Southeast
+Autumn [2017] 29 zeros 20 median/mean kJ/m2, top three share 0.0 8.731 0.637
+Spring [2017] 29 zeros 8 median/mean kJ/m2, top three share 6.845 64.173 0.602
+radius_km pairs best_kcal discounted_best worst_deletion disjoint_pairs_at_141_500_1000
+1 10 338.91 311.3 126.45 1 0 0
+2.5 23 338.91 311.3 189.67 2 0 0
+5 59 426.76 405.42 338.91 3 0 0
+7 97 426.76 405.42 338.91 4 0 0
+10 162 426.76 405.42 338.91 4 0 0
+20 366 426.76 405.42 338.91 5 0 0
+inf 841 426.76 405.42 338.91 5 0 0
+first radius for 1000 kcal inf
+at 7 km and 500 kcal, pairs and distinct autumn/spring plots 0 0 0
