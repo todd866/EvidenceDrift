@@ -1,0 +1,44 @@
+northern cells 178
+growth, R0, generation, horizon 1.0037345 1.1096896 27.9217142 2792
+runs 5000 census scenario | ever below 25, first by 500, first by 1000, still below at end, ever capped, first low after cap
+650 base 960 114 376 408 244 0
+1300 base 579 30 152 244 490 0
+1550 base 504 21 122 218 577 0
+1750 base 456 16 101 201 636 0
+2000 base 412 12 92 179 712 0
+1300 no cap 579 30 152 244 0 0
+1300 half shocks 4 2 4 0 3795 0
+1300 more shocks 3231 236 980 2592 16 0
+1300 no shocks 0 0 0 0 5000 0
+risk difference events cap vs unlimited 0
+uncapped below 25 by founder census
+1000 710
+1050 679
+1100 657
+1150 631
+1200 614
+1250 596
+1300 579
+1350 568
+1400 548
+1450 530
+1500 516
+1550 504
+1600 488
+1650 475
+1700 466
+1750 456
+1800 449
+1850 436
+1900 425
+1950 417
+2000 412
+census 1300, base below female thresholds
+10 270
+15 392
+20 482
+25 579
+30 661
+40 827
+50 960
+75 1262

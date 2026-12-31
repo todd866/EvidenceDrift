@@ -1631,7 +1631,7 @@
         "doi:10.1038/s41559-019-0902-6",
         "pmid:31209287"
       ],
-      "sha256": "532bc31885bfe1833cd0dfa18cacb202f4a163fd5979a8da909675d40523226f"
+      "sha256": "0ad3389e834c4d297041bc6eba1eb08efb41f07c3d416991b3ff068594b336ca"
     },
     {
       "path": "fields/diversity/PAIRED.md",
@@ -1642,6 +1642,16 @@
         "doi:10.1038/s41586-023-06055-y"
       ],
       "sha256": "830d0769e7bf7913b9f4293c09da299f6058b74b86ee02d88b98f868c2cc9719"
+    },
+    {
+      "path": "fields/diversity/PERSISTENCE.md",
+      "title": "Could a network of landings survive the loss of a settlement?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41559-019-0902-6"
+      ],
+      "sha256": "e441f82cf89d5a3e64efda97b9e61ab18203642e8beffd878cb39321441c4b06"
     },
     {
       "path": "fields/diversity/README.md",

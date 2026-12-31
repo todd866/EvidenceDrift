@@ -1,0 +1,7 @@
+northern cells 178
+trials 2500 regional <25, either site <12.5, regional below at end, averted vs shared, added vs shared
+shared 302 302 149 0 0
+separate 29 544 7 277 4
+separate plus exchange 5 16 1 298 1
+half shared plus exchange 96 133 32 212 6
+shared including births 417 417 214 0 115
