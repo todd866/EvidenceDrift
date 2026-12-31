@@ -1,5 +1,7 @@
 # Did children at the shell mound grow up eating alike?
 
+[Who could join a coastal community?](JOMON.md)
+
 > **Working reconstruction · open for review.** AI-assisted comparison of two published Yoshigo tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Yoshigo%20diet). Only aggregate calculations are shared here.
 
 Imagine two children growing up near the same bay. One family has regular claims on fish landed by relatives. The other supplies plant foods and gets a smaller share of the fish. Years later both children could have become skilled fishers while the difference between their diets persisted. Another possibility is that people from several places arrived at the bay with different food traditions.

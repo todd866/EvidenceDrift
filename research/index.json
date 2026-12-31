@@ -2216,6 +2216,14 @@
       "sha256": "de864e6a7f774e04e8458364e4d05cb113af05b8a4ef03c25a322b508c619381"
     },
     {
+      "path": "fields/ecology/JOMON.md",
+      "title": "Who could join a coastal community?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "fbffa0ffa02e588015baf88f59adb50e9eb80c107cbb1db96fb0beeb52022b9f"
+    },
+    {
       "path": "fields/ecology/KRMPREY.md",
       "title": "Did carnivores have access to a shell midden at Klasies River?",
       "review": "open",
@@ -2469,7 +2477,7 @@
       "sources": [
         "doi:10.1002/ajpa.22775"
       ],
-      "sha256": "c83f6c4c416d69089ffdd0dc82b4bcdc0a76ed2bc45ae0dc25c41d00ad35626a"
+      "sha256": "0f00e16dec523d0768515bd339cb96a79e32d989804b3af3b866196fb4cd56f7"
     },
     {
       "path": "fields/ecology/YSTER.md",
