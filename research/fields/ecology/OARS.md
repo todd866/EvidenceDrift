@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted route simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20boat%20routes)
 
+[Who gets remembered when a crew comes home?](SKIPPERS.md)
+
 Two families fall out over a share of the catch. One could move to relatives on another river and paddle back to the same productive shore. But who will lend them a boat? Who else knows how to bring it in through the surf? If both families depend on the same people to make the trip, the dispute has acquired a new audience.
 
 That possibility changes how I picture a coast around 100,000 years ago. A stretch of shore could support many small, intermittently occupied camps while much of the work of organising life happened across them. People might need to keep a promise to someone several camps away, remember who had taught their children and agree on how to divide a load before setting out. A camp census would miss much of that society. A family with its own craft could use those connections to leave a bad arrangement. A family dependent on an invitation could find the old obligations followed it down the coast.

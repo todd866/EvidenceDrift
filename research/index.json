@@ -2407,7 +2407,7 @@
       "sources": [
         "pmc:pmc12189942"
       ],
-      "sha256": "1da4a2326eb470e9648e7b567dd6b67e0f8a6ec803fa4b74a3ef02b9954bdd49"
+      "sha256": "40e3d57b0dd72ee2b2ac4d338f066700965b5e9542da20b31ddddf07ed338f59"
     },
     {
       "path": "fields/ecology/OBSIDIAN.md",
@@ -2564,6 +2564,14 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "4fb67cd07758db60de3c74a2e02bdb85508fb5f21b9e9783eb72443a69b5868d"
+    },
+    {
+      "path": "fields/ecology/SKIPPERS.md",
+      "title": "Who gets remembered when a crew comes home?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "c90ca34b48e9d3c91b0226051e2205c21c80ccf4a2ed6d00e58e12b914d292ea"
     },
     {
       "path": "fields/ecology/SPRINGS.md",
