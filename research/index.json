@@ -909,6 +909,18 @@
       "sha256": "fe0d5e7a9b5a84fc4ef58a2369c566ddf3d3bc52c9ada3da8df4fb3968172581"
     },
     {
+      "path": "fields/acute-response/MI_LEAF.md",
+      "title": "Can the network explain the motivational interviewing estimate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.20906",
+        "nct:nct01114334",
+        "pmid:27599229"
+      ],
+      "sha256": "110b15b99752f9d1dd3e35a4235b1b8a10059ab6d3edde20d50ab5a8c2c2b73e"
+    },
+    {
       "path": "fields/acute-response/MI_ORDER.md",
       "title": "Which group was in the numerator?",
       "review": "open",
