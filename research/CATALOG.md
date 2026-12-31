@@ -197,6 +197,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/ecology
 
+* [Who could still get fishing advice when the crew sailed?](fields/ecology/ADVICE.md)
 * [Who belonged together at a Baltic fishing settlement?](fields/ecology/AJVIDE.md)
 * [Who gets taught when the boats move?](fields/ecology/APPRENTICES.md)
 * [Who could eat at the next landing?](fields/ecology/BAY.md)

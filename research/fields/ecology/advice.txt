@@ -1,0 +1,12 @@
+SD denominator 66 squared sums []
+SD denominator 67 squared sums [1679]
+centralization percent 29.1093
+possible positive counts from moments [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60]
+loss when leader away [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+absent | uniform | includes top, zero sole users | includes top, 21 sole users
+1 0.31343 0.0 21.0
+3 0.93907 0.64522 20.37249
+7 2.18773 2.02656 19.22629
+14 4.35854 4.60356 17.5725
+21 6.45067 7.14107 16.31895
+34 9.57933 10.71996 14.53535
