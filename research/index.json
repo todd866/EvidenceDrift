@@ -6265,6 +6265,16 @@
       "sha256": "0290a8c77bcc1f86d1027d39ca223cd66f275d7fb7bffcb8cb32ae0cb1dd93d7"
     },
     {
+      "path": "fields/diversity/TPLRIVER.md",
+      "title": "What would make an inland route worth maintaining?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-023-06557-9"
+      ],
+      "sha256": "97d0800a70704a8ae0d5232691dec864c49cb57bb598cfa1393a64903d88310f"
+    },
+    {
       "path": "fields/diversity/TPLSHORE.md",
       "title": "How early would a coastal population have to reach the mainland near Tam Pà Ling?",
       "review": "open",
@@ -6274,7 +6284,7 @@
         "doi:10.1371/journal.pone.0121193",
         "pmc:pmc10264382"
       ],
-      "sha256": "bc669a46672d6a707f80688a20d9594319a0fc0e0b5768fd483da2dcbafb4475"
+      "sha256": "67d0a0d9b13b78867cda8a3f4accb4e8f3997ddcbc8e11e990de1972d6682d98"
     },
     {
       "path": "fields/diversity/TRACKSHORE.md",

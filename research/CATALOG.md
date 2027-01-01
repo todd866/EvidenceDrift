@@ -553,6 +553,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many settlers do the skulls add?](fields/diversity/TEOUMA.md)
 * [How much of the Red Sea shore near Wadi Surdud can we survey on land?](fields/diversity/TIHAMA.md)
 * [How many coastal visits do three scallop fragments imply?](fields/diversity/TORFAWAZ.md)
+* [What would make an inland route worth maintaining?](fields/diversity/TPLRIVER.md)
 * [How early would a coastal population have to reach the mainland near Tam Pà Ling?](fields/diversity/TPLSHORE.md)
 * [How close were three Neanderthal track sites to the sea?](fields/diversity/TRACKSHORE.md)
 * [Could recent shared ancestry account for the early diversity contrast?](fields/diversity/TRACTGAP.md)
