@@ -4205,7 +4205,18 @@
       "sources": [
         "doi:10.1038/s41586-021-03335-3"
       ],
-      "sha256": "4f86ce51b621888332511984cbd1b662e8dd0e8ac3e8385b9b36719a1f87c628"
+      "sha256": "f58a2f9b3030bcf885cce8271745a1f3f38ee0f220255f5b025d488bf60090d7"
+    },
+    {
+      "path": "fields/diversity/BACHOMASK.md",
+      "title": "Does recent Neanderthal ancestry explain the link between Oase and Bacho Kiro?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/gbe/evac045",
+        "pmc:pmc4537386"
+      ],
+      "sha256": "f6c3fb7930cc3cc594e64b725889b2515ffd9290b038c834274fb4b66105bad0"
     },
     {
       "path": "fields/diversity/BAHRA.md",
