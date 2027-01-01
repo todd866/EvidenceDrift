@@ -240,6 +240,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did younger adults have the same risk?](fields/acute-response/VIL_TRACE.md)
 * [How many VIVRE remitters missed the trial's symptom threshold?](fields/acute-response/VIVREREMIT.md)
 * [Better functioning in workers, or better functioning at work?](fields/acute-response/VIVREWORK.md)
+* [How many trials showed better mood scores with vortioxetine?](fields/acute-response/VORTFIVE.md)
 * [How two unknown outcomes can change the highest ranked antidepressant](fields/acute-response/VORT_DEN.md)
 * [Can the same trial results point in opposite directions in two clinics?](fields/acute-response/VORT_MIX.md)
 * [Does 20 mg improve functioning more than 10 mg?](fields/acute-response/VORT_POOL.md)
