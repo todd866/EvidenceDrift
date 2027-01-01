@@ -3070,6 +3070,16 @@
       "sha256": "374443535e694e5ab256f4b7a5e1b6e4a7bd0257c323b31ec0ee493df53e3abd"
     },
     {
+      "path": "fields/ecology/INLANDRELAY.md",
+      "title": "Who keeps a coastal skill alive after the last visit?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7048420"
+      ],
+      "sha256": "c25af3ff0b545dfcacc61c064d6c2b98630f4689dc3c7609130c9bf9f981ab3d"
+    },
+    {
       "path": "fields/ecology/ISLANDCUT.md",
       "title": "Did the walking route disappear before the sea reached the springs?",
       "review": "open",
