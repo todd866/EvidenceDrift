@@ -1,0 +1,28 @@
+pairs, two silent/noisy, single silent/noisy, solo correct 27 17 12 24 25 33
+two silent minus noisy mean 0.07395833333333333 positive/tie/negative 5 0 3
+nonzero, W+, two-sided sign-flip p 8 23 69/128
+single silent minus noisy mean -0.059375 positive/tie/negative 3 2 3
+nonzero, W+, two-sided sign-flip p 6 7 9/16
+alone minus half mean 0.1875 positive/tie/negative 5 2 1
+nonzero, W+, two-sided sign-flip p 6 39/2 3/32
+two-sided independent fair guesses 0.013283281562245008
+quiet advantage twice: animals, pairs, solo above half 3 14 3
+pooled quiet minus noisy leave one animal out [2, 3, 4, 4, 4, 6, 6, 6]
+pooled quiet minus noisy leave one animal out [-4, -2, -2, -1, -1, 0, 0, 3]
+joint count combinations 84 slot allocations 2032717439047680000000
+fewer noisy 4 14 conditional mean 7.712
+more noisy 4 15 conditional mean 8.483
+unequal 8 26 conditional mean 16.195
+net fewer -5 5 conditional mean -0.77
+possible fewer noisy and corresponding counts with more noisy
+4 [4, 5, 6, 7, 8, 9]
+5 [4, 5, 6, 7, 8, 9, 10]
+6 [4, 5, 6, 7, 8, 9, 10, 11]
+7 [5, 6, 7, 8, 9, 10, 11, 12]
+8 [5, 6, 7, 8, 9, 10, 11, 12, 13]
+9 [6, 7, 8, 9, 10, 11, 12, 13, 14]
+10 [6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+11 [7, 8, 9, 10, 11, 12, 13, 14, 15]
+12 [7, 8, 9, 10, 11, 12, 13, 14]
+13 [8, 9, 10, 11, 12, 13]
+14 [9, 10, 11, 12]

@@ -2,6 +2,8 @@
 
 > **Working model · open for review.** AI-assisted reanalysis of [Kaufhold and colleagues](https://www.nature.com/articles/s41598-024-68159-3). [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Rope%20activity%20and%20access). The most valuable observations would be the rival's line of sight, the order of touches and the time left to act.
 
+[A competition experiment](HEARDFOOD.md) asks whether chimpanzees reached less for food when a rival could hear where it was placed.
+
 Imagine that food is on its way to a place where you can compete for it. A rival can redirect it out of reach. You can see activity around the apparatus but cannot tell which rope the rival handled. Should you abandon the attempt?
 
 **The answer can change with the rival's starting position and your cost of getting it wrong.** In this model, with the control close to the rival, reacting to activity saves at least 44 mistakes in 120 opportunities when both mistakes cost the same. With the control far away, the same response could cost 16 extra mistakes or save three in 119. A rival could give you useful information even while trying to keep the food.
