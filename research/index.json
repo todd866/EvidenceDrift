@@ -983,6 +983,24 @@
       "sha256": "53bb13f1c5aa54c9a0caf9c506560f254dc4c4e28d540e1953c6e1cdd3ea863a"
     },
     {
+      "path": "fields/acute-response/HMCR.md",
+      "title": "Which antidepressant looked better when the outcome changed?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00073411",
+        "pmc:pmc4164382",
+        "pmc:pmc4169791",
+        "pmc:pmc6165742",
+        "pmid:17288694",
+        "pmid:17559729",
+        "pmid:17559755",
+        "pmid:17563128",
+        "pmid:17627739"
+      ],
+      "sha256": "fb2d3401f7fe8efd0a3230da3fcd13b9af5877ccf5c88891b27d40485428f3a8"
+    },
+    {
       "path": "fields/acute-response/HUS_VERSIONS.md",
       "title": "What counted as remission in the Pakistan depression trial?",
       "review": "open",
