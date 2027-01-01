@@ -1,0 +1,81 @@
+stage, measured, material rows, median mass, mean ratio, pooled ratio, pooled ratio flakes/blades
+Quartzite within-stage log slope 0.3116
+MIS5 868 2010 7.040 19.292 7.696 8.082
+MIS4 556 1642 4.200 29.252 10.528 10.751
+MIS3 82 341 7.940 18.107 6.293 6.638
+4 vs MIS5 geometric ratio, size, remaining 1.469 1.429 1.028
+remaining at fitted slope 1.016
+factor 1.01 common focal subset 450 670 1.024 same code 450 432 1.016
+factor 1.05 common focal subset 521 841 1.017 same code 521 595 1.010
+factor 1.1 common focal subset 534 858 1.015 same code 534 687 1.011
+all 556 868 matched 550 851 1.013 same recording code 521 595 1.010
+flakes/blades 529 830 matched 523 812 1.012 same recording code 492 573 1.010
+complete flakes/blades 79 134 matched 69 102 1.026 same recording code 57 49 1.007
+4 vs MIS3 geometric ratio, size, remaining 1.681 1.607 1.046
+remaining at fitted slope 1.030
+factor 1.01 common focal subset 53 28 1.025 same code 53 27 1.018
+factor 1.05 common focal subset 173 61 1.025 same code 173 42 1.013
+factor 1.1 common focal subset 287 72 1.038 same code 287 56 1.005
+all 556 82 matched 414 79 1.049 same recording code 173 42 1.013
+flakes/blades 529 79 matched 388 75 1.052 same recording code 146 38 1.017
+complete flakes/blades 79 16 matched 23 11 1.017 same recording code 8 3 1.073
+Silcrete within-stage log slope 0.2668
+MIS5 275 777 3.100 35.871 15.985 16.675
+MIS4 1242 5421 1.000 66.861 25.098 28.946
+MIS3 207 1483 1.290 51.383 21.541 22.623
+4 vs MIS5 geometric ratio, size, remaining 1.984 1.865 1.064
+remaining at fitted slope 1.000
+factor 1.01 common focal subset 496 117 1.070 same code 496 67 1.062
+factor 1.05 common focal subset 679 253 1.042 same code 679 163 1.060
+factor 1.1 common focal subset 905 268 1.033 same code 905 220 1.050
+all 1242 275 matched 1222 269 1.040 same recording code 679 163 1.060
+flakes/blades 1097 267 matched 1079 261 1.035 same recording code 599 156 1.056
+complete flakes/blades 387 71 matched 239 63 1.030 same recording code 59 22 1.059
+4 vs MIS3 geometric ratio, size, remaining 1.344 1.280 1.050
+remaining at fitted slope 1.024
+factor 1.01 common focal subset 626 94 0.932 same code 626 63 0.945
+factor 1.05 common focal subset 778 189 0.993 same code 778 126 0.947
+factor 1.1 common focal subset 1009 199 1.015 same code 1009 162 0.949
+all 1242 207 matched 1220 205 1.009 same recording code 778 126 0.947
+flakes/blades 1097 194 matched 1076 192 1.008 same recording code 695 121 0.952
+complete flakes/blades 387 54 matched 333 52 0.979 same recording code 122 29 0.905
+Quartz within-stage log slope 0.2647
+MIS5 30 168 6.180 21.559 10.117 10.004
+MIS4 107 1008 1.800 42.019 22.410 22.123
+MIS3 13 91 2.900 32.237 17.389 16.714
+4 vs MIS5 geometric ratio, size, remaining 2.049 1.920 1.067
+remaining at fitted slope 0.998
+factor 1.01 common focal subset 11 5 1.055 same code 11 4 1.054
+factor 1.05 common focal subset 17 11 1.025 same code 17 9 1.048
+factor 1.1 common focal subset 26 18 1.009 same code 26 12 1.026
+all 107 30 matched 53 21 1.004 same recording code 17 9 1.048
+flakes/blades 96 29 matched 45 20 1.001 same recording code 14 8 1.048
+complete flakes/blades 10 2 matched 2 1 0.934 same recording code 0 0 NA
+4 vs MIS3 geometric ratio, size, remaining 1.348 1.334 1.010
+remaining at fitted slope 0.980
+factor 1.01 common focal subset 2 2 1.024 same code 2 2 1.024
+factor 1.05 common focal subset 6 4 0.961 same code 6 3 0.956
+factor 1.1 common focal subset 10 8 1.006 same code 10 4 1.042
+all 107 13 matched 32 10 0.961 same recording code 6 3 0.956
+flakes/blades 96 11 matched 23 8 0.923 same recording code 6 3 0.956
+complete flakes/blades 10 3 matched 1 1 0.757 same recording code 0 0 NA
+ChertOrChal within-stage log slope 0.2484
+MIS5 28 68 3.550 50.480 17.290 16.548
+MIS4 139 699 1.000 69.057 34.400 36.082
+MIS3 32 161 1.130 58.221 30.189 29.786
+4 vs MIS5 geometric ratio, size, remaining 1.998 1.936 1.032
+remaining at fitted slope 0.949
+factor 1.01 common focal subset 13 4 0.970 same code 13 4 0.970
+factor 1.05 common focal subset 15 6 0.949 same code 15 6 0.949
+factor 1.1 common focal subset 23 7 0.932 same code 23 7 0.927
+all 139 28 matched 60 22 0.949 same recording code 15 6 0.949
+flakes/blades 115 24 matched 34 18 0.972 same recording code 6 4 0.959
+complete flakes/blades 47 6 matched 7 4 1.003 same recording code 3 1 1.113
+4 vs MIS3 geometric ratio, size, remaining 1.169 1.182 0.989
+remaining at fitted slope 0.969
+factor 1.01 common focal subset 42 16 0.966 same code 42 14 0.968
+factor 1.05 common focal subset 47 21 0.971 same code 47 19 0.959
+factor 1.1 common focal subset 69 28 0.971 same code 69 24 0.964
+all 139 32 matched 92 26 0.986 same recording code 47 19 0.959
+flakes/blades 115 27 matched 69 22 1.011 same recording code 35 15 0.953
+complete flakes/blades 47 9 matched 14 6 0.987 same recording code 8 4 0.971
