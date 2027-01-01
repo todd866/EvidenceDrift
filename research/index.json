@@ -4271,6 +4271,16 @@
       "sha256": "4157c1309ddc076f207dc27a28f5b0d3597b82b43198b3175580b9e12094a89f"
     },
     {
+      "path": "fields/acute-response/TBITEMS.md",
+      "title": "What got worse when all three breast cancer scores improved?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s43018-026-01120-7"
+      ],
+      "sha256": "f60c05d1eb869f4922d968b9041dbd7e31efea0ea6d6a45b9e7b134172f65489"
+    },
+    {
       "path": "fields/acute-response/TBSTATE.md",
       "title": "Did the best outcomes occur together in TBCRC049?",
       "review": "open",
