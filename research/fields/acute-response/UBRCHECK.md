@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Facute-response%2FUBRCHECK.md). Please use public evidence only.
 
+**Correction on patient overlap.** We previously treated the frozen subset as independent. [Matching the clinical sheets](OVSPLIT.md) identifies 43 shared patient IDs, including 14 outside the 29 paired specimens. The numerical comparisons below describe the published sheets. They cannot establish patient-independent replication.
+
 A [26 December 2026 post](https://x.com/mathluvr3000/status/2136879835129520233) raised two separate questions. The [Figure 5e audit](ONCBARS.md) supports a denominator discrepancy. The claim that the underlying association probably runs in reverse fares worse. **In a second study, the sign depends on which tumour samples count as validation. Every UBR5 protein estimate below is within 2.1% of parity.**
 
 ## What counts as resistance?
@@ -17,7 +19,7 @@ The second study explicitly paired 29 of 64 frozen tumours with its fixed-tissue
 | Fixed discovery | 158 | 1.0206 | .0759 | .698 |
 | Fixed validation | 20 | 1.0176 | .5972 | .999 |
 | Frozen, all | 64 | 1.0048 | .8423 | .970 |
-| Frozen, non-overlapping subset | 35 | 0.9849 | .6495 | .960 |
+| Frozen, NOV subset | 35 | 0.9849 | .6495 | .960 |
 
 The last two rows are nested. The subset points in the original direction. A fifth sheet, CPTAC-2016, gives 0.9935 (p = .642) using overall survival extremes under 1.5 and over 5.5 years as proxies. Pooling these rows would mix patients, outcomes and assays.
 
