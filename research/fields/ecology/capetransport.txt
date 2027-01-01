@@ -1,0 +1,48 @@
+SMONE row sums minus published MNI and centigrams 0 0
+BOS12 row sums minus published MNI and centigrams 0 2
+BOS3 row sums minus published MNI and centigrams 0 -1
+SBLS row sums minus published MNI and centigrams 0 0
+SMONE/BOS12 count mass grams-per-MNI
+Turbo 4.27273 4.26337 0.99781
+Cymbula 1.0 0.13953 0.13953
+Diloma 0.02941 0.08815 2.99716
+Donax 1.0 2.15385 2.15385
+Perna 1.28125 1.08305 0.84531
+Haliotis 2.0 31.82759 15.91379
+argenvillei 2.0 9.46988 4.73494
+Burnupena 0.4 0.16632 0.41579
+longicosta 0.5 0.03659 0.07317
+Patella 0.5 1.20552 2.41104
+SMONE BOS12 1 10 145.2727 869.954 217.4885 14.7475
+SMONE BOS12 5 3 10.6818 25.634 2.3998 1.5491
+SMONE BOS12 10 3 10.6818 25.634 2.3998 1.5491
+SMONE BOS3 1 8 58.5714 32.6645 38.4743 6.2028
+SMONE BOS3 5 2 1.9316 1.596 1.2103 1.1001
+SMONE BOS3 10 2 1.9316 1.596 1.2103 1.1001
+SMONE SBLS 1 8 62.6667 85.4433 8.9831 2.9972
+SMONE SBLS 5 3 17.2333 65.3707 3.7933 1.9476
+SMONE SBLS 10 2 5.0111 12.0344 2.4015 1.5497
+BOS12 BOS3 1 9 18.75 126.5663 45.5746 6.7509
+BOS12 BOS3 5 3 6.4416 6.2824 1.9759 1.4057
+BOS12 BOS3 10 3 6.4416 6.2824 1.9759 1.4057
+BOS12 SBLS 1 9 34.0 29.1731 54.9365 7.4119
+BOS12 SBLS 5 3 1.6133 2.5502 1.5807 1.2572
+BOS12 SBLS 10 2 1.5644 1.848 1.1813 1.0869
+BOS3 SBLS 1 8 14.2083 133.8082 20.6294 4.542
+BOS3 SBLS 5 2 6.6429 8.6693 1.3051 1.1424
+Perna / Burnupena vs (1,) MNI OR, mass OR, ratio 3.20312 6.51198 2.03301
+reference mean and probability-ordered tail 74.209945 0.004425
+reference mean and probability-ordered tail 85.77124 0.095819
+Perna / Burnupena vs (1, 2) MNI OR, mass OR, ratio 3.04872 6.62857 2.17422
+reference mean and probability-ordered tail 73.969849 0.004214
+reference mean and probability-ordered tail 86.200411 0.055965
+Perna / Burnupena vs (1, 2, 3) MNI OR, mass OR, ratio 3.41667 7.68501 2.24927
+reference mean and probability-ordered tail 71.824561 0.000986
+reference mean and probability-ordered tail 86.554289 0.050996
+illustrative harvest change, relative count and mass yield changes
+1.0 3.20312 6.51198
+2.0 1.60156 3.25599
+3.20312 1.0 2.03301
+4.56713 0.70134 1.42584
+6.51198 0.49188 1.0
+sums by taxon [('Dinoplax', 6, 2410), ('Turbo', 153, 153190), ('Cymbula', 8, 14159), ('Diloma', 48, 18510), ('Donax', 4, 2040), ('Perna', 178, 104430), ('Haliotis', 6, 38080), ('argenvillei', 4, 6255), ('Burnupena', 50, 12221), ('longicosta', 4, 970), ('Patella', 9, 18581), ('Other', 7, 660)]
