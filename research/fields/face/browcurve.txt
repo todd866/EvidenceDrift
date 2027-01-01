@@ -1,0 +1,17 @@
+figure 67 steps 22 extra flat knots [2264, 2924]
+max force residual N 3.289
+slot pairs 276 best two (max pp, slots) [(0.5508, 14, 18), (0.611, 15, 18)]
+high only KM median, final %, max pp, shape, lambda, smooth max pp 1910 84.615 4.33 1.488707 0.000310553 2.76
+plus 2266 KM median, final %, max pp, shape, lambda, smooth max pp 1946 83.951 3.001 1.505554 0.00030469 1.644
+plus both KM median, final %, max pp, shape, lambda, smooth max pp 1946 82.692 0.551 1.516723 0.000297027 0.24
+lower bracket KM median, final %, max pp, shape, lambda, smooth max pp 1946 82.692 0.551 1.518757 0.000297719 0.315
+upper bracket KM median, final %, max pp, shape, lambda, smooth max pp 1946 82.692 0.551 1.51433 0.000296334 0.192
+printed smooth max pp 8.047
+right edge N and plotted % 4000 72.627
+right edge % under printed rounding corners [79.756, 81.476, 79.841, 81.567]
+figure 68 steps 22 extra flat knots []
+max force residual N 4.606
+events only KM median, final %, max pp, shape, lambda, smooth max pp 1831 100.0 0.181 2.829456 0.000436515 0.205
+printed smooth max pp 0.987
+right edge N and plotted % 4000 99.117
+right edge % under printed rounding corners [99.162, 99.389, 99.184, 99.407]
