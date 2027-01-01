@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted reconstruction of published group estimates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Hub%20proxy).
 
+[What changes when the basal reference moves?](HUBBASAL.md)
+
 **Omitting the Kashkarchi group, two people buried in the Ferghana region about 3,050 years ago, reverses a narrow lead for the Iranian uplands over a coastal candidate near Hormuz.** The gap changes from +.002531 to −.000626 in correlation units. Both gaps are tiny. There is no independent reason here to exclude the group.
 
 We are asking about the geography of a proposed population hub 70,000–45,000 years ago. A burial locates a person near the end of that history. It takes an assumption about continuity to locate their much earlier ancestors. [Vallini and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC10963722/) recognise this problem, including the possibility of movement after farming spread. We measure how much it matters for [two specific locations](GULFMARGIN.md) in our reconstruction.
