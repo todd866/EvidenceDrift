@@ -146,6 +146,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much evidence for returning to work comes from people already absent?](fields/acute-response/GUIDELINE.md)
 * [Did the study labels shift in the depression forest plot?](fields/acute-response/HAMDROWS.md)
 * [Did the same people recover, relapse and regain function?](fields/acute-response/HAP_FLOW.md)
+* [What happened to cardiac risk when two reviews reused the same lung cancer cohort?](fields/acute-response/HEARTMIX.md)
 * [Which Helsinki patients support the return-to-work review?](fields/acute-response/HELSINKI.md)
 * [How did one fewer positive questionnaire per 11 become one depression case per 25?](fields/acute-response/HK_POST.md)
 * [Who reached psychiatric care after a positive depression screen?](fields/acute-response/HK_ROUTE.md)

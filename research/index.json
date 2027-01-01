@@ -1669,6 +1669,18 @@
       "sha256": "5a82fc814a8a920f7d65550aa4a461497059c4d431e1a2290cd1ee84fb0d5287"
     },
     {
+      "path": "fields/acute-response/HEARTMIX.md",
+      "title": "What happened to cardiac risk when two reviews reused the same lung cancer cohort?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12570484",
+        "pmc:pmc12882525",
+        "pmc:pmc9367378"
+      ],
+      "sha256": "255e01f1ff3c8b63daf348bca1dc18ae7c56fc1a4f1e483c94312c1f05fc8dfa"
+    },
+    {
       "path": "fields/acute-response/HELSINKI.md",
       "title": "Which Helsinki patients support the return-to-work review?",
       "review": "open",
