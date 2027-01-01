@@ -257,6 +257,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could unmet need fall while depression rises?](fields/acute-response/PICNEED.md)
 * [What became of the patients in the largest depression remission study?](fields/acute-response/PICWAVES.md)
 * [What doubled in the discharge trial used by NICE?](fields/acute-response/PILOT_MEANS.md)
+* [Which samples produced the gastric cancer ROC curve?](fields/acute-response/PLASMAAXIS.md)
 * [What survives a search for the best treatment rule?](fields/acute-response/POLICYSEARCH.md)
 * [When does counting unpaid care change the funding decision?](fields/acute-response/POMET.md)
 * [What did PoNDER save?](fields/acute-response/PONDER_COST.md)
