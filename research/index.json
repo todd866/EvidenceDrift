@@ -1415,6 +1415,16 @@
       "sha256": "e9cd1400ea6d32ce308c5eb58fde3eb2e24e8bcddaac1f3738637c7925a2faf8"
     },
     {
+      "path": "fields/acute-response/MIRTRANK.md",
+      "title": "Can one treatment effect explain all 17 symptom contrasts?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11576391"
+      ],
+      "sha256": "bd4185f8333a345f79b16001363849adeafe84969a641a91db084b314bc60573"
+    },
+    {
       "path": "fields/acute-response/MIRTWEIGHTS.md",
       "title": "Which symptoms carry mirtazapine’s advantage?",
       "review": "open",
