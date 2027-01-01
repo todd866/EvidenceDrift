@@ -1,6 +1,8 @@
 # Did people stay on the South African coast all year?
 
 [Who did the work after the tide turned?](LIDS.md)
+[A trip-level comparison](SHORESEASON.md) checks which shifts survive allowing multiple specimens from one harvest.
+
 
 > **Working note · open for review.** AI-assisted reanalysis of an accepted manuscript. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20harvest%20seasons). We checked two archival formats of the same study. The final typeset tables and individual shell supplement remain unverified.
 

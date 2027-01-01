@@ -5268,7 +5268,7 @@
       "sources": [
         "doi:10.1016/j.jhevol.2018.12.009"
       ],
-      "sha256": "c5435fb2bbdb128b318cdb881b4e108917061f3369354086677c38b346772acf"
+      "sha256": "2eaaa27496f888a04b101250fcd961144be0f931ea1a179fd536c4ca94e93047"
     },
     {
       "path": "fields/ecology/SELECTION.md",
@@ -5410,6 +5410,17 @@
         "doi:10.25921/rd66-5820"
       ],
       "sha256": "461a749bebebe543a90393d74cacf90b666213e95188e8987c479bd84b29fc89"
+    },
+    {
+      "path": "fields/ecology/SHORESEASON.md",
+      "title": "How many trips could lie behind a season of shellfish?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2018.12.009",
+        "doi:10.17632/b9mr2chsgs.1"
+      ],
+      "sha256": "f5682c782d7062e2fb3117e8dd86062fa8084deb12af9b21fe7beddf16facc85"
     },
     {
       "path": "fields/ecology/SHORESTOCK.md",
