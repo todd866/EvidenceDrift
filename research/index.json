@@ -358,6 +358,16 @@
       "sha256": "19911cb4832f07b0bda5edaf98e2f4b372ce375ca78349af6809ba604713c469"
     },
     {
+      "path": "fields/acute-response/BITMEDIAN.md",
+      "title": "Where did the same 1.94-month disadvantage for 88 patients come from?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc9235492"
+      ],
+      "sha256": "ae24999ccb38c0a35bf990c18caeb93c48006663b2e1c5faa11cacc6a1fb786e"
+    },
+    {
       "path": "fields/acute-response/BITREPLAY.md",
       "title": "Can the other patients in a batch change a breast cancer recommendation?",
       "review": "open",
