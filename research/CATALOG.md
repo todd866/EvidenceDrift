@@ -334,6 +334,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/diversity
 
+* [Which ancestral branch was closer to Neanderthals?](fields/diversity/ARCHAICLINK.md)
 * [How old is an adaptation shared along a coast?](fields/diversity/ARCTICAGES.md)
 * [Which communities were connected by sea?](fields/diversity/BAJOLINKS.md)
 * [Did fishing change when pots appeared in Babitonga Bay?](fields/diversity/BAYDIET.md)

@@ -40,6 +40,8 @@ For each pair we ask which point lies higher, then repeat under the alternative 
 
 For 25 of 26 training scores the main plot agrees with Table 7 within 0.2 log likelihood units. At the STU position I read about 1,196.7 against 1,202.3 in the table. The full-data points repeated in Supplementary Figure 11 agree with all 26 tabulated values within 0.2. I use the table for the training comparison. The discrepancy leaves its direction intact.
 
+[A closer look at Figure 5](ARCHAICLINK.md) measures the archaic distance contrast and checks how sorting sites could affect it.
+
 The paper's Figure 5 links higher inferred A ancestry to lower divergence from Neanderthals and Denisovans. The authors interpret this as evidence that the archaic populations descend from the majority branch A. Assigning the minority 20% to Eurasia on the strength of the known Eurasian archaic fossils would therefore require another argument. Related populations could have changed ranges repeatedly. The [habitat assignment problem](ROUTES.md) also arises in models with continuing migration.
 
 The historical questions come apart here. Deep structure concerns which lineages met. A later dispersal concerns which populations expanded. The history of a coastal technology concerns who learned from whom. A meeting place could be central to all three at different times, but the genetic comparison above tests only the first question.
