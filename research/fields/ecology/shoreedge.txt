@@ -1,0 +1,49 @@
+Contrebandiers 12 possible dates and number of rows by date 95 to 105 8 9 10 11 10 10 10 10 11 11 9
+El Mnasra 6 possible dates and number of rows by date 95 to 105 5 4 4 4 4 4 4 5 5 5 5
+El Harhoura 2 2 possible dates and number of rows by date 95 to 105 1 1 1 1 1 1 1 2 2 1 1
+Dar es-Soltan 2 1 possible dates and number of rows by date 95 to 105 1 1 1 1 1 1 1 1 1 1 1
+Dar es-Soltan 1 1 possible dates and number of rows by date 95 to 105 0 0 0 0 0 0 0 0 0 1 1
+15 papers C and E distances, centre and both diagonals in km
+GSHHS 0.785 0.919 0.819 0.815 [ True  True  True  True]
+0 0.877 1.293 0.666 0.892 0.677 1.018
+-20 2.354 2.510 2.334 2.510 2.354 2.510
+-30 3.243 3.209 3.068 3.133 3.076 3.133
+scenario 0 diagonal 0 100ka shared/land/cut/landcut 71 0 28 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 3 width min/100/max 1.157 1.419 2.502
+scenario 0 diagonal 1 100ka shared/land/cut/landcut 71 0 28 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 3 width min/100/max 1.244 1.431 2.530
+scenario 1 diagonal 0 100ka shared/land/cut/landcut 55 0 18 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 0 width min/100/max 2.566 2.591 3.204
+scenario 1 diagonal 1 100ka shared/land/cut/landcut 55 0 18 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 0 width min/100/max 2.596 2.626 3.209
+scenario 2 diagonal 0 100ka shared/land/cut/landcut 77 36 31 16 dates connected/all submerged/connected on land 11 4 7 count within 1.5 8 width min/100/max 0.472 0.472 2.012
+scenario 2 diagonal 1 100ka shared/land/cut/landcut 77 36 31 16 dates connected/all submerged/connected on land 11 4 7 count within 1.5 8 width min/100/max 0.472 0.472 2.027
+15 inventory C and E distances, centre and both diagonals in km
+GSHHS 1.925 0.956 0.811 0.620 [ True  True  True  True]
+0 2.064 1.327 1.705 0.920 1.720 1.053
+-20 3.439 2.536 3.410 2.536 3.410 2.536
+-30 4.273 3.244 4.159 3.165 4.189 3.165
+scenario 0 diagonal 0 100ka shared/land/cut/landcut 72 0 28 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 3 width min/100/max 1.157 1.419 2.502
+scenario 0 diagonal 1 100ka shared/land/cut/landcut 72 0 28 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 3 width min/100/max 1.244 1.431 2.530
+scenario 1 diagonal 0 100ka shared/land/cut/landcut 56 0 18 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 0 width min/100/max 2.566 2.591 3.204
+scenario 1 diagonal 1 100ka shared/land/cut/landcut 56 0 18 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 0 width min/100/max 2.596 2.626 3.209
+scenario 2 diagonal 0 100ka shared/land/cut/landcut 77 36 30 16 dates connected/all submerged/connected on land 11 4 7 count within 1.5 8 width min/100/max 0.472 0.472 2.012
+scenario 2 diagonal 1 100ka shared/land/cut/landcut 77 36 30 16 dates connected/all submerged/connected on land 11 4 7 count within 1.5 8 width min/100/max 0.472 0.472 2.027
+30 papers C and E distances, centre and both diagonals in km
+GSHHS 0.785 0.919 0.819 0.815 [ True  True  True  True]
+0 1.176 1.054 0.701 0.866 0.791 0.884
+-20 2.376 2.574 2.346 2.343 2.353 2.511
+-30 3.579 3.692 3.002 3.102 3.095 3.136
+scenario 0 diagonal 0 100ka shared/land/cut/landcut 18 0 7 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 2 width min/100/max 1.400 1.619 2.719
+scenario 0 diagonal 1 100ka shared/land/cut/landcut 18 0 7 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 2 width min/100/max 1.400 1.704 2.784
+scenario 1 diagonal 0 100ka shared/land/cut/landcut 13 0 3 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 0 width min/100/max 2.781 2.810 3.528
+scenario 1 diagonal 1 100ka shared/land/cut/landcut 13 0 3 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 0 width min/100/max 2.859 2.894 3.522
+scenario 2 diagonal 0 100ka shared/land/cut/landcut 20 8 8 3 dates connected/all submerged/connected on land 11 4 6 count within 1.5 8 width min/100/max 0.782 0.782 2.209
+scenario 2 diagonal 1 100ka shared/land/cut/landcut 20 8 8 3 dates connected/all submerged/connected on land 11 4 6 count within 1.5 8 width min/100/max 0.756 0.756 2.318
+30 inventory C and E distances, centre and both diagonals in km
+GSHHS 1.925 0.956 0.811 0.620 [ True  True  True  True]
+0 2.354 1.091 1.820 0.901 1.820 0.920
+-20 3.532 2.597 3.381 2.372 3.456 2.539
+-30 4.501 3.719 4.149 3.136 4.164 3.167
+scenario 0 diagonal 0 100ka shared/land/cut/landcut 18 0 7 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 2 width min/100/max 1.400 1.619 2.719
+scenario 0 diagonal 1 100ka shared/land/cut/landcut 18 0 7 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 2 width min/100/max 1.400 1.704 2.784
+scenario 1 diagonal 0 100ka shared/land/cut/landcut 12 0 3 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 0 width min/100/max 2.781 2.810 3.528
+scenario 1 diagonal 1 100ka shared/land/cut/landcut 12 0 3 0 dates connected/all submerged/connected on land 11 11 0 count within 1.5 0 width min/100/max 2.859 2.894 3.522
+scenario 2 diagonal 0 100ka shared/land/cut/landcut 20 8 8 3 dates connected/all submerged/connected on land 11 4 6 count within 1.5 8 width min/100/max 0.782 0.782 2.209
+scenario 2 diagonal 1 100ka shared/land/cut/landcut 20 8 8 3 dates connected/all submerged/connected on land 11 4 6 count within 1.5 8 width min/100/max 0.756 0.756 2.318
