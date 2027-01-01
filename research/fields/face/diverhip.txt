@@ -1,0 +1,18 @@
+neck overall, pre, post, pre share of weighted gap 0.062 0.165 0.025 0.7012
+rho -0.5 overall 0.0620 [-0.0015, 0.1255] pre minus post 0.1400 [-0.0231, 0.3031]
+rho 0 overall 0.0620 [0.0089, 0.1151] pre minus post 0.1400 [-0.0047, 0.2847]
+rho 0.5 overall 0.0620 [0.0219, 0.1021] pre minus post 0.1400 [0.0164, 0.2636]
+age slopes per decade -0.1123 -0.0616 difference -0.0507 [-0.1015, 0.0002]
+annual hours r and adjusted p -0.09 0.885
+trochanter overall, pre, post, pre share of weighted gap 0.041 0.099 0.020 0.6377
+rho -0.5 overall 0.0410 [-0.0038, 0.0858] pre minus post 0.0790 [-0.0107, 0.1687]
+rho 0 overall 0.0410 [0.0043, 0.0777] pre minus post 0.0790 [0.0052, 0.1528]
+rho 0.5 overall 0.0410 [0.0149, 0.0671] pre minus post 0.0790 [0.0258, 0.1322]
+age slopes per decade -0.0740 -0.0544 difference -0.0197 [-0.0545, 0.0152]
+annual hours r and adjusted p -0.199 0.223
+Ward overall, pre, post, pre share of weighted gap 0.057 0.167 0.019 0.7576
+rho -0.5 overall 0.0570 [-0.0153, 0.1293] pre minus post 0.1480 [-0.0018, 0.2978]
+rho 0 overall 0.0570 [-0.0023, 0.1163] pre minus post 0.1480 [0.0242, 0.2718]
+rho 0.5 overall 0.0570 [0.0144, 0.0996] pre minus post 0.1480 [0.0575, 0.2385]
+age slopes per decade -0.1393 -0.0899 difference -0.0494 [-0.1023, 0.0035]
+annual hours r and adjusted p -0.104 0.783
