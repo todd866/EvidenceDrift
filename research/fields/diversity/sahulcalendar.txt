@@ -1,0 +1,48 @@
+site 1 01-07 mar days 1 years 1993 1994 1995 1996 1997 2000 2001 2002 2003 2004 2005
+site 4 01-07 mar days 3 years 1993 1995 1996 1998 2000 2002 2003 2004
+site 6 01-07 mar days 2 years 1995 1996 1997 1998 2001 2002 2005
+site 8 01-07 sep days 2 years 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007
+shift site 6 days, same-year counts lag 0 3 7 30
+-7 0 0 0 0
+0 16 4 0 0
+7 28 28 16 0
+14 28 28 28 0
+30 28 28 28 16
+route 4 6 8
+selected 0 starts same-year within365 within730 censored min median 56 16 16 36 0 183 548.0
+same-year by start year [(1995, 4), (1996, 4), (1998, 4), (2002, 4)] eligible and first hit bounds 0.15921 0.28571
+earliest plan 1995-03-01 1995-03-04 1995-09-01
+selected 1 starts same-year within365 within730 censored min median 56 12 12 34 0 184 549.0
+same-year by start year [(1995, 3), (1996, 3), (1998, 3), (2002, 3)] eligible and first hit bounds 0.08779 0.21429
+selected 2 starts same-year within365 within730 censored min median 56 8 8 32 0 185 550.0
+same-year by start year [(1995, 2), (1996, 2), (1998, 2), (2002, 2)] eligible and first hit bounds 0.01636 0.14286
+selected 3 starts same-year within365 within730 censored min median 56 4 4 30 0 186 551.0
+same-year by start year [(1995, 1), (1996, 1), (1998, 1), (2002, 1)] eligible and first hit bounds 0.00000 0.07143
+selected 4 starts same-year within365 within730 censored min median 56 0 0 28 0 545 731.0
+same-year by start year [] eligible and first hit bounds 0.00000 0.00000
+selected 7 starts same-year within365 within730 censored min median 56 0 0 28 0 545 731.0
+same-year by start year [] eligible and first hit bounds 0.00000 0.00000
+selected 30 starts same-year within365 within730 censored min median 56 0 0 28 0 545 731.0
+same-year by start year [] eligible and first hit bounds 0.00000 0.00000
+annual 0 starts same-year within365 within730 censored min median 105 60 60 102 3 183 186.0
+annual 1 starts same-year within365 within730 censored min median 105 45 45 101 4 184 545
+annual 2 starts same-year within365 within730 censored min median 105 30 30 100 5 185 546.0
+annual 3 starts same-year within365 within730 censored min median 105 15 15 99 6 186 547
+annual 4 starts same-year within365 within730 censored min median 105 0 0 98 7 545 548.0
+annual 7 starts same-year within365 within730 censored min median 105 0 0 98 7 545 548.0
+annual 30 starts same-year within365 within730 censored min median 105 0 0 98 7 545 548.0
+route 1 4 6 8
+selected 0 starts same-year within365 within730 censored min median 77 9 9 49 8 184 549
+selected 1 starts same-year within365 within730 censored min median 77 3 3 44 9 186 550.0
+selected 2 starts same-year within365 within730 censored min median 77 0 0 40 10 545 551
+selected 3 starts same-year within365 within730 censored min median 77 0 0 37 11 545 551.0
+selected 4 starts same-year within365 within730 censored min median 77 0 0 8 12 550 1277
+selected 7 starts same-year within365 within730 censored min median 77 0 0 0 14 911 1281
+selected 30 starts same-year within365 within730 censored min median 77 0 0 0 14 911 1281
+annual 0 starts same-year within365 within730 censored min median 105 45 45 101 4 184 545
+annual 1 starts same-year within365 within730 censored min median 105 15 15 99 6 186 547
+annual 2 starts same-year within365 within730 censored min median 105 0 0 98 7 545 548.0
+annual 3 starts same-year within365 within730 censored min median 105 0 0 98 7 545 548.0
+annual 4 starts same-year within365 within730 censored min median 105 0 0 28 12 550 911
+annual 7 starts same-year within365 within730 censored min median 105 0 0 0 14 910 913
+annual 30 starts same-year within365 within730 censored min median 105 0 0 0 14 910 913

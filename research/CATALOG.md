@@ -279,6 +279,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which travellers came back?](fields/diversity/PULSEROLES.md)
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
 * [How much ancestral habitat separation could recent gene flow hide?](fields/diversity/ROUTES.md)
+* [Seven days at sea, six months on the route](fields/diversity/SAHULCALENDAR.md)
 * [Did family ties reach the shore a century before the pots?](fields/diversity/SEACLOCK.md)
 * [Did the people and the pots arrive together?](fields/diversity/SHELLMOUNDS.md)
 * [Could the same ancestry persist as coastal communities changed?](fields/diversity/SOUTH.md)

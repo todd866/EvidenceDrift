@@ -3073,6 +3073,19 @@
       "sha256": "e9f84a3ac34b7583b52cb0937de71b571aa7820355373c73e7a410a1f9430bbe"
     },
     {
+      "path": "fields/diversity/SAHULCALENDAR.md",
+      "title": "Seven days at sea, six months on the route",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/nature22968",
+        "doi:10.1038/s41586-025-09968-y",
+        "doi:10.1038/s41598-019-42946-9",
+        "pmc:pmc6112744"
+      ],
+      "sha256": "81681f0afd6b451b0248480f52008623e096b67c78bfa70cad5a54d2a9d0484a"
+    },
+    {
       "path": "fields/diversity/SEACLOCK.md",
       "title": "Did family ties reach the shore a century before the pots?",
       "review": "open",
