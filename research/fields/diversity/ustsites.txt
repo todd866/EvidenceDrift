@@ -1,0 +1,56 @@
+occupied cells at 0.002 cM 89305
+markers / total span M / pairs in window / min and max pairs per bin
+221482 28.9811 185263021 12581 65572
+78055 28.9811 22945282 1574 8905
+221482 28.9811 162526346 15339 17249
+78055 28.9811 24121479 2001 6278
+single replicates 100 segment n and rate q10 median q90
+[[112.   101.48]
+ [122.5  112.42]
+ [138.   124.95]]
+method / pair q10 median q90 / median abs change vs span / >=20 change / two rates better / median abs change vs full noisy / median abs change vs uniform exact
+span 98.9 111.0 129.0 0.0 0 0 21.0 4.5
+map exact 80.8 116.5 169.0 20.0 52 20 2.0 19.0
+uniform exact 96.0 113.0 135.0 4.5 0 0 20.5 0.0
+map noisy 80.6 117.5 170.6 21.0 54 20 0.0 20.5
+subset noisy 78.0 116.0 165.2 21.0 52 22 5.0 20.5
+random allele 78.7 118.5 168.2 20.5 51 22 3.0 21.5
+weak markers 77.9 117.0 179.3 20.0 51 27 4.0 20.0
+spread noisy 84.0 118.0 143.0 14.0 29 15 10.0 13.0
+column / segment rate minus pair date >=12, >=27, <=-12 / median absolute gap
+0 4 0 5 4.99
+1 26 15 44 21.56
+2 11 0 16 7.03
+3 26 15 43 21.21
+4 26 15 42 22.4
+5 25 16 45 21.28
+6 27 17 44 21.24
+7 24 11 41 15.88
+closer to 0 than random subset / ties / farther 74 2 24
+closer to 2 than random subset / ties / farther 74 2 24
+correlation of full and random subset errors versus uniform 0.973
+two replicates 100 segment n and rate q10 median q90
+[[125.   112.65]
+ [137.5  136.63]
+ [156.3  172.69]]
+method / pair q10 median q90 / median abs change vs span / >=20 change / two rates better / median abs change vs full noisy / median abs change vs uniform exact
+span 57.0 93.0 150.5 0.0 0 92 35.5 6.0
+map exact 40.9 106.5 229.3 34.0 66 65 2.0 34.0
+uniform exact 55.9 95.0 159.2 6.0 8 90 36.5 0.0
+map noisy 40.9 109.0 224.1 35.5 68 61 0.0 36.5
+subset noisy 38.4 110.5 224.2 38.5 72 63 7.0 38.5
+random allele 41.8 111.5 218.0 34.5 68 65 4.0 35.5
+weak markers 34.4 110.0 229.1 37.5 69 63 5.5 37.5
+spread noisy 46.0 109.0 195.2 23.0 54 74 13.0 26.0
+column / segment rate minus pair date >=12, >=27, <=-12 / median absolute gap
+0 89 80 2 41.95
+1 64 53 29 52.43
+2 84 72 3 39.43
+3 61 53 29 53.2
+4 59 50 29 52.03
+5 63 52 32 48.97
+6 60 52 28 51.54
+7 63 51 23 43.85
+closer to 0 than random subset / ties / farther 77 1 22
+closer to 2 than random subset / ties / farther 74 1 25
+correlation of full and random subset errors versus uniform 0.967
