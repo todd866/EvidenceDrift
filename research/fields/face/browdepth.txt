@@ -1,0 +1,18 @@
+simple determinant and lower bound after rounding 0.050644568 0.04852969725
+distance to singular depth matrix (millionths) (11787, 11788)
+G given A: 0.288736 enclosure 0.287094 0.290381
+B given A: 0.213685 enclosure 0.211363 0.216012
+A given G: 0.617187, B given G: -0.636534
+B given A minimum numerator 94979/800000
+age determinant and lower bound after rounding 0.054730208 0.05264188875
+distance to singular depth matrix (millionths) (12878, 12879)
+G given A: 0.202716 enclosure 0.201095 0.204339
+B given A: 0.146801 enclosure 0.144376 0.149233
+A given G: 0.665691, B given G: -0.668033
+B given A minimum numerator 12251/160000
+age+vault determinant and lower bound after rounding 0.009622808 0.00749880125
+distance to singular depth matrix (millionths) (2259, 2260)
+G given A: 0.181481 enclosure 0.180062 0.182902
+B given A: 0.174302 enclosure 0.171954 0.176657
+A given G: 0.625335, B given G: -0.624538
+B given A minimum numerator 377443/4000000

@@ -3967,6 +3967,16 @@
       "sha256": "72aab3bb4640bf1de1e3e09ef6697260166a80c760302482e1474bf12e27370a"
     },
     {
+      "path": "fields/face/BROWDEPTH.md",
+      "title": "Does a deeper brow contain more bone?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:29603333"
+      ],
+      "sha256": "6d368dee6c6c8405ec933dfd67c0147af107c60667cb7976feaeaf1153c19d79"
+    },
+    {
       "path": "fields/face/CALTRAUMA.md",
       "title": "Does resource scarcity predict the injuries a brow might prevent?",
       "review": "open",
