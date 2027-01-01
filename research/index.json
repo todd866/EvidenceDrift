@@ -2324,6 +2324,16 @@
       "sha256": "3d6c39f7e7116dfa48173e7ccd7a4de00bfc2fbd5be0c6383e62f2280da0bb5b"
     },
     {
+      "path": "fields/acute-response/PAIREDCLOCK.md",
+      "title": "How much does changing the survival endpoint change a breast cancer risk estimate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:17545524"
+      ],
+      "sha256": "2d34e0607bf6eae56bec3e1b7dcd78eb162049f606f1e8fa8975bafd170610c2"
+    },
+    {
       "path": "fields/acute-response/PAIRED_EXIT.md",
       "title": "Would choosing by retention change the drug selected in another trial?",
       "review": "open",
