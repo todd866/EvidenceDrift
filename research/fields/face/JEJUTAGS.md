@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of public aggregate allele counts and linkage disequilibrium estimates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Jeju%20marker%20neighbours). Paired allele counts from Jeju and mainland Korea would be especially informative.
 
+[A comparison with heel and skull shape studies](DIVEVAULT.md) follows these markers into two skeletal measurements.
+
 [Aguilar-Gómez and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC12129667/) report a 33% frequency for C at rs66930627 on Jeju and 7% in mainland Korea. They relate the marker to diastolic pressure during a simulated dive. A [comparison with public reference samples](JEJUPOOL.md) found similar frequencies to Jeju in places with very different histories. What does that similarity tell us about the surrounding stretch of DNA?
 
 **A variant just 45 bases away is an excellent proxy in all five European reference samples and cannot be an equally strong proxy in any of the five East Asian samples.** A second variant 101 bases in the other direction tracks the marker closely in two East Asian samples. The reference panels do not include Jeju. They show why it matters to measure the local genetic background before interpreting a shared allele frequency.

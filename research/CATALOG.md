@@ -523,6 +523,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [A diver and her two mothers](fields/face/DIVERLINKS.md)
 * [Can a nearby genetic marker trace the spread of a diving variant?](fields/face/DIVERPHASE.md)
 * [Could a tenth of a community leave the same genetic signal as everyone?](fields/face/DIVERREACH.md)
+* [Do the diving markers also predict forehead shape or heel density?](fields/face/DIVEVAULT.md)
 * [Who has to fight when a community gets more powerful?](fields/face/ESTEEM.md)
 * [A face records several histories](fields/face/EVIDENCE.md)
 * [Whose violence survives in a lagoon cemetery?](fields/face/FOREARMS.md)
