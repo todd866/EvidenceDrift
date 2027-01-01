@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted comparison using published marker positions and simulated diploid genotypes. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Ust-Ishim%20marker%20spacing). Applying the spacing comparison to actual genotypes with the original quality filters would be especially informative.
 
+[How many contact episodes can the measured curve resolve?](USTPLOT.md)
+
 **Two marker panels can agree closely because both sample the same parts of a chromosome heavily.** In this experiment, spreading a fixed number of markers across the genetic map usually brought the estimated date closer to the result from measuring the underlying stretches of ancestry. Random thinning preserved much of the original discrepancy.
 
 Our [earlier paired simulation](USTPAIR.md) counted the space within each tract where a pair of sites could fit. The published method measures associations between alleles at specific sites. This distinction matters for reconstructing the history of modern humans moving through Eurasia. If method choice alone can move a contact date by several hundred years, assigning that contact to a stage of a migration needs additional evidence.
