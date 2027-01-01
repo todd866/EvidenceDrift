@@ -39,6 +39,8 @@ The object can leave with some of its initial energy. The strip takes up energy 
 
 For the protective buttressing hypothesis, a quieter front surface and lower retained energy are ambiguous evidence. A projection could still [intercept contact before the eye](RIM.md). Establishing protection from fracture or injury would require measurements tied to the tissues at risk. These results cannot reveal a history of fighting from facial appearance.
 
+[A direct strain calculation](BROWSTRAIN.md) compares stretching and shortening under the same central impact.
+
 ## Replay
 
 Run `sh replay_browfree.sh` here with curl, uv and Lean 4.36.0. [Replay](replay_browfree.sh) verifies the archive through the [reader](rim.py). [Code](browfree.py) uses the [elastic solver](browwave.py) and [contact solver](browbounce.py). In the [output](browfree.txt), A is original and B packed. Energy columns give fractions of initial energy. The clamped comparison is absent at step 0.05 for column 51. [Tests](test_browfree.py) check projection, sensitivity and counts. [Lean](BrowFree.lean) checks only the conditional energy ordering arithmetic.
