@@ -1,6 +1,8 @@
 # Who gets called over, and who gets hurt?
 
 > **Working analysis · open for review.** AI-assisted reanalysis of aggregate injury counts and a comparison with playback experiments. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Macaque%20trauma). Especially useful would be observations linking access, displacement and injury site in the same encounter.
+[Follow-up using individual trials](GRUNTCHOICE.md) finds that four of ten first approaching the food call ate elsewhere first. The contrast with other calls is uncertain.
+
 
 Imagine two equally productive feeding places. You know both locations. A call at one can still change your choice if it changes your expectations about company, access, protection or the cost of refusing someone. This gives a listener an economic reason to care about identity even when a signal supplies no new map of the food.
 
