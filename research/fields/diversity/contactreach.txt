@@ -1,0 +1,115 @@
+S1 above then below, n age uncertainty [[[ 36 118  11]
+  [ 21  97  10]
+  [ 32 112  10]]
+
+ [[ 19 130  12]
+  [ 14 115  10]
+  [ 16 121  11]]]
+illustrative starts [124.  106.  116.5]
+candidate codes [(0, 'Carmel'), (1, 'Zagros'), (2, 'Caucasus'), (3, 'Central Asia'), (4, 'Arabian side'), (5, 'Iranian side')]
+Reference
+Alathar snap 5.95 approach 770.8 1036.3 1781.1 2998.9 1010.5 1269.4
+Qafzeh snap 5.75 approach 28.1 1206.8 1347.5 3135.7 1555.6 1668.7
+Lower Nile snap 5.56 approach 494.9 1661.3 1850.7 3608.4 1850.3 1981.3
+S 24 post at 100 2.8418 2.5636 2.3457 2.4086 2.8937 2.6951
+Alathar lead switches [(0.0, '0'), (9.116, '1'), (17.369, '2')]
+start 124.0 contact 100 2.842 2.564 2.346 3.124 2.894 2.695 winners at half equal double 1 2 2
+start 106.0 contact 100 3.212 4.318 7.421 12.496 4.21 5.289 winners at half equal double 0 0 1
+start 116.5 contact 100 2.842 2.564 2.699 4.544 2.894 2.695 winners at half equal double 0 1 2
+start 124.0 contact 110 2.35 2.346 3.181 5.355 2.428 2.366 winners at half equal double 0 1 1+2
+start 116.5 contact 110 2.965 3.986 6.85 11.534 3.887 4.882 winners at half equal double 0 0 1
+start 124.0 contact 117 2.753 3.701 6.361 10.71 3.609 4.534 winners at half equal double 0 0 0+1+4+5
+Qafzeh lead switches [(0.0, '0'), (10.616, '1'), (13.141, '2')]
+start 109.2 contact 100 2.842 3.279 3.662 8.521 4.227 4.535 winners at half equal double 0 0 2
+start 121 contact 100 2.842 2.564 2.346 3.733 2.894 2.695 winners at half equal double 0 2 2
+start 121 contact 110 2.35 2.743 3.063 7.127 3.536 3.793 winners at half equal double 0 0 1+2
+start 121 contact 117 2.346 7.542 8.422 19.598 9.723 10.43 winners at half equal double 0 0 0
+Lower Nile lead switches [(0.0, '0'), (14.615, '1'), (18.047, '2')]
+start 110 contact 100 2.842 4.153 4.627 9.021 4.626 4.953 winners at half equal double 0 0 2
+start 120 contact 100 2.842 2.564 2.346 4.511 2.894 2.695 winners at half equal double 0 2 2
+start 130 contact 100 2.842 2.564 2.346 3.007 2.894 2.695 winners at half equal double 1 2 2
+start 120 contact 110 2.35 4.153 4.627 9.021 4.626 4.953 winners at half equal double 0 0 1+2
+start 130 contact 110 2.35 2.346 2.346 4.511 2.428 2.477 winners at half equal double 0 1+2 1+2+3
+start 120 contact 117 4.124 13.844 15.422 30.07 15.419 16.511 winners at half equal double 0 0 0
+start 130 contact 117 2.346 3.195 3.559 6.939 3.558 3.81 winners at half equal double 0 0 0+1+2+4+5
+S 25 post at 100 2.8486 2.5945 2.494 2.4975 2.8924 2.6989
+Alathar lead switches [(0.0, '0'), (9.094, '1'), (17.162, '2')]
+start 124.0 contact 100 2.849 2.594 2.494 3.124 2.892 2.699 winners at half equal double 1 2 2
+start 106.0 contact 100 3.212 4.318 7.421 12.496 4.21 5.289 winners at half equal double 0 0 1
+start 116.5 contact 100 2.849 2.594 2.699 4.544 2.892 2.699 winners at half equal double 0 1 2
+start 124.0 contact 110 2.494 2.494 3.181 5.355 2.508 2.494 winners at half equal double 0 0+1+5 0+1+2+5
+start 116.5 contact 110 2.965 3.986 6.85 11.534 3.887 4.882 winners at half equal double 0 0 0+1+5
+start 124.0 contact 117 2.753 3.701 6.361 10.71 3.609 4.534 winners at half equal double 0 0 0+1+4+5
+Qafzeh lead switches [(0.0, '0'), (10.591, '1'), (12.985, '2')]
+start 109.2 contact 100 2.849 3.279 3.662 8.521 4.227 4.535 winners at half equal double 0 0 2
+start 121 contact 100 2.849 2.594 2.494 3.733 2.892 2.699 winners at half equal double 0 2 2
+start 121 contact 110 2.494 2.743 3.063 7.127 3.536 3.793 winners at half equal double 0 0 0+1+2+5
+start 121 contact 117 2.494 7.542 8.422 19.598 9.723 10.43 winners at half equal double 0 0 0
+Lower Nile lead switches [(0.0, '0'), (14.579, '1'), (17.833, '2')]
+start 110 contact 100 2.849 4.153 4.627 9.021 4.626 4.953 winners at half equal double 0 0 2
+start 120 contact 100 2.849 2.594 2.494 4.511 2.892 2.699 winners at half equal double 0 2 2
+start 130 contact 100 2.849 2.594 2.494 3.007 2.892 2.699 winners at half equal double 1 2 2
+start 120 contact 110 2.494 4.153 4.627 9.021 4.626 4.953 winners at half equal double 0 0 0+1+2+5
+start 130 contact 110 2.494 2.494 2.494 4.511 2.508 2.494 winners at half equal double 0 0+1+2+5 0+1+2+3+5
+start 120 contact 117 4.124 13.844 15.422 30.07 15.419 16.511 winners at half equal double 0 0 0
+start 130 contact 117 2.494 3.195 3.559 6.939 3.558 3.81 winners at half equal double 0 0 0+1+2+4+5
+Low Caspian
+Alathar snap 5.95 approach 770.8 1036.3 1781.1 2998.9 1010.5 1269.4
+Qafzeh snap 5.75 approach 28.1 1206.8 1347.5 3132.9 1555.6 1668.7
+Lower Nile snap 5.56 approach 494.9 1661.3 1850.7 3605.6 1850.3 1981.3
+S 24 post at 100 2.8155 2.4958 2.3457 2.4086 2.7283 2.5977
+Alathar lead switches [(0.0, '0'), (8.973, '4'), (9.496, '1'), (17.841, '2')]
+Qafzeh lead switches [(0.0, '0'), (10.715, '1'), (13.498, '2')]
+Lower Nile lead switches [(0.0, '0'), (14.751, '1'), (18.538, '2')]
+S 25 post at 100 2.8179 2.5649 2.494 2.4975 2.7821 2.6693
+Alathar lead switches [(0.0, '0'), (8.965, '4'), (9.312, '1'), (17.36, '2')]
+Qafzeh lead switches [(0.0, '0'), (10.706, '1'), (13.134, '2')]
+Lower Nile lead switches [(0.0, '0'), (14.739, '1'), (18.038, '2')]
+High Caspian
+Alathar snap 5.95 approach 770.8 1036.3 1781.1 2998.9 1010.5 1269.4
+Qafzeh snap 5.75 approach 28.1 1206.8 1347.5 3139.1 1555.6 1668.7
+Lower Nile snap 5.56 approach 494.9 1661.3 1850.7 3611.3 1850.3 1981.3
+S 24 post at 100 2.9904 2.7732 2.3457 2.4356 3.0455 2.8906
+Alathar lead switches [(0.0, '0'), (8.663, '1'), (16.056, '2')]
+Qafzeh lead switches [(0.0, '0'), (10.089, '1'), (12.148, '2')]
+Lower Nile lead switches [(0.0, '0'), (13.888, '1'), (16.683, '2')]
+S 25 post at 100 2.992 2.7729 2.494 2.4975 3.0976 2.8899
+Alathar lead switches [(0.0, '0'), (8.659, '1'), (16.058, '2')]
+Qafzeh lead switches [(0.0, '0'), (10.083, '1'), (12.149, '2')]
+Lower Nile lead switches [(0.0, '0'), (13.881, '1'), (16.685, '2')]
+Altitude cost
+Alathar snap 5.95 approach 782.9 1037.3 2032.8 3301.2 1019.2 1270.5
+Qafzeh snap 5.75 approach 28.1 1212.9 1587.2 3390.8 1555.7 1668.8
+Lower Nile snap 5.56 approach 494.9 1667.7 2087.7 3884.0 1858.4 1992.2
+S 24 post at 100 3.0179 2.7492 2.3457 2.4086 3.0584 2.9193
+Alathar lead switches [(0.0, '0'), (8.593, '1'), (18.486, '2')]
+Qafzeh lead switches [(0.0, '0'), (10.047, '1'), (14.433, '2')]
+Lower Nile lead switches [(0.0, '0'), (13.815, '1'), (18.984, '2')]
+S 25 post at 100 3.0222 2.75 2.494 2.4975 3.0942 2.9193
+Alathar lead switches [(0.0, '0'), (8.581, '1'), (18.48, '2')]
+Qafzeh lead switches [(0.0, '0'), (10.033, '1'), (14.429, '2')]
+Lower Nile lead switches [(0.0, '0'), (13.795, '1'), (18.979, '2')]
+Below 1500 m
+Alathar snap 5.95 approach 770.8 1036.3 2189.5 3595.0 1010.5 1269.4
+Qafzeh snap 5.75 approach 28.1 1206.8 1581.3 3994.4 1555.6 1668.7
+Lower Nile snap 5.56 approach 494.9 1661.3 2081.8 4307.0 1850.3 1981.3
+S 24 post at 100 3.23 3.342 2.3502 2.4086 3.3979 3.057
+Alathar lead switches [(0.0, '0'), (9.825, '5'), (17.906, '2')]
+Qafzeh lead switches [(0.0, '0'), (12.239, '2')]
+Lower Nile lead switches [(0.0, '0'), (15.335, '5'), (17.025, '2')]
+S 25 post at 100 3.2315 3.3423 2.494 2.4975 3.3973 3.1673
+Alathar lead switches [(0.0, '0'), (9.821, '5'), (17.283, '2')]
+Qafzeh lead switches [(0.0, '0'), (12.234, '2')]
+Lower Nile lead switches [(0.0, '0'), (15.329, '5'), (16.432, '2')]
+Eight directions
+Alathar snap 5.95 approach 798.3 1096.8 1824.4 3199.0 1020.8 1317.1
+Qafzeh snap 5.75 approach 28.1 1210.4 1385.0 3276.5 1663.7 1732.6
+Lower Nile snap 5.56 approach 522.1 1719.2 1917.4 3794.2 1910.6 1989.7
+S 24 post at 100 2.9127 2.6222 2.396 2.4792 2.9338 2.7379
+Alathar lead switches [(0.0, '0'), (9.414, '1'), (17.394, '2')]
+Qafzeh lead switches [(0.0, '0'), (10.389, '1'), (13.205, '2')]
+Lower Nile lead switches [(0.0, '0'), (14.756, '1'), (18.28, '2')]
+S 25 post at 100 2.9147 2.6674 2.5454 2.5666 2.944 2.7612
+Alathar lead switches [(0.0, '0'), (9.408, '1'), (17.099, '2')]
+Qafzeh lead switches [(0.0, '0'), (10.382, '1'), (12.981, '2')]
+Lower Nile lead switches [(0.0, '0'), (14.746, '1'), (17.97, '2')]
