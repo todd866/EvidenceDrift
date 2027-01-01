@@ -1,0 +1,11 @@
+year divers under50 fishers diver% under50/divers%
+1970 14143 12190 23985 58.97 86.19
+1980 7804 5501 12216 63.88 70.49
+1990 6827 3311 10837 63.00 48.50
+2000 5789 1285 7976 72.58 22.20
+2010 4995 125 6379 78.30 2.50
+2016 4005 58 4967 80.63 1.45
+earlier pool, later band, minimum additions, minimum percent 764 1285 521 40.54
+earlier pool, later band, minimum additions, minimum percent 3 12 9 75.00
+1980 upper, 2000 lower (two bands), conservative gap
+768 1280 512
