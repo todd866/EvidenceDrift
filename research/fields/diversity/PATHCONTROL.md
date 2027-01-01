@@ -1,5 +1,7 @@
 # Can the released ancestry decoder find an archaic affinity without two modern stems?
 
+[A comparison using five independently fitted histories](STEMDECODE.md) checks whether recurrent exchanges can produce similar assignments.
+
 > **Working simulation · open for review.** AI-assisted control using pinned cobraa-path functions on synthetic genomes. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cobraa%20decoder%20control). A full calibration would fit the demographic parameters separately to every simulated history before decoding.
 
 **Yes. With one ancestral population on the modern human side, the decoder still labels some regions as less likely to come from A. Those regions differ more from the simulated archaic genome.** Yet a second comparison favours the authors' interpretation. Giving the archaic genome a real connection to A comes closer to reproducing both the prevalence and divergence of those regions than connecting it to B.
