@@ -6,7 +6,7 @@ The [earlier six-trial check](NICE_PAIRS.md) found that substituting three respo
 
 ## What changed in Laakmann?
 
-[NICE Figure 58](https://www.nice.org.uk/guidance/ng222/evidence/a-service-delivery-pdf-11131004414#page=236) has 31/63 responses on fluoxetine and 37/65 on amitriptyline. [Workbook rows 413–414](https://doi.org/10.17632/83rthbp8ys.2) use improvement on the Clinical Global Impression scale and give 55/63 and 57/65. The trial sizes are identical. The response risk ratio rises from 0.864 to 0.996. We could not verify the exact criterion behind the NICE counts from [the original citation](https://pubmed.ncbi.nlm.nih.gov/3074868/).
+[NICE Figure 58](https://www.nice.org.uk/guidance/ng222/evidence/a-service-delivery-pdf-11131004414#page=236) has 31/63 responses on fluoxetine and 37/65 on amitriptyline. [Workbook rows 413–414](https://doi.org/10.17632/83rthbp8ys.2) use improvement on the Clinical Global Impression scale and give 55/63 and 57/65. The trial sizes are identical. The response risk ratio rises from 0.864 to 0.996. **Update.** [The NICE extraction table](NICE_BRIDGE.md) identifies CGI-I scores 1–2. The two sources describe the same broad category. The origin of the count discrepancy is unresolved. The weight change follows from substituting counts, and cannot be attributed to changing scales.
 
 Changing just this row alters its share of the secondary-care subtotal as follows.
 
