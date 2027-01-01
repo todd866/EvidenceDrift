@@ -291,6 +291,17 @@
       "sha256": "fc5f9f45b7d6f309397f5b871d4ea28bdf493728fea5eae9b318daa610fadca3"
     },
     {
+      "path": "fields/acute-response/BERLINCLINICAL.md",
+      "title": "When does applying a clinical cutoff erase a group difference?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/wrhr5862cb.4",
+        "pmid:35066338"
+      ],
+      "sha256": "e840e780d2201ea6c787af8980fb075fc04032d04cf6e9b38a52184f04b73a0e"
+    },
+    {
       "path": "fields/acute-response/BERLINPAIRS.md",
       "title": "Can 105 correct pair tables tell us how many people had difficulty in several areas?",
       "review": "open",
