@@ -44,7 +44,7 @@ def lines(blocks,skip=0):
         *rows,buf=buf.split(b'\n')
         yield from rows
 
-def chromosome(c,positions,labels):
+def chromosome(c,positions,labels,alleles=None):
     fn=f'ALL.chr{c}.phase3_shapeit2_mvncall_integrated_v5a.20130502.genotypes.vcf.gz'
     idx=index(fetch(fn+'.tbi'),c)
     header=next(row for row in lines(fetch(fn,0)) if row.startswith(b'#CHROM'))
@@ -63,6 +63,8 @@ def chromosome(c,positions,labels):
             if int(cols[1])!=pos or rs.encode() not in cols[2].split(b';'):
                 continue
             assert cols[0].decode()==c and cols[8]==b'GT'
+            if alleles is not None:
+                alleles[rs]=(cols[3].decode(),cols[4].decode())
             calls=cols[9:]
             assert len(calls)==2504 and set(calls)<={b'0|0',b'1|0',b'0|1',b'1|1'}
             result[rs]={p:b''.join(calls[i][::2] for i in ii) for p,ii in order.items()}

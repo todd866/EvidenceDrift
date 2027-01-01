@@ -4313,6 +4313,16 @@
       "sha256": "2db9d74179736255787c7de5ef1049e815d5762d8cdf3d32e41e0f9a05663a13"
     },
     {
+      "path": "fields/face/VAULTPHASE.md",
+      "title": "How often do the forehead shape and skull density markers come apart?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10654897"
+      ],
+      "sha256": "b9c37d350aaa8bb283a767e643b48160f740ed6a3f9d85cefb897e8bc7f6988a"
+    },
+    {
       "path": "fields/face/WALLBRACE.md",
       "title": "Can an internal partition protect a lighter brow wall?",
       "review": "open",
