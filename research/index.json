@@ -5751,7 +5751,7 @@
         "doi:10.1371/journal.pone.0234924",
         "doi:10.25921/fd45-gt74"
       ],
-      "sha256": "2e0462d183a18872bae568a80c505b27c3cc6e68cef28eaf9d9ff9167a6180e1"
+      "sha256": "e9bd28a0b1361e26d39c01f728d51b2ce3aded8efd1e4ac33c806493b375af1a"
     },
     {
       "path": "fields/diversity/RANISCLOCK.md",
@@ -5883,6 +5883,18 @@
         "doi:10.1371/journal.pone.0300684.t002"
       ],
       "sha256": "40e8997907ee1eefebc118b7026aa06bc8cdb7aae3066f934f58cb5cfadbe34f"
+    },
+    {
+      "path": "fields/diversity/SKHUL.md",
+      "title": "Was Skhul on the way to the sea from Qafzeh?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1126/science.1128139",
+        "doi:10.25921/fd45-gt74",
+        "pmid:15970310"
+      ],
+      "sha256": "cd422c517340ed549938f0a7fd7ba4a56cdf9c13a5c4f0bc36b7ddd678a0c09f"
     },
     {
       "path": "fields/diversity/SOQOTRA.md",
