@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted follow-up on two CT-derived brow strips. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20strain%20timing). Measurements linking the timing and location of strain to observed damage would help most.
 
+[A spatial follow-up](BROWPATCH.md) checks whether sites above the cutoff at the same instant form one connected group.
+
 **A more projecting brow can reduce the number of places that ever experience high strain while increasing the number experiencing it together.** In one straight impact, ten of 25 rear elements crossed a strain of 0.012 in the original shape. At most four did so at once. After projection, seven crossed and five did so at once. Each element represents the same volume. We sample its centre.
 
 The [previous comparison](BROWSECOND.md) took each element’s peak, discarding when it happened. Here I kept the timing through 4,001 samples per fine run. The two counts answer different questions about the extent of the loading. Neither tells us whether the bone cracked.
