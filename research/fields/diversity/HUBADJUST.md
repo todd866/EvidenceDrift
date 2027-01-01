@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of public genetic summaries. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Oldest%20gradient%20correction). Matched-site estimates and their joint uncertainties would help most.
 
+[How secure is the Goyet–Tianyuan connection?](GOYET.md)
+
 **Two assumptions give opposite answers for the same six European groups. Each answer survives removing any single group.** In [the earlier comparison](HUBHOLDOUT.md), corrected allele sharing with Kostenki14 decreased with distance from the Iranian uplands in the oldest band. The uncorrected relationship is nearly flat. Assigning zero Basal Eurasian ancestry to these groups while recalculating the eastern contribution gives a positive relationship.
 
 Neither analysis samples a population near the proposed Southwest Asian hub during its proposed lifetime. The six group means span 29,800–35,208 years ago. A later network around the Gulf could have transmitted ancestry or technology even if the earlier European pattern were flat. These results weaken the case for using that European pattern to decide between histories.
