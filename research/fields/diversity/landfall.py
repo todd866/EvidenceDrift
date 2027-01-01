@@ -77,7 +77,7 @@ def audit(data):
     for k, r in data.items():
         print(k, *map(show, r), show(overlap(r[:3])))
     children = ["P5", "P6", "P7", "P8", "P11", "P12"]
-    local = ["S", "O", "M14", "M15'16", "M42a", "M42c"]
+    local = ["S", "O", "M15'16", "M42a", "M42c"]
     print(
         "Conditional common arrival, ka | bounds using P children | also require other Australian branches after entry | youngest feasible date with 10 kyr of prior diversification"
     )
