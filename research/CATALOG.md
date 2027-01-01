@@ -349,6 +349,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could the same place have stayed near the sea throughout the Eurasian expansion?](fields/diversity/GULFMARGIN.md)
 * [How much of a family survives in one patch of a cemetery?](fields/diversity/GURGY.md)
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)
+* [Could we tell Hormuz from the Iranian uplands if we knew which was right?](fields/diversity/HUBPOWER.md)
 * [Did different islands make contact at different times?](fields/diversity/ISLANDDATES.md)
 * [Does the genome tell us where people needed water?](fields/diversity/KIDNEY.md)
 * [Did the people who brought shells inland leave descendants at the cave?](fields/diversity/KILIFI.md)

@@ -1,0 +1,245 @@
+separation km 443
+sea cost -80 5 cells [[28.75, 52.75], [26.25, 56.25], [33.25, 35.75]]
+Hormuz 81
+r1 r2 distance_r tie_shift 0.341112 0.338581 0.996305 0.029441
+accuracy independent, block correlated at r=.34 then .8 0.5556 0.5322 0.6970 0.6172
+blocked RMSE in outcome SDs 0.99854 0.99849
+simulated independent correct 0.34 0.5574 0.556
+simulated independent correct 0.8 0.6892 0.7008
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.5169 3467 5053
+40 70 1 0.1715 3050 3050
+30 30 17 0.1059 0 15411
+dated 54
+r1 r2 distance_r tie_shift 0.809874 0.797533 0.985508 0.072492
+accuracy independent, block correlated at r=.34 then .8 0.5895 0.5518 0.7979 0.6845
+blocked RMSE in outcome SDs 0.63287 0.65210
+simulated independent correct 0.34 0.5859 0.5894
+simulated independent correct 0.8 0.7964 0.7983
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.4993 3467 5053
+40 70 1 0.1764 3050 3050
+30 30 15 0.1334 3304 15411
+drop5 76
+r1 r2 distance_r tie_shift 0.327568 0.322280 0.998321 0.091261
+accuracy independent, block correlated at r=.34 then .8 0.5364 0.5252 0.6318 0.5921
+blocked RMSE in outcome SDs 1.00705 1.00828
+simulated independent correct 0.34 0.5395 0.5312
+simulated independent correct 0.8 0.632 0.6277
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+40 70 1 0.4437 3050 3050
+30 50 4 0.1741 0 5450
+30 30 17 0.1058 0 15411
+drop6 75
+r1 r2 distance_r tie_shift 0.330532 0.328626 0.999075 0.044344
+accuracy independent, block correlated at r=.34 then .8 0.5268 0.5167 0.5980 0.5614
+blocked RMSE in outcome SDs 1.00598 1.00610
+simulated independent correct 0.34 0.5236 0.5286
+simulated independent correct 0.8 0.5978 0.6007
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 50 4 0.3493 0 5450
+40 60 1 0.1784 3644 3644
+30 30 17 0.1443 0 15411
+over5k 28
+r1 r2 distance_r tie_shift 0.816903 0.806483 0.997208 0.139431
+accuracy independent, block correlated at r=.34 then .8 0.5285 0.5207 0.6040 0.5760
+blocked RMSE in outcome SDs 0.63499 0.64613
+simulated independent correct 0.34 0.5263 0.5314
+simulated independent correct 0.8 0.6004 0.6046
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 50 2 0.4249 5098 5450
+30 60 1 0.2387 5053 5053
+30 30 8 0.1702 5294 15411
+Levant 81
+r1 r2 distance_r tie_shift 0.341112 0.225123 0.803618 0.185076
+accuracy independent, block correlated at r=.34 then .8 0.8460 0.6951 0.9999 0.9701
+blocked RMSE in outcome SDs 0.99854 1.02431
+simulated independent correct 0.34 0.85 0.845
+simulated independent correct 0.8 1.0 1.0
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.2911 3467 5053
+30 30 17 0.2358 0 15411
+30 50 4 0.1454 0 5450
+sea cost -50 5 cells [[28.75, 52.75], [26.25, 56.25], [33.25, 35.75]]
+Hormuz 81
+r1 r2 distance_r tie_shift 0.339042 0.336473 0.996379 0.030195
+accuracy independent, block correlated at r=.34 then .8 0.5551 0.5319 0.6952 0.6161
+blocked RMSE in outcome SDs 0.99958 0.99951
+simulated independent correct 0.34 0.5571 0.5553
+simulated independent correct 0.8 0.6877 0.6987
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.5165 3467 5053
+40 70 1 0.1713 3050 3050
+30 30 17 0.1057 0 15411
+dated 54
+r1 r2 distance_r tie_shift 0.808217 0.795773 0.985705 0.073596
+accuracy independent, block correlated at r=.34 then .8 0.5889 0.5514 0.7963 0.6832
+blocked RMSE in outcome SDs 0.63580 0.65479
+simulated independent correct 0.34 0.5854 0.5887
+simulated independent correct 0.8 0.7943 0.7971
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.4992 3467 5053
+40 70 1 0.1762 3050 3050
+30 30 15 0.1336 3304 15411
+drop5 76
+r1 r2 distance_r tie_shift 0.325501 0.320162 0.998353 0.093038
+accuracy independent, block correlated at r=.34 then .8 0.5360 0.5250 0.6306 0.5913
+blocked RMSE in outcome SDs 1.00808 1.00929
+simulated independent correct 0.34 0.5386 0.5305
+simulated independent correct 0.8 0.6305 0.6268
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+40 70 1 0.4424 3050 3050
+30 50 4 0.1738 0 5450
+30 30 17 0.1056 0 15411
+drop6 75
+r1 r2 distance_r tie_shift 0.328484 0.326485 0.999091 0.046873
+accuracy independent, block correlated at r=.34 then .8 0.5266 0.5166 0.5972 0.5610
+blocked RMSE in outcome SDs 1.00701 1.00714
+simulated independent correct 0.34 0.5234 0.5285
+simulated independent correct 0.8 0.5982 0.5994
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 50 4 0.3479 0 5450
+40 60 1 0.1776 3644 3644
+30 30 17 0.1438 0 15411
+over5k 28
+r1 r2 distance_r tie_shift 0.814333 0.803787 0.997241 0.141964
+accuracy independent, block correlated at r=.34 then .8 0.5283 0.5206 0.6034 0.5755
+blocked RMSE in outcome SDs 0.64054 0.65131
+simulated independent correct 0.34 0.5264 0.5316
+simulated independent correct 0.8 0.6007 0.6044
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 50 2 0.4239 5098 5450
+30 60 1 0.2381 5053 5053
+30 30 8 0.1702 5294 15411
+Levant 81
+r1 r2 distance_r tie_shift 0.339042 0.224602 0.807850 0.184605
+accuracy independent, block correlated at r=.34 then .8 0.8434 0.6931 0.9999 0.9686
+blocked RMSE in outcome SDs 0.99958 1.02464
+simulated independent correct 0.34 0.8478 0.8421
+simulated independent correct 0.8 1.0 1.0
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.2914 3467 5053
+30 30 17 0.2368 0 15411
+30 50 4 0.1454 0 5450
+sea cost -100 5 cells [[28.75, 52.75], [26.25, 56.25], [33.25, 35.75]]
+Hormuz 81
+r1 r2 distance_r tie_shift 0.346102 0.343395 0.996186 0.030993
+accuracy independent, block correlated at r=.34 then .8 0.5565 0.5327 0.6999 0.6190
+blocked RMSE in outcome SDs 0.99542 0.99557
+simulated independent correct 0.34 0.5591 0.5569
+simulated independent correct 0.8 0.6929 0.7034
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.5165 3467 5053
+40 70 1 0.1716 3050 3050
+30 30 17 0.1062 0 15411
+dated 54
+r1 r2 distance_r tie_shift 0.810786 0.798386 0.985401 0.072566
+accuracy independent, block correlated at r=.34 then .8 0.5898 0.5520 0.7987 0.6851
+blocked RMSE in outcome SDs 0.63138 0.65084
+simulated independent correct 0.34 0.5861 0.5897
+simulated independent correct 0.8 0.7973 0.7994
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.4993 3467 5053
+40 70 1 0.1764 3050 3050
+30 30 15 0.1333 3304 15411
+drop5 76
+r1 r2 distance_r tie_shift 0.332579 0.327158 0.998265 0.092041
+accuracy independent, block correlated at r=.34 then .8 0.5370 0.5256 0.6339 0.5936
+blocked RMSE in outcome SDs 1.00395 1.00536
+simulated independent correct 0.34 0.5399 0.5316
+simulated independent correct 0.8 0.6338 0.6296
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+40 70 1 0.4438 3050 3050
+30 50 4 0.1738 0 5450
+30 30 17 0.106 0 15411
+drop6 75
+r1 r2 distance_r tie_shift 0.335539 0.333565 0.999045 0.045158
+accuracy independent, block correlated at r=.34 then .8 0.5273 0.5170 0.5996 0.5624
+blocked RMSE in outcome SDs 1.00286 1.00306
+simulated independent correct 0.34 0.5245 0.529
+simulated independent correct 0.8 0.5998 0.6028
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 50 4 0.3489 0 5450
+40 60 1 0.1784 3644 3644
+30 30 17 0.1446 0 15411
+over5k 28
+r1 r2 distance_r tie_shift 0.818313 0.807826 0.997185 0.139766
+accuracy independent, block correlated at r=.34 then .8 0.5286 0.5208 0.6044 0.5763
+blocked RMSE in outcome SDs 0.63214 0.64361
+simulated independent correct 0.34 0.5262 0.5318
+simulated independent correct 0.8 0.6007 0.605
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 50 2 0.4247 5098 5450
+30 60 1 0.2386 5053 5053
+30 30 8 0.1701 5294 15411
+Levant 81
+r1 r2 distance_r tie_shift 0.346102 0.227841 0.797221 0.185701
+accuracy independent, block correlated at r=.34 then .8 0.8499 0.6981 0.9999 0.9722
+blocked RMSE in outcome SDs 0.99542 1.02307
+simulated independent correct 0.34 0.853 0.8497
+simulated independent correct 0.8 1.0 1.0
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.291 3467 5053
+30 30 17 0.235 0 15411
+30 50 4 0.1455 0 5450
+sea cost -80 1 cells [[28.75, 52.75], [26.25, 56.25], [33.25, 35.75]]
+Hormuz 81
+r1 r2 distance_r tie_shift 0.389099 0.387162 0.995832 0.021214
+accuracy independent, block correlated at r=.34 then .8 0.5590 0.5341 0.7081 0.6239
+blocked RMSE in outcome SDs 0.96966 0.97071
+simulated independent correct 0.34 0.5586 0.5595
+simulated independent correct 0.8 0.7013 0.7128
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.5068 3467 5053
+40 70 1 0.1455 3050 3050
+40 60 1 0.0776 3644 3644
+dated 54
+r1 r2 distance_r tie_shift 0.814069 0.805041 0.986865 0.055704
+accuracy independent, block correlated at r=.34 then .8 0.5852 0.5496 0.7864 0.6772
+blocked RMSE in outcome SDs 0.62699 0.64037
+simulated independent correct 0.34 0.5819 0.5869
+simulated independent correct 0.8 0.7841 0.789
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.4849 3467 5053
+40 70 1 0.1489 3050 3050
+30 30 15 0.0913 3304 15411
+drop5 76
+r1 r2 distance_r tie_shift 0.376421 0.371717 0.998085 0.076003
+accuracy independent, block correlated at r=.34 then .8 0.5389 0.5293 0.6405 0.6068
+blocked RMSE in outcome SDs 0.97800 0.98024
+simulated independent correct 0.34 0.54 0.537
+simulated independent correct 0.8 0.6408 0.638
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+40 70 1 0.38 3050 3050
+40 60 1 0.2199 3644 3644
+30 50 4 0.1586 0 5450
+drop6 75
+r1 r2 distance_r tie_shift 0.379247 0.377922 0.998821 0.027275
+accuracy independent, block correlated at r=.34 then .8 0.5303 0.5219 0.6104 0.5801
+blocked RMSE in outcome SDs 0.97677 0.97739
+simulated independent correct 0.34 0.5269 0.5314
+simulated independent correct 0.8 0.6089 0.6119
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+40 60 1 0.3741 3644 3644
+30 50 4 0.2852 0 5450
+50 60 1 0.1134 3825 3825
+over5k 28
+r1 r2 distance_r tie_shift 0.826180 0.816471 0.997117 0.127878
+accuracy independent, block correlated at r=.34 then .8 0.5289 0.5232 0.6056 0.5851
+blocked RMSE in outcome SDs 0.62105 0.63148
+simulated independent correct 0.34 0.528 0.5312
+simulated independent correct 0.8 0.5996 0.6078
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 1 0.4408 5053 5053
+30 50 2 0.2988 5098 5450
+30 40 4 0.1035 6051 10700
+Levant 81
+r1 r2 distance_r tie_shift 0.389099 0.249351 0.717769 0.186006
+accuracy independent, block correlated at r=.34 then .8 0.8892 0.7339 1.0000 0.9894
+blocked RMSE in outcome SDs 0.96966 1.01514
+simulated independent correct 0.34 0.8919 0.886
+simulated independent correct 0.8 1.0 1.0
+geographic blocks with largest shares of squared contrast, SW corner, n, share, youngest and oldest group means
+30 60 5 0.2909 3467 5053
+30 30 17 0.2098 0 15411
+30 50 4 0.1455 0 5450
