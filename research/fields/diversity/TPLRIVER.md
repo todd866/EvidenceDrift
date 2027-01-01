@@ -36,3 +36,5 @@ If hosts refuse strangers access, aggregate traffic can be high while the journe
 * The [full report](tplriver.txt) includes 0, −28 and −80 m sensitivity cases. The distance at which a family leaves a river changes when we change the price per kilometre. At quarter price the middle screen favours 712 river km and just 24 land km.
 
 Run `sh replay_tplriver.sh` here with curl, uv and elan. [Code](tplriver.py) reuses the [terrain reader](tplshore.py), checks source files and regenerates the figure. [Tests](test_tplriver.py) cover stop counts and drainage ending outside connected water. [Lean](TplRiver.lean) checks only the six-journey threshold with the rounded inputs.
+
+[Compare major rivers, tributaries and shifting Gulf shorelines](TPLTRUNK.md).
