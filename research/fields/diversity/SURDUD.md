@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of sediment ages and archaeological context. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Wadi%20Surdud). Original sample logs and dose measurements would allow a stronger check of the age models.
 
+[How much of the ancient Red Sea coast remains above water?](TIHAMA.md)
+
 **Yes, the sediment dates support activity near 55 ka. They give little leverage on whether the neighbouring tool assemblages represent successive populations.** At Shi’bat Dihya 1 (SD1), people selected stone from local tributaries. The foothills connect Yemen's highlands to the Tihama coastal plain. A group using both environments could leave thousands of flakes beside a stream and little accessible evidence along a now submerged shore. People living entirely inland could leave the same scatter.
 
 [Delagnes and colleagues](https://doi.org/10.1016/j.jhevol.2012.03.008) discuss both the inland evidence and the difficulty of recovering old Red Sea coastlines. Unlike the [proposed late phase at KAM 4](KAMWATER.md), this occupation has sediment measurements on both sides of the tool layer.
