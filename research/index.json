@@ -734,6 +734,16 @@
       "sha256": "1d27e70949165d2185016a17cad12725f5197b2b81cdd0f9eaa0e72f4428db56"
     },
     {
+      "path": "fields/acute-response/COLONCUBE.md",
+      "title": "How much can every two-factor subgroup table miss?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:7847642"
+      ],
+      "sha256": "aab3f387bdffa258b3137158100b33d9eab2bbc9f206fc69a63452e1f6ed04a8"
+    },
+    {
       "path": "fields/acute-response/COLONTIME.md",
       "title": "A colon cancer result that reverses only when the model can recognise the history",
       "review": "open",
