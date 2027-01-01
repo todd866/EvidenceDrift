@@ -2866,6 +2866,23 @@
       "sha256": "127a8819274853fe5a55acdb339fe986bd5612d89a40b223b355a88d3dd1bb65"
     },
     {
+      "path": "fields/acute-response/PARTCHECK.md",
+      "title": "What did the error bars in these cancer tables measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc13078270",
+        "pmc:pmc5266807",
+        "pmc:pmc5527481",
+        "pmc:pmc5601662",
+        "pmc:pmc5603500",
+        "pmc:pmc6497823",
+        "pmc:pmc6817158",
+        "pmc:pmc6817246"
+      ],
+      "sha256": "b2c1b908d181adfa9b9c1857921d470b3836bbd85966c400373f60f01bd3b822"
+    },
+    {
       "path": "fields/acute-response/PATHWAYS.md",
       "title": "What happened to six-month benefit in Pathways to Wellness?",
       "review": "open",
