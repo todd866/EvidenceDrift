@@ -319,6 +319,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When do younger collectors work beside adults?](fields/ecology/HONEYTEAMS.md)
 * [Who can afford to wait for the wind to turn?](fields/ecology/HOSTDAYS.md)
 * [Could you inherit a place to go?](fields/ecology/HOSTS.md)
+* [Who makes a community a generalist?](fields/ecology/HUNTWIDTH.md)
 * [What could a coastal camp do that an inland camp could not?](fields/ecology/INLAND.md)
 * [Did marine fish reach inland Timor alongside the people whose teeth were tested?](fields/ecology/INLANDFISH.md)
 * [Who keeps a coastal skill alive after the last visit?](fields/ecology/INLANDRELAY.md)

@@ -1,0 +1,18 @@
+tables, sites, local ID pairs, bare IDs, distinct positive trip keys
+40 12 197 147 8056
+positive 8058 largest site share 0.8378
+between fraction mean/min/max 0.2379 0.0342 0.5424
+expected random fraction mean 0.0808 | r 0.6355
+site slope 0.1682 excess slope 0.1901 omission 0.0843..0.2056 omit largest 0.1420
+record slope 0.2632 excess slope 0.2258 omission 0.1896..0.2797 omit largest 0.1896
+including recorded zeros 15565 largest site share 0.8905
+between fraction mean/min/max 0.1935 0.0533 0.5740
+expected random fraction mean 0.0636 | r 0.3221
+site slope 0.0411 excess slope 0.0482 omission 0.0006..0.1990 omit largest 0.0356
+record slope 0.1035 excess slope 0.0900 omission 0.0339..0.2744 omit largest 0.0533
+sites with recorded zeros 10
+matched ten r 0.7186 slope 0.2050
+matched ten r 0.3342 slope 0.0440
+all-row mean contributions frequency size covariance product
+0.04834 0.11009 0.02432 0.01074
+negative covariance sites 2
