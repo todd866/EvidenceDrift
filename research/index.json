@@ -5118,6 +5118,14 @@
       "sha256": "19f16886e5a476a2ed74fdd156fb0d6f9cd87070afdf7aa06be19d1571f18dcf"
     },
     {
+      "path": "fields/diversity/CONTACTLAND.md",
+      "title": "Do the Black and Caspian seas distinguish possible contact zones?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "fee29c0e7108e4d03d41e61e767d8fd6e94e7df05e4283bcf2bdceaaa6c0cd27"
+    },
+    {
       "path": "fields/diversity/CONTACTMAP.md",
       "title": "Could one early encounter explain ancestry in Neanderthals thousands of kilometres apart?",
       "review": "open",
@@ -5126,7 +5134,7 @@
         "doi:10.1073/pnas.2534576123",
         "pmc:pmc12885488"
       ],
-      "sha256": "e52d11ec04c886402622969829cfb0368d0d15aaf1de77cda7cf7ea842c12fbe"
+      "sha256": "4e98118c9b485ca233677848d12e10f176ed4c565d7e4ac017b9bc4a4cb48793"
     },
     {
       "path": "fields/diversity/CREST.md",

@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of published estimates and a spherical distance model. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Neanderthal%20contact%20geography).
 
+[What changes when routes go around the inland seas?](CONTACTLAND.md)
+
 **A human population could have contributed ancestry to Neanderthals around 100,000 years ago in Southwest Asia and left a genetic trace in both Croatia and Siberia.** Several other locations work too. At a hypothetical 117,000 years ago, even a rule that favours the least movement gives exactly the same score to all five starting points below. The distance between the later finds determines the score.
 
 This matters for the [Southwest Asian hub hypothesis](OOAHUB.md). A place where populations met, a place where their descendants expanded and a place where technologies accumulated could have had very different histories. An early coastal population could matter through contact even if its own descendants contributed little to the later expansion. Neither tool transmission nor maritime activity is measured here. The [80/20 ancestry fit](COBRAAFIT.md) concerns a much earlier event.
