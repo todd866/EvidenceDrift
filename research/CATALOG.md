@@ -548,6 +548,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can we recover the forehead fracture curves?](fields/face/BROWCURVE.md)
 * [Does a deeper brow contain more bone?](fields/face/BROWDEPTH.md)
 * [Where does stiffening a brow make the most difference?](fields/face/BROWENERGY.md)
+* [Did the same amount of bone stretch at the same time?](fields/face/BROWEXTENT.md)
 * [How much of the brow's support lies outside the strip?](fields/face/BROWFRAME.md)
 * [Can the brow keep less energy yet move more at the rear?](fields/face/BROWFREE.md)
 * [Does a projecting brow still help when the contact surface is smoother?](fields/face/BROWPAD.md)

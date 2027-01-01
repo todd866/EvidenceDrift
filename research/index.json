@@ -5906,6 +5906,17 @@
       "sha256": "69e830a3eec7062a8baddf2b2992b7f4302515d6182aa14454663fd0c03be9b1"
     },
     {
+      "path": "fields/face/BROWEXTENT.md",
+      "title": "Did the same amount of bone stretch at the same time?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:15319125",
+        "pmid:24055886"
+      ],
+      "sha256": "897e6a21711ec46aa0148d299a009605bdddd1d9dcae410d4a89b19db29c6992"
+    },
+    {
       "path": "fields/face/BROWFRAME.md",
       "title": "How much of the brow's support lies outside the strip?",
       "review": "open",
@@ -5995,7 +6006,7 @@
       "sources": [
         "doi:10.1111/brv.12112"
       ],
-      "sha256": "55ae52fcd980a52c0a9cd8cfb26513d2faf26f091be4834ffc8682d83c6f1060"
+      "sha256": "e5e17cae850219c5f3044fa5148d01893ca768bea05766326b056fabc50a9512"
     },
     {
       "path": "fields/face/BROWSINUS.md",
