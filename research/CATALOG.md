@@ -38,6 +38,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which extra count prevents the Berlin comparison from reversing?](fields/acute-response/BERLINTRIPLES.md)
 * [Did an acute remission count enter a long-term depression estimate?](fields/acute-response/BE_TIMING.md)
 * [Whose survival did the fluoxetine study measure?](fields/acute-response/BIHOSPITAL.md)
+* [Can the other patients in a batch change a breast cancer recommendation?](fields/acute-response/BITREPLAY.md)
 * [Did the better forecast pick the better therapy?](fields/acute-response/BOULDERCHOICE.md)
 * [When depression ratings disagree, what happens a year later?](fields/acute-response/BOULDERFOLLOW.md)
 * [Can individual symptoms improve a forecast while the predicted sum stays fixed?](fields/acute-response/BOULDERFORECAST.md)
