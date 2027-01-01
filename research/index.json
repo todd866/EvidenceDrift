@@ -208,6 +208,30 @@
       "sha256": "29e50597585236a19b48c914c5c9565e8a396639eee44ea57cff443e03ecd75d"
     },
     {
+      "path": "fields/acute-response/CHOICE_AUDIT.md",
+      "title": "What did the control group actually receive?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/jclp.22695",
+        "doi:10.1007/s12671-019-01233-4",
+        "doi:10.1016/j.brat.2013.10.007",
+        "doi:10.1016/j.brat.2017.10.005",
+        "doi:10.1016/j.schres.2020.12.008",
+        "doi:10.1080/17522439.2021.1889649",
+        "doi:10.1093/geront/27.3.383",
+        "doi:10.5281/zenodo.7254845",
+        "pmc:pmc4967452",
+        "pmid:14645783",
+        "pmid:1556292",
+        "pmid:28721461",
+        "pmid:31374471",
+        "pmid:32818325",
+        "pmid:38917400"
+      ],
+      "sha256": "167f3513d5d3423e3948af653335f59f3aca8edca49d629e18ccece06ff6a97e"
+    },
+    {
       "path": "fields/acute-response/COACHING.md",
       "title": "How much of the depression benefit of health coaching survives a check of the trial rows?",
       "review": "open",
