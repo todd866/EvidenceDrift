@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted recalculation from printed observations. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Tianyuan%20sulfur). Original elemental measurements and comparable late Pleistocene fish from the same catchment could substantially change this assessment.
 
+[How much hunting can coexist with freshwater food in Crimea?](AASOURCE.md)
+
 **Freshwater foods remain a plausible part of this person's diet. The two fish used to identify that source both fall outside the study's cited fish collagen ranges.** The most secure observation is a difference between the human and the sampled terrestrial animals. We cannot translate that difference into a fish percentage.
 
 This is an important inland comparison for the idea that aquatic resources favoured the development of specialised skills. Rivers and lakes could reward some of the same skills as coasts. Even secure evidence of fish eating would leave open how people acquired food, who shared it and whether the skill travelled with an expanding population.

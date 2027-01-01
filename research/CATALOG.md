@@ -374,6 +374,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/diversity
 
+* [How much hunting can coexist with freshwater food at Buran-Kaya?](fields/diversity/AASOURCE.md)
 * [Which ancestral branch was closer to Neanderthals?](fields/diversity/ARCHAICLINK.md)
 * [How old is an adaptation shared along a coast?](fields/diversity/ARCTICAGES.md)
 * [What changed at Bacho Kiro between 45,000 and 35,000 years ago?](fields/diversity/BACHO.md)
