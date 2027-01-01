@@ -408,6 +408,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When should separate crews compare their work?](fields/ecology/PAIRWINDOW.md)
 * [Which disputes involved physical contact?](fields/ecology/PANCONTACT.md)
 * [Which part of the cave kept the evidence of a journey to the sea?](fields/ecology/PANGA.md)
+* [Does one animal change the picture of conflict?](fields/ecology/PANWEIGHT.md)
 * [Did choosing a generous partner pay?](fields/ecology/PARTNERGAIN.md)
 * [When several camps need the same partner](fields/ecology/PARTNERS.md)
 * [Who gets to watch the pilot?](fields/ecology/PILOTS.md)

@@ -4384,7 +4384,7 @@
         "doi:10.34894/c7vbhl",
         "pmc:pmc12978231"
       ],
-      "sha256": "e6d3e062836ff2712aa578e9514a43678a7173c5a79f32bdcef67286e0038839"
+      "sha256": "e5b1718e7e4ecbdfb7a5f67a2b8a97cc87abc059447fe431708dbae1203cd6bc"
     },
     {
       "path": "fields/ecology/PANGA.md",
@@ -4397,6 +4397,17 @@
         "doi:10.1371/journal.pone.0256761.s005"
       ],
       "sha256": "bfc526c4554dac57317d1cb06a993e649607c55790ffbc2002225beb2f22a2ba"
+    },
+    {
+      "path": "fields/ecology/PANWEIGHT.md",
+      "title": "Does one animal change the picture of conflict?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.34894/c7vbhl",
+        "pmc:pmc12978231"
+      ],
+      "sha256": "a0eb2820a42bf5f1eba617b578fc1631d2fda522f4e035e996e0ef3cb76a64c0"
     },
     {
       "path": "fields/ecology/PARTNERGAIN.md",

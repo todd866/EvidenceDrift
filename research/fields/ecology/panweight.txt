@@ -1,0 +1,44 @@
+bonobo age > 0 animals 46
+minimum acts each way, pairs, raw, common, equal, harmonic (pp)
+1 38 -16.033 -9.425 0.136 -7.170
+2 17 -12.275 -7.139 6.646 -6.906
+3 16 -12.739 -7.539 4.978 -7.378
+5 12 -12.264 -9.157 -1.001 -9.755
+raw omit animal min max pp, positive -18.634 -12.318 0
+common omit animal min max pp, positive -13.334 -2.335 0
+equal omit animal min max pp, positive -4.138 3.263 23
+harmonic omit animal min max pp, positive -11.390 2.537 2
+female contacts actual, expected, absolute tail 129 137.522 0.09263
+chimp age > 0 animals 63
+minimum acts each way, pairs, raw, common, equal, harmonic (pp)
+1 56 -13.241 -8.591 1.114 -10.819
+2 26 -18.886 -16.426 -7.127 -17.259
+3 13 -14.852 -18.195 -0.647 -17.939
+5 3 -28.205 -27.946 6.086 -31.298
+raw omit animal min max pp, positive -18.790 -3.144 0
+common omit animal min max pp, positive -14.774 2.356 2
+equal omit animal min max pp, positive -2.085 4.008 51
+harmonic omit animal min max pp, positive -18.766 3.125 2
+female contacts actual, expected, absolute tail 66 74.996 0.04590
+bonobo age > 12 animals 28
+minimum acts each way, pairs, raw, common, equal, harmonic (pp)
+1 21 -15.348 5.493 0.836 9.693
+2 8 -3.302 11.154 12.299 14.970
+3 7 -4.137 10.410 9.294 14.294
+5 6 5.975 14.732 12.890 16.591
+raw omit animal min max pp, positive -20.389 -5.867 0
+common omit animal min max pp, positive -0.827 9.409 27
+equal omit animal min max pp, positive -4.122 6.834 16
+harmonic omit animal min max pp, positive 2.683 14.405 28
+female contacts actual, expected, absolute tail 34 29.796 0.16312
+chimp age > 12 animals 55
+minimum acts each way, pairs, raw, common, equal, harmonic (pp)
+1 47 -15.841 -11.165 -2.857 -13.945
+2 23 -19.216 -16.997 -7.694 -18.360
+3 11 -14.470 -18.090 2.720 -17.889
+5 3 -28.205 -27.946 6.086 -31.298
+raw omit animal min max pp, positive -22.214 -5.536 0
+common omit animal min max pp, positive -18.417 0.195 1
+equal omit animal min max pp, positive -6.687 0.358 2
+harmonic omit animal min max pp, positive -23.898 1.127 2
+female contacts actual, expected, absolute tail 60 70.230 0.01167
