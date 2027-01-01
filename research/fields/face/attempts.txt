@@ -1,0 +1,45 @@
+full 683 236 130 4
+archived 683 0.13508 0.04108
+ratio zero filled 683 0.04380 0.01450
+any attempt 683 0.02743 0.02216
+ratio conditional 447 0.04196 0.01693
+reduced 683 236 130 4
+archived 683 0.12775 0.04012
+ratio zero filled 683 0.04184 0.01420
+any attempt 683 0.02238 0.02165
+ratio conditional 447 0.04404 0.01657
+both face measurements all four, plus focal pct, both full
+1365 836 683
+actors, fights, any attempt, both attempt, total attempts, pct mismatch >1pp
+368 683 910 300 4046 9
+OLS association in points or counts and dyadic SE, focal / reverse / pooled / focal minus reverse
+manbrow try 2.87 2.03 1.30 1.79 2.16 1.52 1.57 2.35
+manbrow attempts per bout 0.13 0.20 0.19 0.17 0.16 0.16 -0.06 0.19
+manbrow attempts if any 0.00 0.19 0.15 0.17 0.07 0.16 -0.15 0.21
+manbrow zero 4.39 1.19 1.43 1.00 2.82 0.76 2.96 1.47
+manbrow conditional 4.19 1.32 1.66 0.95 2.78 0.83 2.53 1.49
+manbrow per attempt 0.90 1.24 1.10 0.77 1.10 0.66 -0.20 1.47
+manlid try 0.77 2.32 -1.20 2.38 -0.23 1.87 1.96 2.97
+manlid attempts per bout -0.11 0.20 -0.07 0.17 -0.09 0.16 -0.04 0.19
+manlid attempts if any -0.20 0.21 0.01 0.21 -0.12 0.17 -0.21 0.25
+manlid zero 2.78 1.37 -0.97 1.25 0.86 0.93 3.75 1.86
+manlid conditional 3.33 1.62 -0.19 1.44 1.52 1.15 3.52 2.09
+manlid per attempt 1.09 1.34 0.42 1.32 0.76 0.87 0.67 2.08
+FWHRbrow try 2.92 2.45 -0.18 2.27 1.57 1.79 3.11 3.15
+FWHRbrow attempts per bout 0.03 0.21 0.27 0.20 0.17 0.17 -0.23 0.23
+FWHRbrow attempts if any -0.12 0.23 0.38 0.21 0.13 0.19 -0.50 0.24
+FWHRbrow zero 3.70 1.49 -0.51 1.26 1.67 0.94 4.22 2.08
+FWHRbrow conditional 3.94 1.80 -0.32 1.35 1.78 1.14 4.27 2.35
+FWHRbrow per attempt 2.30 1.36 -0.15 1.43 1.00 0.86 2.44 2.25
+FWHRlid try 2.16 2.39 -1.45 2.37 0.53 1.91 3.61 2.99
+FWHRlid attempts per bout -0.02 0.21 0.22 0.20 0.11 0.17 -0.25 0.21
+FWHRlid attempts if any -0.15 0.23 0.43 0.23 0.12 0.20 -0.58 0.24
+FWHRlid zero 3.14 1.41 -1.94 1.14 0.72 0.94 5.08 1.84
+FWHRlid conditional 3.56 1.76 -1.55 1.38 1.07 1.27 5.11 2.16
+FWHRlid per attempt 2.32 1.27 -0.78 1.40 0.81 0.86 3.10 2.13
+Random sides, 5000 reassignments, zero-filled count ratio, 2.5/50/97.5 percentiles
+manbrow 1.05 2.84 4.58
+manlid -1.05 0.90 2.80
+FWHRbrow -0.29 1.71 3.70
+FWHRlid -1.22 0.75 2.73
+all positive, all at least archived assignment 3616 15
