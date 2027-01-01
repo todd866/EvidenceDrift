@@ -2441,6 +2441,16 @@
       "sha256": "0158085d2061f53e3c1db689b1a8fa400c31fa18451eb8ce1f73bedfc13aef11"
     },
     {
+      "path": "fields/acute-response/RETURNSTRATA.md",
+      "title": "Whose final symptom scores were available?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:12622301"
+      ],
+      "sha256": "51980e4e91e169fe2493a242f491030ae3c4f83fd6e385d8565155294a3654ed"
+    },
+    {
       "path": "fields/acute-response/REVIEW_SCAN.md",
       "title": "How did a diet intervention reach nearly five standard deviations?",
       "review": "open",
