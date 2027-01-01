@@ -4539,6 +4539,14 @@
       "sha256": "2ce7824ae0ad31e5a8dfadee780c7a9179055b6fafa19f6a3662f40673279659"
     },
     {
+      "path": "fields/face/BROWCURVE.md",
+      "title": "Can we recover the forehead fracture curves?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "9b9803d06c487b277e1d28dc48e55e97ce4675b73db70f2cb41fb3ea6001605f"
+    },
+    {
       "path": "fields/face/BROWDEPTH.md",
       "title": "Does a deeper brow contain more bone?",
       "review": "open",

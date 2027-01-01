@@ -429,6 +429,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who gets to fight again in a maritime polity?](fields/face/BOUTS.md)
 * [Can the rest of the face predict the fossil brow?](fields/face/BRIDGE.md)
 * [How hard does a bite load the brow?](fields/face/BROWBITE.md)
+* [Can we recover the forehead fracture curves?](fields/face/BROWCURVE.md)
 * [Does a deeper brow contain more bone?](fields/face/BROWDEPTH.md)
 * [Where does stiffening a brow make the most difference?](fields/face/BROWENERGY.md)
 * [How much of the brow's support lies outside the strip?](fields/face/BROWFRAME.md)
