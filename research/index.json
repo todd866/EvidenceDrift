@@ -3089,6 +3089,24 @@
       "sha256": "42c84b84de3361ebf82bece4e93345e9b360dfeaf537c2dab30231f19ab8e6a0"
     },
     {
+      "path": "fields/acute-response/TRIALFLOW.md",
+      "title": "How many women entered the trial behind both prevention claims?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.psychres.2013.08.017",
+        "pmc:pmc10070803",
+        "pmc:pmc13429777",
+        "pmc:pmc4280053",
+        "pmc:pmc6424603",
+        "pmc:pmc6494576",
+        "pmc:pmc9169489",
+        "pmid:23993464",
+        "pmid:42528340"
+      ],
+      "sha256": "55b0516bc45dea7df0a5cca9e141b95854012f462ae06a75bd2e9c134e119c64"
+    },
+    {
       "path": "fields/acute-response/TRIALPHASE.md",
       "title": "How did 388 people get analysed in a phase that enrolled 129?",
       "review": "open",
