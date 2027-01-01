@@ -2098,6 +2098,16 @@
       "sha256": "fa34c156ae7f9f6536e113380a02a01a76e4f3c9126ec5a28e958c0d352aae56"
     },
     {
+      "path": "fields/diversity/BAJOLINKS.md",
+      "title": "Which communities were connected by sea?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5567155"
+      ],
+      "sha256": "b40c422e8986e43d9102d3ce7f4f5dedc2dd20c5f1effad768fb869888e10f8d"
+    },
+    {
       "path": "fields/diversity/BAYDIET.md",
       "title": "Did fishing change when pots appeared in Babitonga Bay?",
       "review": "open",
