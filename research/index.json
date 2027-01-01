@@ -3742,6 +3742,17 @@
       "sha256": "cb595f9f7a3494eada58cb33e1ba391f7c2af344ad79dad5b861bca5a7089e32"
     },
     {
+      "path": "fields/acute-response/SAETERMS.md",
+      "title": "Which group had more people with multiple serious adverse-event terms?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct04246177",
+        "nct:nct05288166"
+      ],
+      "sha256": "ce156ea4be8b0806d25fb34911e626fd59471e9ac4b1f40553d4dad10d74b7d9"
+    },
+    {
       "path": "fields/acute-response/SAFETYARMS.md",
       "title": "Who actually received sham stimulation?",
       "review": "open",
