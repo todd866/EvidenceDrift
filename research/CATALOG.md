@@ -310,6 +310,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which shells travelled inland?](fields/ecology/CARRIED.md)
 * [When does it help to change partners?](fields/ecology/CATCHTIMING.md)
 * [When the shore moved, which part of the cave did people use?](fields/ecology/CAVEFLOOR.md)
+* [How safe was a cave on the Atlantic shore?](fields/ecology/CAVEUSE.md)
 * [Did people pass up stone close to home?](fields/ecology/CENTROIDS.md)
 * [Which families shared the channel?](fields/ecology/CHANNELS.md)
 * [What came back when a coastal community rebuilt?](fields/ecology/CHENEGA.md)
