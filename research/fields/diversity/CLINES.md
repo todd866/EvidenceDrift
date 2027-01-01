@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted check of aggregate table counts and a mathematical example. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Population%20structure%20and%20labels).
 
+[How much does a geographic barrier add to a gradual change?](GRADIENTS.md)
+
 [What does 92% label agreement tell us about one allele?](LABELSHIFT.md)
 
 **Yes. A label can carry considerable information about ancestry in one sample and still be a poor description of how human variation is organised worldwide.** The historical question is how the association arose and where it stops working.

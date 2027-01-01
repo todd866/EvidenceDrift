@@ -5202,7 +5202,7 @@
         "pmc:pmc3769933",
         "pmc:pmc4289685"
       ],
-      "sha256": "9ac9fd95e21d2ec6b8e725894a2b484f46a30c76feff18603ba41e4bc5686977"
+      "sha256": "ed5f6b5414db593997d4dddace7e1314723493de269faf3ca1c86be761e048f5"
     },
     {
       "path": "fields/diversity/COBRAAFIT.md",
@@ -5291,6 +5291,18 @@
         "pmc:pmc6592271"
       ],
       "sha256": "5b6aa1604527558daf9bbd21dc10bc684ec36943a2c124635635355327bc489a"
+    },
+    {
+      "path": "fields/diversity/GRADIENTS.md",
+      "title": "Which inference survives when population boundaries are fuzzy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1101/gr.2529604",
+        "doi:10.1371/journal.pgen.0010070",
+        "pmc:pmc11291859"
+      ],
+      "sha256": "e3db65b858a55a967d9f25405644ad0bf7f9cf2ac7066f02d6c9980ba1eec754"
     },
     {
       "path": "fields/diversity/GULFMARGIN.md",
