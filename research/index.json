@@ -4911,6 +4911,16 @@
       "sha256": "9493607115b1e756aaec45033cc9c244a2799296e9de3f4724a9877c784f6f99"
     },
     {
+      "path": "fields/acute-response/VOTEBUDGET.md",
+      "title": "Which exams did readers pick when the votes looked the same?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc13035470"
+      ],
+      "sha256": "f6901939199bd98a3d0aaca94acedb36314635ea5f0a165efcc4720736a16627"
+    },
+    {
       "path": "fields/acute-response/WAN_PATH.md",
       "title": "How eight rows became eight randomized trials",
       "review": "open",
