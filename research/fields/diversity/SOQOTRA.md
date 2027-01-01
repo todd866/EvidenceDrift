@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted reanalysis of published chronology and pairwise statistics. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Soqotra%20chronology). Clarification of the numeric dates in Supplementary Data 2 would help future users.
 
+[What does the small Indian ancestry estimate tell us about trade?](SOQTRADE.md)
+
 **One person provides the late endpoint.** Of 27 people in the main ancestry group, 16 have direct dates. Fifteen have mean dates between 668 and 1168 CE. The sixteenth has a mean date of 1762 CE. Every directly dated comparison in that group spanning more than 500 years by the means depends on this person.
 
 [The Soqotra study](https://doi.org/10.1038/s41559-024-02322-x) describes a comparatively stable gene pool over roughly a millennium despite maritime trade. Its strongest evidence concerns shared ancestry among people buried on the island. How often visitors joined resident families is harder to recover. The foreign inscriptions the paper discusses at Hoq cave date from the second century BCE to the sixth century CE. Even the earliest reported direct interval starts in 641 CE. The cemetery sample cannot measure how many of those visitors stayed, had children, or taught navigation and commerce.
