@@ -4089,6 +4089,17 @@
       "sha256": "19fc666ea67d41f8586fc55780c17eb729241688776c33206018167dda0dfe8a"
     },
     {
+      "path": "fields/diversity/TRACTMASS.md",
+      "title": "How much contact disappears below a DNA length cutoff?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10841429",
+        "pmc:pmc12885488"
+      ],
+      "sha256": "6bdc165b4df75646020d76ecc2355f820a509cacd0f824c02f2e56a81cbde90a"
+    },
+    {
       "path": "fields/diversity/VOYAGES.md",
       "title": "What could a later crossing bring to Sahul?",
       "review": "open",
