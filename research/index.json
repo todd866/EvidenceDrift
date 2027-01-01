@@ -2534,6 +2534,18 @@
       "sha256": "8119c3573911e738acf9ce99b4911bd976bdf81087edb2d669a3784a8aa54b67"
     },
     {
+      "path": "fields/acute-response/MRLN.md",
+      "title": "Who survived without recurrence and could swallow after radiotherapy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1136/bmj-2022-072133",
+        "doi:10.1136/bmj-2025-086050",
+        "doi:10.17632/vvnswtgdz8.1"
+      ],
+      "sha256": "7293a16f6e47090ccb8bb2ad23bd4169d1346cc58cefc6ca31244f9bc9b1feeb"
+    },
+    {
       "path": "fields/acute-response/NEDDPAIR.md",
       "title": "What evidence connects NEDD4 to two cancers and to patient outcomes?",
       "review": "open",
