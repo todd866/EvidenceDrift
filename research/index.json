@@ -5226,7 +5226,7 @@
         "pmc:pmc3769933",
         "pmc:pmc4289685"
       ],
-      "sha256": "9ac9fd95e21d2ec6b8e725894a2b484f46a30c76feff18603ba41e4bc5686977"
+      "sha256": "ed5f6b5414db593997d4dddace7e1314723493de269faf3ca1c86be761e048f5"
     },
     {
       "path": "fields/diversity/COBRAAFIT.md",
@@ -5315,6 +5315,18 @@
         "pmc:pmc6592271"
       ],
       "sha256": "5b6aa1604527558daf9bbd21dc10bc684ec36943a2c124635635355327bc489a"
+    },
+    {
+      "path": "fields/diversity/GRADIENTS.md",
+      "title": "Which inference survives when population boundaries are fuzzy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1101/gr.2529604",
+        "doi:10.1371/journal.pgen.0010070",
+        "pmc:pmc11291859"
+      ],
+      "sha256": "e3db65b858a55a967d9f25405644ad0bf7f9cf2ac7066f02d6c9980ba1eec754"
     },
     {
       "path": "fields/diversity/GULFMARGIN.md",
@@ -6013,7 +6025,7 @@
         "doi:10.1016/j.jhevol.2021.102997",
         "pmc:pmc12229643"
       ],
-      "sha256": "276fe7a1771818837c3a10d2010aded090b2c1d773c36c27ee12059e34686d14"
+      "sha256": "82468dbcba59e8035af236882949f1591e43127c45ff9ed798f164d6b5cb2d3b"
     },
     {
       "path": "fields/diversity/SAHULCALENDAR.md",
@@ -6205,6 +6217,14 @@
         "pmid:31450172"
       ],
       "sha256": "0290a8c77bcc1f86d1027d39ca223cd66f275d7fb7bffcb8cb32ae0cb1dd93d7"
+    },
+    {
+      "path": "fields/diversity/TRACKSHORE.md",
+      "title": "How close were three Neanderthal track sites to the sea?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "4c4f9f358264a1b6eb629e4d56ba1ea73d933f3f6f35c9b4a82c994557ec4ec4"
     },
     {
       "path": "fields/diversity/TRACTMASS.md",
