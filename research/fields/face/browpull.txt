@@ -1,0 +1,30 @@
+max original discrepancy 0.310
+per side N 559.15 689.38
+original peak brow site 1 ratio and +/-1 envelope 0.2356 0.2319 0.2393
+same side ratios 0.2151 0.1914
+beam peak brow site 3 ratio and +/-1 envelope 0.2351 0.2311 0.2391
+same side ratios 0.2195 0.2166
+plusPT peak brow site 3 ratio and +/-1 envelope 0.2458 0.2421 0.2496
+same side ratios 0.2327 0.2181
+min peak lead 3.903
+largest PT/base upper ratio +/-1 and force ratio 1.2188 1.2329
+below original and below beam 6 4
+site changePT_pct perForceChange_pct methodRange sevenRange
+1 18.14 -4.18 19.50 41
+2 13.91 -7.61 9.41 36
+3 12.34 -8.88 8.95 33
+4 7.44 -12.86 26.62 112
+5 11.58 -9.50 57.13 116
+6 0.79 -18.25 2.52 81
+7 0.74 -18.29 53.92 77
+8 6.35 -13.74 83.29 129
+9 -4.65 -22.66 52.08 39
+10 -1.42 -20.04 21.11 53
+11 4.10 -15.57 8.72 46
+12 16.45 -5.55 154.64 559
+13 -16.00 -31.87 37.86 41
+14 -7.86 -25.26 73.88 44
+seven original ratio range 0.1603 0.3527
+site 1 other six outside three-method interval 4
+site 2 other six outside three-method interval 5
+site 3 other six outside three-method interval 5
