@@ -3999,7 +3999,7 @@
         "doi:10.25921/rd66-5820",
         "pmid:33429259"
       ],
-      "sha256": "1f47c0309985d4033eb4078f94fe8015ef82849e981608ba4d1fdfe9d3c4277e"
+      "sha256": "c9d1b5f03552a1fae902b7610404912e5ebd62cba1395efa5af8805cfa10fbbd"
     },
     {
       "path": "fields/diversity/CAPEMERGER.md",
@@ -4120,6 +4120,16 @@
         "pmc:pmc11670103"
       ],
       "sha256": "50afad450351c0c0e0bb782840808b0dee2eb37b3790f02bea01906c405e4163"
+    },
+    {
+      "path": "fields/diversity/KAMWATER.md",
+      "title": "How firmly can we put people at an Arabian lake 55,000 years ago?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:22766480"
+      ],
+      "sha256": "9ed16d3df095f342648eca20add7ac33ec5c593805e4071ec712e87d15b9ddae"
     },
     {
       "path": "fields/diversity/KIDNEY.md",
