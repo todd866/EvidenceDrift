@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of published time distributions and geographic scenarios. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Ranis%20timing). Independent estimates of long-run displacement along this corridor would substantially improve the comparison.
 
+[How do the Siberian genome and bone dates compare?](USTDATE.md)
+
 A group living near the Gulf could have contributed technology and people to a much wider network long before some descendants reached central Europe. A stronger claim places almost all the shared Neanderthal contact there too, followed by departure for Europe. **The second claim has a time constraint that the first escapes.**
 
 For a roughly 4,550 km route to the Ranis region, starting the journey at the average time of contact requires 56–58 km of net advance per generation. But under the two joint fits in the Ranis supplement, **57–59% of modelled gene flow still lies ahead** for a group departing 80 generations before the sample. Waiting until 90% has happened leaves just 25–29 generations and raises the required pace to 156–185 km per generation. No measured speed limit enters this comparison.

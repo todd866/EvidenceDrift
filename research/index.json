@@ -4703,7 +4703,7 @@
         "doi:10.1017/rdc.2020.41",
         "pmc:pmc8237571"
       ],
-      "sha256": "679f3ae95dac78e503e077639ba51c87bb848dc36a5f3a7465c567ea58595c72"
+      "sha256": "56d06698448032d87f424a4ac5fc50bb44870d4772b65925b986291e68e43f54"
     },
     {
       "path": "fields/diversity/NILEFLOW.md",
@@ -4845,7 +4845,7 @@
         "pmc:pmc11839475",
         "pmc:pmc8557420"
       ],
-      "sha256": "d465c97ed34ef81631bc301035aa3fec45a2b45992abfd1e1a716c2249572715"
+      "sha256": "05231caa6814e184e0ce1d6832b402b44056bc6f763c4c540f846bf06fee3cbf"
     },
     {
       "path": "fields/diversity/README.md",
@@ -5080,6 +5080,18 @@
         "doi:10.1016/j.xgen.2024.100507"
       ],
       "sha256": "e3f00136fe128531b161224609e4f7b30aa40413bc6985d33d39551b8dceb315"
+    },
+    {
+      "path": "fields/diversity/USTDATE.md",
+      "title": "Which clock puts Ust’-Ishim on the expansion map?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/nature13810",
+        "doi:10.1186/2050-7445-1-24",
+        "pmc:pmc11839475"
+      ],
+      "sha256": "8423aaf19168585ce1484486c3c28e8284bf5dc614d5e9e01d74574185cb4d9c"
     },
     {
       "path": "fields/diversity/VOYAGES.md",

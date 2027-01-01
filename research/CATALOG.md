@@ -451,6 +451,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much contact disappears below a DNA length cutoff?](fields/diversity/TRACTMASS.md)
 * [How strong is the freshwater evidence at Tianyuan?](fields/diversity/TYFISH.md)
 * [Did Bahrain's population change with its rulers?](fields/diversity/TYLOS.md)
+* [Which clock puts Ust’-Ishim on the expansion map?](fields/diversity/USTDATE.md)
 * [What could a later crossing bring to Sahul?](fields/diversity/VOYAGES.md)
 * [How much of the first voyage can present-day DNA recover?](fields/diversity/WALLACEA.md)
 * [How much of a food network can disappear from view?](fields/diversity/WHALEREACH.md)

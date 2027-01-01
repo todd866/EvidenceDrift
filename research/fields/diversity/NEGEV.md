@@ -2,6 +2,8 @@
 
 > **Working analysis · open for review.** [Corrections welcome](https://github.com/todd866/LeanScience/issues/new?title=Boker%20Tachtit%20dates). AI-assisted recalibration of published measurements. The association between charcoal and the start of tool production matters more here than another decimal place in a date.
 
+[How do the Siberian genome and bone dates compare?](USTDATE.md)
+
 **The answer changes within one archaeological layer.** Two charcoal samples from the base would allow a substantial head start over the oldest dated Bacho Kiro person in our comparison. The charcoal found among the tools usually comes too late even before allowing time for travel. The first question is which event each piece of charcoal dates.
 
 [Vallini and colleagues, supplement p. 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC9021735.1/evac045_supplementary_data.pdf#page=2) list Boker Tachtit layer 4 in the Negev among Levantine sites preceding an expansion. Their regional hypothesis does not require departure from this campsite. We ask how well this particular example establishes the sequence.
