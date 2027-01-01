@@ -4323,6 +4323,16 @@
       "sha256": "aa7b425fb4b94b1c5b9daeff9cf7f178fab93fce4a0689c91f6d5f4e297a518c"
     },
     {
+      "path": "fields/face/FRONTALBLOCK.md",
+      "title": "How many frontal signals can one genomic region contain?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12776260"
+      ],
+      "sha256": "3cb917f212959fa5ea650e54f4edbe1312eb8c9632acc2a8e9e983f7b29881cd"
+    },
+    {
       "path": "fields/face/GRAPPLING.md",
       "title": "Does a higher win rate mean a face can take a blow?",
       "review": "open",
