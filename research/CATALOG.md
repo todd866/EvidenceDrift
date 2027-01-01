@@ -75,6 +75,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which Helsinki patients support the return-to-work review?](fields/acute-response/HELSINKI.md)
 * [How did one fewer positive questionnaire per 11 become one depression case per 25?](fields/acute-response/HK_POST.md)
 * [Who reached psychiatric care after a positive depression screen?](fields/acute-response/HK_ROUTE.md)
+* [Forty withdrawals, two different allocations](fields/acute-response/HMAT_EXITS.md)
 * [What counted as remission in the Pakistan depression trial?](fields/acute-response/HUS_VERSIONS.md)
 * [What counts as a successful return to work?](fields/acute-response/IBBIS.md)
 * [Could both Italian tables describe the same patient scores?](fields/acute-response/ITALY_MOMENTS.md)

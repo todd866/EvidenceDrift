@@ -845,6 +845,16 @@
       "sha256": "50c79da08a462fbbfc5257e22b77ce9b340f3bc0151fb3532e10f0cbe46e4ac9"
     },
     {
+      "path": "fields/acute-response/HMAT_EXITS.md",
+      "title": "Forty withdrawals, two different allocations",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2"
+      ],
+      "sha256": "53bb13f1c5aa54c9a0caf9c506560f254dc4c4e28d540e1953c6e1cdd3ea863a"
+    },
+    {
       "path": "fields/acute-response/HUS_VERSIONS.md",
       "title": "What counted as remission in the Pakistan depression trial?",
       "review": "open",
