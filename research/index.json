@@ -145,6 +145,16 @@
       "sha256": "73876fda95fc0ec8223ad4ac1473b51fcd26df1cf00770176cd2e3143652953d"
     },
     {
+      "path": "fields/acute-response/B1_JOINT.md",
+      "title": "One placebo arm changes how much the trials appear to disagree",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:2695129"
+      ],
+      "sha256": "6b3402002b9681469ed18dacefec5e152a8440c437d6c80f75424cb2b6b63354"
+    },
+    {
       "path": "fields/acute-response/BASKET_ED.md",
       "title": "Which emergency visits went into the review?",
       "review": "open",
