@@ -1313,6 +1313,22 @@
       "sha256": "fe0d5e7a9b5a84fc4ef58a2369c566ddf3d3bc52c9ada3da8df4fb3968172581"
     },
     {
+      "path": "fields/acute-response/MIRROROR.md",
+      "title": "Does it matter which antidepressant gets the review?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4158430",
+        "pmc:pmc4163971",
+        "pmc:pmc4164382",
+        "pmc:pmc4164845",
+        "pmc:pmc4169791",
+        "pmc:pmc4171125",
+        "pmc:pmc4204633"
+      ],
+      "sha256": "d0d1415f04f8779299ed5a20fd3c538e41b0e8d492d6ed4c50c2374e336d92df"
+    },
+    {
       "path": "fields/acute-response/MI_LEAF.md",
       "title": "Can the network explain the motivational interviewing estimate?",
       "review": "open",

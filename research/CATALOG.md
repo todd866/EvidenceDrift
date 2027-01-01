@@ -116,6 +116,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did the combination arm actually add?](fields/acute-response/MED_CONTRAST.md)
 * [Which patients determine the drug ranking?](fields/acute-response/METHODS.md)
 * [Who counted as treated in MIND-IT?](fields/acute-response/MIND_CARE.md)
+* [Does it matter which antidepressant gets the review?](fields/acute-response/MIRROROR.md)
 * [Can the network explain the motivational interviewing estimate?](fields/acute-response/MI_LEAF.md)
 * [Which group was in the numerator?](fields/acute-response/MI_ORDER.md)
 * [How many trials supplied the eight depression estimates?](fields/acute-response/MI_UNITS.md)
