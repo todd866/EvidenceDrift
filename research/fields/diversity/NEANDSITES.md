@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of three archived matrices. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Bacho%20Kiro%20segment%20correlations). More genomes from the interval between these occupations would help distinguish local continuity from changes in who used the cave.
 
+[How far did the stone at Bacho Kiro travel?](BACHOFLINT.md)
+
 **All three early people from Bacho Kiro show greater similarity to the eastern comparison groups in where they carry Neanderthal DNA. The later person shows greater similarity to the western groups.** The same reversal appears in broader allele sharing. At this site, a change in the distribution of Neanderthal ancestry can travel with a change in human population history. It would be premature to infer a new local encounter with Neanderthals from that change alone.
 
 [Hajdinjak et al.](https://doi.org/10.1038/s41586-021-03335-3) place the early individuals around 46,000–43,000 years ago and the later individual around 35,000 years ago. Our [earlier analysis](BACHO.md) compared their relationships to Tianyuan in China and Kostenki in Russia. Here we use [Iasi et al.'s archived preprint workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC11118355.1/media-2.xlsx), including all 169 labels shared by Tables S7, S9 and S10. The final journal workbook remains unverified.
