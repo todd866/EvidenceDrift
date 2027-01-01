@@ -2837,7 +2837,7 @@
         "doi:10.1371/journal.pone.0234924.s001",
         "doi:10.1371/journal.pone.0234924.t001"
       ],
-      "sha256": "537ce28acd8dc5ee83dda1b4c26f6642661ca126ddd467b8a1898b261617690f"
+      "sha256": "113615e0e2079b8f54c6d4538682cfa8b60e72e31b5f6e7acbeeffdab22fe735"
     },
     {
       "path": "fields/ecology/QUADRATES.md",
@@ -3063,6 +3063,16 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "c7ec778af1e6369962a03d07e5577ec7ff2117d35f8465527ee8d33372a0a824"
+    },
+    {
+      "path": "fields/ecology/TERRACE.md",
+      "title": "Did the people who brought shells inland bury their dead with them?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:19285591"
+      ],
+      "sha256": "59e0bb461721ecddcc015934e3f63e41dea8946e31af2cae21f81035ce767ea5"
     },
     {
       "path": "fields/ecology/TIDES.md",
