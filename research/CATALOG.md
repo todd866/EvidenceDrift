@@ -387,6 +387,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does 20 mg improve functioning more than 10 mg?](fields/acute-response/VORT_POOL.md)
 * [How eight rows became eight randomized trials](fields/acute-response/WAN_PATH.md)
 * [Did 68 people leave the WRAP trial?](fields/acute-response/WRAP_EXIT.md)
+* [Can a plasma test detect 99% of gastric cancers at the stated cutoff?](fields/acute-response/ZHAOCUT.md)
 
 ## fields/aidme
 
