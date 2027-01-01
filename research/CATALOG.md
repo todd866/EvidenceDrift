@@ -37,6 +37,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Whose costs fell?](fields/acute-response/BREX_COST.md)
 * [Did patients function better at work?](fields/acute-response/BREX_DOMAINS.md)
 * [One trial under two names in the antidepressant network](fields/acute-response/C1763.md)
+* [What does the long-term odds ratio measure?](fields/acute-response/CAPCLOCK.md)
 * [Does the binge-drinking result survive missing follow-up?](fields/acute-response/CAPDRINK.md)
 * [How much of the tobacco result measured smoking?](fields/acute-response/CAPMIX.md)
 * [Can every visit favor therapy while persistent improvement favors control?](fields/acute-response/CARE_PATHS.md)
