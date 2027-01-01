@@ -481,6 +481,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much continuity can we trace along the Nile?](fields/diversity/NILETIME.md)
 * [How much movement could Oakhurst’s genetic continuity conceal?](fields/diversity/OAKFLOW.md)
 * [Could a Southwest Asian hub have shaped the Out of Africa signal?](fields/diversity/OOAHUB.md)
+* [Marine ornaments and inland ancestry at Ostuni](fields/diversity/OSTUNI.md)
 * [How much of an old coastal contrast must survive recent mixing?](fields/diversity/PAIRED.md)
 * [Does a second settlement still help when crossings cost lives?](fields/diversity/PASSAGE.md)
 * [Can the released ancestry decoder find an archaic affinity without two modern stems?](fields/diversity/PATHCONTROL.md)

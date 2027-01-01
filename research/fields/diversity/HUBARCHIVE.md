@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted comparison of two public metadata releases and published genetic statistics. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Older%20coastal%20genomes). A verified copy of the exact v50.0 annotation file would help establish membership at the original study date.
 
+[Marine ornaments and inland ancestry at Ostuni](OSTUNI.md)
+
 **An older near-shore genome with strong inland genetic connections was already published in 2016.** Ostuni1 in southern Italy dates to about 27,600 years ago. Its location falls roughly 25 km from the modelled shore. It predates the 2021 release used as a starting point by [Vallini and colleagues](https://doi.org/10.1038/s41467-024-46161-7). The [hub workbook](HUBCOAST.md) has no group older than 20,000 years within 200 km of our reconstructed shores.
 
 Publication establishes that this evidence existed. We could not retrieve the exact v50.0 archive from the original host. We cannot confirm membership in that version or why a particular genome was absent from the workbook. The authors also drew on data outside that release.

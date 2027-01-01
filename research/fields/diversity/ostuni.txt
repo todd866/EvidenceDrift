@@ -1,0 +1,27 @@
+BP young to old. Signed separations in years.
+Baills-Coppola O1 (27432, 27809) O1-US9 (261, 1310)
+Outer shelter US9, US4A top (26499, 27171) (11248, 11702)
+Fu O1 (27430, 27810) O2 (28640, 29310) O2-O1 (830, 1880) O1-US9 (259, 1311) O2-top (16938, 18062)
+AADR O1 (27376, 27810) O2 (28787, 29496) O2-O1 (977, 2120) O1-US9 (205, 1311) O2-top (17085, 18248)
+CP outer O1 (27916, 28566) O2 (29466, 30204) O2-O1 (900, 2288) O1-US9 (745, 2067) O2-top (17764, 18956)
+Baills-Coppola reported head, right, left, sum 700 20 41 761
+Coppola-Pellegrino head >600, right forearm + wrist 43 left approx 41
+O1 (Baills) minus left lower label (-857, 80)
+O1 (Baills) minus US4A top Fig 1B (15790, 16561)
+Tables 1 and 2 combined {'us4a/base': 13, 'us4a/sommet': 1, 'us6': 1, 'sans contexte': 13, 'us6a': 5, 'us9': 1}
+Exterior shell lengths n mean sd (sample), mm 17 10.235 1.459
+sans contexte {'perforée': 4}
+us4a/base {'perforée': 5, 'intacte': 2, 'brisée': 1}
+us4a/sommet {'perforée': 1}
+us6 {'brisée': 1}
+us6a {'perforée': 1, 'brisée': 1}
+us9 {'perforée': 1}
+Archive point 40.72797 17.57861 modern km 6.93
+O 1 age envelope 27376 28566
+level m, km, nearest lat lon -95.793 17.128 40.848 17.706
+level m, km, nearest lat lon -116.364 24.201 40.91 17.735
+level m, km, nearest lat lon -129.364 28.916 40.985 17.627
+O 2 age envelope 28640 30204
+level m, km, nearest lat lon -90.028 16.284 40.848 17.69
+level m, km, nearest lat lon -110.978 22.64 40.923 17.656
+level m, km, nearest lat lon -124.485 27.26 40.969 17.64
