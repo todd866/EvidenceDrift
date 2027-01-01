@@ -5042,6 +5042,16 @@
       "sha256": "04ad95bafcd8bd7b31c347b6f2c83c8d996b4b76ad1e2ca32ce3ed4b4e72baf0"
     },
     {
+      "path": "fields/ecology/TOOLFIXED.md",
+      "title": "When the other chimpanzee cannot give a tool back today",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0007416"
+      ],
+      "sha256": "a5942b4638db42291a10cf2c96ad5a6172a39c2c1871ec688cb1f1800ddfec0c"
+    },
+    {
       "path": "fields/ecology/TOOLRANK.md",
       "title": "Who can ask for a tool, and who supplies it?",
       "review": "open",
@@ -5050,7 +5060,7 @@
         "doi:10.1371/journal.pone.0007416",
         "pmc:pmc2775966"
       ],
-      "sha256": "a7d34dafa2b4749f182d784207a6c1ce2540ac75a1de5aac10b1e2cd8ddc355e"
+      "sha256": "2424e18856e4977f6e1d41ddef0e911954c5b5933018d5ed2548399b9c3c86ff"
     },
     {
       "path": "fields/ecology/TRANSECT.md",
