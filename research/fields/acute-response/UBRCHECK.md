@@ -8,7 +8,7 @@ A [26 December 2026 post](https://x.com/mathluvr3000/status/2136879835129520233)
 
 ## What counts as resistance?
 
-[Matsuura et al.](https://doi.org/10.1038/onc.2016.336) reported higher UBR5 in resistant tumours. They used a six-month progression-free interval after treatment. [Chowdhury et al., Figure 1 and Table S1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10414761/) also studied pretreatment tumours but contrasted stable or progressive disease within six cycles of platinum/taxane therapy against response without progression within two years. A patient who initially responds and relapses four months after treatment can count as resistant in the first comparison and miss both groups in the second. The latter study cannot settle the cisplatin-specific question.
+[Matsuura et al.](https://doi.org/10.1038/onc.2016.336) reported higher UBR5 in resistant tumours. They used a six-month progression-free interval after treatment. [Chowdhury et al., Figure 1 and Table S1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10414761/) aimed to study pretreatment tumours but [later identified prior treatment in a subset](OVCITATIONS.md). They contrasted stable or progressive disease within six cycles of platinum/taxane therapy against response without progression within two years. A patient who initially responds and relapses four months after treatment can count as resistant in the first comparison and miss both groups in the second. The latter study cannot settle the cisplatin-specific question.
 
 ## What counts as independent?
 

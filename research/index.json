@@ -2558,6 +2558,22 @@
       "sha256": "e37812fb4430d2fa8df83d15d960b4a7b9f7abe8b52e63056513ef0e3640d01a"
     },
     {
+      "path": "fields/acute-response/OVCITATIONS.md",
+      "title": "What did 242 ovarian tumours become in later papers?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/ctm2.70422",
+        "doi:10.1007/s40291-024-00757-3",
+        "doi:10.1016/j.xcrm.2025.102375",
+        "doi:10.1038/s41467-024-50786-z",
+        "doi:10.1038/s41698-025-00808-w",
+        "doi:10.1186/s12014-026-09619-y",
+        "pmc:pmc10414761"
+      ],
+      "sha256": "0747397425da94d15fb00aa7269cbab3f1cf0f05c66490062c66d466aa50f8eb"
+    },
+    {
       "path": "fields/acute-response/OVORDER.md",
       "title": "Why does the same ovarian cancer score yield AUC 0.50 or 0.98?",
       "review": "open",
@@ -3973,7 +3989,7 @@
         "doi:10.1038/onc.2016.336",
         "pmc:pmc10414761"
       ],
-      "sha256": "da0b34e950da8ada780c2c08bd77efc35f8d548d90e6065d12dd7bcac1850f70"
+      "sha256": "48a3495a702a7d20c0f77ea228f8f64499927c52f04eb2a271fb3cd835499385"
     },
     {
       "path": "fields/acute-response/UGANDA_CAPACITY.md",
