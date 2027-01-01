@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of three studies. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Goyet%20affinity). The most useful check would rerun every contrast on matched markers with joint block errors.
 
+[Did burial customs travel with people?](MORTUARY.md)
+
 **The roughly 35,000-year-old Goyet individual in Belgium shares more alleles with Tianyuan in China than Kostenki14 in Russia does.** The direction survives two DNA damage checks. A similar contrast appears with people from the earlier occupation of Bacho Kiro in Bulgaria. Later genetic relationships across Eurasia need not follow simple east–west distances.
 
 This matters because Goyet supplies the largest positive contribution to the eastern adjustment of [our oldest Southwest Asian gradient](HUBADJUST.md). A shared ancestral population contributing to several later groups could produce this pattern without a direct journey from China to Belgium. These comparisons cannot distinguish that history from multiple exchanges, identify a route through the Gulf or measure the proportion of technology that travelled with people.
