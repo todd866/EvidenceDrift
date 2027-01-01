@@ -323,6 +323,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What gets left out of a leave-one-out analysis?](fields/acute-response/SSRIPOOL.md)
 * [Did illness burden improve in every STAR*D nonremitter group?](fields/acute-response/STARBURDEN.md)
 * [What does symptom remission miss in STAR*D?](fields/acute-response/STARCOUNT.md)
+* [How did one ambiguous control become evidence for two cell types?](fields/acute-response/STATCONTROL.md)
 * [How did a rat-cell gel become evidence for simvastatin in human cancer cells?](fields/acute-response/STATGEL.md)
 * [How many responders stayed on treatment?](fields/acute-response/STAY_RESPONSE.md)
 * [What disappeared when two trials became one row?](fields/acute-response/STRATA.md)
