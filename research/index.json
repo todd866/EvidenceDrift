@@ -1132,6 +1132,16 @@
       "sha256": "01f78cb5dec99609b12f74b0796989359dbd080657b415308a9b9c12bc7562f0"
     },
     {
+      "path": "fields/acute-response/LOGMID.md",
+      "title": "Which disagreements reached the NICE depression committee?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:16415699"
+      ],
+      "sha256": "24e629fdabbbda06d76ccbe8dbc4c3b92bfeab3b73a045fa24a3e112396d9f97"
+    },
+    {
       "path": "fields/acute-response/LUNG_SEVEN.md",
       "title": "Can the same depression results favour either treatment in older people?",
       "review": "open",
