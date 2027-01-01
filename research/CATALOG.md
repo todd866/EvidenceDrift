@@ -60,6 +60,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does the same depression questionnaire mean the same thing in both trial arms?](fields/acute-response/EP_TRANSFER.md)
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
 * [Can a six-point difference hide disagreement about a quarter of patients?](fields/acute-response/FIXED.md)
+* [Can 22 controls have more total scatter than all 32?](fields/acute-response/GETWELL.md)
 * [How much does the extraction change the comparison?](fields/acute-response/GRISELDA.md)
 * [How 78% reached a Medicare Advantage policy](fields/acute-response/GUIDED_POLICY.md)
 * [Which studies counted as recent in antidepressant genetic testing?](fields/acute-response/GUIDED_POOL.md)
