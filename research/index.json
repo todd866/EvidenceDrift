@@ -3841,7 +3841,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "8241279970567f6a7a047e3df6096959924241767f3fed3928774ab96d2b66de"
+      "sha256": "b6b648a2425c1fe16f4e4c308b575b39723ce6d7b0f3d6d22009cf7eaee7b8b3"
     },
     {
       "path": "fields/diversity/ARCTICAGES.md",
@@ -4088,6 +4088,14 @@
         "doi:10.1038/s41598-019-42946-9"
       ],
       "sha256": "1e6bb1e4238e1a8470a43bbef599330d44f36bee6d27971961c5194dd5082b9c"
+    },
+    {
+      "path": "fields/diversity/PATHCONTROL.md",
+      "title": "Can the released ancestry decoder find an archaic affinity without two modern stems?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "50f461bb2974b5a90f24dcfb74d265341d04746a3cfc7288946344f354d051fd"
     },
     {
       "path": "fields/diversity/PERSISTENCE.md",
