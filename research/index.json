@@ -4561,6 +4561,18 @@
       "sha256": "dc9fab3a31a2cb9c0df89bb52587f5f6c42009768e2e761488411eecfddf5a2a"
     },
     {
+      "path": "fields/acute-response/ZHAOCUT.md",
+      "title": "Can a plasma test detect 99% of gastric cancers at the stated cutoff?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11064260",
+        "pmc:pmc6497823",
+        "pmc:pmc6817246"
+      ],
+      "sha256": "84f6beb11dbca27b9162a2619e2132ba918d0571adc63f895b95a037d4fb1b22"
+    },
+    {
       "path": "fields/aidme/README.md",
       "title": "Did people who recovered receive the AI's choices?",
       "review": "open",
