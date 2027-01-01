@@ -1275,6 +1275,21 @@
       "sha256": "58e337727cd9e0a0219affbe18c221b6c16488b3ea14af6e7b21255306c16f6d"
     },
     {
+      "path": "fields/acute-response/GLIOMA.md",
+      "title": "Do eight antidepressant comparisons support a protective effect against glioma?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/aje/kwae100",
+        "pmc:pmc11538564",
+        "pmc:pmc12569211",
+        "pmc:pmc13319255",
+        "pmc:pmc3039809",
+        "pmc:pmc4891498"
+      ],
+      "sha256": "50f259425d2cc428be82ff41338bc4c463c9eb9f05086e325df059add646e190"
+    },
+    {
       "path": "fields/acute-response/GLOBAL_RATINGS.md",
       "title": "Whose global judgment enters depression trial results?",
       "review": "open",
