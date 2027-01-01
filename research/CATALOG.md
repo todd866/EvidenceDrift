@@ -444,6 +444,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Where does early coastal coverage disappear from the hub map?](fields/diversity/HUBCOAST.md)
 * [Which ancient groups distinguish a second gateway at Hormuz?](fields/diversity/HUBCONTRAST.md)
 * [Does a 75% ancestry cutoff give comparable accuracy across groups?](fields/diversity/HUBERROR.md)
+* [Does the Southwest Asian genetic gradient reach the earliest groups?](fields/diversity/HUBHOLDOUT.md)
 * [A genetic ranking can survive while the map loses most of its comparisons](fields/diversity/HUBLINK.md)
 * [Could two Gulf gateways leave the genetic signature of one inland source?](fields/diversity/HUBNETWORK.md)
 * [How much does one family influence the Gulf gateway comparison?](fields/diversity/HUBOASIS.md)
