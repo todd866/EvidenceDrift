@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted comparison using public marker positions, published graph coordinates and synthetic genomes. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Ust-Ishim%20joint%20marker%20check). A chromosome-by-chromosome analysis of the actual genome would be especially useful.
 
+[Do the eleven matches hold up at shorter distances?](USTSHAPE.md)
+
 **Yes, occasionally.** In one simulated genome, the true rate was 111 generations. Segment lengths gave 104.53 and showed little improvement from adding a second rate. Yet pairs of markers gave 91, just as in our [refit of the published Ust’-Ishim graph](USTPLOT.md). Adding a second rate improved the simulated curve even more than it improved the observed one.
 
 This example matters for reconstructions in which one encounter occurred before people left a Southwest Asian hub and another during dispersal. A single event can produce some of the evidence we might use to tell those stories apart. The example was selected after examining 2,000 draws. It demonstrates a possibility and gives no probability for that historical account.
@@ -27,7 +29,9 @@ Ten of the eleven matches in the two full published-position rows were the same 
 
 In the opening example, replicate 1652, the two-rate gain was 5.16 percentage points of explained variance. Removing chromosome 5 brought that down to 0.72 points, below the observed 3.63. Removing any one of the other 21 chromosomes kept it above the threshold. In ten of the eleven simulated-allele matches at least one deletion lost the curvature result. One retained it across all 22 deletions. We held the segment screen fixed to isolate changes in the curve.
 
-**The chromosome number belongs to the simulation.** [Moorjani et al., Note S1](https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2016_PNAS_Moorjani_BoneDating_0.pdf#page=13) already used a weighted jackknife over 50 Mb blocks for date uncertainty. An additional check on the real genome would repeat both fits while omitting each chromosome, then repeat with dispersed markers. We cannot infer which actual region, if any, dominates from the published pooled curve.
+**The chromosome number belongs to the simulation.**
+
+**Correction.** The 50 Mb block jackknife in [Moorjani et al., Note S2](https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2016_PNAS_Moorjani_BoneDating_0.pdf#page=13) concerns simulated genomes. [Note S1](https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2016_PNAS_Moorjani_BoneDating_0.pdf#page=11) describes Bayesian standard errors for ancient genome ages. An additional check on the real genome would repeat both fits while omitting each chromosome, then repeat with dispersed markers. We cannot infer which actual region, if any, dominates from the published pooled curve.
 
 ## Can genuine mixtures also pass?
 

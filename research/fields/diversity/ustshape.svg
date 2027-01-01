@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="445" viewBox="0 0 800 445">
+<title>Single decay rate by upper distance limit for the observed curve and eleven simulations</title>
+<rect width="800" height="445" fill="#fafafa"/><g font-family="sans-serif" font-size="16" fill="#263849">
+<text x="80" y="30" text-anchor="start" fill="#263849">Fitted rate per Morgan</text>
+<path d="M75 365h676" stroke="#dce1e6"/>
+<text x="51" y="370" text-anchor="middle" fill="#263849">0</text>
+<path d="M75 315h676" stroke="#dce1e6"/>
+<text x="51" y="320" text-anchor="middle" fill="#263849">50</text>
+<path d="M75 265h676" stroke="#dce1e6"/>
+<text x="51" y="270" text-anchor="middle" fill="#263849">100</text>
+<path d="M75 215h676" stroke="#dce1e6"/>
+<text x="51" y="220" text-anchor="middle" fill="#263849">150</text>
+<path d="M75 165h676" stroke="#dce1e6"/>
+<text x="51" y="170" text-anchor="middle" fill="#263849">200</text>
+<path d="M75 115h676" stroke="#dce1e6"/>
+<text x="51" y="120" text-anchor="middle" fill="#263849">250</text>
+<text x="96" y="391" text-anchor="middle" fill="#263849">1</text>
+<text x="166" y="391" text-anchor="middle" fill="#263849">2</text>
+<text x="306" y="391" text-anchor="middle" fill="#263849">4</text>
+<text x="446" y="391" text-anchor="middle" fill="#263849">6</text>
+<text x="586" y="391" text-anchor="middle" fill="#263849">8</text>
+<text x="726" y="391" text-anchor="middle" fill="#263849">10</text>
+<text x="408" y="427" text-anchor="middle" fill="#263849">Maximum distance included (cM)</text>
+<text x="168" y="65" text-anchor="middle" fill="#005686">Published curve refit</text>
+<text x="398" y="65" text-anchor="middle" fill="#b53e07">Simulation 1652</text>
+<text x="635" y="65" text-anchor="middle" fill="#647484">Other ten simulations</text>
+<polyline points="96,271 166,228 306,227 446,219 586,248 726,265" fill="none" stroke="#9dacba" stroke-width="1.4"/>
+<polyline points="96,201 166,135 306,138 446,152 586,181 726,195" fill="none" stroke="#9dacba" stroke-width="1.4"/>
+<polyline points="96,214 166,246 306,171 446,215 586,229 726,236" fill="none" stroke="#9dacba" stroke-width="1.4"/>
+<polyline points="96,317 166,176 306,180 446,226 586,246 726,271" fill="none" stroke="#9dacba" stroke-width="1.4"/>
+<polyline points="96,297 166,160 306,173 446,193 586,222 726,243" fill="none" stroke="#9dacba" stroke-width="1.4"/>
+<polyline points="96,216 166,208 306,183 446,191 586,210 726,220" fill="none" stroke="#9dacba" stroke-width="1.4"/>
+<polyline points="96,205 166,154 306,187 446,243 586,267 726,281" fill="none" stroke="#9dacba" stroke-width="1.4"/>
+<polyline points="96,296 166,299 306,220 446,212 586,244 726,261" fill="none" stroke="#9dacba" stroke-width="1.4"/>
+<polyline points="96,354 166,233 306,210 446,209 586,227 726,239" fill="none" stroke="#9dacba" stroke-width="1.4"/>
+<polyline points="96,131 166,151 306,148 446,165 586,184 726,196" fill="none" stroke="#9dacba" stroke-width="1.4"/>
+<polyline points="96,116 166,221 306,204 446,241 586,262 726,274" fill="none" stroke="#005686" stroke-width="4"/>
+<circle cx="96" cy="116" r="4" fill="#005686"/>
+<circle cx="166" cy="221" r="4" fill="#005686"/>
+<circle cx="306" cy="204" r="4" fill="#005686"/>
+<circle cx="446" cy="241" r="4" fill="#005686"/>
+<circle cx="586" cy="262" r="4" fill="#005686"/>
+<circle cx="726" cy="274" r="4" fill="#005686"/>
+<polyline points="96,364 166,245 306,222 446,243 586,263 726,274" fill="none" stroke="#b53e07" stroke-width="4"/>
+<circle cx="96" cy="364" r="4" fill="#b53e07"/>
+<circle cx="166" cy="245" r="4" fill="#b53e07"/>
+<circle cx="306" cy="222" r="4" fill="#b53e07"/>
+<circle cx="446" cy="243" r="4" fill="#b53e07"/>
+<circle cx="586" cy="263" r="4" fill="#b53e07"/>
+<circle cx="726" cy="274" r="4" fill="#b53e07"/>
+</g></svg>
