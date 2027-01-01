@@ -1,0 +1,33 @@
+manbrow correlation 0.620 opposite, tied, agree 257 47 945
+manlid correlation 0.748 opposite, tied, agree 224 45 980
+bouts people matchups training range 1249 498 1215 1215 1248
+base 0.240561 0.240277 0.673944 0.5869
+manbrow 0.239359 0.239643 0.671585 0.5845
+manlid 0.240114 0.239798 0.672948 0.5853
+FWHRbrow 0.240953 0.240762 0.674745 0.5837
+FWHRlid 0.240986 0.240699 0.674765 0.5845
+two brow 0.239193 0.239276 0.671240 0.5741
+reach context 0.239603 0.239475 0.672342 0.5725
+rate per minute 0.3474, expected attempts 3316.5, observed 5031
+N median sec KO observed expected, observed share expected share 95 172.0 77 66.08 0.8105 0.6956
+N median sec KO observed expected, observed share expected share 738 900.0 198 208.92 0.2683 0.2831
+seconds through 180 N, no attempts observed expected 110 50 62.63
+seconds through 600 N, no attempts observed expected 209 26 29.25
+seconds through 1500 N, no attempts observed expected 514 19 3.12
+bin seconds 60 expected KO 57.30
+manbrow duration bin weighted win 0.5135 0.5197
+FWHRbrow duration bin weighted win 0.5049 0.5021
+bin seconds 180 expected KO 54.86
+manbrow duration bin weighted win 0.5278 0.5179
+FWHRbrow duration bin weighted win 0.5177 0.5005
+bin seconds 300 expected KO 53.04
+manbrow duration bin weighted win 0.5254 0.5182
+FWHRbrow duration bin weighted win 0.5135 0.5010
+manbrow duration-only weighted win 0.5270
+manbrow duration-only weighted win 0.5180
+manbrow bouts, wider wins, KO loss wider/narrower, mean strikes taken wider/narrower 92 57 27 48 24.21 26.37
+manbrow bouts, wider wins, KO loss wider/narrower, mean strikes taken wider/narrower 723 366 101 94 42.79 42.70
+FWHRbrow duration-only weighted win 0.5200
+FWHRbrow duration-only weighted win 0.5002
+FWHRbrow bouts, wider wins, KO loss wider/narrower, mean strikes taken wider/narrower 93 54 30 45 24.46 27.15
+FWHRbrow bouts, wider wins, KO loss wider/narrower, mean strikes taken wider/narrower 725 357 106 91 42.47 42.55
