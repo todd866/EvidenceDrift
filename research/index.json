@@ -1448,6 +1448,17 @@
       "sha256": "bda69de65824605ad60645e37ec2a8292ac0171274349a9899ef9b7d541da85c"
     },
     {
+      "path": "fields/acute-response/NOVCARE.md",
+      "title": "Did the people who recovered also avoid sexual side effects?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.2147/ndt.s159800",
+        "pmid:22121997"
+      ],
+      "sha256": "d1f342887dd28fec513a804b7f8168b3f2178462bb06db5aec7692acb5fea311"
+    },
+    {
       "path": "fields/acute-response/NOVPATH.md",
       "title": "How many people stayed well across three depression assessments?",
       "review": "open",
