@@ -4662,7 +4662,7 @@
         "doi:10.1371/journal.pone.0307435.t004",
         "doi:10.1371/journal.pone.0307435.t005"
       ],
-      "sha256": "3fe040509add3abff496c62e529bb9c2687a244032f479e38654e5b1b8f49ec8"
+      "sha256": "083411950563afd253ead3dbbae8a4b53e8dcddd985f416f9833b243a6e60b4d"
     },
     {
       "path": "fields/diversity/BACHOMASK.md",
@@ -4674,6 +4674,17 @@
         "pmc:pmc4537386"
       ],
       "sha256": "f6c3fb7930cc3cc594e64b725889b2515ffd9290b038c834274fb4b66105bad0"
+    },
+    {
+      "path": "fields/diversity/BACHOSEASON.md",
+      "title": "Did people overwinter at Bacho Kiro?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0307435",
+        "pmc:pmc8457653"
+      ],
+      "sha256": "b06e2c34416d53fef413ef984741e217d6a198d6f705e01bc7932946855b850d"
     },
     {
       "path": "fields/diversity/BAHRA.md",
