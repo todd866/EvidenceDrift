@@ -3013,6 +3013,17 @@
       "sha256": "1e7d80b62e96be08add5faaa89964eb18537f4b1bbceea30d820958b1ecf85b1"
     },
     {
+      "path": "fields/acute-response/PLASMAAXIS.md",
+      "title": "Which samples produced the gastric cancer ROC curve?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12536590",
+        "pmc:pmc8806414"
+      ],
+      "sha256": "5b7048edb6625d081f327dac390befa157cac0536d96db435fb9831cbb3e7c48"
+    },
+    {
       "path": "fields/acute-response/POLICYSEARCH.md",
       "title": "What survives a search for the best treatment rule?",
       "review": "open",
