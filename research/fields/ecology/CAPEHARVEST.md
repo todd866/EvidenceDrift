@@ -2,6 +2,8 @@
 
 > **Working analysis · open for review.** AI-assisted arithmetic on published aggregates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20harvest%20history)
 
+[A comparison with observed gathering](SHELLCARRY.md) shows how a residential sample can miss a genus yet suggest a more evenly divided harvest.
+
 At Klasies River in South Africa, roughly 93,000–110,000 years ago, two dense deposits contain almost the same mass of turban snail and brown mussel shell per litre of sediment. In one, those two species account for **89% of the minimum individual count**. In the other they account for **53%**. Most of the extra shell mass per litre in the second comes from the rest of the catch.
 
 Imagine families sharing knowledge of many stretches of shore. When conditions favour one reef, several households might work it together, repeatedly bringing back the same two foods. At other times they might split up and return with a wider variety. The people with the broadest knowledge could leave the most concentrated deposit precisely because they knew when and where to converge.

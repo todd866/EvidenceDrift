@@ -3951,7 +3951,7 @@
       "sources": [
         "doi:10.1080/15564894.2020.1774444"
       ],
-      "sha256": "e3fb41c3fad25f8e79d44bf64df98da7295aadefc0f9bf4883adfd45bb18c89f"
+      "sha256": "f142361f3f1405e671a4ef59f2437f58199df35eb6e15a1c1bcbaa42c790a543"
     },
     {
       "path": "fields/ecology/CAPFOOD.md",
@@ -5067,6 +5067,14 @@
         "doi:10.25921/rd66-5820"
       ],
       "sha256": "cfbdb7367b653e945b22c525259c427c19774a05bc329595e3376c6c9138c852"
+    },
+    {
+      "path": "fields/ecology/SHELLCARRY.md",
+      "title": "A shell sample can miss a food and still make a harvest look more varied",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "04b02349747166284d188fe3d05a6d67e2743c06656dc2cf5760d29709eda0b1"
     },
     {
       "path": "fields/ecology/SHELLSIZE.md",
