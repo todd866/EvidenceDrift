@@ -224,6 +224,17 @@
       "sha256": "274c04a5ce347caf16c7c9c0747c3656f08c8e5401d07482055627073c1dc54c"
     },
     {
+      "path": "fields/acute-response/BOULDERCHOICE.md",
+      "title": "Did the better forecast pick the better therapy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/bjc.12347",
+        "doi:10.5281/zenodo.5645184"
+      ],
+      "sha256": "ac5640b1dbc607457ca4864be3269c6199af86b1a4e833dfd900b6b97f675e6f"
+    },
+    {
       "path": "fields/acute-response/BOULDERFORECAST.md",
       "title": "Can individual symptoms improve a forecast while the predicted sum stays fixed?",
       "review": "open",
