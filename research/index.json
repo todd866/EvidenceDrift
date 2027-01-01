@@ -1045,6 +1045,16 @@
       "sha256": "9e924b7ad73cec9e0c1982563f3bd91cb19989d5ba67c01beeb0543fe4f1ee75"
     },
     {
+      "path": "fields/acute-response/EPDSBOUND.md",
+      "title": "Can the published Edinburgh summaries describe the same 44 women?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10589908"
+      ],
+      "sha256": "6e7e04e82a8a94e4e7d9c8edc2e5f669aa5edf52c4d4fb6f563da0c12bb65920"
+    },
+    {
       "path": "fields/acute-response/EP_SCALE.md",
       "title": "Did the questionnaire and interview show different treatment effects?",
       "review": "open",
