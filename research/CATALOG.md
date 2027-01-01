@@ -346,6 +346,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which ancestral branch was closer to Neanderthals?](fields/diversity/ARCHAICLINK.md)
 * [How old is an adaptation shared along a coast?](fields/diversity/ARCTICAGES.md)
 * [What did Gulf communities make for themselves?](fields/diversity/BAHRA.md)
+* [Were Gulf potters and boat users contemporaries?](fields/diversity/BAHRAAGE.md)
 * [Which communities were connected by sea?](fields/diversity/BAJOLINKS.md)
 * [Did fishing change when pots appeared in Babitonga Bay?](fields/diversity/BAYDIET.md)
 * [When would a short Gulf crossing have been worth organising?](fields/diversity/BUHAIS.md)
