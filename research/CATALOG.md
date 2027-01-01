@@ -443,6 +443,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does a stiffer brow spare the bone behind it?](fields/face/BROWREAR.md)
 * [What lies behind the point of contact?](fields/face/BROWSINUS.md)
 * [When the same average load favours different brows](fields/face/BROWSPREAD.md)
+* [A stiffer brow can move less in front and more behind](fields/face/BROWWAVE.md)
 * [Does resource scarcity predict the injuries a brow might prevent?](fields/face/CALTRAUMA.md)
 * [Does a projecting brow come with a square chin?](fields/face/CANDELA.md)
 * [Did coastal conflict put more pressure on the brow?](fields/face/COASTTRAUMA.md)

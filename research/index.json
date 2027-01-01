@@ -4678,6 +4678,14 @@
       "sha256": "4b83947ccd043577ee4c740d4bd0daa78b7f66fc30815c6f2847bae6a2e8060c"
     },
     {
+      "path": "fields/face/BROWWAVE.md",
+      "title": "A stiffer brow can move less in front and more behind",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "6518b10757b796b959d4cdf770a0fb099320df6a7b033e497d988f249a0dc74d"
+    },
+    {
       "path": "fields/face/CALTRAUMA.md",
       "title": "Does resource scarcity predict the injuries a brow might prevent?",
       "review": "open",
