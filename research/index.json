@@ -4188,6 +4188,16 @@
       "sha256": "ccb20563bd0f23fc2d91d423a523a21e0faf732ce90ec91ac42fb69b40fd7a6f"
     },
     {
+      "path": "fields/diversity/BACHO.md",
+      "title": "What changed at Bacho Kiro between 45,000 and 35,000 years ago?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-021-03335-3"
+      ],
+      "sha256": "4f86ce51b621888332511984cbd1b662e8dd0e8ac3e8385b9b36719a1f87c628"
+    },
+    {
       "path": "fields/diversity/BAHRA.md",
       "title": "What did Gulf communities make for themselves?",
       "review": "open",
@@ -4589,7 +4599,7 @@
         "doi:10.1086/657397",
         "pmc:pmc7115999"
       ],
-      "sha256": "8f114b6c14f73fa277e1c8783d9cdbc2dcf0ac03604cb1cfae2463e7c4333a4b"
+      "sha256": "be4763ff351bd118e1fb1ee79bc72355f263bc15bacdfc50ca36bee341b9c998"
     },
     {
       "path": "fields/diversity/PAIRED.md",

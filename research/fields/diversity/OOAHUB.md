@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of published population summaries and environmental estimates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Southwest%20Asian%20hub). The most useful additions would be alternative ancient West Eurasian ancestry estimates and independent palaeodrainage routes through the Gulf basin.
 
+[Which early Eurasian affinities changed at Bacho Kiro?](BACHO.md)
+
 [How strongly do masked haplotypes favour a northern exit?](NILEMASK.md)
 
 [A shoreline check](GULFMARGIN.md) compares a fixed candidate near Hormuz with upland locations as sea level changes.
