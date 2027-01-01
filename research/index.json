@@ -2478,6 +2478,17 @@
       "sha256": "9df2df6e6971d61a825fe71e727e7d9f46f4087218e66d8a0413c835b08b454b"
     },
     {
+      "path": "fields/acute-response/ONCBARS.md",
+      "title": "How many observations fit all four ovarian cancer plots?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/onc.2016.336",
+        "doi:10.21037/tcr.2017.02.01"
+      ],
+      "sha256": "9323131ce2634ce4553fd1693b6774e85fc7b29d153de474c7608b742957525b"
+    },
+    {
       "path": "fields/acute-response/ONCOLOGY.md",
       "title": "Which cancer patients were behind the advice on perioperative anxiety?",
       "review": "open",

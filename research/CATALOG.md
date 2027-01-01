@@ -211,6 +211,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can all 36 published response odds ratios be true at once?](fields/acute-response/ODDSCLOSURE.md)
 * [Who was still in the classroom when anxiety was measured?](fields/acute-response/OFARMS.md)
 * [Did students with higher anxiety return at the same rate?](fields/acute-response/OFBOUNDS.md)
+* [How many observations fit all four ovarian cancer plots?](fields/acute-response/ONCBARS.md)
 * [Which cancer patients were behind the advice on perioperative anxiety?](fields/acute-response/ONCOLOGY.md)
 * [How many breast tumours actually received conflicting risk calls in OPTIMA prelim?](fields/acute-response/OPTIMACOUNT.md)
 * [How often did the three breast cancer tests of interest to Ireland disagree?](fields/acute-response/OPTIMATHREE.md)
