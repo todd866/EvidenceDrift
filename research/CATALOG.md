@@ -330,6 +330,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the same people come back together?](fields/ecology/RETIES.md)
 * [The people who could come back](fields/ecology/RETURN.md)
 * [What did the hearth add to a coastal camp?](fields/ecology/ROOTS.md)
+* [When does comparing routes help?](fields/ecology/ROUTEPRACTICE.md)
 * [How far did inland connections reach?](fields/ecology/ROUTES.md)
 * [Who could stop the fishing?](fields/ecology/RUNS.md)
 * [Did people stay on the South African coast all year?](fields/ecology/SEASONS.md)
