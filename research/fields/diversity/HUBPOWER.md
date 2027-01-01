@@ -2,6 +2,8 @@
 
 > **Working analysis · open for review.** AI-assisted simulation and reanalysis of public group summaries. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Hub%20resolution).
 
+[Which ancient groups can change the ordering?](HUBPROXY.md)
+
 **Two places 443 km apart give almost the same ordering of near and far across 81 sampled groups.** When we generate a genetic gradient from either location at roughly the observed strength, the higher correlation picks the right place only 56% of the time under independent Gaussian errors. The same exercise comparing the uplands with the Levant succeeds 85% of the time.
 
 This helps explain how evidence for a broad region could survive while the history within it remains obscure. Families could have moved seasonally between elevations, joined a coastal exchange network, or spread from a predominantly inland refuge. Even the much simpler choice between two stationary sources is hard here.
