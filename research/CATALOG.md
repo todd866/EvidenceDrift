@@ -17,6 +17,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did both reports of the same agomelatine trial count?](fields/acute-response/AGO_PAIR.md)
 * [What would a suicide screening service gain from a better ranking?](fields/acute-response/ALERT_CUT.md)
 * [Does a psychiatric alert change care?](fields/acute-response/ALERT_PATH.md)
+* [How unusual was the two-response reversal?](fields/acute-response/ARM_GAP.md)
 * [What reached the WHO Essential Medicines application?](fields/acute-response/ARM_LINKS.md)
 * [Which trial supplied the effect?](fields/acute-response/ARM_TRACE.md)
 * [Which emergency visits went into the review?](fields/acute-response/BASKET_ED.md)
