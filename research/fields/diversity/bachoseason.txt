@@ -1,0 +1,29 @@
+N1-I & I summer 3.1 3.6 6 4
+N1-I & I mean annual -3.4 2.5 11 4
+N1-I & I winter -10.6 2.9 8 5
+N1-J summer 22.3 5.2 2 2
+N1-J mean annual -1.1 3.3 4 2
+N1-J winter -19.7 4.1 3 2
+I annual rows and teeth 11 4
+I temperature Equus -4.6 2.7 3
+I temperature Bos/Bison 2.8 2.5 1
+I temperature Bos/Bison and Equus -3.4 2.5 4
+AA7-121 N1-H/I 3 12.7
+AA7-52 N1-H/I 4 11.65
+CC7-2813 N1-I 2 12.8
+CC8-18 N1-I 2 12.15
+equid tooth means I J 12.3833 13.55
+I minus J after each deletion, per mil
+None -1.1667
+AA7-121 -1.325
+CC7-2813 -1.375
+AA7-52 -0.8
+CC7-2478 -1.6167
+CC7-2605 -0.7167
+partitions as low as I 1 of 10
+layer I first/last fusion ages (months) [(24, 36), (18, 18), (18, 24), (48, 60), (0, 0), (11, 17), (5, 8), (35, 42), (12, 20), (9, 12)]
+before first fusion: shared possible months [5, 6, 7, 8, 9] whole cycle allowed 6
+before last fusion: shared possible months [5, 6, 7, 8, 9, 10, 11, 12] whole cycle allowed 8
+unfused age examples at May births
+[12, 12, 12, 24, -1, 0, 0, 24, 0, 0] [4, 5]
+[12, 3, 7, 24, -1, 4, 0, 24, 3, 7] [4, 5, 8, 9, 12]

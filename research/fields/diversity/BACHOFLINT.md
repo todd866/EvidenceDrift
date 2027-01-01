@@ -2,6 +2,8 @@
 
 > **Working archaeological reanalysis · open for review.** AI-assisted reconstruction of published counts. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Bacho%20Kiro%20flint). A cross-tabulation of geological deposit, layer, refit group and tool form would help most.
 
+[Did people overwinter at Bacho Kiro?](BACHOSEASON.md)
+
 **Two distant source regions account for 1,008 of the 1,222 pieces in the early tool-by-material table.** The figure remains striking after separating the early layers from the full cave sequence. The stone gives us a reason to take long-distance connections seriously among inland communities around 45,000 years ago. The same observations allow people to have carried their own tools, obtained them from neighbours or combined both practices.
 
 ## Place the people and the stone in time
