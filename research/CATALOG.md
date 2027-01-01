@@ -17,6 +17,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What would a suicide screening service gain from a better ranking?](fields/acute-response/ALERT_CUT.md)
 * [Does a psychiatric alert change care?](fields/acute-response/ALERT_PATH.md)
 * [What reached the WHO Essential Medicines application?](fields/acute-response/ARM_LINKS.md)
+* [Which trial supplied the effect?](fields/acute-response/ARM_TRACE.md)
 * [Which emergency visits went into the review?](fields/acute-response/BASKET_ED.md)
 * [Does the hospitalisation conclusion depend on which count we use?](fields/acute-response/BASKET_POOL.md)
 * [Which Welcome Basket participants went back into hospital?](fields/acute-response/BASKET_RETURN.md)
