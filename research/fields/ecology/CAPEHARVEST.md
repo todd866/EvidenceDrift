@@ -2,6 +2,8 @@
 
 > **Working analysis · open for review.** AI-assisted arithmetic on published aggregates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20harvest%20history)
 
+[Matching counts and weights together](CAPETRANSPORT.md) shows how much the representation of mussels relative to whelks would have to change under an unchanged harvest.
+
 [A comparison with observed gathering](SHELLCARRY.md) shows how a residential sample can miss a genus yet suggest a more evenly divided harvest.
 
 At Klasies River in South Africa, roughly 93,000–110,000 years ago, two dense deposits contain almost the same mass of turban snail and brown mussel shell per litre of sediment. In one, those two species account for **89% of the minimum individual count**. In the other they account for **53%**. Most of the extra shell mass per litre in the second comes from the rest of the catch.

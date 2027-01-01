@@ -3968,7 +3968,17 @@
       "sources": [
         "doi:10.1080/15564894.2020.1774444"
       ],
-      "sha256": "f142361f3f1405e671a4ef59f2437f58199df35eb6e15a1c1bcbaa42c790a543"
+      "sha256": "6d493042cc985c69b94936c436dee7846f54b14faefea8b20448b840fcb62fd2"
+    },
+    {
+      "path": "fields/ecology/CAPETRANSPORT.md",
+      "title": "Could the same harvest leave both shell deposits at Klasies River?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/15564894.2020.1774444"
+      ],
+      "sha256": "dd0fdfff8f2564eba4b1d1cef1e8c7dc465732c1291209b5cb4e8394e964200f"
     },
     {
       "path": "fields/ecology/CAPFOOD.md",
