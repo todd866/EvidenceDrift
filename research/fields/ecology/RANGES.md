@@ -1,5 +1,7 @@
 # How many different shores do thirty dated entries represent?
 
+[Did the Atlantic shore offer a way out of predator country?](MOSAIC.md)
+
 > **Working reconstruction · open for review.** AI-assisted geographic reanalysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Moroccan%20shore%20distances). Independent checks against local seabed geology and the Bizmoune location would be especially useful.
 
 [How much can the Bizmoune location change the regional climate result?](CLIMATE.md)
