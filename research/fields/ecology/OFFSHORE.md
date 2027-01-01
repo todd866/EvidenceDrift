@@ -1,5 +1,7 @@
 # What did people carry to the springs before the sea came in?
 
+[Did the walking route disappear before the sea reached the springs?](ISLANDCUT.md)
+
 > **Working reanalysis · open for review.** AI-assisted calculations from published totals. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Murujuga%20stone%20comparison). The figures below count pieces. The number of journeys is unknown.
 
 A family travelling across a plain could stop at a spring with stone picked up several days earlier. Another group could bring a tool obtained from relatives. Both could leave flakes beside the water. Thousands of years later the spring and the route are underwater, while the stone source appears on an island.
