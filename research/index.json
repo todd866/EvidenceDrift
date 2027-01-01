@@ -3752,6 +3752,17 @@
       "sha256": "62b549f991e94df2a8b47c471b16332c7abc9ab53b911aae60e41ad88d1bfcb4"
     },
     {
+      "path": "fields/diversity/BUHAIS.md",
+      "title": "When would a short Gulf crossing have been worth organising?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.25921/rd66-5820",
+        "pmid:33429259"
+      ],
+      "sha256": "1f47c0309985d4033eb4078f94fe8015ef82849e981608ba4d1fdfe9d3c4277e"
+    },
+    {
       "path": "fields/diversity/CREST.md",
       "title": "What part of the face does the ancient marker predict?",
       "review": "open",
@@ -3770,7 +3781,7 @@
         "doi:10.1016/0012-821x(96",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "e067e915d414a9bd0a104b1542f0fb8d6b3dbe05531c29068e7d1e362ea0bc8b"
+      "sha256": "195a586986d5ed5e554d3f389bd91bb4a308548b19834c614e1de634e5f814b4"
     },
     {
       "path": "fields/diversity/GURGY.md",
