@@ -2702,6 +2702,17 @@
       "sha256": "35a72a2fa664033f38fd0a5920fa1f35e2b62b30b081ab95c7fbaff080c8dcff"
     },
     {
+      "path": "fields/acute-response/SCALESWITCH.md",
+      "title": "Did the postpartum SSRI result survive removal of the high-risk trial?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3073141",
+        "pmid:33580709"
+      ],
+      "sha256": "dfbafdcf21ad3191cfb19f7bc1cc71cf0ad0f15c7bd522dcd9d457a3ba21e0b9"
+    },
+    {
       "path": "fields/acute-response/SCORE_PRICE.md",
       "title": "What would a more elaborate depression score buy?",
       "review": "open",
