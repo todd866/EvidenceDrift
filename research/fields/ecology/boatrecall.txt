@@ -1,0 +1,15 @@
+per thousand 2 coupling 0.0 true, sensitivities, mutual fraction, losses 3202.42080 0.66139 0.55835 0.89986 866.40167 1278.29911 1608.29911 2020.19655
+same, both give, both receive 1065.36 1261.83 899.49
+per thousand 4 coupling 0.0 true, sensitivities, mutual fraction, losses 2588.92525 0.74226 0.61480 0.99098 1036.13179 1057.58985 1387.58985 1409.04791
+same, both give, both receive 1172.47 1415.22 971.41
+per thousand 6 coupling 0.0 true, sensitivities, mutual fraction, losses 2035.41194 0.84660 0.68447 1.12843 1272.62422 901.05100 1231.05100 859.47777
+per thousand 6 coupling 0.5 true, sensitivities, mutual fraction, losses 2035.41194 0.84660 0.68447 0.80026 1272.62422 901.05100 1231.05100 859.47777
+same, both give, both receive 1328.65 1175.1 769.98
+per thousand 6 coupling 0.8 true, sensitivities, mutual fraction, losses 2035.41194 0.84660 0.68447 0.60572 1272.62422 901.05100 1231.05100 859.47777
+same, both give, both receive 1295.07 895.3 587.7
+per thousand 6 coupling 1.0 true, sensitivities, mutual fraction, losses 2035.41194 0.84660 0.68447 0.47776 1272.62422 901.05100 1231.05100 859.47777
+same, both give, both receive 1260.8 711.26 467.81
+coupling 0 valid 2490 best rule [1584, 595, 311, 0] range 0.8646 1.0
+coupling 0.5 valid 6725 best rule [1741, 1640, 1664, 1680] range 0.7754 0.9999
+coupling 0.8 valid 6797 best rule [1741, 1640, 1736, 1680] range 0.5249 0.9996
+coupling 1 valid 6803 best rule [1741, 1640, 1742, 1680] range 0.316 0.9995

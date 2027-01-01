@@ -42,6 +42,8 @@ With only density and mutuality, the fitted joint distribution puts the observed
 
 For an ancient landing, an observer who already knows who fed a household has a substantial clue about where some of its catch might go. A historian with no surviving transfer records faces the harder joint question. Both perspectives leave room for leadership, repeated exchange and obligations paid in other forms.
 
+[A reporting sensitivity analysis](BOATRECALL.md) separates confirmation by two households from food moving both ways.
+
 ## Replay
 
 Run `sh replay_boatmutual.sh` here with Python 3 and Lean 4.36.0 via elan. The [calculation](boatmutual.py) uses the [baseline reconstruction](boatledger.py). [Output](boatmutual.txt) includes both readings of the score. [Tests](test_boatmutual.py) enumerate all directed four-household graphs and compare the two score formulas on small counts. [Lean](BoatMutual.lean) checks the boat-master lower bound and reply threshold. It does not validate network reporting or likelihood assumptions. [Replay script](replay_boatmutual.sh).
