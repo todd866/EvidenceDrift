@@ -4375,6 +4375,16 @@
       "sha256": "3e055c492b6bc412bf5ff7ccdb3ca7f601faa1f03dddb5883ab58a2c0b8031e5"
     },
     {
+      "path": "fields/diversity/NILEFLOW.md",
+      "title": "Can later movement reverse the genetic signal of an exit route?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.ajhg.2015.04.019"
+      ],
+      "sha256": "6dfcb4c03805789e39fccd65af0495e9e493c5eec5b349d803e628b01df6488a"
+    },
+    {
       "path": "fields/diversity/NILEMASK.md",
       "title": "Does sharing more haplotypes point to an exit through Egypt?",
       "review": "open",
@@ -4382,7 +4392,7 @@
       "sources": [
         "pmc:pmc4457944"
       ],
-      "sha256": "61cc1fa0231fe5db940e3902a810279d530660deecddd2a77b26385039970b05"
+      "sha256": "997df05fab15ff47ca424ba3cc161e2be8dbd9197b6dfaa7e970773eeae73b7a"
     },
     {
       "path": "fields/diversity/OAKFLOW.md",

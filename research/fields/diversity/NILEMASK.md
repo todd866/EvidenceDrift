@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted analysis of published aggregate counts and figures. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Northeast%20African%20haplotypes). The original block-level aggregation code would resolve the weighting question directly.
 
+[Can later movement reverse the signal in simulated genomes?](NILEFLOW.md)
+
 **More of the Egyptian sample's distinctive haplotypes turn up outside Africa. More of the Ethiopian sample's distinctive haplotypes exceed 10% frequency in the pooled Tuscan and Han Chinese comparison.** Both statements can hold because numerous rare matches and a smaller group of frequent matches describe different aspects of ancestry.
 
 [Pagani and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC4457944/) analysed 100 people from Egypt and 125 from five Ethiopian populations. They masked segments assigned to recent non-African ancestry before comparing the remaining DNA with Yoruba and non-African samples. A haplotype here is a local combination of variants. “Distinctive” means seen in just one of these three African comparison panels at a block. It depends on sampling and masking. It gives no birthplace for the combination.
