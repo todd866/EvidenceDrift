@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted comparison of 108 runs on a single CT-derived strip. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20impact%20direction). Comparable measurements on other skulls and observations of contact directions would help most.
 
+[A second skull](BROWSECOND.md) reverses the central straight-impact result and separates changes in peak strain from changes across the patch.
+
 **Tilting the impact by 15 degrees can reverse the apparent benefit of a more projecting brow.** At the centre of the original stepped contour, projection lowered rear tensile strain by 10.6% with a straight impact. Tilt one way and it still lowered strain by 6.7%. Tilt the other way and it raised strain by 5.6%.
 
 This matters for [Carrier and Morgan’s fighting hypothesis](https://doi.org/10.1111/brv.12112). Two groups could experience equally frequent facial impacts yet expose the same geometry to different demands. To judge a protective advantage we need to know where contact occurred, from which direction, and which tissues were at risk. The shape by itself cannot establish a history of fighting.

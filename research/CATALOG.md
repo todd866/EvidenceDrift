@@ -556,6 +556,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does a more projecting brow spread the load?](fields/face/BROWPROJECT.md)
 * [Which part of the brow carries the most strain during a bite?](fields/face/BROWPULL.md)
 * [Does a stiffer brow spare the bone behind it?](fields/face/BROWREAR.md)
+* [Does the same projecting brow help on a second skull?](fields/face/BROWSECOND.md)
 * [What lies behind the point of contact?](fields/face/BROWSINUS.md)
 * [When the same average load favours different brows](fields/face/BROWSPREAD.md)
 * [Did the bone stretch where the brow moved?](fields/face/BROWSTRAIN.md)
