@@ -4114,6 +4114,16 @@
       "sha256": "69e830a3eec7062a8baddf2b2992b7f4302515d6182aa14454663fd0c03be9b1"
     },
     {
+      "path": "fields/face/BROWFRAME.md",
+      "title": "How much of the brow's support lies outside the strip?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/joa.12384"
+      ],
+      "sha256": "4858a61d5fd63179cc21279d551568252c3194cc5d8041d85ec027c0a35858d2"
+    },
+    {
       "path": "fields/face/BROWPAIRS.md",
       "title": "Does the part of the brow that touches first carry more load?",
       "review": "open",
