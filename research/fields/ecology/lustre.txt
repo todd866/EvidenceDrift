@@ -1,0 +1,39 @@
+MIS5 all silcrete 777
+pooled dull/N 88 755 11.66 dull+cortex, unknown cortex in dull, recorded cortex N 26 11 708 dull/flake-blade N 65 642
+largest dull/N 40 90 44.44 dull+cortex, unknown cortex in dull, recorded cortex N 12 11 52 dull/flake-blade N 30 73
+others dull/N 48 665 7.22 dull+cortex, unknown cortex in dull, recorded cortex N 14 0 656 dull/flake-blade N 35 569
+preheat largest positive zero blank, entries without affirmative lustre 6 0 44 0
+preheat others positive zero blank, entries without affirmative lustre 118 486 13 2
+six equal 13.240
+dull True mass N median, edge N mean 88 2.0 33 28.584
+dull False mass N median, edge N mean 666 1.51 236 36.855
+MIS4 all silcrete 5421
+pooled dull/N 906 5309 17.07 dull+cortex, unknown cortex in dull, recorded cortex N 219 527 2903 dull/flake-blade N 558 4011
+largest dull/N 853 4214 20.24 dull+cortex, unknown cortex in dull, recorded cortex N 202 527 1816 dull/flake-blade N 523 3117
+others dull/N 53 1095 4.84 dull+cortex, unknown cortex in dull, recorded cortex N 17 0 1087 dull/flake-blade N 35 894
+preheat largest positive zero blank, entries without affirmative lustre 459 0 2902 48
+preheat others positive zero blank, entries without affirmative lustre 178 845 19 2
+six equal 8.236
+dull True mass N median, edge N mean 906 0.5 156 58.335
+dull False mass N median, edge N mean 4400 0.5 1077 67.912
+MIS3 all silcrete 1483
+pooled dull/N 93 1472 6.32 dull+cortex, unknown cortex in dull, recorded cortex N 18 6 1438 dull/flake-blade N 66 1168
+largest dull/N 18 102 17.65 dull+cortex, unknown cortex in dull, recorded cortex N 4 6 70 dull/flake-blade N 14 82
+others dull/N 75 1370 5.47 dull+cortex, unknown cortex in dull, recorded cortex N 14 0 1368 dull/flake-blade N 52 1086
+preheat largest positive zero blank, entries without affirmative lustre 12 0 72 3
+preheat others positive zero blank, entries without affirmative lustre 209 1079 7 4
+six equal 8.398
+dull True mass N median, edge N mean 93 0.42 13 35.633
+dull False mass N median, edge N mean 1373 0.44 194 52.438
+4 minus MIS5 codes rising 2
+code common cells, sum min N, difference points 6 755 -5.005
+code-class common cells, sum min N, difference points 27 748 -4.903
+4 minus MIS3 codes rising 3
+code common cells, sum min N, difference points 6 1173 -0.401
+code-class common cells, sum min N, difference points 27 1140 -0.309
+MIS4 spatial-class 0.25 0.0 5290 30 48 4.678
+MIS4 spatial-class 0.25 0.5 5290 49 126 12.364
+MIS4 spatial-class 0.5 0.0 5290 39 82 12.64
+MIS4 spatial-class 0.5 0.5 5290 62 369 12.989
+MIS4 spatial-class 1.0 0.0 5290 35 309 13.705
+MIS4 spatial-class 1.0 0.5 5290 28 512 13.748
