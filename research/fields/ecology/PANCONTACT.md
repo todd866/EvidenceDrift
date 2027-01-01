@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted analysis of 22 zoo groups from [Bryon and colleagues (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12978231/). [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Pan%20contact). The comparisons below describe recorded acts. The study's statistical models address rates and group structure separately.
 
+[Individual sensitivity check](PANWEIGHT.md) — Removing one of the 28 bonobos in the older paired sample changes the sign of the common-mix result. Equal weights reduce the gap to 0.84 percentage points.
+
 Imagine one animal frequently threatening a partner who usually backs away. A second partner resists. If most threats go to the first partner and most counterattacks come from the second, a comparison of the two directions mixes who was involved with what happened between them.
 
 **Among 21 female–male bonobo pairs over age 12 with aggression recorded both ways, the female-to-male direction had a 15.35 percentage point lower share of acts involving contact. Giving both directions the same mix of pairs reversed that comparison to 5.49 points higher.** The result changes again when younger animals are included. These records link actions to partners. They do not tell us who started a dispute.
