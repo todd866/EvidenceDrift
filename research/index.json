@@ -427,6 +427,17 @@
       "sha256": "1a4c14fd607e5b8b37f6d19bf9018eb0971c5c0abe52075bb68c62e6812ebb8b"
     },
     {
+      "path": "fields/acute-response/CUTMIX.md",
+      "title": "When raising a depression screening threshold appears to find more cases",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/mpr.1873",
+        "pmc:pmc8412225"
+      ],
+      "sha256": "c7bcb7cb7485a8b52f9bcca9de966f50e1990bf01b18c21b54165fa82b6d66f3"
+    },
+    {
       "path": "fields/acute-response/CUTOFF_CHECK.md",
       "title": "Did four arms of one depression trial use four remission rules?",
       "review": "open",

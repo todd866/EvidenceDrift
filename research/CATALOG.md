@@ -42,6 +42,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the evidence tell us whether a patient was offered human support?](fields/acute-response/COURSE_LINKS.md)
 * [Did family relationships prevent later admissions?](fields/acute-response/CTI_MEDIATION.md)
 * [Did the benefit last after the worker left?](fields/acute-response/CTI_RETURN.md)
+* [When raising a depression screening threshold appears to find more cases](fields/acute-response/CUTMIX.md)
 * [Did four arms of one depression trial use four remission rules?](fields/acute-response/CUTOFF_CHECK.md)
 * [Can a defence mechanism tell us how long therapy should last?](fields/acute-response/DBT_LINEAGE.md)
 * [Which adolescents should be offered DBT-A?](fields/acute-response/DBT_POOL.md)
