@@ -4691,7 +4691,7 @@
       "sources": [
         "doi:10.5061/dryad.5tb2rbp9w"
       ],
-      "sha256": "b3f60672c3957b8e48aacc0d16526cc7edf8a66c299b1a955336783949a2475c"
+      "sha256": "d3987b2b5901633336ad4f6ce1a6377956c164b79d67dbe797f54714d5e3e033"
     },
     {
       "path": "fields/ecology/FORDATA.md",
@@ -5394,6 +5394,17 @@
         "pmid:31182202"
       ],
       "sha256": "90a4f44c0992642898e31460def11a20b25a6d43db407c2cf60a5c8f6293df21"
+    },
+    {
+      "path": "fields/ecology/ROPEWATCH.md",
+      "title": "When does it pay to watch a rival's hands?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.5061/dryad.5tb2rbp9w",
+        "doi:10.5281/zenodo.8384750"
+      ],
+      "sha256": "3bf68e118549785da03dc5e14bc1d74fc3b88ecb2bf2ab1a0d0a93472c7ca5cd"
     },
     {
       "path": "fields/ecology/ROUTEPRACTICE.md",
