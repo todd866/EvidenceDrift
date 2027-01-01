@@ -1179,6 +1179,25 @@
       "sha256": "bda69de65824605ad60645e37ec2a8292ac0171274349a9899ef9b7d541da85c"
     },
     {
+      "path": "fields/acute-response/OBSERVED_PATHS.md",
+      "title": "Did the same participants improve across visits?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc2660158",
+        "pmid:12622301"
+      ],
+      "sha256": "bce51e30336c43ee5019858e7dacfdd1391e8a23a0f7a5543364ccbc481777d9"
+    },
+    {
+      "path": "fields/acute-response/OBSERVED_PATHS_PLAN.md",
+      "title": "Do the same people improve across visits?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "faf3e6c8f9ee061c2979efe2d72314c0624df93a106eb1f8c46c24b1e74882bf"
+    },
+    {
       "path": "fields/acute-response/ONCOLOGY.md",
       "title": "Which cancer patients were behind the advice on perioperative anxiety?",
       "review": "open",
