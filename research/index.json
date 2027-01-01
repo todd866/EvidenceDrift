@@ -1260,6 +1260,17 @@
       "sha256": "a919471cee152c9e16374e54973667c74fe2a787fcfa091d0f7af4bd4cf7f0ff"
     },
     {
+      "path": "fields/acute-response/PHQ_SOURCE.md",
+      "title": "How a non-significant depression contrast became the largest effect in a review",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s0033291713001785",
+        "pmc:pmc5515371"
+      ],
+      "sha256": "13721301bcc85ade03e8ebfe670a0635350485f50bb161224bb930b14e58c8c0"
+    },
+    {
       "path": "fields/acute-response/PILOT_MEANS.md",
       "title": "What doubled in the discharge trial used by NICE?",
       "review": "open",
@@ -3804,6 +3815,14 @@
         "pmc:pmc8134561"
       ],
       "sha256": "1a922f2c3e23fdf16195022710a37cc497f8f24b6cd1fe5657ad2545a8d97896"
+    },
+    {
+      "path": "fields/provenance/NS388.md",
+      "title": "Which Navier–Stokes claim does the Lean statement encode?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "bb47f693ef5355637c894f66613787e6ea9b696b380d1a3336ef57109f869d0d"
     },
     {
       "path": "fields/recorded/COLUMNS.md",
