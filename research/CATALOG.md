@@ -351,6 +351,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could the same place have stayed near the sea throughout the Eurasian expansion?](fields/diversity/GULFMARGIN.md)
 * [How much of a family survives in one patch of a cemetery?](fields/diversity/GURGY.md)
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)
+* [Can one missing ancestral population reconcile two genetic maps?](fields/diversity/HUBBASAL.md)
 * [Could we tell Hormuz from the Iranian uplands if we knew which was right?](fields/diversity/HUBPOWER.md)
 * [How much does one Bronze Age cemetery matter to a much older map?](fields/diversity/HUBPROXY.md)
 * [Did different islands make contact at different times?](fields/diversity/ISLANDDATES.md)
