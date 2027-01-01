@@ -1,0 +1,6 @@
+Tai nonbond sharing pairs at least 78 of 89
+conditional event rate 0.3412, minimum hits for two rounded rates 252
+Alaska nodes observed, layers, pairs, same, cross only, one way, fair orientation mean cross only
+Kaktovi 163 37 759 72 68 619 180.39
+Venetie 205 43 603 39 88 476 172.02
+Wainwright 217 36 1220 96 195 929 364.29

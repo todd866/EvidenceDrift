@@ -346,6 +346,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could people settle disputes at home and still raid their neighbours?](fields/ecology/COUNCILS.md)
 * [Did sharing precede a place on the crew?](fields/ecology/CREWCALENDAR.md)
 * [Who could put twenty boats to sea?](fields/ecology/CREWS.md)
+* [Who gets food beyond a primate's closest partners?](fields/ecology/CROSSRETURN.md)
 * [What kept a fully connected group waiting?](fields/ecology/CROSSSEARCH.md)
 * [Where did hundreds of rounds go before the breakthrough?](fields/ecology/CROSSSTAGE.md)
 * [When does a network of camps speed up discovery?](fields/ecology/CROSSWAIT.md)

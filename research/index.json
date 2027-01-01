@@ -3733,6 +3733,18 @@
       "sha256": "25c17cc7eb7260b8e11c3a8a83473ce3f62cf8c902c3c1a9b177542735def5b7"
     },
     {
+      "path": "fields/ecology/CROSSRETURN.md",
+      "title": "Who gets food beyond a primate's closest partners?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.1604401113",
+        "doi:10.6084/m9.figshare.7128524.v1",
+        "pmc:pmc6191705"
+      ],
+      "sha256": "1011e811e57ea71acca7f3499d22404c985db0b942fd16c2a303a7f8b9940423"
+    },
+    {
       "path": "fields/ecology/CROSSSEARCH.md",
       "title": "What kept a fully connected group waiting?",
       "review": "open",
