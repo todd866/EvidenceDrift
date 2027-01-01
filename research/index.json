@@ -4273,6 +4273,17 @@
       "sha256": "925b3ffe52b4e0d12cb37f92e8a0c192eb7a700229cc18f6b840f8d19b782e0c"
     },
     {
+      "path": "fields/ecology/SHOREHOSTS.md",
+      "title": "Who gains most from a promise of shelter?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820"
+      ],
+      "sha256": "461a749bebebe543a90393d74cacf90b666213e95188e8987c479bd84b29fc89"
+    },
+    {
       "path": "fields/ecology/SKIPPERS.md",
       "title": "Who gets remembered when a crew comes home?",
       "review": "open",

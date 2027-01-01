@@ -1,0 +1,19 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+fetch_temara(){
+ if [ -n "${TEMARA_DATA:-}" ]; then cp "$TEMARA_DATA/$1" "$work/$1"
+ else curl -qfsSL --retry 2 "$2" -o "$work/$1"
+ fi
+ printf '%s  %s\n' "$3" "$work/$1" | sha256sum -c -
+}
+fetch_temara m.tif https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N45W015_surface.tif 4accf0190b62f20c2adc1bf29bd4ee98ddd1be885745276f2476b0d941e0d195
+fetch_temara spratt2016.txt https://www.ncei.noaa.gov/pub/data/paleo/contributions_by_author/spratt2016/spratt2016.txt 4e0cdedb99a80ba57cf7df0c2f76c1b6700725e278a2deee952cbec7b87c9a0c
+fetch_temara ages.csv https://osf.io/download/g3x6w/ 9927f5c53931b9825c7831f2599d57b30e876d65db1cef3294361ca94ddb29c4
+run_python(){ uv run --python 3.13 --with numpy==2.4.3 --with scipy==1.17.1 --with rasterio==1.5.0 python -B "$@"; }
+run_python shorehosts.py "$work" > "$work/result"
+diff -u shorehosts.txt "$work/result"
+run_python -m unittest test_shorehosts
+lean +leanprover/lean4:v4.36.0 ShoreHosts.lean
