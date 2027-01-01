@@ -2597,6 +2597,16 @@
       "sha256": "0747397425da94d15fb00aa7269cbab3f1cf0f05c66490062c66d466aa50f8eb"
     },
     {
+      "path": "fields/acute-response/OVINTERSECT.md",
+      "title": "Do separate hospital and tissue ROC curves tell us which tissue ranks better at each hospital?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10414761"
+      ],
+      "sha256": "8e8994ffb341f4cbb0e3c62b4875ffdc2627ad44480df5540274287571dbf0c7"
+    },
+    {
       "path": "fields/acute-response/OVORDER.md",
       "title": "Why does the same ovarian cancer score yield AUC 0.50 or 0.98?",
       "review": "open",
