@@ -1535,6 +1535,19 @@
       "sha256": "619a07a38579cf99151e9dc3bc3110deef178f1602b78d30b5f2ba9fc3b8893e"
     },
     {
+      "path": "fields/acute-response/GBAGREE.md",
+      "title": "Can random recommendations look successful in a breast cancer AI benchmark?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11323082",
+        "pmc:pmc9235492",
+        "pmid:10206288",
+        "pmid:7931478"
+      ],
+      "sha256": "3fc02fd0de485dd34c26597856833a1e7e4abb142830bef25ada04887cd21efe"
+    },
+    {
       "path": "fields/acute-response/GENEGEOMETRY.md",
       "title": "How many different breast cancer signals do 199 replicated gene sets represent?",
       "review": "open",
