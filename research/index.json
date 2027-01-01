@@ -4159,6 +4159,16 @@
       "sha256": "ac62a6a9219df7ff238af64446f797aa2965750317e09052677b01a14d9db9b9"
     },
     {
+      "path": "fields/face/SINUSWALL.md",
+      "title": "How much bone sits in front of the frontal sinus?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:20335041"
+      ],
+      "sha256": "0baf539d50ec7484ca2d855e675bf269cfd7081b943b3b86fa2b8c69ed303c52"
+    },
+    {
       "path": "fields/face/SOCIETY.md",
       "title": "What might political life leave in a jaw?",
       "review": "open",
