@@ -4176,6 +4176,18 @@
       "sha256": "b3eb8ed09d6cbbf490f9261f8bd0b6489d9a253daea2daeab091a75cc25995b8"
     },
     {
+      "path": "fields/acute-response/TANCHECK.md",
+      "title": "Do cancer markers work better in plasma than in tissue?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc13078270",
+        "pmc:pmc6497823",
+        "pmc:pmc7345955"
+      ],
+      "sha256": "eb2b26c988f76bdc68c2cf02352d3de64862bc37f5fb28b84dc60378c6def23d"
+    },
+    {
       "path": "fields/acute-response/TBCRC.md",
       "title": "How much better did patients feel in TBCRC049?",
       "review": "open",
