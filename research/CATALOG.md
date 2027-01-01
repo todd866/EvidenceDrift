@@ -394,6 +394,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could the same ancestry persist as coastal communities changed?](fields/diversity/SOUTH.md)
 * [Can long-running exchanges between populations produce an 80/20 ancestry pattern?](fields/diversity/STEMDECODE.md)
 * [What did people take with them when Sundaland drowned?](fields/diversity/SUNDA.md)
+* [Were people working stone in the Yemeni foothills around 55,000 years ago?](fields/diversity/SURDUD.md)
 * [How many settlers do the skulls add?](fields/diversity/TEOUMA.md)
 * [How much contact disappears below a DNA length cutoff?](fields/diversity/TRACTMASS.md)
 * [What could a later crossing bring to Sahul?](fields/diversity/VOYAGES.md)

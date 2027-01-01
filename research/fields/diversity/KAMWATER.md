@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of luminescence bounds and stone tools. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=KAM%204%20lakes). A direct age for the South Lake sediments or refits connecting flakes to individual cores would be particularly useful.
 
+[How well is the Yemeni foothill occupation dated?](SURDUD.md)
+
 **I would include seasonal opportunities in the northern Arabian interior in a reconstruction of the 70–45 ka population hub. I would give little weight to KAM 4 as an independent date for a dispersal at 55 ka.** The site preserves a real contrast in stoneworking. The proposed age depends partly on interpreting that contrast.
 
 At Khall Amayshan 4 in the Nefud Desert, dunes helped preserve evidence of separate lakes and repeated visits. [Groucutt and colleagues](https://www.nature.com/articles/s41586-021-03863-y) explicitly flag uncertainty over the final phase. An inland lake could draw people and animals together when water was scarce elsewhere. Families who knew the water sources could connect other groups without the lake supporting a permanent settlement. The evidence here cannot establish the season of visits, who controlled access, or whether the visitors also used the coast.
