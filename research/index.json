@@ -1448,6 +1448,17 @@
       "sha256": "bda69de65824605ad60645e37ec2a8292ac0171274349a9899ef9b7d541da85c"
     },
     {
+      "path": "fields/acute-response/NOVPATH.md",
+      "title": "How many people stayed well across three depression assessments?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.2147/ppa.s138750",
+        "pmc:pmc5673035"
+      ],
+      "sha256": "8299e45e65bb28afa7e58161da6857fac9cd996408aea0c3bc0eea431a310122"
+    },
+    {
       "path": "fields/acute-response/OBSERVED_PATHS.md",
       "title": "Did the same participants improve across visits?",
       "review": "open",
