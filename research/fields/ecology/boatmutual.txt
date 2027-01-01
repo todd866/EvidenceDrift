@@ -1,0 +1,10 @@
+empty single mutual pairs 48019 1023 1044
+edge joint conditional 27726.805566 21508.652057 15290.498547
+reductions percent 22.4265 44.8530
+at printed EM coefficients 21508.653368 15290.501163
+role | out in | one-way out min max | min per household, max elsewhere | replies to erase guarantee
+boat 549 343 206 549 8.240 2.798 137
+harpoon 539 398 141 539 3.917 3.139 29
+carpenter 331 236 95 331 5.000 3.114 36
+official 317 222 95 317 7.308 3.053 56
+wealth 387 414 0 387 0.000 3.589 0
