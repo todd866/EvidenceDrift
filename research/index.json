@@ -4678,6 +4678,16 @@
       "sha256": "85b5699b36efa7513f17f9b121c97863664a25557172c5a7d9ac21fa60554029"
     },
     {
+      "path": "fields/diversity/HUBNETWORK.md",
+      "title": "Could two Gulf gateways leave the genetic signature of one inland source?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-024-46161-7"
+      ],
+      "sha256": "8ca943d516c7ec0f40bb3aa746ac7d5352e6534bd513c5bcc2e02c8ed602ca96"
+    },
+    {
       "path": "fields/diversity/HUBPOWER.md",
       "title": "Could we tell Hormuz from the Iranian uplands if we knew which was right?",
       "review": "open",
@@ -4736,7 +4746,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "31b9ce9d2b8da481ce6065d4f4ed029b47db06fe8e9dd08521143619ac67f57b"
+      "sha256": "3485056f5e1e83e810582ac91149fa966f48b1fd142ad3a7b1eb1981c9da783d"
     },
     {
       "path": "fields/diversity/ISLANDDATES.md",

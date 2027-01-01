@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted analysis of published group summaries. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Hub%20weighting). Uncertainty estimates and covariances for the ancestry scores would help choose weights.
 
+[Could two Gulf gateways mimic a single source?](HUBNETWORK.md)
+
 **The same 81 groups point to different places depending on how much influence each gets.** Give every group equal weight and a southern Iranian upland point fits slightly better than a point near Hormuz. Weight by reported sample count and Hormuz edges ahead. Yet under that same count weighting, separating ancient and modern groups gives the upland point a lead in both comparisons.
 
 That matters for a history in which people moved repeatedly between the Gulf and the interior. Even if the place with the strongest pooled gradient were on the coast, neither period would have to show its strongest signal there. The pooled result gives little reason to infer a maritime population centre.
