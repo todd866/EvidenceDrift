@@ -4918,6 +4918,19 @@
       "sha256": "4fb67cd07758db60de3c74a2e02bdb85508fb5f21b9e9783eb72443a69b5868d"
     },
     {
+      "path": "fields/ecology/SHORECARRY.md",
+      "title": "Who could supply a meeting on the Témara shore?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0261282",
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820",
+        "pmc:pmc4574309"
+      ],
+      "sha256": "060412aba0b4ce9120434f6d8ec3f0f7fface3e14345f4f17e83a81d1e5447ba"
+    },
+    {
       "path": "fields/ecology/SHORECHAIN.md",
       "title": "Could a craft reach several inland communities while all its shore sites went underwater?",
       "review": "open",
@@ -4987,7 +5000,7 @@
         "doi:10.5281/zenodo.7254221",
         "pmc:pmc8478944"
       ],
-      "sha256": "25a275a0d42bd436b25456c4d3d4ad821bd97ea95aa324bcc2035ca2e44cdafc"
+      "sha256": "63df7df92b217f6f19009aba3b88f4a837f9f810f002709534fd30c950d18a93"
     },
     {
       "path": "fields/ecology/SKIPPERS.md",
