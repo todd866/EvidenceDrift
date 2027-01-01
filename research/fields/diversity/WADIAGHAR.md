@@ -4,7 +4,7 @@
 
 **One collection of fresh shells fits poorly across these sites.** If the marine shell dated at Wadi Aghar and three scallop fragments at [Tor Fawaz](TORFAWAZ.md) were collected together, some shell material would already have been at least about 1,160 years old. That estimate assumes the plotted and printed date ranges hold. Someone could still have picked up old shells on a beach.
 
-I would give more weight to coastal material reaching this inland region on separate occasions than to a single collection of fresh shells. The dates leave open how often people visited a shore, whether objects passed through intermediaries and whether the same coast supplied both sites.
+[Modern seabed samples](BEACHAGE.md) show that shells separated by this much time can occur locally. The dates alone cannot rank a single collection of older material against separate journeys. The dates leave open how often people visited a shore, whether objects passed through intermediaries and whether the same coast supplied both sites.
 
 ## What connects the sites to the sea?
 
