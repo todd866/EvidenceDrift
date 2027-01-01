@@ -40,6 +40,8 @@ If distribution took place farther inland than collection, how far would the mee
 
 A family carrying shellfish inland could leave evidence of consumption while the places where collectors taught one another, negotiated access or exchanged news now lie underwater. A different history could place those conversations at the caves. This analysis improves the modern end of the comparison. It cannot resolve ancient erosion, uplift, tides, the accuracy of offshore depths or which social history occurred. Archaeological deposits can survive underwater.
 
+[A water-carrying scenario](SHORECARRY.md) asks how provisioning by one party could change which locations stayed connected.
+
 ## Sources and replay
 
 Derived aggregate analysis of ESA WorldCover, © ESA WorldCover project, contains modified Copernicus Sentinel data (2020, 2021). See Zanaga et al. [2020 v100](https://doi.org/10.5281/zenodo.5571936) and [2021 v200](https://doi.org/10.5281/zenodo.7254221), [product information](https://esa-worldcover.org/en/data-access) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The calculation selects class 80 in tile N33W009, floods from the western edge of a regional crop and aligns whole pixel blocks to [ETOPO](https://doi.org/10.25921/fd45-gt74). The ancient scenarios use the same [sea-level series](https://doi.org/10.25921/rd66-5820) and [interpolated edges](shoreedge.py) as before.
