@@ -1277,15 +1277,24 @@
       "sha256": "e2ad7ada0b758b74db3a3efd2375cba9cce310dd66c230f60ef858fbf0715a27"
     },
     {
+      "path": "fields/acute-response/NICE_BRIDGE.md",
+      "title": "The same response label, different counts",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2"
+      ],
+      "sha256": "3d772cef8b1713a5dfe714a4c7e84654a67047a1e0edcbc39208a0d3cf1d8928"
+    },
+    {
       "path": "fields/acute-response/NICE_FULL.md",
       "title": "How one trial went from 5% to 24% of a pooled estimate",
       "review": "open",
       "relation": "mentions",
       "sources": [
-        "doi:10.17632/83rthbp8ys.2",
-        "pmid:3074868"
+        "doi:10.17632/83rthbp8ys.2"
       ],
-      "sha256": "fa319d4f35fa63e254d826fec4a61ddebbbbb68cd1cbcc016615547f6e8d1cc3"
+      "sha256": "381561020506acb3fb76e1a3b32f7ec0c630d5dc3cfb6c0fee44d0d6a5252d85"
     },
     {
       "path": "fields/acute-response/NICE_PAIRS.md",
