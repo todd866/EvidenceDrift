@@ -1,9 +1,9 @@
-"""AtWoRC economic model, 10.1017/S1092852919000853. Python standard library."""
+"""AtWoRC economic model, 10.1017/S1092852919000853. Python standard library and curl."""
 from decimal import Decimal as D
 from hashlib import sha256
 from pathlib import Path
 import sys
-from urllib.request import urlopen
+from subprocess import check_output
 
 prefix = 'https://static.cambridge.org/binary/version/id/urn:cambridge.org:id:binary:20200608141035943-0863:S1092852919000853:S1092852919000853_'
 for key, digest in {
@@ -12,7 +12,7 @@ for key, digest in {
     'fig1':'269c7d1e456c1d8f2a27a88c3d1e0dc4355865de1a02e99339acab844ec083b0'
 }.items():
     data = ((Path(sys.argv[1])/('at'+key+'.png')).read_bytes() if sys.argv[1:]
-            else urlopen(prefix+key+'.png',timeout=40).read())
+            else check_output(['curl','-fsSL','--max-time','40',prefix+key+'.png']))
     assert sha256(data).hexdigest()==digest
 
 # Hand transcription from Table 4. Hours and currency to two places.
