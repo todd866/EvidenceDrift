@@ -269,6 +269,19 @@
       "sha256": "5bfb44b86aa98799ebcd22e794b8d7e19781f016e20b8bb0c305b82f1447a472"
     },
     {
+      "path": "fields/acute-response/BOULDERMARGIN.md",
+      "title": "How much worse could bouldering therapy be at one year?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/bjc.12347",
+        "doi:10.5281/zenodo.5645184",
+        "pmc:pmc6525374",
+        "pmc:pmc7066840"
+      ],
+      "sha256": "6bf2dfbac7e382b101019ffd0110719c70453fbbda1c8d50d2c6a1f3bccb768e"
+    },
+    {
       "path": "fields/acute-response/BOULDERNULL.md",
       "title": "How often does the apparent trade-off survive shuffling therapy labels?",
       "review": "open",

@@ -31,6 +31,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can individual symptoms improve a forecast while the predicted sum stays fixed?](fields/acute-response/BOULDERFORECAST.md)
 * [What disappeared when both depression scores improved?](fields/acute-response/BOULDERITEMS.md)
 * [When response rates stay steady, do the same people stay better?](fields/acute-response/BOULDERJOINT.md)
+* [How much worse could bouldering therapy be at one year?](fields/acute-response/BOULDERMARGIN.md)
 * [How often does the apparent trade-off survive shuffling therapy labels?](fields/acute-response/BOULDERNULL.md)
 * [Whose costs fell?](fields/acute-response/BREX_COST.md)
 * [Did patients function better at work?](fields/acute-response/BREX_DOMAINS.md)
