@@ -3451,7 +3451,7 @@
       "sources": [
         "doi:10.7554/elife.65554"
       ],
-      "sha256": "75df2f84a5abe0007f9c4e8a6682ec3a17a923592fb44f489c8f236d44728552"
+      "sha256": "21f7984401f44347ec8b371b7fb283ca1541ab28fe5b377958e1df66ca4f4210"
     },
     {
       "path": "fields/face/BOUTS.md",
@@ -3638,6 +3638,18 @@
         "pmc:pmc12803535"
       ],
       "sha256": "8e81121d7e2580a3762a49f7b27e204aba2b8b0a224c5d47b97686c38638c8ab"
+    },
+    {
+      "path": "fields/face/ISLANDWORK.md",
+      "title": "Could a small diving workforce change an island's gene frequencies?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.evolhumbehav.2022.07.003",
+        "doi:10.1038/s41562-018-0394-4",
+        "pmc:pmc12129667"
+      ],
+      "sha256": "d569ec408e2716fc1463f4cf0d275295fcd2595e60b62a75d1e8fe3f16080be0"
     },
     {
       "path": "fields/face/JOINT.md",

@@ -1,5 +1,7 @@
 # Do the diving study’s four genetic markers predict spleen volume elsewhere?
 
+[Could a small diving workforce change an island’s gene frequencies?](ISLANDWORK.md)
+
 > **Working note · open for review.** AI-assisted check of published statistics. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Diving%20study%20spleen%20volume). Independent review of the original combination procedure would help.
 
 **None of the four PDE10A markers singled out in the 2018 diving study showed a clear association with spleen volume in a later UK MRI sample of 32,860 people.** The 2018 field comparison remains evidence for a real difference between the sampled communities. How much of that difference came from inherited physiology remains open.
