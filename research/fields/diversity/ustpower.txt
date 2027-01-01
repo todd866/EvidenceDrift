@@ -1,0 +1,79 @@
+observed full short curvature 91.0000000 249.0000000 0.0363382
+single 1000 full short curved curved+full triple rate weak segment segment+curved segment+triple
+229 173 13 4 0 533 910 490 9 0
+refit segment, new only, with triple, above 900, median gain, step 1000
+400 0 0 392 0.5400 83
+median full short curvature rate gain count 122.0000 111.0000 -0.0159 112.7102 0.0000 125.0000
+curve rank and tails 62 0.3357 0.3477 0.0280
+segment input rate gain count / segment rank / joint rank / joint tails / local ranks curve segment joint / refit joint tail and local ranks
+115.97 0.001 140 481 142 0.7632 0.8052 0.1938 45 274 120 121 96
+118.34 0.74 129 538 158 0.6034 0.3337 0.7572 45 514 139 259 191
+109.8 0.93 140 270 92 0.7652 0.2817 0.1938 45 194 53 147 74
+107.58 0.03 125 870 251 0.6094 0.7353 1.0000 45 485 131 243 168
+103.69 1.51 120 272 92 0.3337 0.1978 0.6394 45 356 71 152 98
+104.42 1.63 111 127 43 0.3676 0.1818 0.1898 45 230 30 87 50
+pair 1000 full short curved curved+full triple rate weak segment segment+curved segment+triple
+137 321 134 25 7 158 18 0 0 0
+refit segment, new only, with triple, above 900, median gain, step 1000
+0 0 0 10 42.2410 5
+median full short curvature rate gain count 115.0000 177.0000 0.0036 136.1058 42.2409 142.0000
+curve rank and tails 687 0.7433 0.6434 0.2697
+segment input rate gain count / segment rank / joint rank / joint tails / local ranks curve segment joint / refit joint tail and local ranks
+115.97 0.001 140 103 209 0.4056 0.0100 0.9291 831 2 11 94 3
+118.34 0.74 129 101 197 0.4635 0.0240 0.2997 831 5 19 164 14
+109.8 0.93 140 142 258 0.2517 0.0280 0.9291 831 3 14 225 12
+107.58 0.03 125 21 62 0.2058 0.0100 0.1618 831 2 4 32 2
+103.69 1.51 120 25 65 0.1479 0.0340 0.0759 831 2 6 57 5
+104.42 1.63 111 7 28 0.1538 0.0380 0.0080 831 1 2 21 2
+balanced 1000 full short curved curved+full triple rate weak segment segment+curved segment+triple
+157 357 122 22 5 273 1 0 0 0
+refit segment, new only, with triple, above 900, median gain, step 1000
+0 0 0 1 50.3343 0
+median full short curvature rate gain count 75.0000 176.0000 0.0044 112.6625 50.3343 122.0000
+curve rank and tails 691 0.8172 0.7153 0.2458
+segment input rate gain count / segment rank / joint rank / joint tails / local ranks curve segment joint / refit joint tail and local ranks
+115.97 0.001 140 17 40 0.8751 0.0020 0.1179 922 2 1 40 1
+118.34 0.74 129 37 104 0.7872 0.0020 0.5734 922 2 3 104 3
+109.8 0.93 140 17 40 0.9051 0.0020 0.1179 922 1 1 40 1
+107.58 0.03 125 59 122 0.8272 0.0020 0.8412 922 2 2 123 2
+103.69 1.51 120 75 167 0.6693 0.0040 0.8791 922 3 9 116 1
+104.42 1.63 111 41 109 0.6973 0.0040 0.3457 922 4 14 74 3
+middle 1000 full short curved curved+full triple rate weak segment segment+curved segment+triple
+266 242 52 13 2 394 38 6 0 0
+refit segment, new only, with triple, above 900, median gain, step 1000
+5 0 0 35 13.3042 6
+median full short curvature rate gain count 92.0000 135.0000 -0.0051 112.8293 13.2366 123.0000
+curve rank and tails 374 0.9990 0.4855 0.1059
+segment input rate gain count / segment rank / joint rank / joint tails / local ranks curve segment joint / refit joint tail and local ranks
+115.97 0.001 140 53 82 0.8372 0.0140 0.1678 184 19 11 38 6
+118.34 0.74 129 214 242 0.7013 0.0380 0.6573 184 157 66 160 34
+109.8 0.93 140 125 171 0.8232 0.0519 0.1678 184 77 36 99 15
+107.58 0.03 125 157 196 0.7053 0.0160 0.9251 184 37 25 100 9
+103.69 1.51 120 296 309 0.5135 0.0759 0.7772 184 131 109 257 72
+104.42 1.63 111 161 205 0.5435 0.0779 0.2597 184 120 147 168 96
+broad 1000 full short curved curved+full triple rate weak segment segment+curved segment+triple
+227 257 66 19 1 312 94 12 0 0
+refit segment, new only, with triple, above 900, median gain, step 1000
+9 0 0 61 12.4062 28
+median full short curvature rate gain count 107.0000 141.0000 -0.0038 119.5470 12.3324 131.0000
+curve rank and tails 372 0.7193 0.5155 0.1339
+segment input rate gain count / segment rank / joint rank / joint tails / local ranks curve segment joint / refit joint tail and local ranks
+115.97 0.001 140 170 223 0.8112 0.0340 0.4416 321 78 42 138 20
+118.34 0.74 129 563 523 0.9311 0.1219 0.9311 321 309 333 430 203
+109.8 0.93 140 314 316 0.5095 0.1359 0.4416 321 88 82 269 50
+107.58 0.03 125 199 241 0.4256 0.0519 0.6713 321 48 67 148 38
+103.69 1.51 120 257 280 0.3077 0.1878 0.3696 321 155 144 239 98
+104.42 1.63 111 130 164 0.3257 0.1898 0.1139 321 108 95 139 63
+narrow 1000 full short curved curved+full triple rate weak segment segment+curved segment+triple
+302 164 26 4 1 503 611 307 4 0
+refit segment, new only, with triple, above 900, median gain, step 1000
+231 0 0 271 1.7552 109
+median full short curvature rate gain count 108.0000 106.0000 -0.0152 108.9797 0.8015 122.0000
+curve rank and tails 132 0.5694 0.3297 0.0539
+segment input rate gain count / segment rank / joint rank / joint tails / local ranks curve segment joint / refit joint tail and local ranks
+115.97 0.001 140 248 129 0.5135 0.4735 0.1219 81 199 58 72 40
+118.34 0.74 129 736 318 0.3976 0.9850 0.5295 81 715 149 285 172
+109.8 0.93 140 547 238 0.9331 0.9570 0.1219 81 483 60 223 65
+107.58 0.03 125 928 417 0.9031 0.5574 0.8072 81 597 236 315 123
+103.69 1.51 120 935 429 0.5994 0.8012 0.8851 81 928 306 482 290
+104.42 1.63 111 665 289 0.6593 0.7792 0.3237 81 584 256 340 259
