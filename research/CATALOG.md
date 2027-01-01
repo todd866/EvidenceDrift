@@ -215,6 +215,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who was still well six weeks later?](fields/acute-response/PRIME_PATHS.md)
 * [Did recording a depression score change prescribing?](fields/acute-response/PROMDEP.md)
 * [What survives when people leave a fluoxetine trial?](fields/acute-response/PROTOCOL62.md)
+* [Could missing assessments erase the psilocybin response difference?](fields/acute-response/PSIBOUNDS.md)
 * [Does the apparent benefit depend on which studies reach print?](fields/acute-response/PUBLICATION.md)
 * [What did paying practices to look for depression change?](fields/acute-response/QOFLEEDS.md)
 * [When symptom and quality-of-life scores agree, who left treatment?](fields/acute-response/QUALITY_TRADE.md)
