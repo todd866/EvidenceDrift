@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted comparison of published ancestry models. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Nile%20continuity). The complete set of rejected fits and source choices would help assess how much the results depend on the comparison panel.
 
+[Follow the comparison into East African pastoralist populations](NILEHERD.md).
+
 **The broad North African connection is more stable than the choice of a particular local ancestor.** Of 78 present-day samples with a reported fit, 37 always use the Old Kingdom Egyptian reference, 10 always use the Middle Neolithic Moroccan reference and 31 admit either. The study also finds evidence of change between two ancient Egyptian sites. Neither result identifies where people crossed out of Africa tens of thousands of years earlier.
 
 [Whole-genome ancestry of an Old Kingdom Egyptian](https://www.nature.com/articles/s41586-025-09195-5) cites [Pagani et al.](https://doi.org/10.1016/j.ajhg.2015.04.019) as the source for its modern Egyptian comparison (Methods, reference 164). That links the sampling base to the [northern exit argument](NILEMASK.md). The two analyses measure different things. Here qpAdm tests whether weighted reference populations account for a target's genetic relationships to other groups. A fitting reference can stand in for an unsampled relative. Its label does not identify a literal migration from the excavated site.

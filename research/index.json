@@ -4437,6 +4437,14 @@
       "sha256": "2df783d5344317b2e3936ac556ceaf6421a2f3effd0569d0875315980b3c7656"
     },
     {
+      "path": "fields/diversity/NILEHERD.md",
+      "title": "Can ancient East African herders tell us which side of Sinai?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "6d279dc630721871497fe15b06dff9253e56de2cab544ccd18a37c92d61859e6"
+    },
+    {
       "path": "fields/diversity/NILEMASK.md",
       "title": "Does sharing more haplotypes point to an exit through Egypt?",
       "review": "open",
@@ -4466,7 +4474,7 @@
       "sources": [
         "doi:10.1016/j.ajhg.2015.04.019"
       ],
-      "sha256": "f2df731ae278b38911575a991cff5fb9e4a88ddef97fd563ff59f72ec236b31b"
+      "sha256": "4b741835a62e260d03019415b54175105c6ba5d8cf3bfe2c329b3afab3bb4a3d"
     },
     {
       "path": "fields/diversity/OAKFLOW.md",

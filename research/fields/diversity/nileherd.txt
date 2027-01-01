@@ -1,0 +1,17 @@
+targets any Egypt-alone Levant-alone matched neither-model joint both-alone
+PN 28 24 19 20 13 0 7 15 rows 113
+expanded 33 29 23 24 16 1 7 18 rows 131
+all 46 41 32 34 25 9 8 27 rows 197
+PN p > 0.1 28 19 15 14 10 0 5 10
+PN p > 0.2 28 18 14 10 6 0 3 6
+PN ['Dinka.DG', 'Ethiopia_4500BP.SG'] 28 24 15 18 13 0 7 13
+PN ['Dinka.DG'] 28 24 12 12 7 0 7 7
+PN SNPs 150029 260027 14 12 9 10 6 0 6 7
+PN SNPs 261540 346921 14 12 10 10 7 0 1 8
+sum min median max 3.569491 5.054264 7.544397
+Egypt min median max 33.924470 46.757169 69.928373
+Levant min median max 30.708100 42.239672 63.047816
+difference min median max 64.614031 88.960403 132.940178
+ratio min median max 17.154734 18.101751 20.325956
+correlation min median max -0.999550 -0.998914 -0.998358
+matched with Mota and Dinka, Egypt minus Levant pp 13 3.4441 4.2224 5.2448

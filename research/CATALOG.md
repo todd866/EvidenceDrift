@@ -392,6 +392,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many maternal lines would a late crossing to Sahul have to carry?](fields/diversity/MOTHERSAHUL.md)
 * [Where did the fishing families go when fewer mounds were built?](fields/diversity/MOUNDCOUNTS.md)
 * [Can later movement reverse the genetic signal of an exit route?](fields/diversity/NILEFLOW.md)
+* [Can ancient East African herders tell us which side of Sinai?](fields/diversity/NILEHERD.md)
 * [Does sharing more haplotypes point to an exit through Egypt?](fields/diversity/NILEMASK.md)
 * [Did the populations used to trace the exit already differ when people left?](fields/diversity/NILESPLIT.md)
 * [How much continuity can we trace along the Nile?](fields/diversity/NILETIME.md)
