@@ -467,6 +467,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Were people working stone in the Yemeni foothills around 55,000 years ago?](fields/diversity/SURDUD.md)
 * [How many settlers do the skulls add?](fields/diversity/TEOUMA.md)
 * [How much of the Red Sea shore near Wadi Surdud can we survey on land?](fields/diversity/TIHAMA.md)
+* [How many coastal visits do three scallop fragments imply?](fields/diversity/TORFAWAZ.md)
 * [How much contact disappears below a DNA length cutoff?](fields/diversity/TRACTMASS.md)
 * [How strong is the freshwater evidence at Tianyuan?](fields/diversity/TYFISH.md)
 * [Did Bahrain's population change with its rulers?](fields/diversity/TYLOS.md)

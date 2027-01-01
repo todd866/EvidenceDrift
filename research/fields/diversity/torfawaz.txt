@@ -1,0 +1,25 @@
+fragment layer lab raw error printed bounds (young old) reconstructed quantiles 2.3/50/97.7 printed mass, 36-45 ka mass at offsets -500/0/500
+17 B1 Beta 38280 330 41300 42200 41292 41763 42119 0.96964 1.0 1.0 1.0
+18 B1 Beta 23030 80 26050 26800 26066 26381 26772 0.96846 0.0 0.0 0.0
+18 B1 TKA 18171 50 20750 21350 20780 21022 21316 0.97588 0.0 0.0 0.0
+19 B1 Beta 38480 360 41400 42300 41374 41869 42223 0.96443 1.0 1.0 1.0
+20 B1 Beta 39120 380 41800 42600 41783 42174 42534 0.96275 1.0 1.0 1.0
+20 B1 TKA 36762 174 40400 41100 40404 40759 41079 0.96181 1.0 1.0 1.0
+23 surface Beta 32560 180 35700 36700 35760 36184 36630 0.97614 0.9998 0.834243 0.065184
+23 surface TKA 27754 101 30800 31300 30820 31021 31200 0.98182 0.0 0.0 0.0
+paired difference, combined error, ratio, required modern %, mass overlap
+18 4859 94.34 51.51 5.0114 3.575e-80
+20 2358 417.94 5.64 0.2638 0.0002785
+23 4806 206.4 23.28 1.4473 1.097e-41
+common offset estimate, Q, tail area 4749.07 34.1643 3.81343e-08
+same radiocarbon age for three Pecten, C20 lab, mean, Q, tail area, shared printed interval (empty if reversed)
+Beta 38588.9 2.92109 0.23211 41800 42200
+TKA 37306.7 29.1209 4.7477e-07 41400 41100
+min extra symmetric error to cover all duplicate differences (years per assay at 1.96 combined SE)
+[1751.7  797.7 1727.7]
+minimum lag using printed bounds Beta 0
+include C18 Beta 15000
+include C18 TKA 20450
+minimum lag using printed bounds TKA 300
+include C18 Beta 14600
+include C18 TKA 20050
