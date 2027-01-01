@@ -5339,7 +5339,7 @@
         "pmc:pmc7093155",
         "pmc:pmc7115999"
       ],
-      "sha256": "cc63d04f860427dd65c81d6dcdf4b72561457de3bf737da840d01e6714f17c6b"
+      "sha256": "12347c2067140b4df903bd5518d0b1fd31336fc5e729f890770b511e69e8c1ba"
     },
     {
       "path": "fields/diversity/GOYET.md",
@@ -6255,12 +6255,35 @@
       "sha256": "0290a8c77bcc1f86d1027d39ca223cd66f275d7fb7bffcb8cb32ae0cb1dd93d7"
     },
     {
+      "path": "fields/diversity/TPLSHORE.md",
+      "title": "How early would a coastal population have to reach the mainland near Tam Pà Ling?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1126/science.aaz7943",
+        "doi:10.1371/journal.pone.0121193",
+        "pmc:pmc10264382"
+      ],
+      "sha256": "bc669a46672d6a707f80688a20d9594319a0fc0e0b5768fd483da2dcbafb4475"
+    },
+    {
       "path": "fields/diversity/TRACKSHORE.md",
       "title": "How close were three Neanderthal track sites to the sea?",
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "4c4f9f358264a1b6eb629e4d56ba1ea73d933f3f6f35c9b4a82c994557ec4ec4"
+      "sha256": "c1b7006e92cb95cee1f2f6e80bcc8fc2b545c6d33e9ec31331b6e6a12629e502"
+    },
+    {
+      "path": "fields/diversity/TRACTGAP.md",
+      "title": "Could recent shared ancestry account for the early diversity contrast?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-024-08420-x",
+        "pmc:pmc11839475"
+      ],
+      "sha256": "30a7c2026aeedbb55e4466b73b285d19bcd566b3d19a4c9add2dd4cab6021fd0"
     },
     {
       "path": "fields/diversity/TRACTMASS.md",
