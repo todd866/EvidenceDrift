@@ -155,6 +155,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can there be more remitters than responders?](fields/acute-response/NESTING.md)
 * [Does picking more winners improve the expected response?](fields/acute-response/NETWORK.md)
 * [How much do repeated trials change antidepressant comparisons?](fields/acute-response/NET_DROP.md)
+* [How did a negative confidence limit become 70.035?](fields/acute-response/NEWMEDS.md)
 * [Does follow-up continue when the transition team leaves?](fields/acute-response/NG53_BASIS.md)
 * [The same response label, different counts](fields/acute-response/NICE_BRIDGE.md)
 * [How one trial went from 5% to 24% of a pooled estimate](fields/acute-response/NICE_FULL.md)

@@ -1793,6 +1793,17 @@
       "sha256": "10886d8d61ced01e6fbe9e6a90af02ba91be09a147bd634b770f4ae429cc8f4e"
     },
     {
+      "path": "fields/acute-response/NEWMEDS.md",
+      "title": "How did a negative confidence limit become 70.035?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1192/bjp.bp.115.173906",
+        "pmid:15232330"
+      ],
+      "sha256": "ce5ba4ac985b98c361f2ffb56dd96ae0fa154be6af29f8368476962d1471409e"
+    },
+    {
       "path": "fields/acute-response/NG53_BASIS.md",
       "title": "Does follow-up continue when the transition team leaves?",
       "review": "open",
