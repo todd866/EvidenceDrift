@@ -2527,6 +2527,24 @@
       "sha256": "a6bf5f709fed75fba8728150375de01ab7310def374782d465ab9514997f17e3"
     },
     {
+      "path": "fields/acute-response/SMDSCREEN.md",
+      "title": "When the abstract changes which side of zero a result falls on",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10169288",
+        "pmc:pmc10241005",
+        "pmc:pmc10867897",
+        "pmc:pmc5461871",
+        "pmc:pmc6486188",
+        "pmc:pmc6863089",
+        "pmc:pmc8094402",
+        "pmc:pmc8979177",
+        "pmc:pmc9662763"
+      ],
+      "sha256": "9f43d5aa563e4b0d9a99e867b40aa5bf152daca570142b2015bcb0b8c1fa275e"
+    },
+    {
       "path": "fields/acute-response/SMIT.md",
       "title": "Does the evidence support improved functioning in serious mental illness?",
       "review": "open",
