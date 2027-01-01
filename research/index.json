@@ -5162,6 +5162,14 @@
       "sha256": "b78fb3360bcf5d1bfd7def387ce42eb2d05d0d7b8d998d6c43c30ccafb69ad89"
     },
     {
+      "path": "fields/diversity/USTJOINT.md",
+      "title": "Can one episode of contact look like two at the published marker positions?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "2fbb1869a908907dcae713e897a9ee4d69bb7892a77021f2b7676adf1c364801"
+    },
+    {
       "path": "fields/diversity/USTPAIR.md",
       "title": "Can the same ancestry stretches give both Ust’-Ishim dates?",
       "review": "open",
@@ -5191,7 +5199,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "2f67ce66e5184739f2b17e9078a5008f4be3b7a3e500e0065ec785bf4793c8ee"
+      "sha256": "687d2d59487267c4eff96b2ee3ff007b216eb7be6bc58cbed799370b783d100c"
     },
     {
       "path": "fields/diversity/VOYAGES.md",

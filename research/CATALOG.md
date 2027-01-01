@@ -457,6 +457,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How strong is the freshwater evidence at Tianyuan?](fields/diversity/TYFISH.md)
 * [Did Bahrain's population change with its rulers?](fields/diversity/TYLOS.md)
 * [Which clock puts Ust’-Ishim on the expansion map?](fields/diversity/USTDATE.md)
+* [Can one episode of contact look like two at the published marker positions?](fields/diversity/USTJOINT.md)
 * [Can the same ancestry stretches give both Ust’-Ishim dates?](fields/diversity/USTPAIR.md)
 * [How many episodes of contact can one Siberian genome resolve?](fields/diversity/USTPLOT.md)
 * [Does the spacing of genetic markers change the Ust’-Ishim clock?](fields/diversity/USTSITES.md)
