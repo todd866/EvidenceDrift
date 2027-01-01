@@ -1,0 +1,15 @@
+control missing mean to erase high-impact difference if missing swimmers average zero; printed and rounding-favourable
+9.24159 8.903
+Whole set (1) (n = 195) adjusted baseline difference g, p 49.0 0.027
+Matched set (2) (n = 70) adjusted baseline difference g, p 144.6 0.011
+annual conditional time coefficients control swimmer; two-year difference, normal 95% limits, smallest symmetric margin for 90% interval
+subtotal 33.5 20.3 -26.4 -67.952 15.152 61.2709
+hip 0.7 0.4 -0.6 -1.776 0.576 1.58691
+weight change contrast kg to offset two-year coefficient 1.147826
+adjusted eight-month changes mg/cm2: swim-only plus-sport controls plus-minus-only only-minus-controls
+TROCH 14 36 4 22 10
+NECK 19 19 11 0 8
+LSP 35 30 25 -5 10
+SUBT 23 22 16 -1 7
+ARMS 18 14 12 -4 6
+LEGS 32 18 36 -14 -4
