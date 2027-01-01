@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted refit of published curves. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Ust-Ishim%20covariance). Chromosome-level data would let us repeat the comparison across independent stretches of genome.
 
+[Can bounded histories also explain the segment lengths?](USTSPAN.md)
+
 A population that lingered in Southwest Asia could have met Neanderthals repeatedly. So could people dispersing along different routes and meeting again. Can the roughly 45,000-year-old Ust’-Ishim genome distinguish two encounters from a broader history?
 
 **Two rates fit best among three curves. A continuous spread captures 92% of the improvement over one rate when predicting missing interior distances in the diploid panel.** That leaves room for more histories than a literal reading of two dates suggests. None of these curves locates the encounters or identifies where maritime technology accumulated.
