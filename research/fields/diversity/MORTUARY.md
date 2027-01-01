@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted reconstruction of a published archaeological analysis. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Mortuary%20contexts). Additional genetically sampled burials and deposits from the same region and period would help separate local traditions from population history.
 
+[Compare ornament choices across graves and occupation sites](BEADMAP.md)
+
 **Some communities appear to have kept local ways of treating the dead as their ancestry changed.** At Goyet in Belgium, seven Gravettian records assigned mixed ancestry share the same broad classification as two earlier records. In southern Europe, both Věstonice and Villabruna groups include cave burials despite a change in ancestry. These observations fit a history in which newcomers adopted local obligations toward the dead. They also fit persistent differences in cave availability, preservation and excavation.
 
 [Posth and colleagues](https://doi.org/10.1038/s41586-023-05726-0) discuss these possibilities explicitly. We asked how well their data distinguish them. The communities who arranged a funeral could include people from different families and places. A decorated body records decisions made by survivors. Its genome alone tells us little about who made those decisions, whether gifts reflected rank, or how the community settled disputes.
