@@ -404,6 +404,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What part of the face does the ancient marker predict?](fields/diversity/CREST.md)
 * [Did Gulf islanders and mainland potters live within a generation of each other?](fields/diversity/DALMA.md)
 * [Which survey points support the 45,700-year-old shoreline at Dibab?](fields/diversity/DIBAB.md)
+* [Can satellite radar independently locate a former Omani shoreline?](fields/diversity/DIBABRADAR.md)
 * [Could the same place have stayed near the sea throughout the Eurasian expansion?](fields/diversity/GULFMARGIN.md)
 * [How much of a family survives in one patch of a cemetery?](fields/diversity/GURGY.md)
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)
