@@ -1,0 +1,112 @@
+count /1300, %, max /100, days weighted/unweighted 213 16.385 34 3.833 3.876
+count /1300, %, max /100, days weighted/unweighted 149 11.462 20 3.598 3.795
+both /2600, peak /200 362 42
+rule (1, 5) km and bearings [135.8  44.2  90.   36.1 135.8  39. ] [2.59 2.59 1.8  2.29 1.94 3.58] walks [ 2.72  2.75 10.01  2.73  5.47] sum 23.68
+wait h, outward, return alone, both (launch bins, best h)
+leg % [69.7 77.  81.  77.7 75.  66.3 66.3 75.  77.7 81.  77.  69.7]
+0 (0, None) (0, None) (0, None)
+0.5 (0, None) (0, None) (0, None)
+1 (0, None) (0, None) (0, None)
+2 (6, 25.63) (8, 25.63) (0, None)
+4 (209, 25.63) (199, 25.63) (209, 62.68)
+12.42 (209, 25.63) (199, 25.63) (209, 62.68)
+lag,wait bins 0 48 feasible 0 of 128, hours []
+lag,wait bins 0 96 feasible 128 of 128, hours [62.68 62.68 62.68]
+lag,wait bins 24 48 feasible 63 of 128, hours [39.81 44.55 50.26]
+lag,wait bins 24 96 feasible 128 of 128, hours [40.61 50.26 53.63]
+lag,wait bins 72 48 feasible 125 of 128, hours [32.41 38.25 45.3 ]
+lag,wait bins 72 96 feasible 128 of 128, hours [32.43 38.3  45.38]
+lag,wait bins 150 48 feasible 128 of 128, hours [30.61 35.48 40.05]
+lag,wait bins 150 96 feasible 128 of 128, hours [30.61 35.48 40.05]
+rule (10, 10) km and bearings [  0.  -25.9  97.3  39. ] [2.78 4.12 3.63 3.58] walks [16.94  4.12  8.71] sum 29.77
+wait h, outward, return alone, both (launch bins, best h)
+leg % [68.3 58.3 63.7 66.3 66.3 63.7 58.3 68.3]
+0 (53, 14.86) (44, 14.86) (0, None)
+0.5 (53, 14.86) (77, 14.86) (0, None)
+1 (59, 14.86) (100, 14.86) (0, None)
+2 (116, 14.86) (158, 14.86) (53, 38.17)
+4 (166, 14.86) (199, 14.86) (166, 38.17)
+12.42 (205, 14.86) (199, 14.86) (205, 38.17)
+lag,wait bins 0 48 feasible 128 of 128, hours [38.17 38.17 38.17]
+lag,wait bins 0 96 feasible 128 of 128, hours [38.17 38.17 38.17]
+lag,wait bins 24 48 feasible 128 of 128, hours [38.21 38.63 43.18]
+lag,wait bins 24 96 feasible 128 of 128, hours [38.21 38.63 43.18]
+lag,wait bins 72 48 feasible 124 of 128, hours [30.19 38.27 42.66]
+lag,wait bins 72 96 feasible 128 of 128, hours [30.21 38.3  42.85]
+lag,wait bins 150 48 feasible 126 of 128, hours [29.56 31.55 40.84]
+lag,wait bins 150 96 feasible 128 of 128, hours [29.56 31.59 40.89]
+rule (50, 20) km and bearings [46.5] [8.08] walks [] sum 0.0
+wait h, outward, return alone, both (launch bins, best h)
+leg % [0. 0.]
+0 (0, None) (0, None) (0, None)
+0.5 (0, None) (0, None) (0, None)
+1 (0, None) (0, None) (0, None)
+2 (0, None) (0, None) (0, None)
+4 (0, None) (0, None) (0, None)
+12.42 (0, None) (0, None) (0, None)
+resolution 150
+leg % [69.3 76.7 78.7 76.7 74.7 66.7 66.7 74.7 76.7 78.7 76.7 69.3]
+0 (0, None) (0, None) (0, None)
+0.5 (0, None) (0, None) (0, None)
+1 (0, None) (0, None) (0, None)
+2 (6, 25.67) (5, 25.67) (0, None)
+4 (104, 25.67) (100, 25.67) (104, 62.76)
+12.42 (104, 25.67) (100, 25.67) (104, 62.76)
+resolution 600
+leg % [69.5 76.8 80.8 77.5 75.2 66.5 66.5 75.2 77.5 80.8 76.8 69.5]
+0 (0, None) (0, None) (0, None)
+0.5 (0, None) (0, None) (0, None)
+1 (0, None) (0, None) (0, None)
+2 (10, 25.61) (13, 25.61) (0, None)
+4 (417, 25.61) (399, 25.61) (417, 62.68)
+12.42 (417, 25.61) (399, 25.61) (417, 62.68)
+amplitude, axis, speed, cap, pace, minimum round time h for 0/1/4/full wait
+0 -30 0.5 3 4 29.85 29.85 29.85 29.85
+0 0 0.5 3 4 29.85 29.85 29.85 29.85
+0 -60 0.5 3 4 29.85 29.85 29.85 29.85
+0 -30 0.35 3 4 36.8 36.8 36.8 36.8
+0 -30 0.75 3 4 24.47 24.47 24.47 24.47
+0 -30 0.5 5 4 29.85 29.85 29.85 29.85
+0 -30 0.5 3 2 41.61 41.61 41.61 41.61
+0.2 -30 0.5 3 4 29.81 29.81 29.81 29.81
+0.2 0 0.5 3 4 30.22 30.22 30.22 30.22
+0.2 -60 0.5 3 4 29.56 29.56 29.56 29.56
+0.2 -30 0.35 3 4 39.25 39.25 39.25 39.25
+0.2 -30 0.75 3 4 24.47 24.47 24.47 24.47
+0.2 -30 0.5 5 4 29.81 29.81 29.81 29.81
+0.2 -30 0.5 3 2 42.02 42.02 42.02 42.02
+0.4 -30 0.5 3 4 None 37.09 37.09 37.09
+0.4 0 0.5 3 4 None 36.6 36.6 36.6
+0.4 -60 0.5 3 4 31.01 31.01 31.01 31.01
+0.4 -30 0.35 3 4 None None 63.92 63.92
+0.4 -30 0.75 3 4 25.42 25.42 25.42 25.42
+0.4 -30 0.5 5 4 33.53 33.53 33.53 33.53
+0.4 -30 0.5 3 2 47.03 47.03 47.03 47.03
+0.5 -30 0.5 3 4 None None 62.68 62.68
+0.5 0 0.5 3 4 None None 43.72 43.72
+0.5 -60 0.5 3 4 None None 41.15 41.15
+0.5 -30 0.35 3 4 None None None None
+0.5 -30 0.75 3 4 26.08 26.08 26.08 26.08
+0.5 -30 0.5 5 4 43.22 43.22 43.22 43.22
+0.5 -30 0.5 3 2 None None 62.68 62.68
+0.6 -30 0.5 3 4 None None 63.09 63.09
+0.6 0 0.5 3 4 None None 62.93 62.93
+0.6 -60 0.5 3 4 None None 63.09 63.09
+0.6 -30 0.35 3 4 None None None None
+0.6 -30 0.75 3 4 27.16 27.16 27.16 27.16
+0.6 -30 0.5 5 4 None None 63.09 63.09
+0.6 -30 0.5 3 2 None None 63.09 63.09
+0.8 -30 0.5 3 4 None None 63.42 63.42
+0.8 0 0.5 3 4 None None 63.42 63.42
+0.8 -60 0.5 3 4 None None 63.42 63.42
+0.8 -30 0.35 3 4 None None None None
+0.8 -30 0.75 3 4 None 37.09 37.09 37.09
+0.8 -30 0.5 5 4 None None 63.42 63.42
+0.8 -30 0.5 3 2 None None 63.42 63.42
+1.0 -30 0.5 3 4 None None None None
+1.0 0 0.5 3 4 None None 63.59 63.59
+1.0 -60 0.5 3 4 None None None None
+1.0 -30 0.35 3 4 None None None None
+1.0 -30 0.75 3 4 None None 62.43 62.43
+1.0 -30 0.5 5 4 None None None None
+1.0 -30 0.5 3 2 None None None None
