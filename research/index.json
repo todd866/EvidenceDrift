@@ -5061,7 +5061,7 @@
       "sources": [
         "doi:10.1371/journal.pone.0007416"
       ],
-      "sha256": "a5942b4638db42291a10cf2c96ad5a6172a39c2c1871ec688cb1f1800ddfec0c"
+      "sha256": "7cac8f8a54797639d537bd680900a312c98e0a7343a4e4aea2f55f38d75e4df9"
     },
     {
       "path": "fields/ecology/TOOLRANK.md",
@@ -5073,6 +5073,16 @@
         "pmc:pmc2775966"
       ],
       "sha256": "2424e18856e4977f6e1d41ddef0e911954c5b5933018d5ed2548399b9c3c86ff"
+    },
+    {
+      "path": "fields/ecology/TOOLVIEW.md",
+      "title": "What does a request tell the chimpanzee holding the tools?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3295314"
+      ],
+      "sha256": "d6c1753b9e3105c9d1846af82f7212bfb8ed304826187c8858c700387cf54cb6"
     },
     {
       "path": "fields/ecology/TRANSECT.md",

@@ -1,0 +1,14 @@
+1 compatible counts [((42, 48), (38, 39), (43, 46))]
+bars (41, 62, 18, 61) offers 133 tools 123 right 84 wrong 39 above half of tools 22.5
+width 1 correct 81 87
+width 2 correct 78 90
+2 compatible counts [((42, 47), (40, 45), (48, 48))]
+bars (36, 65, 31, 65) offers 140 tools 130 right 70 wrong 60 above half of tools 5.0
+width 1 correct 67 73
+width 2 correct 64 76
+3 compatible counts [((39, 48), (44, 46), (47, 47)), ((39, 48), (45, 47), (46, 46))]
+bars (45, 64, 19, 66) offers 141 tools 130 right 92 wrong 38 above half of tools 27.0
+width 1 correct 89 95
+width 2 correct 86 98
+nearest two-sided p to .084 0.08198022
+matches at three decimals 0
