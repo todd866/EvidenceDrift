@@ -3932,6 +3932,16 @@
       "sha256": "a7d8da6f3637900c924e0936d44ce56a493d8d0dee3642fe4f0f009ab2079fbe"
     },
     {
+      "path": "fields/ecology/CAPSOUND.md",
+      "title": "How did capuchins respond to recorded warnings away from feeding competition?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3746121"
+      ],
+      "sha256": "3214c5aba9f15bc10d613c3a1577606dae5986736b2150e1cd26abe7e6eff36b"
+    },
+    {
       "path": "fields/ecology/CAPSTAY.md",
       "title": "Did capuchins still look for danger when food was at stake?",
       "review": "open",
@@ -3939,7 +3949,7 @@
       "sources": [
         "doi:10.1007/s10764-010-9419-1"
       ],
-      "sha256": "a7d35a7766addf3456c5ceff6ff0c9ff0de4f76637d1db9bb84887a8b549bc27"
+      "sha256": "c2ec54c4567566748ceffa5204bac0109805c0051a312a9c357f71e5d1dc8f6b"
     },
     {
       "path": "fields/ecology/CARNIVOREGAP.md",

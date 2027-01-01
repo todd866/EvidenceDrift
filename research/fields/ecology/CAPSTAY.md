@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted reconstruction of [Wheeler (2010)](https://doi.org/10.1007/s10764-010-9419-1). [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Capuchin%20vigilance). Individual observations would allow a within-animal check of the combined outcome.
 
+[Playback evidence](CAPSOUND.md) shows what happened when listeners heard recordings of apparent false alarms outside competitive feeding.
+
 **The monkeys most likely to show a visible response were just outside a feeding platform.** They responded in 10 of 17 observations, compared with 7 of 30 on the platform and 14 of 54 farther away. A simple account in which attention increases steadily with the amount of food immediately at stake misses that peak.
 
 ## Looking and leaving
