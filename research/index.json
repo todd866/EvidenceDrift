@@ -2182,6 +2182,16 @@
       "sha256": "d85e80b838ce02e541c7a49aa6952790ad0413c4929ff74f6d4d59269e3d6e21"
     },
     {
+      "path": "fields/acute-response/VERSIANI.md",
+      "title": "Two sample sizes appear as response counts in NICE’s depression review",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:2695129"
+      ],
+      "sha256": "087a387800f45f19f3e1e99390f7f198fe11789cd73f3faa3ae103eb37c25a5a"
+    },
+    {
       "path": "fields/acute-response/VIL_SHIFT.md",
       "title": "How can a subgroup contain more cases than the whole trial pool?",
       "review": "open",
