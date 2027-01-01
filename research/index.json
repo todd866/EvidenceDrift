@@ -1019,6 +1019,16 @@
       "sha256": "75578f56bad245d74cb640606be9142c86f32faac88193111c2fda4f66efc852"
     },
     {
+      "path": "fields/acute-response/KRANZLER.md",
+      "title": "Which patients count as responders in the sertraline comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:16415699"
+      ],
+      "sha256": "2330789c7bd534328fbd8c3c18542f27bd869b72a600abdb76cc6a9cf51e652c"
+    },
+    {
       "path": "fields/acute-response/LEBANON.md",
       "title": "Where the Lebanon trial correction stopped",
       "review": "open",

@@ -90,6 +90,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which trial arms did the exercise review compare?](fields/acute-response/KALDO.md)
 * [Did voluntary admission mean the patient felt free to choose?](fields/acute-response/KARACHI_COERCION.md)
 * [How many patients improved, and how many were still being measured?](fields/acute-response/KHAN_CHECK.md)
+* [Which patients count as responders in the sertraline comparison?](fields/acute-response/KRANZLER.md)
 * [Where the Lebanon trial correction stopped](fields/acute-response/LEBANON.md)
 * [Did the trial count response and remission separately?](fields/acute-response/LEICESTER.md)
 * [Can the excluded participants reverse the remission result?](fields/acute-response/LEV_JOINT.md)
