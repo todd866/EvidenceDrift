@@ -31,6 +31,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which Welcome Basket participants went back into hospital?](fields/acute-response/BASKET_RETURN.md)
 * [Does the postpartum depression review agree with itself about diphenhydramine?](fields/acute-response/BAYESFLAGS.md)
 * [Did an acute remission count enter a long-term depression estimate?](fields/acute-response/BE_TIMING.md)
+* [Whose survival did the fluoxetine study measure?](fields/acute-response/BIHOSPITAL.md)
 * [Did the better forecast pick the better therapy?](fields/acute-response/BOULDERCHOICE.md)
 * [Can individual symptoms improve a forecast while the predicted sum stays fixed?](fields/acute-response/BOULDERFORECAST.md)
 * [What disappeared when both depression scores improved?](fields/acute-response/BOULDERITEMS.md)

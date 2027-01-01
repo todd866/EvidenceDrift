@@ -279,6 +279,20 @@
       "sha256": "274c04a5ce347caf16c7c9c0747c3656f08c8e5401d07482055627073c1dc54c"
     },
     {
+      "path": "fields/acute-response/BIHOSPITAL.md",
+      "title": "Whose survival did the fluoxetine study measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.celrep.2021.109957",
+        "doi:10.1093/noajnl/vdae181",
+        "doi:10.1093/noajnl/vdaf075",
+        "doi:10.17632/5gww3pgbj3.1",
+        "pmid:35527286"
+      ],
+      "sha256": "19911cb4832f07b0bda5edaf98e2f4b372ce375ca78349af6809ba604713c469"
+    },
+    {
       "path": "fields/acute-response/BOULDERCHOICE.md",
       "title": "Did the better forecast pick the better therapy?",
       "review": "open",
