@@ -5023,7 +5023,17 @@
         "doi:10.5061/dryad.zw3r228gg",
         "pmc:pmc12184710"
       ],
-      "sha256": "a3a3c62a8f68c21737b05354face017b3969b7ed15309790700c74b411f84695"
+      "sha256": "b1f426ee94f758ea338e066d842c65be97d1ebc335c39a0958d587a0c25b0029"
+    },
+    {
+      "path": "fields/diversity/NEANDMIX.md",
+      "title": "Can uneven DNA evidence imitate a second source of Neanderthal ancestry?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12184710"
+      ],
+      "sha256": "103e8e748fc15f81d7ca20cdd875be824a4ca9c906725692eea6e3fe1bc1df33"
     },
     {
       "path": "fields/diversity/NEANDRETURN.md",

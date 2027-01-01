@@ -2,6 +2,8 @@
 
 > **Working analysis of archived preprint tables · open for review.** AI-assisted arithmetic and density reconstruction. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Early%20Neanderthal%20matches). A comparison with the final supplementary workbook and a breakdown by site would help most.
 
+[Can uneven DNA evidence imitate a second source?](NEANDMIX.md)
+
 **Yes, in the fitted averages. The earliest group also has the strongest Altai signal of all 14 groups.** Both observations matter for a history in which different communities expanded, met Neanderthals, then left unequal numbers of descendants.
 
 [Iasi et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12184710/) group early remains from places including Oase, Bacho Kiro, Zlatý kůň and Ust’-Ishim. Their journal article describes unusual matches in this group and a component of about 6% more distant from Chagyrskaya. I could retrieve the [preprint workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC11118355.1/media-2.xlsx) and [methods, pp. 14–16](https://pmc-oa-opendata.s3.amazonaws.com/PMC11118355.1/media-1.pdf#page=14). The journal refers to Tables S15–S17 where the preprint uses S14–S16. All numerical checks below apply to **preprint version 1**. I could not verify the final supplement or retrieve the [Dryad tract files](https://doi.org/10.5061/dryad.zw3r228gg).
