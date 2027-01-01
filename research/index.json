@@ -1891,6 +1891,18 @@
       "sha256": "faf3e6c8f9ee061c2979efe2d72314c0624df93a106eb1f8c46c24b1e74882bf"
     },
     {
+      "path": "fields/acute-response/OFARMS.md",
+      "title": "Who was still in the classroom when anxiety was measured?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12702296",
+        "pmid:33334564",
+        "pmid:38670742"
+      ],
+      "sha256": "6c453fb52d71f34315721a68192cdeda13d7f9e0e1050b0bcf127cb252db345b"
+    },
+    {
       "path": "fields/acute-response/ONCOLOGY.md",
       "title": "Which cancer patients were behind the advice on perioperative anxiety?",
       "review": "open",
