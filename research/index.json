@@ -4725,6 +4725,16 @@
       "sha256": "40e8997907ee1eefebc118b7026aa06bc8cdb7aae3066f934f58cb5cfadbe34f"
     },
     {
+      "path": "fields/diversity/SOQOTRA.md",
+      "title": "Who connects a millennium of Soqotri history?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41559-024-02322-x"
+      ],
+      "sha256": "62959e5f08a3a0ffeb4cd1fedfe37f088121df146a91bfc64ebbeb1159442175"
+    },
+    {
       "path": "fields/diversity/SOUTH.md",
       "title": "Could the same ancestry persist as coastal communities changed?",
       "review": "open",
@@ -4803,7 +4813,7 @@
       "sources": [
         "doi:10.1016/j.xgen.2024.100507"
       ],
-      "sha256": "98b68c09c0727be4f689e09bc65e3a14b5bc9e544b69372691d48eb9150fc6d6"
+      "sha256": "e3f00136fe128531b161224609e4f7b30aa40413bc6985d33d39551b8dceb315"
     },
     {
       "path": "fields/diversity/VOYAGES.md",
