@@ -4105,7 +4105,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "50f461bb2974b5a90f24dcfb74d265341d04746a3cfc7288946344f354d051fd"
+      "sha256": "7eb146d85d80b42c212f1ef5e5e7478f856d6d81185df7e467b9d8ad869078c5"
     },
     {
       "path": "fields/diversity/PERSISTENCE.md",
@@ -4239,6 +4239,16 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "4ff139459f5345b637dfdc3508a318e2aca9e191c8ee6b50b6b9d5f3c0dd7bb4"
+    },
+    {
+      "path": "fields/diversity/STEMDECODE.md",
+      "title": "Can long-running exchanges between populations produce an 80/20 ancestry pattern?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10208968"
+      ],
+      "sha256": "57e8b9adc4f51fac623c586d2abad2ec4923c7da10024d74049e44d31ea7b4d8"
     },
     {
       "path": "fields/diversity/SUNDA.md",
