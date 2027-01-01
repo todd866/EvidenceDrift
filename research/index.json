@@ -4828,6 +4828,16 @@
       "sha256": "a25e2d6d420a4a37f5e79b66bf78d136ec1d97d87435c3c0d5b31f39585628db"
     },
     {
+      "path": "fields/ecology/HEARDFOOD.md",
+      "title": "I heard the food arrive. Did my rival hear it too?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc2757587"
+      ],
+      "sha256": "9a839ee28dde031d6d8d350c58f662edcbfc13d98bbfdbf529e4317cc40303c3"
+    },
+    {
       "path": "fields/ecology/HEARTHS.md",
       "title": "Who kept the fire going at Klasies River?",
       "review": "open",
@@ -5415,7 +5425,7 @@
         "doi:10.5061/dryad.5tb2rbp9w",
         "doi:10.5281/zenodo.8384750"
       ],
-      "sha256": "3bf68e118549785da03dc5e14bc1d74fc3b88ecb2bf2ab1a0d0a93472c7ca5cd"
+      "sha256": "3929b7428ee0ed1408d86c9e5847637c86d4173b48b2ac1a7109c3a80dae4931"
     },
     {
       "path": "fields/ecology/ROUTEPRACTICE.md",

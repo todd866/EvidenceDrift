@@ -441,6 +441,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [The first place a chimpanzee looks and the first place it eats](fields/ecology/GRUNTCHOICE.md)
 * [The harbour recovered. Who came back?](fields/ecology/HARBOUR.md)
 * [Did the sea provide more when the land provided less?](fields/ecology/HARVEST.md)
+* [I heard the food arrive. Did my rival hear it too?](fields/ecology/HEARDFOOD.md)
 * [Who kept the fire going at Klasies River?](fields/ecology/HEARTHS.md)
 * [How often does a two-way relationship look one-way?](fields/ecology/HIDDENRETURN.md)
 * [Did people work carnivore skins beside the tools they left behind?](fields/ecology/HIDES.md)
