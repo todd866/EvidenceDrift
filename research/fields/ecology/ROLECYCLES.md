@@ -1,6 +1,8 @@
 # When the same partners meet across several activities
 
 > **Working reanalysis · open for review.** AI-assisted analysis of three public Alaska networks. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Alaska%20partner%20overlap). Only aggregate counts are reported. Simulated partnerships are hypothetical.
+[What survives a partial record?](HIDDENRETURN.md) holds partnerships fixed and varies which activities an observer sees.
+
 
 At a landing, some of the people who share a catch may also help repair equipment, provide fuel or join a later hunt. If people repeatedly work with the same partners, many pairs may have something flowing both ways even when each mostly plays the same role.
 
