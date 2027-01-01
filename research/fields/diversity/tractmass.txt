@@ -1,0 +1,11 @@
+XML Table 1 rows 11
+AMHIR n=11 bp=28520..38060 deficit %=9.0611..10.1621
+NIR n=3 bp=45350..53210 deficit %=9.4587..10.0239
+NIR scale absent=True published Mb=0.00..4.03
+NIR scale absent=False published Mb=15.85..21.90
+bp per detection seen=83287 script=134751.87 model=149493.79 deficit=9.8612%
+simulated n=111243 seen=83504.13 script=134969.00 adjusted=149710.92 truth=149738.46
+single P(>=100 kb | >=50 kb)=0.22266
+25000+45000 short detected share=0.58565 total=164825.80 ratio=1.1026 tail=0.21566
+15000+60000 short detected share=0.59362 total=305706.86 ratio=2.0449 tail=0.19779
+10000+60000 short detected share=0.53426 total=857211.53 ratio=5.7341 tail=0.20601

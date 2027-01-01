@@ -363,6 +363,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could the same ancestry persist as coastal communities changed?](fields/diversity/SOUTH.md)
 * [What did people take with them when Sundaland drowned?](fields/diversity/SUNDA.md)
 * [How many settlers do the skulls add?](fields/diversity/TEOUMA.md)
+* [How much contact disappears below a DNA length cutoff?](fields/diversity/TRACTMASS.md)
 * [What could a later crossing bring to Sahul?](fields/diversity/VOYAGES.md)
 * [How much of the first voyage can present-day DNA recover?](fields/diversity/WALLACEA.md)
 * [How much of a food network can disappear from view?](fields/diversity/WHALEREACH.md)
