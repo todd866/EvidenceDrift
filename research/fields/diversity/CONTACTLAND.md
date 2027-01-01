@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted route simulation. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Contact%20routes).
 
+[What changes when people have to reach the meeting place?](CONTACTREACH.md)
+
 **At 117,000 years ago, hypothetical encounters on either side of the Gulf, at Carmel or in the Caucasus all require the same minimum rate of movement in our reference land model.** This remains true when we vary the three water levels separately. At 100,000 years, the shorter time available makes the starting point matter. Even then, the comparison says nothing about how many people lived in a place or how often they met.
 
 The [earlier calculation](CONTACTMAP.md) allowed movement across water. It asked whether early modern humans could have contributed ancestry to a population of Neanderthals whose descendants later reached both Vindija in Croatia and Chagyrskaya in Siberia. Here the descendants must travel around inland seas. The human journey to the encounter remains unspecified. All seven starting points are illustrative.

@@ -4928,6 +4928,17 @@
       "sha256": "368c86301531f9877e1fcbf53bcff5a75dd381f285abf63d8834b2e525d56af6"
     },
     {
+      "path": "fields/diversity/ALATHAR.md",
+      "title": "Do the Alathar tracks independently show a lightly built population?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7500939",
+        "pmid:23522822"
+      ],
+      "sha256": "ee647a5961d32c842551f392cadf3d058e3eef62a5fc778ab14b6882a23e1f6d"
+    },
+    {
       "path": "fields/diversity/ARABSHORE.md",
       "title": "Where could we still walk the Arabian coast of 55,000 years ago?",
       "review": "open",
@@ -5135,7 +5146,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "fee29c0e7108e4d03d41e61e767d8fd6e94e7df05e4283bcf2bdceaaa6c0cd27"
+      "sha256": "3a5c6504751087800a57894b02aaeaf643151a6d321f7d32a99040c3f927ccac"
     },
     {
       "path": "fields/diversity/CONTACTMAP.md",
@@ -5147,6 +5158,16 @@
         "pmc:pmc12885488"
       ],
       "sha256": "4e98118c9b485ca233677848d12e10f176ed4c565d7e4ac017b9bc4a4cb48793"
+    },
+    {
+      "path": "fields/diversity/CONTACTREACH.md",
+      "title": "Who had time to reach a meeting place?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7500939"
+      ],
+      "sha256": "70286839be3801caf40adb09e65cd563f6672720548fce7feed261191affb15b"
     },
     {
       "path": "fields/diversity/CREST.md",

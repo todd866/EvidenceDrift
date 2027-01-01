@@ -429,6 +429,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 * [How much hunting can coexist with freshwater food at Buran-Kaya?](fields/diversity/AASOURCE.md)
 * [How much mammoth is in a “mammoth diet”?](fields/diversity/AASPLIT.md)
+* [Do the Alathar tracks independently show a lightly built population?](fields/diversity/ALATHAR.md)
 * [Where could we still walk the Arabian coast of 55,000 years ago?](fields/diversity/ARABSHORE.md)
 * [Which ancestral branch was closer to Neanderthals?](fields/diversity/ARCHAICLINK.md)
 * [How old is an adaptation shared along a coast?](fields/diversity/ARCTICAGES.md)
@@ -450,6 +451,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much of the 80/20 ancestry result survives a change of model?](fields/diversity/COBRAAFIT.md)
 * [Do the Black and Caspian seas distinguish possible contact zones?](fields/diversity/CONTACTLAND.md)
 * [Could one early encounter explain ancestry in Neanderthals thousands of kilometres apart?](fields/diversity/CONTACTMAP.md)
+* [Who had time to reach a meeting place?](fields/diversity/CONTACTREACH.md)
 * [What part of the face does the ancient marker predict?](fields/diversity/CREST.md)
 * [Did Gulf islanders and mainland potters live within a generation of each other?](fields/diversity/DALMA.md)
 * [Which survey points support the 45,700-year-old shoreline at Dibab?](fields/diversity/DIBAB.md)

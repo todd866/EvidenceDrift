@@ -1,0 +1,30 @@
+track hallux D2 printed height mass predicted height mass residuals
+HPR001 28.8 29.2 182.15 57.8 182.154 57.796 -0.004 0.004
+HPR002 24.6 25.0 166.28 49.94 166.278 49.942 0.002 -0.002
+HPR003 28.6 29.0 181.4 57.42 181.398 57.422 0.002 -0.002
+HPR004 26.5 27.0 173.46 53.5 173.46 53.495 0.0 0.005
+HPR005 24.8 25.8 167.03 52.82 167.034 50.316 -0.004 2.504
+PR347 23.9 24.7 163.63 53.4 163.632 48.633 -0.002 4.767
+printed mass range and mean 49.94 57.8 54.14666666666667
+table means and dropping HPR003 [172.325       54.14666667] [170.51   53.492]
+both labels [(('H. sapiens', 'Mladeč 30'), (173.3, 91.3)), (('H. neanderthalensis', 'Mladec 30'), (173.3, 91.3))]
+H. sapiens 46 omit ambiguous False area 1131.8
+table inside 4 gap 0.19 0.0 0.169 0.0 0.0 0.0
+hallux inside 4 gap 0.191 0.0 0.168 0.0 0.0 0.0
+D2 inside 4 gap 0.236 0.0 0.213 0.0 0.0 0.0
+H. sapiens 45 omit ambiguous True area 987.85
+table inside 4 gap 0.19 0.0 0.169 0.0 0.0 0.0
+hallux inside 4 gap 0.191 0.0 0.168 0.0 0.0 0.0
+D2 inside 4 gap 0.236 0.0 0.213 0.0 0.0 0.0
+within stature range n positive median mass residual 24 23 16.05
+min vertical fossil offset from line -2.511
+H. neanderthalensis 16 omit ambiguous False area 494.56
+table inside 0 gap 2.446 2.638 2.419 2.116 1.859 1.703
+hallux inside 0 gap 2.447 2.637 2.419 2.116 2.536 2.991
+D2 inside 0 gap 2.505 2.435 2.476 2.188 2.031 2.587
+H. neanderthalensis 15 omit ambiguous True area 421.57
+table inside 0 gap 2.446 2.638 2.419 2.116 1.859 1.703
+hallux inside 0 gap 2.447 2.637 2.419 2.116 2.536 2.991
+D2 inside 0 gap 2.505 2.435 2.476 2.188 2.031 2.587
+within stature range n positive median mass residual 5 5 22.75
+min vertical fossil offset from line 12.864
