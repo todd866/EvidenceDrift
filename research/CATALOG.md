@@ -182,6 +182,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Do people later agree that hospitalisation was necessary?](fields/acute-response/REVISION_PAIRS.md)
 * [A quality filter can select the trial where staying in treatment matters most](fields/acute-response/RISKGATE.md)
 * [Can the same trial be low risk and high risk?](fields/acute-response/RISKPAIR.md)
+* [When does a quality filter make all the evidence disappear?](fields/acute-response/RISKWIDE.md)
 * [How much of the guideline evidence depends on the interval calculation?](fields/acute-response/SALZER_REVIEWS.md)
 * [One exercise trial changes three NICE comparisons](fields/acute-response/SCALEB1.md)
 * [What would a more elaborate depression score buy?](fields/acute-response/SCORE_PRICE.md)
