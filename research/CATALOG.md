@@ -319,6 +319,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When does a quality filter make all the evidence disappear?](fields/acute-response/RISKWIDE.md)
 * [Is there a natural order from oesophageal cancer to brain metastases?](fields/acute-response/RTORDER.md)
 * [How often do 8,000 fits agree by chance?](fields/acute-response/RULENULL.md)
+* [Were serious events in different categories concentrated in the same people?](fields/acute-response/SAECATEGORIES.md)
 * [Which group had more people with multiple serious adverse-event terms?](fields/acute-response/SAETERMS.md)
 * [Who actually received sham stimulation?](fields/acute-response/SAFETYARMS.md)
 * [How much of the guideline evidence depends on the interval calculation?](fields/acute-response/SALZER_REVIEWS.md)
