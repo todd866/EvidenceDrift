@@ -714,6 +714,16 @@
       "sha256": "ee65298356fca4f6ecc36094b86cfb9dc7045492ecd3050e56dde44f453d0d72"
     },
     {
+      "path": "fields/acute-response/COLONCLOCK.md",
+      "title": "One variable was enough to reverse the colon cancer result",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:7847642"
+      ],
+      "sha256": "1d27e70949165d2185016a17cad12725f5197b2b81cdd0f9eaa0e72f4428db56"
+    },
+    {
       "path": "fields/acute-response/COLONTIME.md",
       "title": "A colon cancer result that reverses only when the model can recognise the history",
       "review": "open",
