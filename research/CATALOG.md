@@ -27,6 +27,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does the hospitalisation conclusion depend on which count we use?](fields/acute-response/BASKET_POOL.md)
 * [Which Welcome Basket participants went back into hospital?](fields/acute-response/BASKET_RETURN.md)
 * [Did an acute remission count enter a long-term depression estimate?](fields/acute-response/BE_TIMING.md)
+* [What disappeared when both depression scores improved?](fields/acute-response/BOULDERITEMS.md)
 * [When response rates stay steady, do the same people stay better?](fields/acute-response/BOULDERJOINT.md)
 * [Whose costs fell?](fields/acute-response/BREX_COST.md)
 * [Did patients function better at work?](fields/acute-response/BREX_DOMAINS.md)
