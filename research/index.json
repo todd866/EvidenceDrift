@@ -4207,6 +4207,16 @@
       "sha256": "bfc526c4554dac57317d1cb06a993e649607c55790ffbc2002225beb2f22a2ba"
     },
     {
+      "path": "fields/ecology/PARTNERGAIN.md",
+      "title": "Did choosing a generous partner pay?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jenvp.2020.101441"
+      ],
+      "sha256": "26a75891127002ec5c14a2cd5c3acc3353ae883b6f0e4262c0d44c78f7ed14e6"
+    },
+    {
       "path": "fields/ecology/PARTNERS.md",
       "title": "When several camps need the same partner",
       "review": "open",
