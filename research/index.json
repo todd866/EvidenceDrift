@@ -1415,6 +1415,17 @@
       "sha256": "e9cd1400ea6d32ce308c5eb58fde3eb2e24e8bcddaac1f3738637c7925a2faf8"
     },
     {
+      "path": "fields/acute-response/MIRTWEIGHTS.md",
+      "title": "Which symptoms carry mirtazapine’s advantage?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11351064",
+        "pmc:pmc11576391"
+      ],
+      "sha256": "5f6bcc2381aec0aa09868b12a73d226e70581fe0593079097eccc72942236a7f"
+    },
+    {
       "path": "fields/acute-response/MI_LEAF.md",
       "title": "Can the network explain the motivational interviewing estimate?",
       "review": "open",
