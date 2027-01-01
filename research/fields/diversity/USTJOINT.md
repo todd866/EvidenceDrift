@@ -27,7 +27,7 @@ Ten of the eleven matches in the two full published-position rows were the same 
 
 In the opening example, replicate 1652, the two-rate gain was 5.16 percentage points of explained variance. Removing chromosome 5 brought that down to 0.72 points, below the observed 3.63. Removing any one of the other 21 chromosomes kept it above the threshold. In ten of the eleven simulated-allele matches at least one deletion lost the curvature result. One retained it across all 22 deletions. We held the segment screen fixed to isolate changes in the curve.
 
-**The chromosome number belongs to the simulation.** A useful check on the real genome would repeat both fits while omitting each chromosome, then repeat with dispersed markers. We cannot infer which actual region, if any, dominates from the published pooled curve.
+**The chromosome number belongs to the simulation.** [Moorjani et al., Note S1](https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2016_PNAS_Moorjani_BoneDating_0.pdf#page=13) already used a weighted jackknife over 50 Mb blocks for date uncertainty. An additional check on the real genome would repeat both fits while omitting each chromosome, then repeat with dispersed markers. We cannot infer which actual region, if any, dominates from the published pooled curve.
 
 ## Can genuine mixtures also pass?
 
