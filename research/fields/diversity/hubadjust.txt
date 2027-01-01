@@ -1,0 +1,62 @@
+retained intersection matrix K T U and triple [[213193  86358 146731]
+ [ 86358 172540 119534]
+ [146731 119534 328826]] 70140
+positive shares 104 range 0.4791367231821737 0.4791367231821747
+tolerance 2e-15 pairs [(306131, 249567)] total 1
+tolerance 1e-13 pairs [(306131, 249567)] total 1
+tolerance 1e-12 pairs [(306131, 249567)] total 1
+anchor rates and mean 0.479307877999941 0.478965568364407 0.479136723182174
+Ust_Ishim half units and denominator [[(217787, 212843)], [(177328, 172215)], [(447767, 328826)]]
+each anchor, mean: eligible 111, old retained, upland Hormuz old r
+80 6 [-0.45285 -0.49839]
+81 6 [-0.39913 -0.44652]
+81 6 [-0.4268  -0.47328]
+name, possible U counts, full rate bounds, missing fraction sharing needed to reach baseline
+Bacho_Kiro_UP 138113 292311 0.420018 0.531065 0.532373
+GoyetQ116-1 105547 218918 0.320981 0.655225 0.473174
+Krems 97236 202643 0.295707 0.679444 0.478009
+Muierii 156139 328627 0.474838 0.475443 7.103579
+Sunghir group 4
+Vestonice16 98432 205769 0.299344 0.673575 0.480433
+bands, n, route, raw K, after basal, full KB slopes per 1000 route km x10000
+0 26 0 [52.079 15.674 28.522]
+0 26 1 [32.414 16.837 21.049]
+1 17 0 [72.682 45.095 54.391]
+1 17 1 [64.738 41.973 49.936]
+2 5 0 [84.497 43.153 57.117]
+2 5 1 [84.052 43.371 57.231]
+3 6 0 [ -0.663 -48.631 -40.5  ]
+3 6 1 [ -5.032 -52.955 -45.339]
+old group, raw K, basal increment, eastern increment, final, contributions to upland slope
+Bacho_Kiro_UP 0.542673 +0.009274 +0.005012 0.556959 [-26.376 -14.253]
+GoyetQ116-1 0.546899 +0.000000 +0.009863 0.556762 [ 0.    44.885]
+Krems 0.553476 +0.000000 +0.002117 0.555593 [0.    2.402]
+Muierii 0.547905 +0.005652 +0.004994 0.558552 [-10.432  -9.216]
+Sunghir 0.559096 +0.006015 +0.007664 0.572775 [-12.314 -15.688]
+Vestonice16 0.553255 +0.001098 +0.000000 0.554352 [1.154 0.   ]
+fraction of fitted basal shares, eligibility, slope x10000, r for uplands and Hormuz
+0 6 [46.56  42.777] [0.54256 0.49375]
+omission upland r [('Bacho_Kiro_UP', 0.279), ('GoyetQ116-1', 0.486), ('Krems', 0.52), ('Muierii', 0.481), ('Sunghir', 0.919), ('Vestonice16', 0.542)]
+0.25 6 [30.979 26.792] [0.37459 0.32089]
+0.5 6 [12.616  8.086] [0.1528  0.09701]
+0.75 6 [-12.264 -16.959] [-0.14624 -0.20031]
+1 6 [-40.5   -45.339] [-0.4268  -0.47328]
+omission upland r [('Bacho_Kiro_UP', -0.592), ('GoyetQ116-1', -0.489), ('Krems', -0.397), ('Muierii', -0.467), ('Sunghir', -0.387), ('Vestonice16', -0.394)]
+common fitted share across six (sensitivity), min western, retained, reselected upland slope, fixed slopes
+0 0.75698 6 46.56 [46.56  42.777]
+0.01 0.71074 5 69.171 [56.652 52.536]
+0.02 0.66449 5 79.872 [69.228 64.819]
+0.03 0.61825 5 91.467 [83.883 79.172]
+0.04 0.572 5 99.562 [98.87  93.954]
+0.05 0.52575 4 84.006 [117.478 112.347]
+0.06 0.47951 2 173.33 [140.945 135.594]
+Oase1 pairs at |Z|>=3 before Stuttgart
+Stuttgart comparisons reaching 3 of 11 5
+Ust-Ishim pairs at |Z|>=3 before Stuttgart
+GoyetQ116-1 Vestonice_CE_C 3.9
+GoyetQ116-1 Vestonice_I_C 3.2
+GoyetQ116-1 LaBrana1 3.1
+GoyetQ116-1 Hungarian.KO1 3.8
+Loschbour Hungarian.KO1 3.0
+Hungarian.KO1 Malta_C -3.1
+Stuttgart comparisons reaching 3 of 11 10
