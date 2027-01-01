@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Ust-Ishim%20paired%20clocks). AI-assisted comparison using synthetic DNA tract lengths. Applying both original methods to the same simulated genotypes would be a stronger test.
 
+[How does marker spacing affect these comparisons?](USTSITES.md)
+
 **Breaking up long DNA stretches can weaken the segment evidence for two episodes of Neanderthal contact. It also changes the predicted dates.** In [the first calculation](USTDATE.md) we could hide much of the two-episode signal by adding breaks and adjusting the mixture. When we ask what that same mixture would imply for pairs of sites, it misses the other clock badly.
 
 This matters for histories of the early expansion across Eurasia. A distinct second encounter in the ancestry of a Siberian person would complicate attempts to date one departure from a Southwest Asian hub. The discrepancy between these two methods alone gives little basis for deciding whether such an encounter occurred, where it happened or how long contact lasted.
