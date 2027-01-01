@@ -2340,6 +2340,19 @@
       "sha256": "4c31b91b5efb0d85811fbfea0783dbbc5e007d705179fd46358bf1e8fbea35d5"
     },
     {
+      "path": "fields/acute-response/OPTIMATHREE.md",
+      "title": "How often did the three breast cancer tests of interest to Ireland disagree?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-024-55583-2",
+        "pmc:pmc10307886",
+        "pmc:pmc5939629",
+        "pmid:27130929"
+      ],
+      "sha256": "6d2ce7eb792f394d50fa927d1feb431f833a76b8ca5cee9c97105b2a37b4eca7"
+    },
+    {
       "path": "fields/acute-response/OTHER_MBI.md",
       "title": "What does the average of ten different mindfulness programmes tell us?",
       "review": "open",
