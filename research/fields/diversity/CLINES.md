@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted check of aggregate table counts and a mathematical example. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Population%20structure%20and%20labels).
 
+[What does 92% label agreement tell us about one allele?](LABELSHIFT.md)
+
 **Yes. A label can carry considerable information about ancestry in one sample and still be a poor description of how human variation is organised worldwide.** The historical question is how the association arose and where it stops working.
 
 [Lujan and DiCarlo's 2024 editorial](https://pmc.ncbi.nlm.nih.gov/articles/PMC11291859/) defines race in terms of self-identification. It warns against treating broad social categories as genetically uniform or substituting them for ancestry. That caution holds. Its appeal to the predominance of variation within groups does little to settle how strongly group labels and ancestry can correlate. Nor does an observed correlation establish shared physiology or explain the cause of an outcome difference.
