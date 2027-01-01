@@ -1,0 +1,16 @@
+block | expected correct of 13, fraction of label permutations >= observed | related materials withheld, same outputs | nearest to flax
+surface 8.014286 0.014674 8.085714 0.013609 221,217,223,239,240
+lines 5.916667 0.105561 5.083333 0.226707 614
+pits 7.75 0.014963 6.388889 0.054212 545,577,221,222,217,223,239,240
+polish 4.019048 0.401976 3.933333 0.421423 577,221,223,240,219
+all 6.666667 0.080653 5.5 0.191453 223
+equal blocks 9.0 0.015851 8.0 0.032456 223
+one absence 7.0 0.040293 6.0 0.105295 221
+no lines 6.333333 0.070507 6.333333 0.072794 221,223,240
+no polish 8.5 0.017094 7.166667 0.036364 217,223
+best of 18, count at least as high, total 9.0 3964 90090
+flax vs sand on limestone matches per block 0 5 0 1
+flax single-column values unique among 13, by block 1 0 0 2
+all columns: observed by hardness, related withheld
+2.0 2.66667 2.0
+2.0 1.5 2.0

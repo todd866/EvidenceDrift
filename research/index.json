@@ -6126,7 +6126,7 @@
         "doi:10.1371/journal.pone.0234924.s001",
         "doi:10.1371/journal.pone.0234924.t001"
       ],
-      "sha256": "113615e0e2079b8f54c6d4538682cfa8b60e72e31b5f6e7acbeeffdab22fe735"
+      "sha256": "d92ff4d4490dd80b1655a65921b594479e067fe4134ffce3e9accbe2c08c46c1"
     },
     {
       "path": "fields/ecology/QUADRATES.md",
@@ -6394,6 +6394,17 @@
         "doi:10.1371/journal.pone.0338785.s008"
       ],
       "sha256": "767a7843fbcd24c2114986f0d34e63ce11ac6fe746f4330e5eb0bca42346ceee"
+    },
+    {
+      "path": "fields/ecology/SHELLWEAR.md",
+      "title": "Which ways of wearing a shell become visible?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0234924",
+        "doi:10.1371/journal.pone.0234924.s001"
+      ],
+      "sha256": "eaeeabb0499bd9d8a43eb8afe42149711e13b5597bd4080105221f58d53f3065"
     },
     {
       "path": "fields/ecology/SHOALS.md",
