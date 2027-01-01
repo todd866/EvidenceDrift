@@ -5180,7 +5180,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "2fbb1869a908907dcae713e897a9ee4d69bb7892a77021f2b7676adf1c364801"
+      "sha256": "fba5c2dc55775be35c359ab440ff7f1196119d225b944f197a8397ea47680cb4"
     },
     {
       "path": "fields/diversity/USTPAIR.md",
@@ -5197,6 +5197,14 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "dce3a8469f6ba8e0aba368697dcb1d071630216321e5bd0c3f0dee0a1cb6e6bb"
+    },
+    {
+      "path": "fields/diversity/USTSHAPE.md",
+      "title": "Does a simulated match survive a change of scale?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "2da92aa1c6be2a6d8bc5c751f01d610554c6364d7eab1b591170e483f9a7d4ef"
     },
     {
       "path": "fields/diversity/USTSITES.md",
