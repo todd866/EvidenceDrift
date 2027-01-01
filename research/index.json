@@ -1246,6 +1246,14 @@
       "sha256": "660bde52e76731a4ad69f01fe1cd90d64e156289ae8d79a2d4298a1c7c132bc4"
     },
     {
+      "path": "fields/acute-response/FIELDRATE.md",
+      "title": "Does cancer stand out after counting the papers searched?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "09738bfc32ed89257bd8ea8487ebdc1aaa8760f00ab8d638bfdab5266c5773b9"
+    },
+    {
       "path": "fields/acute-response/FINITEB1.md",
       "title": "Can the wrong severity label fit most people in a trial?",
       "review": "open",
@@ -2185,6 +2193,16 @@
         "pmc:pmc4394554"
       ],
       "sha256": "e7f795506653e7b55ce1fc617949396e9c68dc9f5c228d0fe5e9b54480d0ed87"
+    },
+    {
+      "path": "fields/acute-response/PANCREAS.md",
+      "title": "Two experiments, the same ANOVA, and a second pattern across 48 measurements",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-026-11051-z"
+      ],
+      "sha256": "127a8819274853fe5a55acdb339fe986bd5612d89a40b223b355a88d3dd1bb65"
     },
     {
       "path": "fields/acute-response/PATHWAYS.md",
