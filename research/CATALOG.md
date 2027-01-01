@@ -60,6 +60,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Would people who responded to ECT choose another course?](fields/acute-response/ECT_RETURN.md)
 * [Did emergency care prevent crises or change which ones appeared in the record?](fields/acute-response/EDSAFE2.md)
 * [A trial about functioning had more power to detect symptom change](fields/acute-response/EMPLOYED.md)
+* [What does an antidepressant win mean?](fields/acute-response/END_RANK.md)
 * [Can a service count identify a relationship?](fields/acute-response/ENRICH_CONTACTS.md)
 * [Does the reported 0.88 measure benefit among people who would engage?](fields/acute-response/ENRICH_ESTIMAND.md)
 * [Was the first return to hospital compulsory?](fields/acute-response/ENRICH_ORDER.md)
