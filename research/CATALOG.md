@@ -523,6 +523,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Where does stiffening a brow make the most difference?](fields/face/BROWENERGY.md)
 * [How much of the brow's support lies outside the strip?](fields/face/BROWFRAME.md)
 * [Can the brow keep less energy yet move more at the rear?](fields/face/BROWFREE.md)
+* [Does a projecting brow still help when the contact surface is smoother?](fields/face/BROWPAD.md)
 * [When the brow determines where the pressure goes](fields/face/BROWPADS.md)
 * [Does the part of the brow that touches first carry more load?](fields/face/BROWPAIRS.md)
 * [Does a higher peak force mean the forehead resisted more force before cracking?](fields/face/BROWPEAK.md)

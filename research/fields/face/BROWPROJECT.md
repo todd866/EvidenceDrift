@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted comparison of three shapes derived from one CT. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20projection). These are artificial shapes in model units. No injury thresholds are assumed.
 
+**[Follow-up](BROWPAD.md)** — Smoothing the starting contact depths reversed the central advantage. The follow-up also repeats the forward and original lateral runs at half the time step.
+
 **Increasing projection reduced rear tensile strain under the middle of the brow by about 10% with both contact surfaces.** The lateral patches gave a different answer. At one of them the flat object experienced 24% less peak force while the largest tensile strain in the front patch rose 30%. A smaller force can act through fewer points.
 
 ## Change projection without buying more bone

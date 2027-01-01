@@ -5599,6 +5599,14 @@
       "sha256": "b7fb887b177dd75306c51700e6a124820df61483d4d8d527f21494089bb41878"
     },
     {
+      "path": "fields/face/BROWPAD.md",
+      "title": "Does a projecting brow still help when the contact surface is smoother?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "18de8235d586803710efec6846cf0f7c2bdb89b826c22f3d31eb48fe8263e6de"
+    },
+    {
       "path": "fields/face/BROWPADS.md",
       "title": "When the brow determines where the pressure goes",
       "review": "open",
@@ -5630,7 +5638,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "fd668cc9c880f3382dbde781bae16972b91646eec4bf0c551a60db2a233bfa1d"
+      "sha256": "1bcb465962d03d4a1cd037d5b0fa6b07fd706ba4387d75d65b8887396eaf848a"
     },
     {
       "path": "fields/face/BROWPULL.md",
