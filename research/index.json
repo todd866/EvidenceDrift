@@ -4285,6 +4285,14 @@
       "sha256": "4796f95340ff66dc0e07bf073aa49ddcb778c366554d04f107a0bf1ec574d042"
     },
     {
+      "path": "fields/diversity/MANDEBFLOW.md",
+      "title": "Could people make the return journey across the southern Red Sea?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "b29f378e000b36214d8223c189383cd7672c7a98ce2d513456dd9fd53303b564"
+    },
+    {
       "path": "fields/diversity/MANDEBGAP.md",
       "title": "How far apart were the islands on the southern Red Sea route?",
       "review": "open",
@@ -4293,7 +4301,7 @@
         "doi:10.1016/j.quascirev.2011.08.008",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "a554baa3fbdc15cf8483c03e8cf491bf6c168d7c4c802b050c1e04fcf529cd5c"
+      "sha256": "04996e1bb64469cfcdf69e1ea4e326b6a0419a01b9198f54145f52b99aab1fdb"
     },
     {
       "path": "fields/diversity/MAPCLOCK.md",
