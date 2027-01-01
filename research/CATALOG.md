@@ -106,6 +106,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What does the average of ten different mindfulness programmes tell us?](fields/acute-response/OTHER_MBI.md)
 * [Did the same people improve twice?](fields/acute-response/PAIRED.md)
 * [Same prevalence, same patients?](fields/acute-response/PAIRED_SCREEN.md)
+* [What happened to six-month benefit in Pathways to Wellness?](fields/acute-response/PATHWAYS.md)
 * [Who decides when the relationship ends?](fields/acute-response/PEER_CHOICE.md)
 * [Who disappears when the analysis requires a questionnaire?](fields/acute-response/PEER_NET.md)
 * [What supports the recommendation to offer peer support during transitions?](fields/acute-response/PEER_PANEL.md)
