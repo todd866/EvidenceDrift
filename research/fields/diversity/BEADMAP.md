@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted check of Gravettian ornament inventories. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Gravettian%20ornaments), especially on tooth coding and which graves belong together.
 
+[How did Atlantic shells reach Cro-Magnon?](BEADSHORE.md)
+
 Red deer canines appear at all eight sampled Italian burial sites and two of nine elsewhere. Four of those eight sites belong to [one cave complex at Balzi Rossi](https://museiliguria.cultura.gov.it/museo-preistorico-dei-balzi-rossi-e-zona-archeologica). Leave that entire complex out and the pattern still reaches from Arene Candide in Liguria to Ostuni, Paglicci and Veneri Parabita in Apulia.
 
 A repeated choice of what to put on a body could travel through visiting, marriage, apprenticeships or gifts. Families could also have made similar choices independently where people hunted similar animals. The regional recurrence is clearer than the route. It gives us a reason to consider durable conventions across communities in later Ice Age Europe. It cannot locate a much earlier dispersal hub in southwest Asia, establish travel by sea or identify who exercised authority.
