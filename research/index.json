@@ -1305,6 +1305,18 @@
       "sha256": "df3d88082c5d50e0f264ce62a90ec757acd409b7a26532c0d709ca7e1f90bb47"
     },
     {
+      "path": "fields/acute-response/EMERALDOS.md",
+      "title": "How did an interim breast cancer result become significant in a review?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct03778931",
+        "pmc:pmc9553388",
+        "pmc:pmc9560885"
+      ],
+      "sha256": "9eb8e9809b0812f899523e411b19ad4adb069cbe67a148f996b083f964e30566"
+    },
+    {
       "path": "fields/acute-response/EMPLOYED.md",
       "title": "A trial about functioning had more power to detect symptom change",
       "review": "open",
