@@ -1,5 +1,7 @@
 # Where do blows land when nobody has to report an injury?
 
+[Do fewer stoppages account for the win advantage in a professional fight archive?](RING.md)
+
 > **Working note · open for review.** AI-assisted comparison of published video counts with a contact simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Sparring%20locations). Please check the manual reading of Figure 4.10 and the proposed mapping of heights.
 
 **Video coders placed 1,371 of 2,027 frontal contacts in the upper two zones of a helmet diagram (67.6%).** Even keeping all four zone counts fixed and in order, two plausible mathematical assignments within those zones can reverse which rim protects the model eye more on one skull. On the other skull the brow wins throughout the same exercise.
