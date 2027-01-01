@@ -2437,6 +2437,18 @@
       "sha256": "9dd24c9666da66bfab384d8b8f96c0257ba935064d0356528a4ca756af114170"
     },
     {
+      "path": "fields/acute-response/SOLUTIONJOINT.md",
+      "title": "How much of a treatment success is a mood response?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/03007995.2020.1723072",
+        "nct:nct01571453",
+        "pmid:31990207"
+      ],
+      "sha256": "1021278b1b2365c0be8ad3a5766430e1d69dd7e2252206aa9fd80ae2717d8e74"
+    },
+    {
       "path": "fields/acute-response/STARBURDEN.md",
       "title": "Did illness burden improve in every STAR*D nonremitter group?",
       "review": "open",
