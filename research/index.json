@@ -4001,6 +4001,18 @@
       "sha256": "7d21b0d5fced142066cd97c609854b119aa9b4d3ee0efb267fdb3edb55b8eb38"
     },
     {
+      "path": "fields/ecology/CAPEALIGN.md",
+      "title": "Can the model find dry ground at Klasies River today?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820",
+        "doi:10.5281/zenodo.7254221"
+      ],
+      "sha256": "37f7dd40d9f05cd883c06c295f946cf2da364721ee90f0f1f45ac507db650634"
+    },
+    {
       "path": "fields/ecology/CAPEHARVEST.md",
       "title": "Could coastal generalists leave a specialised shell midden?",
       "review": "open",
@@ -4030,7 +4042,7 @@
         "doi:10.25921/rd66-5820",
         "doi:10.5281/zenodo.7254221"
       ],
-      "sha256": "7fe8e4299d5b5550f176714c73e4f771f94bbbfc362b6b1bce01dea891fa0c51"
+      "sha256": "7b6a99c796a91335437fdc7bbb5437f93266f2b17adecee380498ec72c836b19"
     },
     {
       "path": "fields/ecology/CAPFOOD.md",
