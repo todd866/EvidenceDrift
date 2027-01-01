@@ -38,3 +38,5 @@ A large catchment is a proxy for potential flow. It cannot establish boat access
 Run `sh replay_tpltrunk.sh` here with curl, uv and elan. [Code](tpltrunk.py) verifies the inputs and reuses the [drainage model](tplriver.py). For the three deltas, [NOAA ETOPO 2022](https://www.ncei.noaa.gov/products/etopo-global-relief-model) cells below or at each rounded level are connected by edges to a regional offshore seed. The time series averages heights in 4 × 4 blocks before flooding. Differences from 15 arcsecond estimates at the three check levels are under 2 km. Neither resolution corrects for sediment accumulation, local relative sea levels, tectonics or relocation of channels.
 
 [Output](tpltrunk.txt) includes coordinates, level bounds and all area thresholds. [Tests](test_tpltrunk.py) cover resolution, ordering and competition with an all-tributary route. [Lean](TplTrunk.lean) checks only the last passing price in thousandths for one rounded path.
+
+[Check the Gulf sill](GULFSILL.md) and [compare meeting places across maritime networks](GULFMARKET.md).

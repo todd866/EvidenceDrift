@@ -1,0 +1,39 @@
+arcsec, neighbours 60 4 first connection west of 56 to 50 E, metres
+[-100.0, -82.688, -82.688, -82.688, -64.312, -64.312, -58.25]
+arcsec, neighbours 60 8 first connection west of 56 to 50 E, metres
+[-100.312, -82.688, -82.688, -82.688, -64.312, -64.312, -58.375]
+arcsec, neighbours 15 8 first connection west of 56 to 50 E, metres
+[-100.0, -83.0, -82.0, -82.0, -64.0, -64.0, -59.0]
+arcsec, neighbours 15 4 first connection west of 56 to 50 E, metres
+[-100.0, -83.0, -82.0, -82.0, -64.0, -64.0, -59.0]
+source IDs along newly reached ocean [1]
+nearest cell at least as deep km 0.174
+GIK01177 sid 1 reported, grid, spill, 5x5 range -65.0 -65.0 -65.0 -66.0 -63.0
+nearest cell at least as deep km 22.968
+GIK01201 sid 1 reported, grid, spill, 5x5 range -64.0 -41.0 -41.0 -44.0 -38.0
+nearest cell at least as deep km 0.263
+IOE1056 sid 1 reported, grid, spill, 5x5 range -65.0 -65.0 -65.0 -66.0 -62.0
+offset -10 connected central lower upper alternate [38 29 56 42]
+offset -5 connected central lower upper alternate [44 30 56 45]
+offset 0 connected central lower upper alternate [46 32 56 56]
+offset 5 connected central lower upper alternate [56 39 56 56]
+offset 10 connected central lower upper alternate [56 44 56 56]
+disconnected central ka [57 58 59 60 61 62 63 64 65 66]
+postglacial age, central height, western limit
+16 -98.06 55.831
+15 -86.57 55.64
+14 -76.64 52.21
+13 -66.3 52.031
+12 -51.05 49.731
+11 -35.85 48.773
+10 -24.59 48.19
+9 -15.83 48.044
+height, any low cell, marine distance km, isolated deep area km2 west of 55
+-85.0 394.65 801.85 5046.22
+-83.0 253.08 765.87 6454.89
+-82.0 253.08 535.53 638.27
+-80.0 253.08 518.84 895.52
+-75.0 248.97 452.69 726.01
+-70.0 247.67 434.21 3310.4
+-65.0 247.67 426.18 6357.52
+-31.0 13.62 92.19 3091.38

@@ -472,6 +472,8 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How secure is the genetic link between Goyet and Tianyuan?](fields/diversity/GOYET.md)
 * [Which inference survives when population boundaries are fuzzy?](fields/diversity/GRADIENTS.md)
 * [Could the same place have stayed near the sea throughout the Eurasian expansion?](fields/diversity/GULFMARGIN.md)
+* [Where would maritime exchange networks meet?](fields/diversity/GULFMARKET.md)
+* [When could ocean water reach the central Gulf?](fields/diversity/GULFSILL.md)
 * [How much of a family survives in one patch of a cemetery?](fields/diversity/GURGY.md)
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)
 * [Which assumption changes the direction of the oldest genetic gradient?](fields/diversity/HUBADJUST.md)

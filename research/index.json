@@ -5412,6 +5412,29 @@
       "sha256": "fa15fbbadadbe8158b17361104aa06df551efe3f0b454ef7b5155dae6bc75220"
     },
     {
+      "path": "fields/diversity/GULFMARKET.md",
+      "title": "Where would maritime exchange networks meet?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "7d4daea679998e22781be41ac86ea4562ce529f4b4a1899ad94d3121a5643264"
+    },
+    {
+      "path": "fields/diversity/GULFSILL.md",
+      "title": "When could ocean water reach the central Gulf?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/jqs.3614",
+        "doi:10.1016/0012-821x(96)00069-6",
+        "doi:10.1594/pangaea.112759",
+        "doi:10.1594/pangaea.112760",
+        "doi:10.1594/pangaea.112761",
+        "doi:10.1594/pangaea.548411"
+      ],
+      "sha256": "19dcc2a247ce0d645ae9a470af7ca16859392e9e58f7ef8ce603adc6171897fe"
+    },
+    {
       "path": "fields/diversity/GURGY.md",
       "title": "How much of a family survives in one patch of a cemetery?",
       "review": "open",
@@ -6321,7 +6344,7 @@
         "doi:10.1038/s41598-018-19601-w",
         "doi:10.1086/657397"
       ],
-      "sha256": "3ef2d7859afa2ffb9420a2cf84835dcc1e053c4c8509db1a6d4402b7b2b6e63a"
+      "sha256": "d22b5b0ce247ff34a93725ce4ea94ccf6054d709881939c1c9aeab64ae46a861"
     },
     {
       "path": "fields/diversity/TRACKSHORE.md",
