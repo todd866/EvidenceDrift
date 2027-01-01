@@ -227,6 +227,23 @@
       "sha256": "71cf2b75f0645b65aa4d20969d74906c2c52c9d1522bc18ab555a55c71cc3115"
     },
     {
+      "path": "fields/acute-response/BAYESFLAGS.md",
+      "title": "Does the postpartum depression review agree with itself about diphenhydramine?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12888-021-03220-3",
+        "doi:10.1192/j.eurpsy.2024.25",
+        "doi:10.3389/fphar.2021.691200",
+        "doi:10.3389/fpsyg.2026.1847609",
+        "doi:10.3389/fpsyt.2023.1189970",
+        "pmc:pmc13429777",
+        "pmid:23993464",
+        "pmid:42528340"
+      ],
+      "sha256": "fc5f9f45b7d6f309397f5b871d4ea28bdf493728fea5eae9b318daa610fadca3"
+    },
+    {
       "path": "fields/acute-response/BE_TIMING.md",
       "title": "Did an acute remission count enter a long-term depression estimate?",
       "review": "open",
