@@ -456,6 +456,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did Bahrain's population change with its rulers?](fields/diversity/TYLOS.md)
 * [Which clock puts Ust’-Ishim on the expansion map?](fields/diversity/USTDATE.md)
 * [Can the same ancestry stretches give both Ust’-Ishim dates?](fields/diversity/USTPAIR.md)
+* [How many episodes of contact can one Siberian genome resolve?](fields/diversity/USTPLOT.md)
 * [Does the spacing of genetic markers change the Ust’-Ishim clock?](fields/diversity/USTSITES.md)
 * [What could a later crossing bring to Sahul?](fields/diversity/VOYAGES.md)
 * [How much of the first voyage can present-day DNA recover?](fields/diversity/WALLACEA.md)
