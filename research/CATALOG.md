@@ -281,6 +281,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
 * [How much ancestral habitat separation could recent gene flow hide?](fields/diversity/ROUTES.md)
 * [Seven days at sea, six months on the route](fields/diversity/SAHULCALENDAR.md)
+* [Can the same boat make both crossings?](fields/diversity/SAHULJOIN.md)
 * [Where does the next boat leave from?](fields/diversity/SAHULTRANSFER.md)
 * [Did family ties reach the shore a century before the pots?](fields/diversity/SEACLOCK.md)
 * [Did the people and the pots arrive together?](fields/diversity/SHELLMOUNDS.md)
