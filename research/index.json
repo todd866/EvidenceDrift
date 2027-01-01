@@ -2584,6 +2584,17 @@
       "sha256": "3a3862ec916bcdf7478f798ed21d0f8ff4c494cd2b99211b2cabeb4e10c202c0"
     },
     {
+      "path": "fields/diversity/ISLANDDATES.md",
+      "title": "Did different islands make contact at different times?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2412355121",
+        "pmc:pmc11670103"
+      ],
+      "sha256": "50afad450351c0c0e0bb782840808b0dee2eb37b3790f02bea01906c405e4163"
+    },
+    {
       "path": "fields/diversity/KIDNEY.md",
       "title": "Does the genome tell us where people needed water?",
       "review": "open",
