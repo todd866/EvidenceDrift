@@ -2610,7 +2610,7 @@
         "doi:10.26186/144600",
         "doi:10.5194/essd-13-5191-2021"
       ],
-      "sha256": "61d8cedf94b55c4d2c05140ea9b6a92c62a88e1e45a847ad64d7e460251475dc"
+      "sha256": "c794d137f9a44b1150b7c28da37e88f9d06b0ddac3a6c07c171d8b7cd0715d36"
     },
     {
       "path": "fields/ecology/JACO.md",
@@ -3043,6 +3043,18 @@
         "pmid:26989020"
       ],
       "sha256": "622f3528e61290795c61ff38316b5b73ddba19adca9ab613d5fa0f379efb6d9c"
+    },
+    {
+      "path": "fields/ecology/TIDEWALK.md",
+      "title": "Who could wait out the tide?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.quascirev.2026.110307",
+        "doi:10.26186/144600",
+        "doi:10.5194/essd-13-5191-2021"
+      ],
+      "sha256": "04ad95bafcd8bd7b31c347b6f2c83c8d996b4b76ad1e2ca32ce3ed4b4e72baf0"
     },
     {
       "path": "fields/ecology/TRANSECT.md",
