@@ -4441,7 +4441,7 @@
         "doi:10.1073/pnas.2014657118",
         "pmc:pmc9021735"
       ],
-      "sha256": "e2a5b6f752cb54c38d0a94c471fa705ca4eaad8e0a3406ba89766b8457e69ae5"
+      "sha256": "54fededc278b969a43dff0723c62693d151c0faea5790392617f21f19c1a1623"
     },
     {
       "path": "fields/diversity/ISLANDDATES.md",
@@ -4814,6 +4814,20 @@
         "doi:10.25921/fd45-gt74"
       ],
       "sha256": "bd3a9010e672fb8e562a91cdd36b25c1ec05cf5fd6e8bdf4e217c06538968eb7"
+    },
+    {
+      "path": "fields/diversity/SDG.md",
+      "title": "Which tools were in use when the Tianyuan person lived?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/rdc.2020.41",
+        "doi:10.2458/azu_js_rc.55.16947",
+        "pmc:pmc1871827",
+        "pmc:pmc7252617",
+        "pmc:pmc9555678"
+      ],
+      "sha256": "c6afa66fb82371a1bd027fa913adf880631abc350fe69ffd63899781578e8a3b"
     },
     {
       "path": "fields/diversity/SEACLOCK.md",
