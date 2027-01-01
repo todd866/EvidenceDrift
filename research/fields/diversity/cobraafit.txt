@@ -1,0 +1,23 @@
+panel | n | positive gain | gain min median max | gamma % min mean median max
+main 26 26 449.8 1106.1 1535.8 20.767 22.240 21.907 24.280
+HGDP 19 19 752.2 1099.0 1536.0 19.896 21.311 21.204 23.552
+constant A 26 18 -743.8 122.1 261.5 0.005 28.832 32.681 39.794
+mask retained 26 26 449.8 1106.1 1535.8 20.767 22.239 21.907 24.280
+mask removed 26 26 459.7 1118.0 1536.9 20.710 22.155 21.898 24.195
+theta inferred 26 26 397.0 1074.0 1605.9 15.580 20.517 19.972 26.257
+training/test min median max positive
+449.7 1106.1 1535.8 26
+391.9 1092.1 1494.4 26
+test below train 12 median paired change 8.45
+max AIC discrepancy 1.0
+main within 0.2 25 largest discrepancy STU 1196.71 1202.3
+S11 within 0.2 26 largest discrepancy MXL 794.19 794.1
+S11 vs main median/max absolute gamma change pp 0.000 0.024
+S11 reversals/eligible pairs at 0, 0.1 and 0.5 pp (0, 325) (0, 313) (0, 242)
+removed vs main median/max absolute gamma change pp 0.054 0.384
+removed reversals/eligible pairs at 0, 0.1 and 0.5 pp (3, 325) (0, 307) (0, 231)
+theta vs main median/max absolute gamma change pp 3.135 6.835
+theta reversals/eligible pairs at 0, 0.1 and 0.5 pp (122, 325) (108, 298) (73, 223)
+theta changes larger than full main range 11
+constant A nearest zero 20.26
+max change in mean dropping any one point pp 0.0816
