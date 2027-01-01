@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted comparison of both margins at 55,000 years ago. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Red%20Sea%20bands). Dated local shoreline indicators would help assess these global water levels.
 
+[How long were the island crossings farther south?](MANDEBGAP.md)
+
 **The strongest contrast runs north to south on both margins.** Near [Wadi Surdud](TIHAMA.md) we found that very little of the ancient coastal landscape remains dry. Extending the calculation to both shores shows how misleading that local estimate would be for the entire Red Sea. On the African side between 25° and 26°N, nearly 89% of the modelled strip remains above water.
 
 ![Dry fractions for each shore and latitude with present islands and mainland distinguished. Very little survives in the southern bands.](redbands.png)
