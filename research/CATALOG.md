@@ -102,6 +102,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did grouping different kinds of support change the depression comparison?](fields/acute-response/NODE_AUDIT.md)
 * [How many alerts would a psychiatric note classifier generate?](fields/acute-response/NOTE_CHECK.md)
 * [Which cancer patients were behind the advice on perioperative anxiety?](fields/acute-response/ONCOLOGY.md)
+* [What does the average of ten different mindfulness programmes tell us?](fields/acute-response/OTHER_MBI.md)
 * [Did the same people improve twice?](fields/acute-response/PAIRED.md)
 * [Same prevalence, same patients?](fields/acute-response/PAIRED_SCREEN.md)
 * [Who decides when the relationship ends?](fields/acute-response/PEER_CHOICE.md)

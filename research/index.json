@@ -1142,6 +1142,19 @@
       "sha256": "d4064fb3278e8006aeeee5bfe9f6d44a3397c9d7c483a48d4c5a0776dc7d5aee"
     },
     {
+      "path": "fields/acute-response/OTHER_MBI.md",
+      "title": "What does the average of ten different mindfulness programmes tell us?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s12671-019-01233-4",
+        "doi:10.1016/j.psychres.2025.116473",
+        "pmc:pmc9737922",
+        "pmid:36435149"
+      ],
+      "sha256": "74f0c59c1195d27544b923033fa90f2e81c9a9c9640a870ad2d46d405282d980"
+    },
+    {
       "path": "fields/acute-response/PAIRED.md",
       "title": "Did the same people improve twice?",
       "review": "open",
