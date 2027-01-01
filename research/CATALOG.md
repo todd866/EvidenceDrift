@@ -170,6 +170,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many people stayed well across three depression assessments?](fields/acute-response/NOVPATH.md)
 * [Did the same participants improve across visits?](fields/acute-response/OBSERVED_PATHS.md)
 * [Do the same people improve across visits?](fields/acute-response/OBSERVED_PATHS_PLAN.md)
+* [Can all 36 published response odds ratios be true at once?](fields/acute-response/ODDSCLOSURE.md)
 * [Who was still in the classroom when anxiety was measured?](fields/acute-response/OFARMS.md)
 * [Did students with higher anxiety return at the same rate?](fields/acute-response/OFBOUNDS.md)
 * [Which cancer patients were behind the advice on perioperative anxiety?](fields/acute-response/ONCOLOGY.md)

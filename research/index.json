@@ -1959,6 +1959,14 @@
       "sha256": "faf3e6c8f9ee061c2979efe2d72314c0624df93a106eb1f8c46c24b1e74882bf"
     },
     {
+      "path": "fields/acute-response/ODDSCLOSURE.md",
+      "title": "Can all 36 published response odds ratios be true at once?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "9c33a0c3799a1afdd1a9464155a2c1e58d659be7fa0a49bf66d613cfebac16c1"
+    },
+    {
       "path": "fields/acute-response/OFARMS.md",
       "title": "Who was still in the classroom when anxiety was measured?",
       "review": "open",
