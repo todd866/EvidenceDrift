@@ -3547,6 +3547,20 @@
       "sha256": "dfbafdcf21ad3191cfb19f7bc1cc71cf0ad0f15c7bd522dcd9d457a3ba21e0b9"
     },
     {
+      "path": "fields/acute-response/SCOREGAP.md",
+      "title": "Can 17 unclassified patients account for 23 people with cardiovascular events?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3390/cancers14153651",
+        "pmc:pmc12882525",
+        "pmc:pmc5330677",
+        "pmc:pmc9367378",
+        "pmid:37348608"
+      ],
+      "sha256": "0e49704bfcd7b0440035a2c38cb1d47a1faf355c446e78d4c85582bcccb4b91b"
+    },
+    {
       "path": "fields/acute-response/SCORE_PRICE.md",
       "title": "What would a more elaborate depression score buy?",
       "review": "open",
