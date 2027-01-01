@@ -3811,6 +3811,14 @@
       "sha256": "1f47c0309985d4033eb4078f94fe8015ef82849e981608ba4d1fdfe9d3c4277e"
     },
     {
+      "path": "fields/diversity/COBRAAFIT.md",
+      "title": "How much of the 80/20 ancestry result survives a change of model?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "f70d6d95ef8587d3d0d9b298004c67fa3cbddf5837629317b6eb5b6efd0c4ba5"
+    },
+    {
       "path": "fields/diversity/CREST.md",
       "title": "What part of the face does the ancient marker predict?",
       "review": "open",
