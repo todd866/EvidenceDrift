@@ -1,0 +1,17 @@
+S1 mutual close/far and solo close/far 45 16 23 0
+rounded percentages and possible numerators at 239,240
+25.9 [62] []
+9.6 [23] [23]
+28.4 [] []
+7.1 [17] [17]
+condition | changes, net, final solo, fraction redirected among final solo and mutual
+close 68 22 142 0.3169 0.2347
+far 16 16 136 0.1176 0.0000
+far plus one 17 17 137 0.1241 0.0000
+pooled 84 38 278 0.2194 0.1144
+pooled plus one 85 39 279 0.2222 0.1150
+close minus far net count histogram [(-3, 2), (-1, 1), (0, 4), (2, 1), (4, 1), (7, 1)]
+leave one out [-1, 2, 4, 6, 6, 6, 6, 7, 9, 9]
+extra far change among active four 0 (gap,minimum leave-one-out) [(6, -1)]
+extra far change among active four 1 (gap,minimum leave-one-out) [(5, -2)]
+extra close changes, cancellation term 52 46

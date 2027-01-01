@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted reconstruction of published percentages. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Ta%C3%AF%20meat%20access). Counts by hunting role and outcome for each analysis sample would resolve the main uncertainty.
 
+[Food routes](FOODROUTE.md) asks what a witness misses by arriving after a chimpanzee has already determined who can compete.
+
 [Follow-up](MISSEDSHARE.md) calculates what changes when witnesses miss handoffs.
 
 [A separate experiment](WITNESS.md) connects recorded attention to the witness’s own choice of whom to ask for food.
