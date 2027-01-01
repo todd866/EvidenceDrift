@@ -39,6 +39,8 @@ El Harhoura 2 is the only departure point that works alone in any variant under 
 
 A water supplier could acquire bargaining power if others expected provision and had few alternatives. Visitors could also bring news, food or labour. The calculation highlights which alternatives matter. It cannot establish ownership, contemporaneous occupation, planned encounters or political authority.
 
+[A finite-stock follow-up](SHORESTOCK.md) removes replenishment and counts fallback plans if one supplier loses its stock.
+
 ## Replay
 
 Run `sh replay_shorecarry.sh` here with curl, uv and Lean 4.36.0. [Replay](replay_shorecarry.sh) checks [ETOPO](https://doi.org/10.25921/fd45-gt74), [sea levels](https://doi.org/10.25921/rd66-5820) and the [site inventory](https://osf.io/download/g3x6w/) by hash. TEMARA_DATA can point to an existing directory containing m.tif, spratt2016.txt and ages.csv. [Code](shorecarry.py) uses the [terrain paths](temarashore.py) and [interpolated coastline](shoreedge.py). [Output](shorecarry.txt) includes both walking limits, both coastal bands and all six supplier pairs. C, M, H and D follow the locality names above in south-to-north order. Cases 0, 1 and 2 mean central, low and high sea levels. The last column uses ration-kilometres. [Tests](test_shorecarry.py) check connectivity by independently enumerating gatherings. [Lean](ShoreCarry.lean) checks the opposite-side guest argument and pair capacity arithmetic.

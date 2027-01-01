@@ -1,0 +1,83 @@
+Contrebandiers 12 possible dates and number of rows by date 95 to 105 8 9 10 11 10 10 10 10 11 11 9
+El Mnasra 6 possible dates and number of rows by date 95 to 105 5 4 4 4 4 4 4 5 5 5 5
+El Harhoura 2 2 possible dates and number of rows by date 95 to 105 1 1 1 1 1 1 1 2 2 1 1
+Dar es-Soltan 2 1 possible dates and number of rows by date 95 to 105 1 1 1 1 1 1 1 1 1 1 1
+Dar es-Soltan 1 1 possible dates and number of rows by date 95 to 105 0 0 0 0 0 0 0 0 0 1 1
+103 example (attending, can supply) ((3, 3), (5, 1), (6, 2), (6, 4), (7, 3), (12, 4), (12, 8))
+self shared lossC lossM lossH lossD adapt fixed reserve
+band walk 1 5
+stock 2 instructions 1-4 impossible 0 37 15 0 36
+stock 3 instructions 1-4 impossible 0 37 15 0 36
+stock 4 instructions 1-4 impossible 12 40 0 0 36
+central 1 0 0 0 0 0 0 0 0 0
+central 2 12 75 66 52 57 59 52 12 0
+central 3 12 75 66 52 57 59 52 12 0
+central 4 12 80 80 56 76 76 52 12 12
+central 5 12 80 80 56 76 76 52 12 12
+central 6 12 80 80 56 76 76 52 12 12
+0 2 4 8 8 8 8 8 8 4 0
+0 3 4 8 8 8 8 8 8 4 0
+0 6 4 8 8 8 8 8 8 4 4
+1 2 0 2 2 0 0 0 0 0 0
+1 3 0 2 2 0 0 0 0 0 0
+1 6 0 2 2 0 2 2 0 0 0
+2 2 8 8 8 8 8 8 8 8 0
+2 3 8 8 8 8 8 8 8 8 2
+2 6 8 8 8 8 8 8 8 8 8
+band walk 1 6
+stock 2 instructions 1-4 impossible 0 37 28 0 23
+stock 3 instructions 1-4 impossible 0 37 28 0 23
+stock 4 instructions 1-4 impossible 12 56 0 0 20
+central 1 0 0 0 0 0 0 0 0 0
+central 2 12 88 88 65 65 65 65 12 0
+central 3 12 88 88 65 65 65 65 12 0
+central 4 12 88 88 68 88 88 68 12 12
+central 5 12 88 88 68 88 88 68 12 12
+central 6 12 88 88 68 88 88 68 12 12
+0 2 4 8 8 8 8 8 8 4 0
+0 3 4 8 8 8 8 8 8 4 0
+0 6 4 8 8 8 8 8 8 4 4
+1 2 0 8 8 2 2 2 2 0 0
+1 3 0 8 8 2 2 2 2 0 0
+1 6 0 8 8 2 8 8 2 0 0
+2 2 8 8 8 8 8 8 8 8 0
+2 3 8 8 8 8 8 8 8 8 2
+2 6 8 8 8 8 8 8 8 8 8
+band walk 2 5
+stock 2 instructions 1-4 impossible 0 74 14 0 0
+stock 3 instructions 1-4 impossible 12 76 0 0 0
+stock 4 instructions 1-4 impossible 74 14 0 0 0
+central 1 0 0 0 0 0 0 0 0 0
+central 2 74 88 88 88 88 88 88 74 0
+central 3 74 88 88 88 88 88 88 74 12
+central 4 74 88 88 88 88 88 88 74 74
+central 5 74 88 88 88 88 88 88 74 74
+central 6 74 88 88 88 88 88 88 74 74
+0 2 8 8 8 8 8 8 8 8 0
+0 3 8 8 8 8 8 8 8 8 2
+0 6 8 8 8 8 8 8 8 8 8
+1 2 4 8 8 8 8 8 8 4 0
+1 3 4 8 8 8 8 8 8 4 0
+1 6 4 8 8 8 8 8 8 4 4
+2 2 8 8 8 8 8 8 8 8 0
+2 3 8 8 8 8 8 8 8 8 6
+2 6 8 8 8 8 8 8 8 8 8
+band walk 2 6
+stock 2 instructions 1-4 impossible 0 74 14 0 0
+stock 3 instructions 1-4 impossible 12 76 0 0 0
+stock 4 instructions 1-4 impossible 74 14 0 0 0
+central 1 0 0 0 0 0 0 0 0 0
+central 2 74 88 88 88 88 88 88 74 0
+central 3 74 88 88 88 88 88 88 74 12
+central 4 74 88 88 88 88 88 88 74 74
+central 5 74 88 88 88 88 88 88 74 74
+central 6 74 88 88 88 88 88 88 74 74
+0 2 8 8 8 8 8 8 8 8 0
+0 3 8 8 8 8 8 8 8 8 2
+0 6 8 8 8 8 8 8 8 8 8
+1 2 4 8 8 8 8 8 8 4 0
+1 3 4 8 8 8 8 8 8 4 0
+1 6 4 8 8 8 8 8 8 4 4
+2 2 8 8 8 8 8 8 8 8 0
+2 3 8 8 8 8 8 8 8 8 6
+2 6 8 8 8 8 8 8 8 8 8
