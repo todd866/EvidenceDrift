@@ -22,7 +22,7 @@ The weekly comparison isolates the missing-data choice. Moving to monthly change
 
 ## What the other rows measure
 
-[Slade et al., Table 3](https://doi.org/10.1016/j.invent.2023.100648) modelled change in any heavy episode in the previous year. Using the trial’s group-by-time coefficient and SE instead of the review’s rounded inputs leaves the imputed weekly sensitivity interval spanning one (0.14–1.06). [Teesson et al.](https://doi.org/10.1016/S2589-7500(19)30213-4) reported a 30-month estimate for heavy episodic drinking. These trials cannot jointly identify one common weekly event probability.
+[Slade et al., Table 3](https://doi.org/10.1016/j.invent.2023.100648) modelled change in any heavy episode in the previous year. Using the trial’s group-by-time coefficient and SE instead of the review’s rounded inputs leaves the imputed weekly sensitivity interval spanning one (0.14–1.06). [Teesson et al.](https://pubmed.ncbi.nlm.nih.gov/33334564/) reported a 30-month estimate for heavy episodic drinking. These trials cannot jointly identify one common weekly event probability.
 
 The broader [Figure 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC13603272.1/behavsci-16-01498-g002.webp) combines high monthly consumption, [Haug’s AUDIT-C threshold](https://doi.org/10.2196/26951), any drinking and change in drinking odds. The review acknowledges these differences. Its pooled OR of 0.56 (0.37–0.86) becomes 0.61 (0.38–0.99) when the imputed high-consumption estimate replaces Debenham’s original row. This interval stays below one.
 

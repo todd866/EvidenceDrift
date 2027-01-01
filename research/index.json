@@ -352,12 +352,12 @@
       "relation": "mentions",
       "sources": [
         "doi:10.1016/j.invent.2023.100648",
-        "doi:10.1016/s2589-7500(19",
         "doi:10.2196/26951",
         "doi:10.3390/bs16091498",
-        "pmc:pmc8789601"
+        "pmc:pmc8789601",
+        "pmid:33334564"
       ],
-      "sha256": "bf6cf280a152ff1f8307a2d8b3beef21189dc7717df9c284712f383073f6fe0d"
+      "sha256": "a5f0ce195166ad3f5d4749241e0fe088f9c83b3f40a3f60a9deb2bb737fd8a28"
     },
     {
       "path": "fields/acute-response/CAPMIX.md",
