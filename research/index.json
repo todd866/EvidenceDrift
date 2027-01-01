@@ -4614,6 +4614,18 @@
       "sha256": "62b549f991e94df2a8b47c471b16332c7abc9ab53b911aae60e41ad88d1bfcb4"
     },
     {
+      "path": "fields/diversity/BEACHAGE.md",
+      "title": "Could a single collection contain shells a millennium apart?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1098/rspb.2020.2469",
+        "doi:10.5061/dryad.pnvx0k6kk",
+        "pmc:pmc7892420"
+      ],
+      "sha256": "724d991421ab022527fe2830724f9e21204faec92a0947b75af971249396b640"
+    },
+    {
       "path": "fields/diversity/BUHAIS.md",
       "title": "When would a short Gulf crossing have been worth organising?",
       "review": "open",
@@ -5441,7 +5453,7 @@
         "doi:10.1007/s41982-021-00107-3",
         "pmid:31450172"
       ],
-      "sha256": "17cf692c8d34592f1d1dac3ec00838a93e943f29bc60695b2425daff27a5c64b"
+      "sha256": "0e9ca7c58b2f622ab51ba29c78729ecd0fafcfe4b5bc0ebd9594edd47c4924df"
     },
     {
       "path": "fields/diversity/WALLACEA.md",

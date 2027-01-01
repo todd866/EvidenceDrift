@@ -403,6 +403,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Were Gulf potters and boat users contemporaries?](fields/diversity/BAHRAAGE.md)
 * [Which communities were connected by sea?](fields/diversity/BAJOLINKS.md)
 * [Did fishing change when pots appeared in Babitonga Bay?](fields/diversity/BAYDIET.md)
+* [Could a single collection contain shells a millennium apart?](fields/diversity/BEACHAGE.md)
 * [When would a short Gulf crossing have been worth organising?](fields/diversity/BUHAIS.md)
 * [Did the Cape flood coincide with a genetic merger?](fields/diversity/CAPEMERGER.md)
 * [How much of the 80/20 ancestry result survives a change of model?](fields/diversity/COBRAAFIT.md)
