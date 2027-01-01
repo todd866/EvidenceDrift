@@ -1,5 +1,7 @@
 # Did the arch over the eye itself change in the fossil comparison?
 
+[Which face would we give the people who brought shells inland?](CONTEMPORARIES.md)
+
 [Can the rest of the face predict the fossil brow?](BRIDGE.md)
 
 [Arch projection and sinus volume in eight fossils](PNEUMA.md)

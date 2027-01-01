@@ -326,6 +326,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does a projecting brow come with a square chin?](fields/face/CANDELA.md)
 * [What happens after a blow meets the brow?](fields/face/COMPLIANT.md)
 * [Does the part of the brow that sticks out most do the most work?](fields/face/CONTACTMAP.md)
+* [Which face would we give the people who brought shells inland?](fields/face/CONTEMPORARIES.md)
 * [When does a fighter still have to prove himself?](fields/face/CONTESTS.md)
 * [Does an inherited feature of the visible brow point to where bone could protect the eye?](fields/face/CURVATURE.md)
 * [Who uses force when other people settle a dispute?](fields/face/DISPUTES.md)

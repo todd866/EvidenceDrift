@@ -3377,6 +3377,19 @@
       "sha256": "306cfafd2aed43bc6817a6fd10ae593cc890b348d3957247db817bb3db978507"
     },
     {
+      "path": "fields/face/CONTEMPORARIES.md",
+      "title": "Which face would we give the people who brought shells inland?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1086/677209",
+        "doi:10.1371/journal.pone.0220464.s001",
+        "pmc:pmc12246208",
+        "pmid:34505621"
+      ],
+      "sha256": "c61b1b98ac628f8f9d42fd99815c644add528875c1d971cf089543aabeb6dabe"
+    },
+    {
       "path": "fields/face/CONTESTS.md",
       "title": "When does a fighter still have to prove himself?",
       "review": "open",
@@ -3521,7 +3534,7 @@
       "sources": [
         "doi:10.1086/677209"
       ],
-      "sha256": "2a8d9cb69a71ff5b93b5395bcf5a1abebc38c4b4098c7de80b4934b478393eec"
+      "sha256": "01ac288e8856b76bbcac7bc805f51d7fbadeac25f62b4596952f20ffba7b5687"
     },
     {
       "path": "fields/face/LOBES.md",
