@@ -472,6 +472,19 @@
       "sha256": "b968b0c6ead51d6d79ea4f3cf54e8adce001d3a0a0d8cd468996c874346addfe"
     },
     {
+      "path": "fields/acute-response/BRAINVISIT.md",
+      "title": "How many patients lived long enough to show a response?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1200/jco.21.02314",
+        "pmc:pmc12570484",
+        "pmc:pmc7661422",
+        "pmc:pmc7838650"
+      ],
+      "sha256": "ec1d7fc4542914e03782bf7ad3b1bd52f0549a7ecbe20eb148468adcd0245529"
+    },
+    {
       "path": "fields/acute-response/BREX_COST.md",
       "title": "Whose costs fell?",
       "review": "open",
