@@ -390,6 +390,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Where did the fishing families go when fewer mounds were built?](fields/diversity/MOUNDCOUNTS.md)
 * [Can later movement reverse the genetic signal of an exit route?](fields/diversity/NILEFLOW.md)
 * [Does sharing more haplotypes point to an exit through Egypt?](fields/diversity/NILEMASK.md)
+* [Did the populations used to trace the exit already differ when people left?](fields/diversity/NILESPLIT.md)
 * [How much movement could Oakhurst’s genetic continuity conceal?](fields/diversity/OAKFLOW.md)
 * [Could a Southwest Asian hub have shaped the Out of Africa signal?](fields/diversity/OOAHUB.md)
 * [How much of an old coastal contrast must survive recent mixing?](fields/diversity/PAIRED.md)

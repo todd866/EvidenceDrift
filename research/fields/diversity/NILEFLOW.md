@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted comparison of synthetic demographic histories. The population labels specify assumptions. All genomes are simulated. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Nile%20flow).
 
+[Did the geographic contrast already exist at the exit?](NILESPLIT.md)
+
 **A southern exit followed by movement back into the north can give the northern sample more matches outside Africa. The same model misses which matches become common.** A northern exit alone also misses that second feature. Counting both kinds of match makes this a harder history to explain.
 
 [Pagani and colleagues](https://doi.org/10.1016/j.ajhg.2015.04.019) proposed a predominantly northern exit. They considered early return migration and argued that their ancestry masking would likely remove much of that signal. Our [audit of their figures](NILEMASK.md) found an informative contrast. In the pooled Tuscan and Han Chinese comparison, approximately 36.4% of Egyptian-only types appeared at least once versus 22.8% of Ethiopian-only types. Only 2.6% of Egyptian-only types exceeded 10% frequency versus 4.5% of Ethiopian-only types. Here “only” means present in just one of the three African comparison panels at a block.

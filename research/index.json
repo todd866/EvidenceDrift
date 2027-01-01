@@ -4406,7 +4406,7 @@
       "sources": [
         "doi:10.1016/j.ajhg.2015.04.019"
       ],
-      "sha256": "6dfcb4c03805789e39fccd65af0495e9e493c5eec5b349d803e628b01df6488a"
+      "sha256": "2df783d5344317b2e3936ac556ceaf6421a2f3effd0569d0875315980b3c7656"
     },
     {
       "path": "fields/diversity/NILEMASK.md",
@@ -4417,6 +4417,18 @@
         "pmc:pmc4457944"
       ],
       "sha256": "997df05fab15ff47ca424ba3cc161e2be8dbd9197b6dfaa7e970773eeae73b7a"
+    },
+    {
+      "path": "fields/diversity/NILESPLIT.md",
+      "title": "Did the populations used to trace the exit already differ when people left?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.ajhg.2015.04.019",
+        "doi:10.1038/ng.3015",
+        "doi:10.3389/fgene.2016.00098"
+      ],
+      "sha256": "43095255c0d5ad09d821a3af80b33c51ecbba817c69fc53abddce4c1acc93382"
     },
     {
       "path": "fields/diversity/OAKFLOW.md",
