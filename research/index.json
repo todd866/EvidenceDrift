@@ -4866,7 +4866,7 @@
         "pmc:pmc7252617",
         "pmc:pmc9555678"
       ],
-      "sha256": "e851b7e8f1e201ba9c7f2a6d35395bb6c664390479f0e71c99fb55c033d51066"
+      "sha256": "64c620ba7189b2a47e501367b953fb061cfaad46fb1e4690f7d402185475b275"
     },
     {
       "path": "fields/diversity/SDGONE.md",
@@ -4878,7 +4878,7 @@
         "doi:10.1371/journal.pone.0234576.t006",
         "pmc:pmc1871827"
       ],
-      "sha256": "1570540d4f0e6ec800712281c46786fa25c196a3fca100202ce9aef364eacf45"
+      "sha256": "e7ec7edd8334bed3ad9ab275fd00abe6aa01504a0e386cf207f7506a7503f386"
     },
     {
       "path": "fields/diversity/SEACLOCK.md",
@@ -4996,6 +4996,19 @@
         "pmc:pmc12885488"
       ],
       "sha256": "6bdc165b4df75646020d76ecc2355f820a509cacd0f824c02f2e56a81cbde90a"
+    },
+    {
+      "path": "fields/diversity/TYFISH.md",
+      "title": "How strong is the freshwater evidence at Tianyuan?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s12520-009-0003-6",
+        "doi:10.1186/2050-7445-1-24",
+        "pmc:pmc1871827",
+        "pmc:pmc2706269"
+      ],
+      "sha256": "c34a1229a2ba63b353c0b5ad2fd6058adc2b8b775272980b852036248ea19071"
     },
     {
       "path": "fields/diversity/TYLOS.md",
