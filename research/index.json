@@ -3204,6 +3204,14 @@
       "sha256": "67f638c5ba4468d218e27d5d140bde9c3b7c83c98ccc177837fa3e6d731e427e"
     },
     {
+      "path": "fields/ecology/FISHROLES.md",
+      "title": "When the household that fishes also receives fish",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "ec1d5b0a2faf71f64d3ade49191fe6d9c75962bfbda1c79365deecf7440bf0ed"
+    },
+    {
       "path": "fields/ecology/FISHSTORE.md",
       "title": "How many fishing communities can we compare on similar terms?",
       "review": "open",

@@ -1,0 +1,24 @@
+PDF page 143 68 -> 67
+PDF page 214 73 -> 71
+PDF page 245 90 -> 89
+sampled 1630 compatible 1626
+all, salmon, nonsalmon | use attempt harvest receive give
+[[1501 1236 1197 1302  973]
+ [1277  823  795  997  599]
+ [1445 1160 1097 1122  860]]
+closed False
+empty_received 0 39 positive lower 0 mean % 0.00..2.59
+no_attempt_received 101 293 positive lower 14 mean % 6.44..17.64
+caught_received 998 1177 positive lower 22 mean % 63.43..74.07
+gave_received 774 973 positive lower 22 mean % 48.03..60.36
+caught_one_received_other 61 418 positive lower 7 mean % 2.57..24.78
+gave_own_received_other 0 418 positive lower 0 mean % 0.00..24.78
+failed_salmon_received 0 28 positive lower 0 mean % 0.00..2.15
+closed True
+empty_received 11 39 positive lower 7 mean % 0.78..2.59
+no_attempt_received 265 293 positive lower 22 mean % 15.80..17.64
+caught_received 998 998 positive lower 22 mean % 63.43..63.72
+gave_received 774 973 positive lower 22 mean % 48.03..60.36
+caught_one_received_other 236 413 positive lower 22 mean % 13.66..24.65
+gave_own_received_other 0 413 positive lower 0 mean % 0.00..24.65
+failed_salmon_received 1 28 positive lower 1 mean % 0.05..2.15
