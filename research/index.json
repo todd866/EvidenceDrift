@@ -4773,6 +4773,19 @@
       "sha256": "2db9d74179736255787c7de5ef1049e815d5762d8cdf3d32e41e0f9a05663a13"
     },
     {
+      "path": "fields/face/VAULTLOOKUP.md",
+      "title": "Which sample supplied the skull shape results?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41588-020-00741-7",
+        "doi:10.1038/s41588-022-01038-7",
+        "pmc:pmc10654897",
+        "pmc:pmc12776260"
+      ],
+      "sha256": "7205b04f866e3337bdeeafc97f75057b03f5bbdad78a96fb315ba93699710bd7"
+    },
+    {
       "path": "fields/face/VAULTPHASE.md",
       "title": "How often do the forehead shape and skull density markers come apart?",
       "review": "open",
