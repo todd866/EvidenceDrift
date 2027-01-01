@@ -24,6 +24,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did an acute remission count enter a long-term depression estimate?](fields/acute-response/BE_TIMING.md)
 * [Whose costs fell?](fields/acute-response/BREX_COST.md)
 * [Did patients function better at work?](fields/acute-response/BREX_DOMAINS.md)
+* [Can every visit favor therapy while persistent improvement favors control?](fields/acute-response/CARE_PATHS.md)
 * [Where did the sertraline effect of −2.76 come from?](fields/acute-response/CGI_SCALE.md)
 * [What did the control group actually receive?](fields/acute-response/CHOICE_AUDIT.md)
 * [How much of the depression benefit of health coaching survives a check of the trial rows?](fields/acute-response/COACHING.md)
