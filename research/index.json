@@ -1370,6 +1370,17 @@
       "sha256": "d61d2a7d9b44792af0833d5e2e69dd32ee4c2a0f3a922915fa468cd0270dafdb"
     },
     {
+      "path": "fields/acute-response/GENEGEOMETRY.md",
+      "title": "How many different breast cancer signals do 199 replicated gene sets represent?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pcbi.1002240",
+        "pmid:17545524"
+      ],
+      "sha256": "3af856b75f99fef5eee70b0cb8796d9899a5f3c0e68ade1ce53a0b78f0f00e36"
+    },
+    {
       "path": "fields/acute-response/GETWELL.md",
       "title": "Can 22 controls have more total scatter than all 32?",
       "review": "open",

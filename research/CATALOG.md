@@ -121,6 +121,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can a six-point difference hide disagreement about a quarter of patients?](fields/acute-response/FIXED.md)
 * [What did the seven randomised patients tell us about fluoxetine?](fields/acute-response/FLIRT.md)
 * [A retracted trial in four NICE depression plots](fields/acute-response/FLUOTRACE.md)
+* [How many different breast cancer signals do 199 replicated gene sets represent?](fields/acute-response/GENEGEOMETRY.md)
 * [Can 22 controls have more total scatter than all 32?](fields/acute-response/GETWELL.md)
 * [Do eight antidepressant comparisons support a protective effect against glioma?](fields/acute-response/GLIOMA.md)
 * [Whose global judgment enters depression trial results?](fields/acute-response/GLOBAL_RATINGS.md)
