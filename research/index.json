@@ -4132,6 +4132,16 @@
       "sha256": "70d3108f32e2a93b1c2c373c62bc656b06e7eb7ee0f13dd8c8dee469baf7eca1"
     },
     {
+      "path": "fields/ecology/HIDDENRETURN.md",
+      "title": "How often does a two-way relationship look one-way?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.1604401113"
+      ],
+      "sha256": "38731a27fac5c918030095a10dfba5a8e4b9e573827dd46f8f21dcdd62cf0716"
+    },
+    {
       "path": "fields/ecology/HIDES.md",
       "title": "Did people work carnivore skins beside the tools they left behind?",
       "review": "open",
@@ -4659,7 +4669,7 @@
       "sources": [
         "doi:10.1073/pnas.1604401113"
       ],
-      "sha256": "62bfca0736f50749922b634ecd2def94d94f25dcef59d03e5875ea8426fb4a3a"
+      "sha256": "c2b9358feb45c3a5d60b558b8b41443e97769727c0e4f8708fdff70c05caeb71"
     },
     {
       "path": "fields/ecology/ROOTS.md",

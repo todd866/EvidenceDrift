@@ -1,0 +1,45 @@
+Kaktovi 37 759 140
+k, views, seen, both, partial, fraction pairs seen, fraction both recovered, hidden among apparent one-way, pooled both share
+1 37 1657 120 599 0.0590 0.0232 0.3897 0.0724
+4 66045 10364319 1053047 2886156 0.2068 0.1139 0.3100 0.1016
+8 38608020 10613737588 1314892872 2171141041 0.3622 0.2433 0.2335 0.1239
+18 17672631900 8713002326123 1324729574085 876253719713 0.6496 0.5354 0.1186 0.1520
+37 1 759 140 0 1.0000 1.0000 0.0000 0.1845
+4-layer views above full both share 10222
+4-layer covered at least quarter, above full share 19861 3341
+widest range matched on seen 267 (1, 44) (68, 47) 114
+matched seen, both, min/max hidden, witnesses, all views admitting >=20pp spread 235 6 14 84 9 38385
+minimum absolute error sum and views 450569 66045
+independent at 4/n, mean seen and both 158.28 10.70
+4 densest (407, 51, 52)
+smallest k for half expected pairs, both 13 17
+Venetie 43 603 127
+k, views, seen, both, partial, fraction pairs seen, fraction both recovered, hidden among apparent one-way, pooled both share
+1 43 1301 40 483 0.0502 0.0073 0.3830 0.0307
+4 123410 13512150 827828 4206594 0.1816 0.0528 0.3316 0.0613
+8 145008513 28436205379 2593208803 7112802827 0.3252 0.1408 0.2752 0.0912
+21 1052049481860 417662075024175 62602067471040 51964117674300 0.6584 0.4685 0.1464 0.1499
+43 1 603 127 0 1.0000 1.0000 0.0000 0.2106
+4-layer views above full both share 2315
+4-layer covered at least quarter, above full share 26895 143
+widest range matched on seen 158 (1, 43) (53, 18) 446
+matched seen, both, min/max hidden, witnesses, all views admitting >=20pp spread 90 4 16 75 123 97122
+minimum absolute error sum and views 812923 123410
+independent at 4/n, mean seen and both 109.41 4.76
+4 densest (282, 30, 53)
+smallest k for half expected pairs, both 15 23
+Wainwright 36 1220 291
+k, views, seen, both, partial, fraction pairs seen, fraction both recovered, hidden among apparent one-way, pooled both share
+1 36 2549 116 917 0.0580 0.0111 0.3769 0.0455
+4 58905 15199831 1102561 4675933 0.2115 0.0643 0.3317 0.0725
+8 30260340 14013269689 1424613759 3516988061 0.3796 0.1618 0.2794 0.1017
+18 9075135300 7564434558540 1197208270685 1081617372185 0.6832 0.4533 0.1699 0.1583
+36 1 1220 291 0 1.0000 1.0000 0.0000 0.2385
+4-layer views above full both share 752
+4-layer covered at least quarter, above full share 18789 29
+widest range matched on seen 452 (0, 128) (100, 44) 50
+matched seen, both, min/max hidden, witnesses, all views admitting >=20pp spread 359 49 32 162 3 26338
+minimum absolute error sum and views 660905 58905
+independent at 4/n, mean seen and both 259.83 12.22
+4 densest (532, 25, 127)
+smallest k for half expected pairs, both 12 20
