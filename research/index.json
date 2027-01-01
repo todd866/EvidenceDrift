@@ -3087,6 +3087,18 @@
       "sha256": "859669db0a51a6606831ad73b7b2be5b674c1368e4f2fb55000b5cafd015338b"
     },
     {
+      "path": "fields/acute-response/PROSMATCH.md",
+      "title": "How did four mouse prostate wells become two human stomach cancer cell lines?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11748638",
+        "pmc:pmc12536590",
+        "pmc:pmc8806414"
+      ],
+      "sha256": "9f6da9a6a7ff88b8d2829566cc2d6655e4067363c68150e687adc2780f5e6de0"
+    },
+    {
       "path": "fields/acute-response/PROTEOMEAXIS.md",
       "title": "Which ovarian cancer proteins survived the discovery cutoff?",
       "review": "open",
