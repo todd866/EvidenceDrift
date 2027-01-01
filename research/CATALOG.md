@@ -218,6 +218,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What survives when every pair of breast cancer tests agrees just as often?](fields/acute-response/OPTIMAVOTE.md)
 * [What does the average of ten different mindfulness programmes tell us?](fields/acute-response/OTHER_MBI.md)
 * [Can a correct AUC tell us which eight patients the model flagged?](fields/acute-response/OVBINDING.md)
+* [What did 242 ovarian tumours become in later papers?](fields/acute-response/OVCITATIONS.md)
 * [Why does the same ovarian cancer score yield AUC 0.50 or 0.98?](fields/acute-response/OVORDER.md)
 * [What happens to the ovarian cancer predictor on patients it has never seen?](fields/acute-response/OVSCORES.md)
 * [How many ovarian cancer patients were new to the prediction model?](fields/acute-response/OVSPLIT.md)
