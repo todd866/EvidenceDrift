@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted comparison of published site tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Hub%20tool%20proxies). Closer sites, revised layer chronologies and evidence of local manufacture could change this comparison.
 
+[Which tools overlap Tianyuan in time?](SDG.md)
+
 [Which charcoal dates the proposed departure?](NEGEV.md)
 
 **Of the four genome entries linked to the proposed Initial Upper Palaeolithic expansion around 45,000–40,000 years ago, only Bacho Kiro has a tool attribution that the paper does not mark as borrowed from elsewhere.** The closest listed archaeological comparisons for Ust’-Ishim and Tianyuan are over 800 km away. Oase has two possible labels, with the closest sites favouring the alternative.
