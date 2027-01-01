@@ -2602,6 +2602,17 @@
       "sha256": "3a3862ec916bcdf7478f798ed21d0f8ff4c494cd2b99211b2cabeb4e10c202c0"
     },
     {
+      "path": "fields/diversity/ISLANDDATES.md",
+      "title": "Did different islands make contact at different times?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2412355121",
+        "pmc:pmc11670103"
+      ],
+      "sha256": "50afad450351c0c0e0bb782840808b0dee2eb37b3790f02bea01906c405e4163"
+    },
+    {
       "path": "fields/diversity/KIDNEY.md",
       "title": "Does the genome tell us where people needed water?",
       "review": "open",
@@ -2731,6 +2742,17 @@
         "pmc:pmc5567155"
       ],
       "sha256": "dae870b12f641b6e9f39545578353c3a46fd228752d5bbd25e34859189001644"
+    },
+    {
+      "path": "fields/diversity/PULSEROLES.md",
+      "title": "Which travellers came back?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2412355121",
+        "doi:10.1371/journal.pgen.1010281"
+      ],
+      "sha256": "98f5ea3c3ac63ce261657e813f07ed38a4805e858213f1fe2faa0b85b19f1b63"
     },
     {
       "path": "fields/diversity/README.md",

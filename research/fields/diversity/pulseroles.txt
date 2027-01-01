@@ -1,0 +1,33 @@
+total, single reference, Sorong, Wallacean pairs 68 16 4 24
+missing distance rows 54
+identical parameter and width rows [29, 31] [30, 32]
+years boundary | neither, one, both older
+25 3500 3 13 8
+25 10000 5 15 4
+27 3500 3 13 8
+27 10000 5 15 4
+30 3500 3 13 8
+30 10000 4 16 4
+Aru 0 2 4
+Daa 1 5 0
+Lembata 2 3 1
+Tanimbar 0 3 3
+all 3 13 8
+complete distance 3 12 8
+no Taiwan 1 5 6
+omit duplicate blocks 3 11 8
+both lower endpoints above 3500 1
+opposite sides even at endpoints [(23, 24), (37, 38), (39, 40), (53, 54), (55, 56), (63, 64)]
+all four marginal lower endpoints positive [24, 29, 31, 39, 40, 53, 55]
+both orders all positive [(39, 40)]
+both lower endpoints older rows [(51, 52)]
+bracket MALDER in zero, one, two orders, expanded 0 14 4 0
+bracket MALDER in zero, one, two orders, expanded 1 6 6 6
+Daa Sorong Taiwan MALDER 1537.11 236.79
+row target recent older envelope lower upper | positive t1 t2 m1 m2
+5 Sorong 5590.15 12507.68 10248.30 14767.06 1 1 1 1
+6 Sorong 118.87 12140.09 8808.77 15471.41 1 0 1 0
+7 Sorong 11476.46 13718.99 10095.92 17342.06 1 1 1 0
+8 Sorong 0.00 28447.87 -92509.72 149405.45 0 0 1 1
+39 Daa 0.56 347.03 273.84 420.21 1 1 1 1
+40 Daa 8809.78 18748.90 15530.29 21967.52 1 1 1 1
