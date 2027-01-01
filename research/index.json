@@ -4709,7 +4709,7 @@
       "sources": [
         "doi:10.1038/s41467-024-46161-7"
       ],
-      "sha256": "8ca943d516c7ec0f40bb3aa746ac7d5352e6534bd513c5bcc2e02c8ed602ca96"
+      "sha256": "7b2b92003523aec58020f824c712438c917fe7b9cb1e7fbb866321b8c2372313"
     },
     {
       "path": "fields/diversity/HUBPOWER.md",
@@ -5275,6 +5275,18 @@
         "doi:10.25921/rd66-5820"
       ],
       "sha256": "1e54721c038371c129c4afb626fc6d9be5e4a20fc6c9acc71b2303b598948764"
+    },
+    {
+      "path": "fields/diversity/TORFAWAZ.md",
+      "title": "How many coastal visits do three scallop fragments imply?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s41982-021-00107-3",
+        "doi:10.1017/rdc.2020.68",
+        "pmid:31450172"
+      ],
+      "sha256": "e98f445c139e86c57a32ecabf0960e7d219046af22907795abc7ad61bc04dd80"
     },
     {
       "path": "fields/diversity/TRACTMASS.md",
