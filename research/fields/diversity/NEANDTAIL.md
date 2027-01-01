@@ -2,6 +2,8 @@
 
 > **Working figure audit and simulation · open for review.** AI-assisted reconstruction of an archived preprint histogram. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Chagyrskaya%20histogram%20upper%20tail). The underlying counts per bin and the segment selection for Figure 2D would be especially useful.
 
+[How does ancestry change between occupations of Bacho Kiro?](NEANDSITES.md)
+
 **Our earlier six-or-60 trial model predicts too many perfect matches and too few nearly perfect ones.** It could imitate the unusual low matches in early modern humans. It struggles to explain both ends of the same distribution. A continuous model with varying precision still fits some of the time.
 
 The historical question is whether the early people sampled at Bacho Kiro and Oase carried traces of encounters with a different Neanderthal population. Their captured DNA contains some stretches with relatively few matches to the Chagyrskaya Neanderthal. We [previously tested](NEANDMIX.md) whether a single underlying match probability could produce this pattern if some stretches carried very little information.
