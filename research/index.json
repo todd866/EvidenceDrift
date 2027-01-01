@@ -2558,6 +2558,20 @@
       "sha256": "dc4216ca03cdd21c6879a7604c810ae1c15fcebd223a32239f79a7d4dbd51f1d"
     },
     {
+      "path": "fields/acute-response/MRGUIDE.md",
+      "title": "Does the MRLN score discrepancy reach a clinical guideline?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1200/jco-26-02648",
+        "doi:10.17632/vvnswtgdz8.1",
+        "nct:nct03346109",
+        "pmc:pmc13036590",
+        "pmc:pmc9900470"
+      ],
+      "sha256": "c1d1ec3be4f54e887dce492d54db0608881ed683bfdce223d76c9730c1b1d5e9"
+    },
+    {
       "path": "fields/acute-response/MRJOINT.md",
       "title": "Can the three-year and five-year changes share the original baseline?",
       "review": "open",
