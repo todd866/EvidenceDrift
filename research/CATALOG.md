@@ -527,6 +527,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
 * [Which parts of the ancient Red Sea coast can a land survey still reach?](fields/diversity/REDBANDS.md)
 * [How much ancestral habitat separation could recent gene flow hide?](fields/diversity/ROUTES.md)
+* [Who left the tracks on a Neanderthal coast?](fields/diversity/ROZEL.md)
 * [Seven days at sea, six months on the route](fields/diversity/SAHULCALENDAR.md)
 * [Can the same boat make both crossings?](fields/diversity/SAHULJOIN.md)
 * [Where does the next boat leave from?](fields/diversity/SAHULTRANSFER.md)
