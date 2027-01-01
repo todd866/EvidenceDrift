@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted comparison of published shell inventories. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Shell%20selection%20and%20transport). The most useful additions would be local fossil beach assemblages near the likely collection grounds for Taforalt and clarification of the Dar es Soltane classifications.
 
+[A South African comparison](INLANDLIMPETS.md) asks how many sloping surfaces can hold the marine finds at an inland shelter.
+
 Imagine two families collecting shells on the same beach. One takes a basket back to a nearby shelter. The other walks inland wearing a few shells already attached to something. Even if both families know the same ways of dressing, their camps could leave very different inventories. A third family might receive just one finished piece as a gift.
 
 **I would put considerable weight on what happened between collecting a shell and losing it.** At inland Taforalt the shells include a much larger proportion with central holes than at coastal El Mnasra. Selecting only the visibly worn pieces at El Mnasra barely changes that contrast. There is room for a shared practice with local variation in what people kept, modified or carried. The present comparison gives little basis for deciding whether visitors, marriage partners or specialist makers carried it.
