@@ -104,6 +104,8 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does follow-up continue when the transition team leaves?](fields/acute-response/NG53_BASIS.md)
 * [Did grouping different kinds of support change the depression comparison?](fields/acute-response/NODE_AUDIT.md)
 * [How many alerts would a psychiatric note classifier generate?](fields/acute-response/NOTE_CHECK.md)
+* [Did the same participants improve across visits?](fields/acute-response/OBSERVED_PATHS.md)
+* [Do the same people improve across visits?](fields/acute-response/OBSERVED_PATHS_PLAN.md)
 * [Which cancer patients were behind the advice on perioperative anxiety?](fields/acute-response/ONCOLOGY.md)
 * [What does the average of ten different mindfulness programmes tell us?](fields/acute-response/OTHER_MBI.md)
 * [Did the same people improve twice?](fields/acute-response/PAIRED.md)
