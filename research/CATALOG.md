@@ -141,6 +141,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the review's own subgroup analysis support functional recovery?](fields/acute-response/SMIT_APPENDIX.md)
 * [Did the trials measure a return to ordinary activities?](fields/acute-response/SMIT_DOMAINS.md)
 * [What disappeared when two trials became one row?](fields/acute-response/STRATA.md)
+* [Does the subgroup test support choosing CBT over mindfulness?](fields/acute-response/STRATIFIED.md)
 * [How many students had lower depression scores at both visits?](fields/acute-response/STUDENT_COURSE.md)
 * [How much of the evidence for sustained response tracked who stayed well?](fields/acute-response/SUSTAINED_FRAME.md)
 * [What looks most closely related to coercion?](fields/acute-response/SWISS_PROJECTION.md)

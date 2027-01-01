@@ -1586,6 +1586,17 @@
       "sha256": "0e1c73cf0aac0e0385e8a91237d21272513a083b6ed64d2c2582e6b1c36cd3b0"
     },
     {
+      "path": "fields/acute-response/STRATIFIED.md",
+      "title": "Does the subgroup test support choosing CBT over mindfulness?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc13507347",
+        "pmc:pmc4979825"
+      ],
+      "sha256": "59cb3756822123fcfe56241175d28f526237fdc4b505e149d8b111839b0e8352"
+    },
+    {
       "path": "fields/acute-response/STUDENT_COURSE.md",
       "title": "How many students had lower depression scores at both visits?",
       "review": "open",
