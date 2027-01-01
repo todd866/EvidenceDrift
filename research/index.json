@@ -394,6 +394,21 @@
       "sha256": "167f3513d5d3423e3948af653335f59f3aca8edca49d629e18ccece06ff6a97e"
     },
     {
+      "path": "fields/acute-response/CLIMBALIGN.md",
+      "title": "How much disagreement came from the direction of the scales?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/pmrj.12891",
+        "doi:10.1016/j.heliyon.2018.e00580",
+        "doi:10.1186/s12888-015-0585-8",
+        "doi:10.1186/s12888-020-02518-y",
+        "pmc:pmc4647507",
+        "pmid:21192296"
+      ],
+      "sha256": "e71c2fe62d023f227a21fe26b21392ba7dfd420847144a089668ec4d992a0556"
+    },
+    {
       "path": "fields/acute-response/CLIMBPRECISION.md",
       "title": "Can 143 people yield that much precision?",
       "review": "open",
