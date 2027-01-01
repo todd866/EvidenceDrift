@@ -39,6 +39,8 @@ All seven changes occurred at mass 250. Five remain if both ratios must differ f
 
 After exploring heavier objects I added mass 500 as a stress test. Of 24 individual trajectories at that mass across the three sites and four springs, four had multiple contact episodes and eight were still in contact at the end. At the middle site with spring 8 the original showed three episodes and the packed strip one. The original was still engaged. Those totals describe a finite window, with reflections from the fixed ends and no damping. They cannot establish final impulse or restitution.
 
+[A free-strip comparison](BROWFREE.md) allows recoil and separates rigid motion from deformation.
+
 ## Mechanics and checks
 
 The [contact solver](browbounce.py) starts at zero gap, with object speed 1/√mass. The force is spring stiffness times the positive part of object travel minus mean front displacement. It acts uniformly across 45 front nodes and opposes object motion. Individual nodes can move differently because the spring senses the mean. This omits local pressure redistribution, oblique contact, muscle action, tissue damage and recoil of the full head. A model mass of 250 has no assigned real-world counterpart.

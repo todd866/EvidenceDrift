@@ -5497,7 +5497,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "2e85d07fe958020982490d5038d0ad7b4eaecb1309c1224a81e6cb7d00e5af48"
+      "sha256": "ce76faf9721939ccbb1cf2aa28f1b580eb65b5de3727a5a3914b44e04d2744c4"
     },
     {
       "path": "fields/face/BROWCURVE.md",
@@ -5534,6 +5534,14 @@
         "doi:10.1111/joa.12384"
       ],
       "sha256": "4858a61d5fd63179cc21279d551568252c3194cc5d8041d85ec027c0a35858d2"
+    },
+    {
+      "path": "fields/face/BROWFREE.md",
+      "title": "Can the brow keep less energy yet move more at the rear?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "5ffc9768dfc2789ec3afc455e4906987238079e74a1fe4f595c8c390eb7d5fb0"
     },
     {
       "path": "fields/face/BROWPADS.md",
