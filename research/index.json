@@ -1984,6 +1984,16 @@
       "sha256": "fad0b1ae87087a4489b371b55b8b3761adfdd0b6b8ee8da386d492f8983fd050"
     },
     {
+      "path": "fields/acute-response/TEACHING.md",
+      "title": "One antidepressant trial, four R packages",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2"
+      ],
+      "sha256": "439818d51a3c615fcc5963c27f0ec01e15cd1e31cb3d0b5ee65a7dbb3c68917f"
+    },
+    {
       "path": "fields/acute-response/TEAM_CHOICE.md",
       "title": "When the clinical team and the model disagree about depression treatment",
       "review": "open",
