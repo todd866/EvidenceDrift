@@ -418,6 +418,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How two unknown outcomes can change the highest ranked antidepressant](fields/acute-response/VORT_DEN.md)
 * [Can the same trial results point in opposite directions in two clinics?](fields/acute-response/VORT_MIX.md)
 * [Does 20 mg improve functioning more than 10 mg?](fields/acute-response/VORT_POOL.md)
+* [Which exams did readers pick when the votes looked the same?](fields/acute-response/VOTEBUDGET.md)
 * [How eight rows became eight randomized trials](fields/acute-response/WAN_PATH.md)
 * [Did 68 people leave the WRAP trial?](fields/acute-response/WRAP_EXIT.md)
 * [Can all thirteen classifications agree while the association reverses?](fields/acute-response/YAOALL.md)
