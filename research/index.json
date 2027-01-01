@@ -4980,7 +4980,7 @@
         "pmc:pmc7500939",
         "pmid:23522822"
       ],
-      "sha256": "ee647a5961d32c842551f392cadf3d058e3eef62a5fc778ab14b6882a23e1f6d"
+      "sha256": "873c0c7ffc39786751e872a80e411abcc031a7017aa854c938d86c8836deb135"
     },
     {
       "path": "fields/diversity/ARABSHORE.md",
@@ -5967,6 +5967,17 @@
         "doi:10.1038/s41586-023-06055-y"
       ],
       "sha256": "e9f84a3ac34b7583b52cb0937de71b571aa7820355373c73e7a410a1f9430bbe"
+    },
+    {
+      "path": "fields/diversity/ROZEL.md",
+      "title": "Who left the tracks on a Neanderthal coast?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2021.102997",
+        "pmc:pmc12229643"
+      ],
+      "sha256": "276fe7a1771818837c3a10d2010aded090b2c1d773c36c27ee12059e34686d14"
     },
     {
       "path": "fields/diversity/SAHULCALENDAR.md",

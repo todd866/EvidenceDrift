@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted check of the published supplement. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Alathar%20footprints). The original plotting data and the length used for each prediction would help resolve the differences.
 
+[How do these dimensions compare with coastal Neanderthal tracks?](ROZEL.md)
+
 **The tracks support a visit to a lake in northern Arabia. Their estimated body proportions tell us much less about the visitors than the two axes of the scatterplot suggest.** Both coordinates come from one footprint length. This matters when asking whether people moving through the Arabian interior belonged to a gracile population with [connections to the coast](CONTACTREACH.md).
 
 [Stewart et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7500939/) favour Homo sapiens. Their argument includes regional occupation history and a comparison with skeletal estimates. [Supplementary Text 5](https://pmc-oa-opendata.s3.amazonaws.com/PMC7500939.1/aba8940_SM.pdf#page=36) discusses the uncertain timing of the [Tabun Neanderthal](CARMEL.md). If we use the tracks to reconstruct the geographical overlap between populations, we need to remember that assumptions about that overlap already inform the attribution.
