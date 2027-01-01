@@ -2241,7 +2241,7 @@
         "pmid:20066729",
         "pmid:32485536"
       ],
-      "sha256": "c1001febce72e2c3e15b2f40e164e34c90005ad52b3ee6c39f770e93a589d712"
+      "sha256": "98e24a4e739a09b74867da19b7fd5e5c108e167df75cc7072fbc9d777c8f6fe6"
     },
     {
       "path": "fields/ear-canal/MINATO.md",
@@ -2266,6 +2266,17 @@
         "pmc:pmc13267281"
       ],
       "sha256": "2099d55b15a4e18fae5c2e39764b593537e72bf52281ff921a03b28d6fdf0a12"
+    },
+    {
+      "path": "fields/ear-canal/WETEARS.md",
+      "title": "Who got wet when the whole settlement ate fish?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-021-02888-7",
+        "pmid:17915669"
+      ],
+      "sha256": "260fcf8055c8150e3cfa9dafa948a984a92aaa29ae79306c681dfe6e3b5a5a86"
     },
     {
       "path": "fields/ecology/ADVICE.md",

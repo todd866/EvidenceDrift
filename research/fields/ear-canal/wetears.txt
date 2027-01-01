@@ -1,0 +1,48 @@
+Enseada I 5 -11.940 15.620 (0, 20, 0, 22)
+Forte Marechal Luz 26 -12.808 15.119 (1, 12, 1, 14)
+Espinheiros II 2 -11.550 13.750 (5, 9, 5, 9)
+Morro do Ouro 22 -14.268 12.655 (5, 31, 7, 37)
+Rio Comprido 17 -13.029 13.573 (14, 24, 17, 31)
+Armação do Sul 35 -11.414 18.071 (2, 12, 2, 13)
+Tapera 51 -11.100 17.335 (18, 69, 20, 70)
+Cabeçuda 6 -11.233 18.333 (26, 66, 32, 74)
+Jabuticabeira II 58 -11.422 17.603 (3, 18, 3, 19)
+Laranjeiras I 9 -14.067 15.122 (1, 4, 1, 4)
+Laranjeiras II 15 -15.173 15.567 (3, 28, 4, 28)
+Zé Espinho 1 -13.800 13.900 (0, 10, 0, 11)
+Piaçaguera 13 -15.362 13.685 (4, 18, 5, 21)
+matched isotope rows 260
+all 13 rho and leave-one-site range, right then skull
+C 0 0.303 0.196 0.396
+C 2 0.234 0.109 0.301
+N 0 -0.041 -0.186 0.165
+N 2 -0.149 -0.322 0.028
+SC 11 rho and leave-one-site range, right then skull
+C 0 0.342 0.231 0.559
+C 2 0.245 0.103 0.418
+N 0 -0.041 -0.219 0.195
+N 2 -0.191 -0.382 0.006
+at least five each 10 rho and leave-one-site range, right then skull
+C 0 0.267 0.109 0.477
+C 2 0.152 -0.050 0.350
+N 0 0.134 -0.059 0.460
+N 2 -0.055 -0.317 0.233
+without Enseada or pooled Rio 11 rho and leave-one-site range, right then skull
+C 0 0.433 0.304 0.571
+C 2 0.327 0.164 0.430
+N 0 0.223 0.061 0.498
+N 2 0.064 -0.152 0.309
+bay 5 rho and leave-one-site range, right then skull
+C 0 -0.200 -0.800 0.200
+C 2 0.100 -0.800 0.400
+N 0 -0.700 -1.000 -0.400
+N 2 -0.600 -0.800 -0.200
+Enseada I protein mean, Q1, Q3 [(77, 72, 82), (68, 62, 75)]
+Forte Marechal Luz protein mean, Q1, Q3 [(69, 62, 78), (64, 56, 73)]
+Espinheiros II protein mean, Q1, Q3 [(72, 66, 78)]
+Morro do Ouro protein mean, Q1, Q3 [(54, 45, 70)]
+Rio Comprido protein mean, Q1, Q3 [(63, 56, 73)]
+Rio vs Enseada 3.358244e-05
+Rio vs Enseada 1.073469e-05
+smaller observed ear gap and minimum protein gap with means held fixed, Rio minus Enseada ear and Enseada minus Rio protein
+54.83870967741935 5
