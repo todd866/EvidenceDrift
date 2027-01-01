@@ -1,0 +1,33 @@
+infant downward 153/302 117/265 0.06511308259402723
+hill all 24 [60, 42]
+hill under nine 9 [18, 15]
+S3 baseline, test counts and number of animals [((0, 1), 3), ((0, 2), 1), ((1, 0), 1), ((1, 1), 4), ((1, 2), 1), ((1, 3), 1), ((2, 1), 2), ((2, 2), 1), ((2, 3), 3), ((2, 4), 1)]
+baseline 0 n 4 up flat down 4 0 0 net 5
+baseline 1 n 7 up flat down 2 4 1 net 2
+baseline 2 n 7 up flat down 4 1 2 net 3
+baseline all n 18 up flat down 10 5 3 net 10
+total before after 21 31
+twice signed rank sum 116 weights {0: 0, 1: 11, -1: -11, 2: 24, -2: -24}
+naive tie 1/2 mean 0 tail 209/8192 0.02551
+  rank tail 179/8192 0.02185
+blocks tie 1/2 mean 7 tail 166455/524288 0.31749
+  rank tail 153333/524288 0.29246
+stable tie 0 mean 7 tail 9/32 0.28125
+  rank tail 65/256 0.25391
+stable tie 1/2 mean 17/2 tail 233/512 0.45508
+  rank tail 447/1024 0.43652
+stable tie 1 mean 10 tail 21/32 0.65625
+  rank tail 21/32 0.65625
+trials tie 1/2 mean 342/35 tail 10007984081891641603/17779210920892825600 0.56290
+adult test minus control 1 [(0, 6), (1, 5), (2, 2), (3, 2)]
+adult totals 1 15 [42, 27]
+adult totals 2 14 [68]
+adult totals 3 18 [21, 31, 10]
+adult test minus control 4 [(-1, 1), (0, 12), (1, 4), (2, 1)]
+adult totals 4 18 [44, 39]
+both positive, first only, fourth only, neither [1, 2, 1, 2]
+adult overlap 1 vs 4 6 [((0, 0), 2), ((0, 1), 1), ((1, 0), 1), ((1, 2), 1), ((2, 0), 1)]
+both positive, first only, fourth only, neither [2, 4, 1, 4]
+adult overlap 2 vs 4 11 [((-2, 1), 1), ((-1, 0), 1), ((0, -1), 1), ((0, 0), 2), ((1, 2), 1), ((2, 0), 3), ((2, 1), 1), ((3, 0), 1)]
+both positive, first only, fourth only, neither [2, 6, 2, 3]
+adult overlap 3 vs 4 13 [((-1, 0), 1), ((-1, 1), 1), ((0, 0), 2), ((0, 1), 1), ((1, 0), 4), ((1, 1), 2), ((2, 0), 2)]

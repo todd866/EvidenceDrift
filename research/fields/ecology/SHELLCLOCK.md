@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted check of the known-month shells and archaeological counts in [Loftus and colleagues](https://doi.org/10.1016/j.jhevol.2018.12.009). [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20shell%20calibration). Unrounded measurements, the boundary rule and the February assignment would help most.
 
+[A separate check](SEALVISITS.md) asks how precisely bones of young seals can date coastal visits.
+
 **All three Klasies contexts contain shells classified as winter. Four changes in a direction seen in the modern calibration would remove winter from all three.** By contrast, the later Pinnacle Point group has nine winter labels and the earlier group has none. Keeping the published season table intact, the later winter excess survives until all nine are changed under the same restricted error model.
 
 These are counts of changes needed to alter a conclusion. They do not estimate how many labels are wrong.

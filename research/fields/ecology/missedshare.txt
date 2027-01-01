@@ -1,0 +1,18 @@
+band 0.5 pp, pooled possibilities 54
+loss saved at 50% 0.00000 to 0.07261
+loss saved at 90% 0.12475 to 0.15446
+equal detection for 2x 0.79803 to 0.81435
+equal detection for 5x 0.95789 to 0.96994
+hunter/bystander detection for neutrality 0.71364 to 0.72894
+no visible share B/H at 50% 1.25329 to 1.27192
+no visible share B/H at 90% 2.80330 to 3.03654
+no visible share B/H at 60% H, 90% B 0.87109 to 0.90088
+band 1.0 pp, pooled possibilities 428
+loss saved at 50% 0.00000 to 0.08912
+loss saved at 90% 0.09703 to 0.16254
+equal detection for 2x 0.79021 to 0.82601
+equal detection for 5x 0.95243 to 0.97784
+hunter/bystander detection for neutrality 0.70616 to 0.73892
+no visible share B/H at 50% 1.24100 to 1.28122
+no visible share B/H at 90% 2.65865 to 3.16061
+no visible share B/H at 60% H, 90% B 0.85277 to 0.91603

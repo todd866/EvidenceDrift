@@ -1,0 +1,51 @@
+thesis teeth upper lower paper paper-minus-predicted | paper category
+2 0 2 0 2 0 | Papio ursinus (chacma baboon)
+4 0 1 2 3 -1 | Aonyx capensis (clawless otter)
+61 6 17 38 55 0 | Arctocephalus pusillus (Cape fur seal)
+3 0 1 2 3 0 | Indeterminate small carnivore
+3 0 0 3 3 0 | Indeterminate small-medium carnivore
+10 3 8 2 10 3 | Otomys sp. (vlei rat)
+35 2 16 19 35 2 | Indeterminate rodent
+23 4 6 16 22 3 | Procavia capensis (rock hyrax)
+4 0 0 4 4 0 | Sylvicapra grimmia (common duiker)
+3 0 0 3 3 0 | Philantomba monticola (blue duiker)
+3 0 1 2 3 0 | Raphicerus melanotis (Cape grysbok)
+6 0 0 6 6 0 | Raphicerus campestris (steenbok)
+36 4 13 23 36 4 | Raphicerus sp. (Cape grysbok/ steenbok)
+6 2 2 4 6 2 | Redunca fulvorufula (mountain reedbuck)
+6 0 1 5 6 0 | Oreotragus oreotragus (klipspringer)
+2 0 0 2 2 0 | Ourebia ourebi (oribi)
+3 0 1 2 3 0 | Alcelaphus buselaphus (red hartebeest)
+3 1 0 1 1 -1 | Connochaetes (wildebeest)
+5 0 3 2 5 0 | Tragelaphus scriptus (bushbuck)
+8 3 4 4 8 3 | Tragelaphine (bushbuck/kudu)
+3 1 0 3 3 1 | Tragelaphus oryx (eland)
+2 0 0 2 2 0 | Syncerus caffer (African buffalo)
+1 0 0 1 1 0 | Syncerus antiquus (long-horned African buffalo)
+64 8 15 48 63 7 | Bovidae I
+73 17 17 45 62 6 | Bovidae II
+50 19 6 39 45 14 | Bovidae III
+17 4 5 10 15 2 | Bovidae IV
+165 7 25 136 161 3 | Indeterminate small mammal
+46 3 5 36 41 -2 | Indeterminate small-medium mammal
+243 13 79 136 215 -15 | Indeterminate medium mammal
+21 0 1 18 19 -2 | Indeterminate medium-large mammal
+27 2 3 23 26 1 | Indeterminate large mammal
+4 0 1 3 4 0 | Phalacrocorax capensis (Cape cormorant)
+33 0 10 23 33 0 | Spheniscus demersus (African penguin)
+76 0 2 72 74 -2 | Indeterminate small bird
+23 0 7 14 21 -2 | Indeterminate small-medium bird
+61 0 20 29 49 -12 | Indeterminate medium bird
+3 0 0 3 3 0 | Indeterminate large bird
+107 0 65 35 100 -7 | Chelonia (tortoise)
+21 0 10 11 21 0 | Indeterminate small reptile
+4 0 0 4 4 0 | Aura sp. (frog)
+6 3 0 6 6 3 | Sparidae sp. (mussel cracker)
+11 0 2 9 11 0 | Indeterminate small fish
+3 0 2 1 3 0 | Indeterminate medium fish
+1 0 1 0 1 0 | Indeterminate marine invertebrate (molluscs)
+Column sums 1291 102 352 847 1199
+Matches 22
+Matches with teeth 1
+Thesis unfused seals given carnivore counts (5, 15)
+Journal upper unfused seals (0, 15)

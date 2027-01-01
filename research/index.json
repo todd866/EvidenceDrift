@@ -4118,6 +4118,17 @@
       "sha256": "d6418125831eff47989a62974c3cd92da434f3e0137d4742490fcfc490118e76"
     },
     {
+      "path": "fields/ecology/BONCHOICE.md",
+      "title": "Did bonobos move toward the person who seized the toy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.cub.2017.11.061",
+        "pmid:39600132"
+      ],
+      "sha256": "c8295e8250ac16ac2a31ef43325491ff445f5e87cb67bdefaf1f71500714ed86"
+    },
+    {
       "path": "fields/ecology/BRAVA.md",
       "title": "Did Neanderthals rely more on seafood as the shore moved?",
       "review": "open",
@@ -4969,6 +4980,14 @@
       "sha256": "c2a3adcc6d47f7d882db8404e2385610c031b5a8a8e9b39fcd2c0f6b3de60e18"
     },
     {
+      "path": "fields/ecology/MISSEDSHARE.md",
+      "title": "What is it worth to stay and watch a food request?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "595f28f59b5dbdfdbf6dde5c3d8f1bd75aa7ce4c8dbe3fcd59401df55dcd5319"
+    },
+    {
       "path": "fields/ecology/MNASRA.md",
       "title": "What did people bring to a shellfish camp?",
       "review": "open",
@@ -5306,6 +5325,16 @@
       "sha256": "189d51f7348f8644a93422942b8d79102a15b514c8dcba56c5c1b70b6b979f05"
     },
     {
+      "path": "fields/ecology/SEALVISITS.md",
+      "title": "Can the seals at Klasies River date a visit?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.quaint.2025.109781"
+      ],
+      "sha256": "aaaa38a882c0e9906114d66fee4c844f8ebfea138116faf2f6a560aa0e20e255"
+    },
+    {
       "path": "fields/ecology/SEASONS.md",
       "title": "Did people stay on the South African coast all year?",
       "review": "open",
@@ -5364,7 +5393,7 @@
         "doi:10.1016/j.jhevol.2018.12.009",
         "doi:10.17632/b9mr2chsgs.1"
       ],
-      "sha256": "ca67a52d38f787b275c5633fb133f64e8c1cb1ed27953a17f1873631048e7ec3"
+      "sha256": "06f3585aa225f604829b0dfc2ffd105d1b584d962192eecc3d4b94ec5645e037"
     },
     {
       "path": "fields/ecology/SHELLSIZE.md",
@@ -5552,7 +5581,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "2886a750ccaba5134b4917e9adf1f21955287bd49ea0ff878aab0f5dc2f31ae4"
+      "sha256": "2ebad340be70e8fc7c714c222f7fb8dde6d996f26b635cdfb2495f9020e324cf"
     },
     {
       "path": "fields/ecology/TEACHERS.md",
