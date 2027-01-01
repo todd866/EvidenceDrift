@@ -402,6 +402,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When did the shore and the interior exchange people?](fields/face/TIDEORDER.md)
 * [Does brow protection carry over to a second skull?](fields/face/TRANSFER.md)
 * [Which bones would a swimmer benefit from losing?](fields/face/TRIM.md)
+* [Can an internal partition protect a lighter brow wall?](fields/face/WALLBRACE.md)
 * [Which sailors would survive a requirement for dates?](fields/face/WHALERS.md)
 
 ## fields/fest
