@@ -243,6 +243,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Would choosing by retention change the drug selected in another trial?](fields/acute-response/PAIRED_EXIT.md)
 * [Same prevalence, same patients?](fields/acute-response/PAIRED_SCREEN.md)
 * [Two experiments, the same ANOVA, and a second pattern across 48 measurements](fields/acute-response/PANCREAS.md)
+* [What did the error bars in these cancer tables measure?](fields/acute-response/PARTCHECK.md)
 * [What happened to six-month benefit in Pathways to Wellness?](fields/acute-response/PATHWAYS.md)
 * [Who decides when the relationship ends?](fields/acute-response/PEER_CHOICE.md)
 * [Who disappears when the analysis requires a questionnaire?](fields/acute-response/PEER_NET.md)
