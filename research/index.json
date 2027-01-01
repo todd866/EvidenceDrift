@@ -4517,6 +4517,16 @@
       "sha256": "8e81121d7e2580a3762a49f7b27e204aba2b8b0a224c5d47b97686c38638c8ab"
     },
     {
+      "path": "fields/face/HALLEFIXED.md",
+      "title": "Which bone did we measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.5281/zenodo.6108435"
+      ],
+      "sha256": "3c95f3c220fc8c7f876b3108e4decc2d27b0e7a9f1f5f49c40972d5bd1682bc6"
+    },
+    {
       "path": "fields/face/HALLEFRONT.md",
       "title": "Does distributed brow support help on a second skull?",
       "review": "open",
