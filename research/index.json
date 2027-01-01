@@ -3444,6 +3444,16 @@
       "sha256": "e3fb41c3fad25f8e79d44bf64df98da7295aadefc0f9bf4883adfd45bb18c89f"
     },
     {
+      "path": "fields/ecology/CARNIVOREGAP.md",
+      "title": "Which predators could have shared a landscape with early humans?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7079157"
+      ],
+      "sha256": "7496d6761be35cf172c96fb0a8bf2a12bedc2e3e7e7b8435f04daeefc689da29"
+    },
+    {
       "path": "fields/ecology/CARRIED.md",
       "title": "Which shells travelled inland?",
       "review": "open",
