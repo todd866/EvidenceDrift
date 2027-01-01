@@ -1,5 +1,7 @@
 # Did the walking route disappear before the sea reached the springs?
 
+[Who could wait out the tide?](TIDEWALK.md)
+
 > **Working landscape reconstruction · open for review.** AI-assisted analysis of modern elevations. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Rosemary%20land%20connection). For historical research only. Never use these grids for navigation.
 
 Imagine people who regularly carried stone across the plain to a freshwater stop. As the sea rose they could wait for low water, take a longer route, use a boat, draw on stored tools or turn to a different source. **At Murujuga the regional elevation model leaves room for a period when the source island had separated but the sea had yet to spill into the spring basin.** Adding a tidal range comparable to modern spring tides closes that interval under a stricter definition. The size of the tide matters as much as the order of the two events.
