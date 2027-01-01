@@ -341,6 +341,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which way did families move when the shore moved?](fields/diversity/LINEAGES.md)
 * [Where did the fishing families go when fewer mounds were built?](fields/diversity/MOUNDCOUNTS.md)
 * [How much movement could Oakhurst’s genetic continuity conceal?](fields/diversity/OAKFLOW.md)
+* [Could a Southwest Asian hub have shaped the Out of Africa signal?](fields/diversity/OOAHUB.md)
 * [How much of an old coastal contrast must survive recent mixing?](fields/diversity/PAIRED.md)
 * [Does a second settlement still help when crossings cost lives?](fields/diversity/PASSAGE.md)
 * [Could a network of landings survive the loss of a settlement?](fields/diversity/PERSISTENCE.md)
