@@ -1842,6 +1842,14 @@
       "sha256": "86e5e7dc8f419ecdb5941101199ed390b2686f2d876923b6d3df92d558e3c58d"
     },
     {
+      "path": "fields/diversity/HOUSEHOLDS.md",
+      "title": "Which way did the families go?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "3af601ea88aed0463dc66b377b6496c2a3e4718213cbe25771acd39c5a3875c8"
+    },
+    {
       "path": "fields/diversity/KIDNEY.md",
       "title": "Does the genome tell us where people needed water?",
       "review": "open",
@@ -1909,7 +1917,7 @@
       "sources": [
         "pmc:pmc3522152"
       ],
-      "sha256": "e55cc53e8a40502530976eb66c4d055808c8f8610499bb4a4c5745360b156338"
+      "sha256": "4796f95340ff66dc0e07bf073aa49ddcb778c366554d04f107a0bf1ec574d042"
     },
     {
       "path": "fields/diversity/OAKFLOW.md",
