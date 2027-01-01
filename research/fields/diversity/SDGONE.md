@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted study of published counts, measurement summaries and dates. [Corrections welcome](https://github.com/todd866/LeanScience/issues/new?title=Locality%201). A catalogue linking measurements, excavation positions and dated deposits could resolve several ambiguities.
 
+[Could freshwater foods affect the Tianyuan date?](TYFISH.md)
+
 **The clearest evidence at Shuidonggou Locality 1 concerns which stone pieces people worked further.** Retouched blades averaged 12.8 mm longer than unretouched blades. The corresponding gap for ordinary flakes was 1.7 mm. A particular preference for long blades could travel through teaching, persist locally or arrive with migrants. The excavated collection cannot identify which people brought it.
 
 This matters because [Vallini and colleagues](https://pmc-oa-opendata.s3.amazonaws.com/PMC9021735.1/evac045_supplementary_data.pdf#page=3) used Localities 1 and 2 as evidence for a tool tradition associated with the Tianyuan genome [821 km away](HUBTOOLS.md). Locality 1 offers much stronger evidence for blade production than the two prominent cores at [Locality 2](SDG.md). [Li and colleagues](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234576) describe the sequence of preparing and striking cores. Their Table 3 counts 406 blades and bladelets with whole or nearly whole blanks, including retouched pieces.

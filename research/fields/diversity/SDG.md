@@ -2,6 +2,8 @@
 
 > **Working analysis · open for review.** AI-assisted comparison of published dates. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Tianyuan%20and%20Shuidonggou). A directly dated workshop near the cave would carry much more weight than the regional comparisons here.
 
+[Could freshwater foods affect the Tianyuan date?](TYFISH.md)
+
 [What did the blade makers at Locality 1 select?](SDGONE.md)
 
 **The closest match in time at Shuidonggou Locality 2 comes from the intervening layer where excavators reported ordinary flake production.** Two cores showing large-blade technology come from layers on either side. An earlier introduction followed by local persistence remains possible. So does intermittent contact between groups with different skills.
