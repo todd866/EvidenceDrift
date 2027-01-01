@@ -396,6 +396,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who did the work after the tide turned?](fields/ecology/LIDS.md)
 * [Where did people prepare silcrete as the shore retreated?](fields/ecology/LUSTRE.md)
 * [Can the same partner groom you and threaten you?](fields/ecology/MACAQUEPAIRS.md)
+* [Who gets called over, and who gets hurt?](fields/ecology/MACAQUETRAUMA.md)
 * [How old is the cord at Abri du Maras?](fields/ecology/MARAS.md)
 * [Did food traditions follow maternal lines at Matjes River?](fields/ecology/MATERNAL.md)
 * [Who reached the bones at Blombos?](fields/ecology/MIDSHAFTS.md)
