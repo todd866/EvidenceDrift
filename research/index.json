@@ -98,6 +98,18 @@
       "sha256": "4cf26d35f303a541d23ba1ca2229afb92decbc3b889f200f115d03e71a7d2ec3"
     },
     {
+      "path": "fields/acute-response/AITIC.md",
+      "title": "Thirty more breast cancers detected. Which ones changed sides?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41591-026-04277-x",
+        "doi:10.5281/zenodo.17625634",
+        "pmc:pmc13099413"
+      ],
+      "sha256": "0189077915481a6bc5a08bb9bc5e57e956987b26f6d2799e06884a57780dca8d"
+    },
+    {
       "path": "fields/acute-response/ALERT_CUT.md",
       "title": "What would a suicide screening service gain from a better ranking?",
       "review": "open",
