@@ -2,6 +2,8 @@
 
 > **Working figure audit · open for review.** AI-assisted analysis of aggregate chart heights. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Neanderthal%20tract%20ties). Counts of tied winners by reference combination would resolve the biggest remaining uncertainty in this check.
 
+[Did the earliest modern humans in Eurasia already show a western lead?](NEANDEARLY.md)
+
 **The two western genomes win substantially more comparisons than the two eastern genomes. Even giving the eastern pair every win by a fifth genome leaves the western pair ahead by about 1.9 to 1.** That is evidence about genetic relatives of the people who contributed DNA to living humans. Several very different meeting places remain possible.
 
 ## Two meanings of west
