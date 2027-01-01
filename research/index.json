@@ -1516,6 +1516,24 @@
       "sha256": "89923eb514b801fdf141810afe4991fbabc741c7fd51c17b4b420a2aaa5f7670"
     },
     {
+      "path": "fields/acute-response/QUALITY_TRADE.md",
+      "title": "When symptom and quality-of-life scores agree, who left treatment?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00406848",
+        "nct:nct00896363",
+        "nct:nct01153347",
+        "nct:nct01157078",
+        "nct:nct01197508",
+        "nct:nct03249376",
+        "nct:nct04479852",
+        "pmid:24507016",
+        "pmid:25602163"
+      ],
+      "sha256": "7f057a361dd30704cbb90046c23a1e765cab7313e930c9fd1450fb9be4122ce8"
+    },
+    {
       "path": "fields/acute-response/RATERS.md",
       "title": "Would the same depression trial look positive on a different scale?",
       "review": "open",
