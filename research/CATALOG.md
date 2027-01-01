@@ -368,6 +368,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could two people account for the repeated contacts between camps?](fields/ecology/CAMPREACH.md)
 * [Did more people on the coast mean more teachers?](fields/ecology/CAMPS.md)
 * [Can the model find dry ground at Klasies River today?](fields/ecology/CAPEALIGN.md)
+* [A kilometre of apparent shoreline movement in one centimetre of sea-level change](fields/ecology/CAPEDEPTH.md)
 * [Could coastal generalists leave a specialised shell midden?](fields/ecology/CAPEHARVEST.md)
 * [Could the same harvest leave both shell deposits at Klasies River?](fields/ecology/CAPETRANSPORT.md)
 * [How much of the collecting ground near Klasies River is underwater today?](fields/ecology/CAPEWALK.md)
