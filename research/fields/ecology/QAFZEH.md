@@ -1,5 +1,7 @@
 # What travelled inland with the shells at Qafzeh?
 
+[Which ways of wearing a shell leave a visible trace?](SHELLWEAR.md)
+
 [Did the people who brought shells inland bury their dead with them?](TERRACE.md)
 
 [How much can the excavated part of a cave change the story?](PANGA.md)
