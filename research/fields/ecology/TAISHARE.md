@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted reconstruction of published percentages. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Ta%C3%AF%20meat%20access). Counts by hunting role and outcome for each analysis sample would resolve the main uncertainty.
 
+[Follow-up](MISSEDSHARE.md) calculates what changes when witnesses miss handoffs.
+
 [A separate experiment](WITNESS.md) connects recorded attention to the witness’s own choice of whom to ask for food.
 
 Imagine reaching the carcass after a hunt in Taï Forest, Côte d’Ivoire. You missed the chase. Can you tell who helped by watching who gets meat?
