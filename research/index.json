@@ -889,6 +889,20 @@
       "sha256": "01f78cb5dec99609b12f74b0796989359dbd080657b415308a9b9c12bc7562f0"
     },
     {
+      "path": "fields/acute-response/LUNG_SEVEN.md",
+      "title": "Can the same depression results favour either treatment in older people?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3969/j.issn.1672-187x.2023.06.016",
+        "pmc:pmc13613263",
+        "pmc:pmc9068169",
+        "pmid:36647953",
+        "pmid:38280276"
+      ],
+      "sha256": "e32ff0d74af79d6d3e205a38591240c8b41fe223ffd30a9681c5a398938a5d65"
+    },
+    {
       "path": "fields/acute-response/LUR_JOINT.md",
       "title": "Who recovered when the work question did not apply?",
       "review": "open",
