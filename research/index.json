@@ -3991,7 +3991,18 @@
       "sources": [
         "pmc:pmc10963722"
       ],
-      "sha256": "055100f6f0aef40b71143b3f2dd8422c90b03c2f90a91a19afed161a1ea48775"
+      "sha256": "9717a891cf983cd2059d88b733bd654c056fe1cb47b71e3892ce09ffba834ce2"
+    },
+    {
+      "path": "fields/diversity/HUBPROXY.md",
+      "title": "How much does one Bronze Age cemetery matter to a much older map?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10963722",
+        "pmc:pmc6822619"
+      ],
+      "sha256": "de6f5e9a3998538728bf41e59029f0b196b09edf767970a5d0ba386a187278e1"
     },
     {
       "path": "fields/diversity/ISLANDDATES.md",
