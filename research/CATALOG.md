@@ -214,6 +214,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many trials supplied the eight depression estimates?](fields/acute-response/MI_UNITS.md)
 * [NICE doubled the dropout counts in a depression trial](fields/acute-response/MORAD13.md)
 * [Can the released baseline scores belong to the published MRLN trial table?](fields/acute-response/MRBASE.md)
+* [Which of the 66 baseline summaries can contain the released scores?](fields/acute-response/MRGRID.md)
 * [Who survived without recurrence and could swallow after radiotherapy?](fields/acute-response/MRLN.md)
 * [Why did no swallowing score worsen between years one and three?](fields/acute-response/MRPATH.md)
 * [What evidence connects NEDD4 to two cancers and to patient outcomes?](fields/acute-response/NEDDPAIR.md)
