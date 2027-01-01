@@ -2197,6 +2197,18 @@
       "sha256": "f29dea693ba26386658abbe27bf71ed4619553d2362c20fabae5d84aebe65d40"
     },
     {
+      "path": "fields/acute-response/RAPFOLLOW.md",
+      "title": "What lasted after the school programme?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/j.1475-3588.2010.00584.x",
+        "pmc:pmc10594594",
+        "pmid:30091688"
+      ],
+      "sha256": "c2279480ce8cc2321be3bda5c10d9f2d8f8f3baeaaedb72ed50b13891e677dc2"
+    },
+    {
       "path": "fields/acute-response/RATERS.md",
       "title": "Would the same depression trial look positive on a different scale?",
       "review": "open",
