@@ -398,6 +398,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did people take with them when Sundaland drowned?](fields/diversity/SUNDA.md)
 * [Were people working stone in the Yemeni foothills around 55,000 years ago?](fields/diversity/SURDUD.md)
 * [How many settlers do the skulls add?](fields/diversity/TEOUMA.md)
+* [How much of the Red Sea shore near Wadi Surdud can we survey on land?](fields/diversity/TIHAMA.md)
 * [How much contact disappears below a DNA length cutoff?](fields/diversity/TRACTMASS.md)
 * [What could a later crossing bring to Sahul?](fields/diversity/VOYAGES.md)
 * [How much of the first voyage can present-day DNA recover?](fields/diversity/WALLACEA.md)

@@ -4468,7 +4468,7 @@
       "sources": [
         "doi:10.1016/j.jhevol.2012.03.008"
       ],
-      "sha256": "5fc918ef706895b3561616a384df3beca9665631cff18cdb7a7d167f6bc7b010"
+      "sha256": "f86d47d5a20f9de36e21775023e9d281e09dc2e270e6dc9248e39bf1ca33bc49"
     },
     {
       "path": "fields/diversity/TEOUMA.md",
@@ -4480,6 +4480,17 @@
         "pmc:pmc5515717"
       ],
       "sha256": "19fc666ea67d41f8586fc55780c17eb729241688776c33206018167dda0dfe8a"
+    },
+    {
+      "path": "fields/diversity/TIHAMA.md",
+      "title": "How much of the Red Sea shore near Wadi Surdud can we survey on land?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2012.03.008",
+        "doi:10.25921/rd66-5820"
+      ],
+      "sha256": "365ca390cfbd4318785db585a3879469f6dc6f91312317d54a09fbc7917361e2"
     },
     {
       "path": "fields/diversity/TRACTMASS.md",
