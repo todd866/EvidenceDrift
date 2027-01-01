@@ -1,5 +1,7 @@
 # Which way did families move when the shore moved?
 
+[Which way did the families go?](HOUSEHOLDS.md)
+
 [How much can distant references recover at Oakhurst?](WITNESSES.md)
 
 > **Working reconstruction · open for review.** AI-assisted demographic thought experiment. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20lineage%20direction). All genetic quantities below are simulated or calculated from invented histories. No ancient population was fitted.
