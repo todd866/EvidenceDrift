@@ -327,6 +327,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who has to fight when a community gets more powerful?](fields/face/ESTEEM.md)
 * [A face records several histories](fields/face/EVIDENCE.md)
 * [Whose violence survives in a lagoon cemetery?](fields/face/FOREARMS.md)
+* [Does a higher win rate mean a face can take a blow?](fields/face/GRAPPLING.md)
 * [Which brother grows stronger?](fields/face/GRIP.md)
 * [When does a projecting brow take shape?](fields/face/GROWTH.md)
 * [Where does extra bone projection help the eye most?](fields/face/JOINT.md)
