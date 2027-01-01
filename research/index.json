@@ -1564,6 +1564,20 @@
       "sha256": "58e337727cd9e0a0219affbe18c221b6c16488b3ea14af6e7b21255306c16f6d"
     },
     {
+      "path": "fields/acute-response/GIROWS.md",
+      "title": "What happened to the negative tests in a colorectal cancer meta-analysis?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc13097200",
+        "pmc:pmc6817158",
+        "pmc:pmc6838203",
+        "pmc:pmc7314951",
+        "pmc:pmc7360325"
+      ],
+      "sha256": "d5f85c4c1320336777449f731c55daa8cb8957b6d883fd1e7f42fa5f3c816aa3"
+    },
+    {
       "path": "fields/acute-response/GLIOMA.md",
       "title": "Do eight antidepressant comparisons support a protective effect against glioma?",
       "review": "open",
