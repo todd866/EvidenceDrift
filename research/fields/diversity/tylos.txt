@@ -1,0 +1,43 @@
+site total retained
+Abu Saiba 8 1
+Jari al-Shaikh 2 0
+Madinat Hamad 6 3
+Saar 6 0
+Shakhourah 3 0
+sites represented under uniform draws [(1, 100), (2, 3034), (3, 7284), (4, 2232)]
+shared single sources (min individual, group)
+AZE_ChL 0.164383 0.594366
+IRQ_Nemrik9_LBA 0.551703 0.746508
+LBN_Hellenistic 0.044588 0.0103
+S5 pairs and targets 243 [(1, 65), (2, 53), (3, 62), (4, 51), (5, 12)]
+S5 complete, individual pass, group also passes 0.01 12 12 12
+S5 complete, individual pass, group also passes 0.05 12 10 3
+S6 pair, min p, flags, absolute gap and range in pp, simulated range >= gap, range >= observed
+Levant_PPN CHG 0.077234 4.0 1.314839 16.197232 0.79423 0.05777
+Levant_PPN IRN_Ganj_Dareh_N 0.0 4.0 0.13037 8.140285 0.79722 0.29184
+Levant_PPN Mesopotamia_PPN 0.001657 2.0 5.053983 16.692167 0.79168 0.29121
+IRN_Ganj_Dareh_N TUR_C_Çatalhöyük_N 0.032564 4.0 6.207613 4.994077 0.8125 0.81002
+IRN_Ganj_Dareh_N Cayonu 0.02165 3.0 3.930635 14.646048 0.80446 0.36658
+Levant_PPN IRN_Seh_Gabi_ChL 0.049411 4.0 2.311327 7.187251 0.78439 0.57128
+Levant_PPN IRN_Shahr_I_Sokhta_BA 1e-06 4.0 2.689365 9.205394 0.78955 0.22387
+Levant_PPN IRN_HajjiFiruz_IA 0.209303 4.0 2.895596 8.932494 0.79168 0.51624
+ISR_ChL IRN_Ganj_Dareh_N 0.00416 4.0 0.594625 6.965713 0.79271 0.49313
+LBN_Canaanite IRN_Ganj_Dareh_N 0.16178 3.0 1.675468 11.342243 0.77869 0.46467
+LBN_IA IRN_Ganj_Dareh_N 0.033456 3.0 3.725352 13.591048 0.7876 0.26046
+ISR_ChL IRN_Seh_Gabi_ChL 0.057262 4.0 2.102676 6.194961 0.78066 0.79347
+ISR_ChL IRN_Shahr_I_Sokhta_BA 0.000258 4.0 3.138836 8.820139 0.78646 0.35566
+ISR_ChL IRN_HajjiFiruz_IA 0.051431 4.0 4.736609 10.060209 0.79462 0.66439
+LBN_Canaanite IRN_Seh_Gabi_ChL 0.326018 2.0 7.620106 22.455503 0.7879 0.55274
+LBN_Canaanite IRN_Shahr_I_Sokhta_BA 0.246093 3.0 4.612912 14.082616 0.77042 0.35742
+LBN_Canaanite IRN_HajjiFiruz_IA 0.506155 2.0 4.061778 30.777376 0.79234 0.27876
+LBN_IA IRN_Seh_Gabi_ChL 0.259902 3.0 1.629464 24.846554 0.79447 0.35659
+LBN_IA IRN_Shahr_I_Sokhta_BA 0.014903 3.0 7.445375 18.130981 0.78355 0.13669
+LBN_IA IRN_HajjiFiruz_IA 0.329804 3.0 0.253161 33.844123 0.81001 0.1476
+S6 cut, require all flags, n, spread > gap, mean null frequency 0.01 False 15 14 0.7912
+S6 cut, require all flags, n, spread > gap, mean null frequency 0.01 True 6 5 0.793
+S6 cut, require all flags, n, spread > gap, mean null frequency 0.05 False 10 10 0.7895
+S6 cut, require all flags, n, spread > gap, mean null frequency 0.05 True 4 4 0.7903
+Levant CHG early, late mean, pooled p 0.386927366770781 0.40007575920571764 0.019667548788307
+common error correlation, P(range>=observed), P(range>=gap) 0 0.05928 0.79234
+common error correlation, P(range>=observed), P(range>=gap) 0.5 0.00496 0.79704
+common error correlation, P(range>=observed), P(range>=gap) 0.9 0.0 0.81034
