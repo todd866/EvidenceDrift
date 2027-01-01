@@ -3731,6 +3731,17 @@
       "sha256": "86e5e7dc8f419ecdb5941101199ed390b2686f2d876923b6d3df92d558e3c58d"
     },
     {
+      "path": "fields/diversity/GULFMARGIN.md",
+      "title": "Could the same place have stayed near the sea throughout the Eurasian expansion?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/0012-821x(96",
+        "doi:10.25921/rd66-5820"
+      ],
+      "sha256": "e067e915d414a9bd0a104b1542f0fb8d6b3dbe05531c29068e7d1e362ea0bc8b"
+    },
+    {
       "path": "fields/diversity/GURGY.md",
       "title": "How much of a family survives in one patch of a cemetery?",
       "review": "open",
@@ -3859,7 +3870,7 @@
         "doi:10.1086/657397",
         "pmc:pmc7115999"
       ],
-      "sha256": "d086597d6c0be86566f2cd33c296dce4d29446da6c805164b0b63467135aa0dc"
+      "sha256": "d39d1b85a67744083453eb16d5b1b6e8743dc52f68476edbfb48c031e0e8c7c1"
     },
     {
       "path": "fields/diversity/PAIRED.md",
