@@ -2708,6 +2708,16 @@
       "sha256": "82cc8753eb5b35e7522cf9e9cc1b19d0045c8d6e586cc059bf3ef8860db1b08e"
     },
     {
+      "path": "fields/ecology/OFFSHORE.md",
+      "title": "What did people carry to the springs before the sea came in?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.quascirev.2026.110307"
+      ],
+      "sha256": "ba19cdfcb34a161f84e34f3aef375f15be90188185d26985ce278a051c5f7d87"
+    },
+    {
       "path": "fields/ecology/PANGA.md",
       "title": "Which part of the cave kept the evidence of a journey to the sea?",
       "review": "open",
@@ -2915,7 +2925,7 @@
         "doi:10.25921/fd45-gt74",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "274793e0e43977b65b930e12b77d8e9f2c74ac56d52468b2167ba18894fd9a72"
+      "sha256": "cfbdb7367b653e945b22c525259c427c19774a05bc329595e3376c6c9138c852"
     },
     {
       "path": "fields/ecology/SHOALS.md",

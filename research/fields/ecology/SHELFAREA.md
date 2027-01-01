@@ -1,5 +1,7 @@
 # Which part of a coastal community would we find?
 
+[What did people carry to the springs before the sea came in?](OFFSHORE.md)
+
 [The shore moved. What stayed in the same place?](CORRIDORS.md)
 
 [How far was the shore from Blombos at the same water levels?](TRANSECT.md)

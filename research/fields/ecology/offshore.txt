@@ -1,0 +1,19 @@
+G ABD V | composition two-sided, V confined to springs one-sided, composition after excluding V
+outcrop (3, 9, 0)
+WH1 (6, 1, 1) 0.011193 0.400000 0.019767
+WH2 (5, 0, 4) 0.000524 0.021053 0.009050
+pooled (11, 1, 5) 0.000339 0.052107 0.002759
+pooled G vs ABD odds ratio, additions for reversal (spring ABD, outcrop G)
+33 (8, 8)
+WH1 vs WH2 composition 0.29411764705882354
+collapse four WH2 V pieces to k units, keep others separate
+1 (11, 1, 2) 0.28
+2 (11, 1, 3) 0.155556
+3 (11, 1, 4) 0.088889
+4 (11, 1, 5) 0.052107
+zero V upper rate under independent draws
+3 0.631597
+6 0.393038
+12 0.220922
+confirmed pieces per team bottom-hour, WH2 low-high, MRH
+1.5 1.6875 1.2857
