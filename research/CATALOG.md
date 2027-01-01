@@ -356,6 +356,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the earlier trials pick the winner in a later trial?](fields/acute-response/TRANSFER.md)
 * [How many women entered the trial behind both prevention claims?](fields/acute-response/TRIALFLOW.md)
 * [How did 388 people get analysed in a phase that enrolled 129?](fields/acute-response/TRIALPHASE.md)
+* [How did the same two microscope fields come to illustrate three different cancers?](fields/acute-response/TRIFIELD.md)
 * [Which postpartum depression result reached the evidence review?](fields/acute-response/TRIPPD.md)
 * [Can a trial summary tell us who stayed better?](fields/acute-response/TWOWAVES.md)
 * [Does UBR5 point the other way in ovarian cancer?](fields/acute-response/UBRCHECK.md)

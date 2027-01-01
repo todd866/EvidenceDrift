@@ -4167,6 +4167,18 @@
       "sha256": "77a0fc97b307f6a1e21f6830dce850213ef5f019d83022c45ad2a4415ff608f8"
     },
     {
+      "path": "fields/acute-response/TRIFIELD.md",
+      "title": "How did the same two microscope fields come to illustrate three different cancers?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10091620",
+        "pmc:pmc6923952",
+        "pmc:pmc7017125"
+      ],
+      "sha256": "6ac0e80a2a2eb7186a4637946a49e009e110931b35a28d9d28228e3f7c6bce79"
+    },
+    {
       "path": "fields/acute-response/TRIPPD.md",
       "title": "Which postpartum depression result reached the evidence review?",
       "review": "open",
