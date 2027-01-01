@@ -2,6 +2,8 @@
 
 > **Working landscape reconstruction · open for review.** AI-assisted comparison of modern relief and sea-level scenarios. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Klasies%20shore%20distance). Local palaeotopography could change the result substantially.
 
+**[Modern shoreline check](CAPEALIGN.md)** — On a finer calculation grid the unadjusted model places 55% of its present-day dry search area over satellite water. With the modern shore imposed and profiles rejoining at 20 m depth, the 100 ka overlap is 81–89% at the central level and 19–66% at the higher water level. The percentages below depend on unadjusted relief.
+
 **The caves could have stayed within a few kilometres of the sea while much of the ground nearest the water disappeared from view.** At the central sea-level estimate for 100,000 years ago, modern satellite mapping classifies 84–89% of the modelled nearshore search area as water. At the central estimate for 108,000 years ago that figure reaches 100%. These are geographical overlaps. They give no estimate of the number of people, sites or artefacts lost.
 
 ## Check the modern coast first
