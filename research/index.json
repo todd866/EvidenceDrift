@@ -5525,7 +5525,7 @@
         "doi:10.1126/sciadv.aav9822",
         "pmc:pmc6785254"
       ],
-      "sha256": "e0c049ce5806c166ba14d36041cd532672f5587d4d4ca0bcf1fbf2469b76d090"
+      "sha256": "8c65ece49a1ed997592ae202064c24209fab6e40e3eed3f39cb7fdfb648c0bac"
     },
     {
       "path": "fields/diversity/GULFTRACE.md",
@@ -6169,6 +6169,16 @@
         "doi:10.25921/fd45-gt74"
       ],
       "sha256": "e9bd28a0b1361e26d39c01f728d51b2ce3aded8efd1e4ac33c806493b375af1a"
+    },
+    {
+      "path": "fields/diversity/QESEMMARKS.md",
+      "title": "How well can a cut mark date a meal at Qesem Cave?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6785254"
+      ],
+      "sha256": "959f5d8df35902630e36ac12538282b59e38d80f28c22574b0085dc94dce81af"
     },
     {
       "path": "fields/diversity/RANISCLOCK.md",
