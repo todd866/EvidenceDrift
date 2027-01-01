@@ -2625,6 +2625,14 @@
       "sha256": "7ce023a16e518c4b7ee026d00e35019a8fe063c3ee56175b3a2bd943d2b6ff78"
     },
     {
+      "path": "fields/diversity/WHALESHARES.md",
+      "title": "Who distributed the catch beyond the hunting crews?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "58a92d1262e406dd2c4b7f864551dcdc022c250f58584cb345bf5c3b23929741"
+    },
+    {
       "path": "fields/diversity/WITNESSES.md",
       "title": "Who carried the knowledge when families moved?",
       "review": "open",
