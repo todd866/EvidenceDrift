@@ -3210,7 +3210,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "696d302bf39088f1afe6ee040585ff7c86ed15d490a2a2bb362a833cf7c5146e"
+      "sha256": "096283aea6b7f5a772338cde640220f6774d02e5267f262e2adb47171766ebf4"
     },
     {
       "path": "fields/face/ATACAMA.md",
@@ -3404,6 +3404,17 @@
         "pmc:pmc4378966"
       ],
       "sha256": "aa7b425fb4b94b1c5b9daeff9cf7f178fab93fce4a0689c91f6d5f4e297a518c"
+    },
+    {
+      "path": "fields/face/GRAPPLING.md",
+      "title": "Does a higher win rate mean a face can take a blow?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/ab.22027",
+        "pmc:pmc9544882"
+      ],
+      "sha256": "6cfc4e805fcd61f0c05acb6dc43c8e01a6f2719147fe7d81ed94209d8f935b0e"
     },
     {
       "path": "fields/face/GRIP.md",

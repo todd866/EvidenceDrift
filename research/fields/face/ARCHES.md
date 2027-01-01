@@ -1,5 +1,7 @@
 # One bridge or two arches?
 
+[Does a higher win rate mean a face can take a blow?](GRAPPLING.md)
+
 [Does the most prominent part of the brow do the most work?](CONTACTMAP.md)
 
 [Which blows could a brow do little about?](TAILS.md)
