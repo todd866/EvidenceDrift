@@ -2210,6 +2210,17 @@
       "sha256": "ad473e476f462098efd2f3889a998e375637f4749634866251bfe516c57f1d85"
     },
     {
+      "path": "fields/acute-response/RAPDURABLE.md",
+      "title": "What lasted a year after the school depression programme?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1037/a0035827",
+        "doi:10.1207/s15374424jccp3003_3"
+      ],
+      "sha256": "46338b8701e5a1162396f000b9851bcc85a72d7004737c12e484230992e20cc4"
+    },
+    {
       "path": "fields/acute-response/RAPFOLLOW.md",
       "title": "What lasted after the school programme?",
       "review": "open",
