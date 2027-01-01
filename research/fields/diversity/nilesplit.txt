@@ -1,0 +1,53 @@
+pair and Figure 3 ka, approximate endpoints and dot
+YC [ 52.95  75.1  101.99]
+YG [20.97 32.1  43.24]
+GC [42.05 63.02 84.23]
+EY [ 8.88 20.97 43.24]
+EC [ 23.81  56.03 100.34]
+EG [10.78 15.99 22.15]
+WY [23.1  37.08 47.03]
+WC [42.05 61.01 84.23]
+WG [15.99 20.97 27.13]
+threshold box maximum EW 27.0
+threshold box zero EW witness [[ 0.  0. 22. 43. 84.]
+ [ 0.  0. 22. 43. 84.]
+ [22. 22.  0. 43. 84.]
+ [43. 43. 43.  0. 84.]
+ [84. 84. 84. 84.  0.]]
+dots required EW minimum and least uniform shift ka
+0 9.5
+25 9.5
+30 9.5
+45 24.0
+55 34.0
+65 44.0
+prose CEU required EW minimum and least uniform shift ka
+0 10.0
+25 10.0
+30 10.0
+45 24.0
+55 34.0
+65 44.0
+drop one reference: required adjustment, retaining observations only
+G 9.5 18.0
+Y 3.5 34.0
+C 8.0 34.0
+m split ka, 25/50/75 crossings, rate at 55 ka
+single lineage switch fraction 0.0
+0 30 [30 30 30] 1.0
+0 90 [90 90 90] 0.0
+single lineage switch fraction 0.1296
+0.0003 30 [22.854 30.    30.   ] 1.0
+0.0003 90 [22.854 90.    90.   ] 0.2816
+single lineage switch fraction 0.2256
+0.0006 30 [16.406 23.79  30.   ] 1.0
+0.0006 90 [16.406 23.79  90.   ] 0.5273
+single lineage switch fraction 0.3161
+0.001 30 [13.839 18.26  24.628] 1.0
+0.001 90 [13.839 18.26  24.628] 0.7555
+single lineage switch fraction 0.3884
+0.0015 30 [12.557 15.502 19.745] 1.0
+0.0015 90 [12.557 15.502 19.745] 0.9026
+single lineage switch fraction 0.4323
+0.002 30 [11.917 14.125 17.306] 1.0
+0.002 90 [11.917 14.125 17.306] 0.963
