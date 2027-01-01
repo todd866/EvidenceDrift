@@ -3742,6 +3742,18 @@
       "sha256": "cb595f9f7a3494eada58cb33e1ba391f7c2af344ad79dad5b861bca5a7089e32"
     },
     {
+      "path": "fields/acute-response/S1826.md",
+      "title": "Why do two safety tables point in opposite directions in S1826?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct03907488",
+        "nct:nct04665856",
+        "pmc:pmc11488644"
+      ],
+      "sha256": "20aa338391c14f338458d500f924f121e4821d3f4fd24d35fe81c6f69a6983ac"
+    },
+    {
       "path": "fields/acute-response/SAECATEGORIES.md",
       "title": "Were serious events in different categories concentrated in the same people?",
       "review": "open",
