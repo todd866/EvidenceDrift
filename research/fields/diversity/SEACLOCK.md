@@ -1,5 +1,7 @@
 # Did family ties reach the shore a century before the pots?
 
+[Where did the fishing families go when fewer mounds were built?](MOUNDCOUNTS.md)
+
 > **Working reconstruction · open for review.** AI-assisted radiocarbon sensitivity analysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Southern%20Brazil%20marine%20carbon). An individual estimate of marine carbon in the dated collagen would improve the comparison.
 
 A coastal family could welcome a spouse from the highlands long before anyone at home started making a new kind of pot. In southern Brazil the evidence for an early family connection survives a demanding check. **The burial with the strongest genetic signal is a poor clock for a hundred-year lead. Two older relatives provide a better reason to place some connections early.**

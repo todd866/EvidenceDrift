@@ -190,6 +190,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many people had to cross to Sahul together?](fields/diversity/LANDINGS.md)
 * [Who travelled with the obsidian?](fields/diversity/LAPITA.md)
 * [Which way did families move when the shore moved?](fields/diversity/LINEAGES.md)
+* [Where did the fishing families go when fewer mounds were built?](fields/diversity/MOUNDCOUNTS.md)
 * [How much movement could Oakhurst’s genetic continuity conceal?](fields/diversity/OAKFLOW.md)
 * [How much of an old coastal contrast must survive recent mixing?](fields/diversity/PAIRED.md)
 * [Does a second settlement still help when crossings cost lives?](fields/diversity/PASSAGE.md)
