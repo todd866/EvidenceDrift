@@ -446,6 +446,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the earliest modern humans in Eurasia already show a western Neanderthal lead?](fields/diversity/NEANDEARLY.md)
 * [Can uneven DNA evidence imitate a second source of Neanderthal ancestry?](fields/diversity/NEANDMIX.md)
 * [How precisely can we date early gene flow into Neanderthals?](fields/diversity/NEANDRETURN.md)
+* [The same cave records two different patterns of ancestry](fields/diversity/NEANDSITES.md)
 * [Would two encounters look like 20,000 years of contact?](fields/diversity/NEANDSPAN.md)
 * [The best DNA matches challenge our explanation for the poorest ones](fields/diversity/NEANDTAIL.md)
 * [How robust is the western Neanderthal lead in living genomes?](fields/diversity/NEANDTIES.md)

@@ -4637,7 +4637,7 @@
       "sources": [
         "doi:10.1038/s41586-021-03335-3"
       ],
-      "sha256": "ade0b808e32821eae61e562e204a4b1e00605a8fdb67937ebf28044af2718663"
+      "sha256": "c96d8f0c33460cb685425f7c3359e5e5089adaef6a72856f52c34274452ea940"
     },
     {
       "path": "fields/diversity/BACHOMASK.md",
@@ -5079,6 +5079,17 @@
       "sha256": "8353ba200725e6197fa8e2ea0514ee0a359efead187f7cb92a32ae6bb69c306f"
     },
     {
+      "path": "fields/diversity/NEANDSITES.md",
+      "title": "The same cave records two different patterns of ancestry",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-021-03335-3",
+        "pmc:pmc12184710"
+      ],
+      "sha256": "8ae6b6a4952517cc9023c9806bd4ea34ac19230dcdc4e85a800efe6fdbeb290f"
+    },
+    {
       "path": "fields/diversity/NEANDSPAN.md",
       "title": "Would two encounters look like 20,000 years of contact?",
       "review": "open",
@@ -5095,7 +5106,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "cbe4a57fd1af5359ef64a220f5f5debc63b3352000e9d8aea312b9f60e229c8a"
+      "sha256": "c45714a1e8c3b15c4422fe54fc839f4bf3af49ec88a5010e10d2c8ba5c82a120"
     },
     {
       "path": "fields/diversity/NEANDTIES.md",
