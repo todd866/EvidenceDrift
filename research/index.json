@@ -5829,7 +5829,7 @@
       "sources": [
         "doi:10.1111/brv.12112"
       ],
-      "sha256": "9200c6d9e66ac06657f58307a34a650bd810f979c78c6ec96aa27b5e14134264"
+      "sha256": "e2315587f11e97be74dc7467daa1e7782c3c1612f8f3800db0e73251b6cb8250"
     },
     {
       "path": "fields/face/BROWBITE.md",
@@ -5960,6 +5960,16 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "75eddd2cfa4dc5ee894e2e2e65e816344d86f7457c6a25564909a4480bdf0f03"
+    },
+    {
+      "path": "fields/face/BROWSECOND.md",
+      "title": "Does the same projecting brow help on a second skull?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/brv.12112"
+      ],
+      "sha256": "55ae52fcd980a52c0a9cd8cfb26513d2faf26f091be4834ffc8682d83c6f1060"
     },
     {
       "path": "fields/face/BROWSINUS.md",

@@ -48,7 +48,7 @@ def build(mask,amount):
     return nodes,points,mass,K,elements,slopes,y==front[x,z]
 
 
-def run(mask,system,site,mode,h,m=250.,k=8.,normal=(0.,1.,0.)):
+def run(mask,system,site,mode,h,m=250.,k=8.,normal=(0.,1.,0.),return_peaks=False):
     normal = np.asarray(normal, dtype=float)
     if normal.shape != (3,) or not np.isclose(normal@normal,1.,rtol=0,atol=1e-12):
         raise ValueError("contact normal must be a unit vector")
@@ -93,6 +93,8 @@ def run(mask,system,site,mode,h,m=250.,k=8.,normal=(0.,1.,0.)):
     np.testing.assert_allclose(p,normal*(np.sqrt(m)-m*speed),atol=1e-8)
     spring = np.sum(loads*np.maximum(0.,prev-gaps-old[face]@normal))
     energy = m*speed**2+np.sum(mass[:,None]*v**2)+old.ravel()@(K@u.ravel())+spring
+    if return_peaks:
+        return ids,peak
     return [count,peakforce,p@normal,force,abs(energy-1),
             *np.quantile(peak.reshape(2,32,2),.95,axis=1).ravel(),
             *peak.reshape(2,32,2).max(1).ravel()]
