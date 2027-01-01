@@ -311,6 +311,17 @@
       "sha256": "d665adf80d4a8c94ba19d0730d305c768bcb6c670fce0608cb0d709dd1641e18"
     },
     {
+      "path": "fields/acute-response/CODIACS.md",
+      "title": "What did adding depression treatment to cardiac screening buy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.cct.2019.105826",
+        "doi:10.1016/j.genhosppsych.2021.04.001"
+      ],
+      "sha256": "429d13f26bdcc942843491b3ec0cb31b5ef2d6c0a31dbcbe4d870f2781fdb640"
+    },
+    {
       "path": "fields/acute-response/COERCION_ODDS.md",
       "title": "Did detained patients report coercion eight times as often?",
       "review": "open",
