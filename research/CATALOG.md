@@ -343,6 +343,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which communities were connected by sea?](fields/diversity/BAJOLINKS.md)
 * [Did fishing change when pots appeared in Babitonga Bay?](fields/diversity/BAYDIET.md)
 * [When would a short Gulf crossing have been worth organising?](fields/diversity/BUHAIS.md)
+* [Did the Cape flood coincide with a genetic merger?](fields/diversity/CAPEMERGER.md)
 * [How much of the 80/20 ancestry result survives a change of model?](fields/diversity/COBRAAFIT.md)
 * [What part of the face does the ancient marker predict?](fields/diversity/CREST.md)
 * [Could the same place have stayed near the sea throughout the Eurasian expansion?](fields/diversity/GULFMARGIN.md)

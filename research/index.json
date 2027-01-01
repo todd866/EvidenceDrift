@@ -3908,6 +3908,16 @@
       "sha256": "1f47c0309985d4033eb4078f94fe8015ef82849e981608ba4d1fdfe9d3c4277e"
     },
     {
+      "path": "fields/diversity/CAPEMERGER.md",
+      "title": "Did the Cape flood coincide with a genetic merger?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10208968"
+      ],
+      "sha256": "373a3bc99bb1a74a1a4cbbb0e37d8b4e3852d53e1cbb06d4ea7686109c064fbd"
+    },
+    {
       "path": "fields/diversity/COBRAAFIT.md",
       "title": "How much of the 80/20 ancestry result survives a change of model?",
       "review": "open",
@@ -4259,7 +4269,7 @@
       "sources": [
         "pmc:pmc10208968"
       ],
-      "sha256": "57e8b9adc4f51fac623c586d2abad2ec4923c7da10024d74049e44d31ea7b4d8"
+      "sha256": "75db36f2b566de50f78880a1b6dcba0323df9f6269cbc92fd28bd8ef1bd01bf0"
     },
     {
       "path": "fields/diversity/SUNDA.md",

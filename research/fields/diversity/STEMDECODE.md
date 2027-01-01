@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted comparison of published demographic histories through a common ancestry decoder. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Stem%20decoder). A high priority is an independently calibrated map of mutation rates for the actual callable sites.
 
+[Did the Cape flood coincide with a southern merger?](CAPEMERGER.md)
+
 Imagine two ancestral populations exchanging people for hundreds of thousands of years. Eventually their descendants meet in larger numbers. A genetic model that assumes a long separation followed by one reunion might still find regions of DNA that look like they come from different sources. How closely would those regions resemble the ones in the 80/20 study?
 
 **A published history with repeated mergers comes close on how often the decoder assigns a low share to the majority branch A. It misses much of the associated difference in distance from a Neanderthal genome.** Another history with continuing movement produces few low scores. The two histories both allow migration between ancient populations.
