@@ -2,6 +2,8 @@
 
 > **Working sensitivity analysis · open for review.** AI-assisted analysis of published population summaries. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Southern%20coverage). Independent ancient samples from Arabia would be especially informative.
 
+[What can later island genomes from Bahrain resolve?](TYLOS.md)
+
 **One modern group from Yemen moves the peak of our geographic fit by 1,016 km.** The improvement over the original peak is only .00121 in correlation. This is a warning about how precisely we can locate an ancient population from later samples. It gives little reason to choose Oman over Iran.
 
 [Vallini and colleagues](https://doi.org/10.1038/s41467-024-46161-7) explicitly allow northeastern Arabia as a possible southern extension of their proposed Persian Plateau hub. They discuss both environmental and genetic evidence. Here we change one sampling decision in [our reconstruction of the genetic map](OOAHUB.md). The authors had a reason to exclude the group. Their method can confuse recent African ancestry with a much older population contribution.

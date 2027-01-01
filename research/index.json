@@ -4316,7 +4316,7 @@
       "sources": [
         "doi:10.1038/s41467-024-46161-7"
       ],
-      "sha256": "08b08c7b3821ca956ed879f4faef4a6860666eb31b102bdd769a58b133bcc638"
+      "sha256": "b1fb1b3f164fb77c46a28be7b404a002f090001bc58d64c27339338b7fe48946"
     },
     {
       "path": "fields/diversity/HUBTIME.md",
@@ -4784,6 +4784,16 @@
         "pmc:pmc12885488"
       ],
       "sha256": "6bdc165b4df75646020d76ecc2355f820a509cacd0f824c02f2e56a81cbde90a"
+    },
+    {
+      "path": "fields/diversity/TYLOS.md",
+      "title": "Did Bahrain's population change with its rulers?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.xgen.2024.100507"
+      ],
+      "sha256": "98b68c09c0727be4f689e09bc65e3a14b5bc9e544b69372691d48eb9150fc6d6"
     },
     {
       "path": "fields/diversity/VOYAGES.md",
