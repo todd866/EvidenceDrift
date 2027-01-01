@@ -3059,6 +3059,18 @@
       "sha256": "9690b7ae83fb1cea6aa5077e38a68e28b3a951c7b330494411ad0c37ceb87451"
     },
     {
+      "path": "fields/ecology/BEADJOINS.md",
+      "title": "Can we recognise a repeated way of threading shells?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0338785",
+        "doi:10.1371/journal.pone.0338785.s007",
+        "pmid:23498114"
+      ],
+      "sha256": "3a6b833728cd59c016e7e6e5b1edb6f969e2bb56b158d4eccc19fc92a4b702e0"
+    },
+    {
       "path": "fields/ecology/BEADS.md",
       "title": "Did a shared style travel farther than the people who made it?",
       "review": "open",
