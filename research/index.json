@@ -348,6 +348,18 @@
       "sha256": "9fcedd95a96b2434940af9ce9a213ce033320fdfb3fdb7338efa9a6609f5f345"
     },
     {
+      "path": "fields/acute-response/BRIDGEAUDIT.md",
+      "title": "What connects ECT to sham in the depression response network?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fpsyt.2026.1962608",
+        "pmc:pmc13748327",
+        "pmc:pmc4828906"
+      ],
+      "sha256": "5771df73a88bad1ed4b5f5d745d24d89491d8afbd004a0a1458a1e90016a190f"
+    },
+    {
       "path": "fields/acute-response/C1763.md",
       "title": "One trial under two names in the antidepressant network",
       "review": "open",
