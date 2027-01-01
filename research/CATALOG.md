@@ -227,6 +227,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the same trial be low risk and high risk?](fields/acute-response/RISKPAIR.md)
 * [When does a quality filter make all the evidence disappear?](fields/acute-response/RISKWIDE.md)
 * [How often do 8,000 fits agree by chance?](fields/acute-response/RULENULL.md)
+* [Who actually received sham stimulation?](fields/acute-response/SAFETYARMS.md)
 * [How much of the guideline evidence depends on the interval calculation?](fields/acute-response/SALZER_REVIEWS.md)
 * [One exercise trial changes three NICE comparisons](fields/acute-response/SCALEB1.md)
 * [What would a more elaborate depression score buy?](fields/acute-response/SCORE_PRICE.md)

@@ -2608,6 +2608,20 @@
       "sha256": "cb595f9f7a3494eada58cb33e1ba391f7c2af344ad79dad5b861bca5a7089e32"
     },
     {
+      "path": "fields/acute-response/SAFETYARMS.md",
+      "title": "Who actually received sham stimulation?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jamanetworkopen.2026.17336",
+        "doi:10.1038/s41746-026-02575-9",
+        "doi:10.3389/fpsyt.2026.1962608",
+        "pmid:16139580",
+        "pmid:33310500"
+      ],
+      "sha256": "6b62f91057f0c7e8385c9da21c502345bc918e560aa43b460a8a5bed38c3278f"
+    },
+    {
       "path": "fields/acute-response/SALZER_REVIEWS.md",
       "title": "How much of the guideline evidence depends on the interval calculation?",
       "review": "open",
