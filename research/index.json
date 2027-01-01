@@ -232,7 +232,7 @@
         "doi:10.1111/bjc.12347",
         "doi:10.5281/zenodo.5645184"
       ],
-      "sha256": "ac5640b1dbc607457ca4864be3269c6199af86b1a4e833dfd900b6b97f675e6f"
+      "sha256": "de67949fc1274f4f14a6e7d7d3caab9eee7f54b0a61d4731f1bb54c977354181"
     },
     {
       "path": "fields/acute-response/BOULDERFORECAST.md",
@@ -267,6 +267,17 @@
         "doi:10.5281/zenodo.5645184"
       ],
       "sha256": "5bfb44b86aa98799ebcd22e794b8d7e19781f016e20b8bb0c305b82f1447a472"
+    },
+    {
+      "path": "fields/acute-response/BOULDERNULL.md",
+      "title": "How often does the apparent trade-off survive shuffling therapy labels?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/bjc.12347",
+        "doi:10.5281/zenodo.5645184"
+      ],
+      "sha256": "c178d3e1c8e2c6bd688a303ff0a22e6e2a9fcfb0c24b65aea2040c3be67c0d66"
     },
     {
       "path": "fields/acute-response/BREX_COST.md",
