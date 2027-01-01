@@ -1298,6 +1298,17 @@
       "sha256": "660bde52e76731a4ad69f01fe1cd90d64e156289ae8d79a2d4298a1c7c132bc4"
     },
     {
+      "path": "fields/acute-response/FIELDJACK.md",
+      "title": "How often can arbitrary specimen labels produce a significant cancer comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-026-73163-4",
+        "pmc:pmc13402668"
+      ],
+      "sha256": "cb6b9910d94f90d76481e15ad9c855309565be6b247c254221ef8ddfbe1b049f"
+    },
+    {
       "path": "fields/acute-response/FIELDRATE.md",
       "title": "Does cancer stand out after counting the papers searched?",
       "review": "open",
