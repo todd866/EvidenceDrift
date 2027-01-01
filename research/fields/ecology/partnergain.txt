@@ -1,0 +1,32 @@
+study condition | selection increment | coin receipts | C gives | C net (lab dollars)
+3 RA -0.8889 6.5000 4.3917 11.2194
+3 RK 0.0556 6.6667 4.5583 12.1639
+3 CK -0.3333 7.1667 5.1694 11.6639
+4 RA 2.1111 8.2222 3.9722 16.3611
+4 RK 0.8611 8.2500 4.2500 14.8611
+4 CK 2.8333 8.9444 6.0833 15.6944
+all RA 0.6111 7.3611 4.1819 13.7903
+donor correlation 0.590
+all RK 0.4583 7.4583 4.4042 13.5125
+donor correlation 0.653
+all CK 1.2500 8.0556 5.6264 13.6792
+donor correlation 0.493
+CK sessions positive zero negative 9 0 3
+CK leave one session out 0.8485 1.6667
+minimum lower choices by whole dollar thresholds 3
+AB published counts feasible False
+minimum lower donation choices with seven ties 3
+ties 2 8
+lower donation choices 3 8
+higher donation choices 22 31
+larger return 16 21
+smaller return 8 13
+oracle cents total 12000 15400
+any published counts feasible False
+minimum lower donation choices with seven ties 3
+ties 1 9
+lower donation choices 3 11
+higher donation choices 20 32
+larger return 16 22
+smaller return 5 15
+oracle cents total 9600 16200
