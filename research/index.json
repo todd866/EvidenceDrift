@@ -110,6 +110,17 @@
       "sha256": "158cf7eb798738a15ff94e003c20e18a3dcec598502cca2b859e51e2ef31bc98"
     },
     {
+      "path": "fields/acute-response/APGARINFO.md",
+      "title": "How much precision can 17 low Apgar scores support?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/acps.13623",
+        "pmid:37852926"
+      ],
+      "sha256": "013d2abfac151c1f46614f948e38cf5e4f1ab9282e8da4bcb6cc6010e9a6e961"
+    },
+    {
       "path": "fields/acute-response/ARM_GAP.md",
       "title": "How unusual was the two-response reversal?",
       "review": "open",
