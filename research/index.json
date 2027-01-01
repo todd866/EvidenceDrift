@@ -4266,6 +4266,17 @@
       "sha256": "b72dff271e8cedc10ea80f72935645b47617cc4ccf91a1863bccbf06df27aea4"
     },
     {
+      "path": "fields/ecology/WORNSIZE.md",
+      "title": "Which shells show signs of wear at El Mnasra?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0338785",
+        "doi:10.1371/journal.pone.0338785.s007"
+      ],
+      "sha256": "86ea51b719139738d41176e02f56fdcc398bea44a888bbdb9a093cd11f9f8806"
+    },
+    {
       "path": "fields/ecology/YOSHIGO.md",
       "title": "Did children at the shell mound grow up eating alike?",
       "review": "open",

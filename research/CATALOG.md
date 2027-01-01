@@ -401,6 +401,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How precise a calendar would a crossing community need?](fields/ecology/WINDWEEK.md)
 * [What would the hunters leave if the wood disappeared?](fields/ecology/WOODLAND.md)
 * [Who could refuse the owner of the landing?](fields/ecology/WORLDS.md)
+* [Which shells show signs of wear at El Mnasra?](fields/ecology/WORNSIZE.md)
 * [Did children at the shell mound grow up eating alike?](fields/ecology/YOSHIGO.md)
 * [How quickly did people build up the shell deposit at Ysterfontein?](fields/ecology/YSTER.md)
 * [What would we miss at the cave entrance?](fields/ecology/ZONES.md)
