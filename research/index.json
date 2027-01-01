@@ -1425,6 +1425,16 @@
       "sha256": "bd4185f8333a345f79b16001363849adeafe84969a641a91db084b314bc60573"
     },
     {
+      "path": "fields/acute-response/MIRTVALUES.md",
+      "title": "What does a depression score miss about work?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11576391"
+      ],
+      "sha256": "1c0dedc53817545474bb0b95f8fa70abdb1bdf18446bf7254ff4beca9ba1aff1"
+    },
+    {
       "path": "fields/acute-response/MIRTWEIGHTS.md",
       "title": "Which symptoms carry mirtazapine’s advantage?",
       "review": "open",

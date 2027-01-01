@@ -125,6 +125,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does it matter which antidepressant gets the review?](fields/acute-response/MIRROROR.md)
 * [How many remitters meet the quality-of-life benchmark?](fields/acute-response/MIRTGRID.md)
 * [Can one treatment effect explain all 17 symptom contrasts?](fields/acute-response/MIRTRANK.md)
+* [What does a depression score miss about work?](fields/acute-response/MIRTVALUES.md)
 * [Which symptoms carry mirtazapine’s advantage?](fields/acute-response/MIRTWEIGHTS.md)
 * [Can the network explain the motivational interviewing estimate?](fields/acute-response/MI_LEAF.md)
 * [Which group was in the numerator?](fields/acute-response/MI_ORDER.md)
