@@ -2548,6 +2548,16 @@
       "sha256": "74f0c59c1195d27544b923033fa90f2e81c9a9c9640a870ad2d46d405282d980"
     },
     {
+      "path": "fields/acute-response/OVBINDING.md",
+      "title": "Can a correct AUC tell us which eight patients the model flagged?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10414761"
+      ],
+      "sha256": "e37812fb4430d2fa8df83d15d960b4a7b9f7abe8b52e63056513ef0e3640d01a"
+    },
+    {
       "path": "fields/acute-response/OVORDER.md",
       "title": "Why does the same ovarian cancer score yield AUC 0.50 or 0.98?",
       "review": "open",
