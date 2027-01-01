@@ -219,6 +219,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the three-year and five-year changes share the original baseline?](fields/acute-response/MRJOINT.md)
 * [Who survived without recurrence and could swallow after radiotherapy?](fields/acute-response/MRLN.md)
 * [Why did no swallowing score worsen between years one and three?](fields/acute-response/MRPATH.md)
+* [Zero false positives in the abstract, twelve in the supplement](fields/acute-response/MYELOMA.md)
 * [What evidence connects NEDD4 to two cancers and to patient outcomes?](fields/acute-response/NEDDPAIR.md)
 * [What changed when other papers cited Gardner?](fields/acute-response/NEED_CITATION.md)
 * [Can there be more remitters than responders?](fields/acute-response/NESTING.md)
