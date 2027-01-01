@@ -1595,6 +1595,16 @@
       "sha256": "8a07dbfa36687100b100c6535fc9d665dc7aec674cb2a90316d2ede76e71a916"
     },
     {
+      "path": "fields/acute-response/MEDRETURN.md",
+      "title": "Who changed their assessment between weeks four and six?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc2660158"
+      ],
+      "sha256": "0de754456efde20b91ee19646119dd1f1971df4189469ef28da3a3d1501d3fa6"
+    },
+    {
       "path": "fields/acute-response/MED_CONTRAST.md",
       "title": "What did the combination arm actually add?",
       "review": "open",
