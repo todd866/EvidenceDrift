@@ -2451,6 +2451,14 @@
       "sha256": "0158085d2061f53e3c1db689b1a8fa400c31fa18451eb8ce1f73bedfc13aef11"
     },
     {
+      "path": "fields/acute-response/RETURNRULE.md",
+      "title": "Does learning a severity cutoff improve decisions for held-out participants?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "c85cc7a567ad51e331613edcb9fb34e277dd693592827f4ccc03ce3638ab3278"
+    },
+    {
       "path": "fields/acute-response/RETURNSTRATA.md",
       "title": "Whose final symptom scores were available?",
       "review": "open",
