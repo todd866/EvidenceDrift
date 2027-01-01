@@ -472,6 +472,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How far apart were the islands on the southern Red Sea route?](fields/diversity/MANDEBGAP.md)
 * [Which islands matter for a chain of local carriers?](fields/diversity/MANDEBRELAY.md)
 * [Could a single episode of Neanderthal contact look prolonged?](fields/diversity/MAPCLOCK.md)
+* [Did burial customs travel with people?](fields/diversity/MORTUARY.md)
 * [How many maternal lines would a late crossing to Sahul have to carry?](fields/diversity/MOTHERSAHUL.md)
 * [Where did the fishing families go when fewer mounds were built?](fields/diversity/MOUNDCOUNTS.md)
 * [Did the earliest modern humans in Eurasia already show a western Neanderthal lead?](fields/diversity/NEANDEARLY.md)
