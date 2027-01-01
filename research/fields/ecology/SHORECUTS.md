@@ -1,6 +1,8 @@
 # Could a connected coast leave all its meeting places underwater?
 
 > **Working reconstruction · open for review.** AI-assisted spatial analysis of the Témara coast. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Temara%20meeting%20cells). Local relative sea levels and dated shelf relief would improve the reconstruction.
+[Follow-up using interpolated coastlines](SHOREDGE.md) finds a modern distance discrepancy and a surviving mainland chain on both grids at the higher water level at 100 thousand years. The central one-kilometre result persists.
+
 
 At the central sea-level estimate for 100,000 years ago, **58 model cells near the Atlantic shore were reachable from at least two of four Moroccan localities. Removing any 20 meeting cells still leaves all four connected. Every one of the 58 lies in the model's present ocean.**
 

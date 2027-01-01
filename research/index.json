@@ -4830,7 +4830,20 @@
         "doi:10.25921/fd45-gt74",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "b7771c95fafd37bf1f9176f087a06cef8fac645514053c89bbcfefc9d1ad8269"
+      "sha256": "7bc3edfb0c9ebe089c94832489f8b5781d821d0b09d220ac52f9d8af7f9a354d"
+    },
+    {
+      "path": "fields/ecology/SHOREDGE.md",
+      "title": "Where was the water relative to the caves?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0261282",
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820",
+        "pmc:pmc8478944"
+      ],
+      "sha256": "6cbaddb95530c7a8cd1eb9fa9e19eff5160469e2614a7af177f97f0130861b2b"
     },
     {
       "path": "fields/ecology/SHOREHOSTS.md",

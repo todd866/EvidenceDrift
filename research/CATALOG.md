@@ -448,6 +448,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could a craft reach several inland communities while all its shore sites went underwater?](fields/ecology/SHORECHAIN.md)
 * [How much cooperation would the shore require?](fields/ecology/SHORECHOICE.md)
 * [Could a connected coast leave all its meeting places underwater?](fields/ecology/SHORECUTS.md)
+* [Where was the water relative to the caves?](fields/ecology/SHOREDGE.md)
 * [Who gains most from a promise of shelter?](fields/ecology/SHOREHOSTS.md)
 * [Who gets remembered when a crew comes home?](fields/ecology/SKIPPERS.md)
 * [How wet was the inland alternative around 105,000 years ago?](fields/ecology/SPRINGS.md)
