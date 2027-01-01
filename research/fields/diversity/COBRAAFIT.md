@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted check of published tables and vector graphics. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cobraa%20figures). The most useful additions would be the plotted numerical estimates before rounding and held-out comparisons against models with continuing migration.
 
+[How can ancestry be detectable without sharp boundaries?](CLINES.md)
+
 **All 26 tests on a second person favour deep population structure over the paper's freely mixing alternative. The order of the fitted ancestry fractions is much less stable.** Among pairs separated by more than half a percentage point in both analyses, 73 of 223 reverse order when the authors change how they estimate a scaled mutation parameter.
 
 This distinction matters for the Out of Africa debate. [Cousins, Scally and Durbin](https://www.nature.com/articles/s41588-025-02117-1) fit two populations separating around 1.5 million years ago and mixing around 290,000 years ago. The model describes a long period of isolation followed by a pulse. Its smaller contribution, called γ here, is often summarised as 20%. The fit gives no coordinates for the split or reunion. A [Southwest Asian centre of expansion](OOAHUB.md) tens of thousands of years ago could have drawn on descendants of both populations.
