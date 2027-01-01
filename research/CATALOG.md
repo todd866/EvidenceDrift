@@ -433,6 +433,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much of the brow's support lies outside the strip?](fields/face/BROWFRAME.md)
 * [When the brow determines where the pressure goes](fields/face/BROWPADS.md)
 * [Does the part of the brow that touches first carry more load?](fields/face/BROWPAIRS.md)
+* [Does a higher peak force mean the forehead resisted more force before cracking?](fields/face/BROWPEAK.md)
 * [Which part of the brow carries the most strain during a bite?](fields/face/BROWPULL.md)
 * [Does a stiffer brow spare the bone behind it?](fields/face/BROWREAR.md)
 * [When the same average load favours different brows](fields/face/BROWSPREAD.md)
