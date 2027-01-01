@@ -3915,6 +3915,17 @@
       "sha256": "1d06a1a463a600443f53552d126ab4ce5efec70121c4baa211e232ee0e82c5e0"
     },
     {
+      "path": "fields/acute-response/UBRCHECK.md",
+      "title": "Does UBR5 point the other way in ovarian cancer?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/onc.2016.336",
+        "pmc:pmc10414761"
+      ],
+      "sha256": "80596881e213747920e4f98ea8676bdc8fe5166cada87aa6e19c4220ae1fdf93"
+    },
+    {
       "path": "fields/acute-response/UGANDA_CAPACITY.md",
       "title": "How many extra people can two fewer sessions reach?",
       "review": "open",
