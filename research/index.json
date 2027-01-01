@@ -3521,6 +3521,17 @@
       "sha256": "90a4f44c0992642898e31460def11a20b25a6d43db407c2cf60a5c8f6293df21"
     },
     {
+      "path": "fields/ecology/ROUTEPRACTICE.md",
+      "title": "When does comparing routes help?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.7910/dvn/tssqly",
+        "pmc:pmc6126746"
+      ],
+      "sha256": "9edfc4c7c07a3149393c6946a806d09faf641a088be41f612d3c282aa0456f05"
+    },
+    {
       "path": "fields/ecology/ROUTES.md",
       "title": "How far did inland connections reach?",
       "review": "open",
