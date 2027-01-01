@@ -375,6 +375,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many people had to cross to Sahul together?](fields/diversity/LANDINGS.md)
 * [Who travelled with the obsidian?](fields/diversity/LAPITA.md)
 * [Which way did families move when the shore moved?](fields/diversity/LINEAGES.md)
+* [How far apart were the islands on the southern Red Sea route?](fields/diversity/MANDEBGAP.md)
 * [Could a single episode of Neanderthal contact look prolonged?](fields/diversity/MAPCLOCK.md)
 * [How many maternal lines would a late crossing to Sahul have to carry?](fields/diversity/MOTHERSAHUL.md)
 * [Where did the fishing families go when fewer mounds were built?](fields/diversity/MOUNDCOUNTS.md)

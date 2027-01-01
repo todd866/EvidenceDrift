@@ -4237,6 +4237,17 @@
       "sha256": "4796f95340ff66dc0e07bf073aa49ddcb778c366554d04f107a0bf1ec574d042"
     },
     {
+      "path": "fields/diversity/MANDEBGAP.md",
+      "title": "How far apart were the islands on the southern Red Sea route?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.quascirev.2011.08.008",
+        "doi:10.25921/rd66-5820"
+      ],
+      "sha256": "a554baa3fbdc15cf8483c03e8cf491bf6c168d7c4c802b050c1e04fcf529cd5c"
+    },
+    {
       "path": "fields/diversity/MAPCLOCK.md",
       "title": "Could a single episode of Neanderthal contact look prolonged?",
       "review": "open",
@@ -4381,7 +4392,7 @@
         "doi:10.1371/journal.pone.0217596",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "97c59ad99cee46464929ead82e9f6261b423cb47b35f9ecd42bfc4373bb2d2fc"
+      "sha256": "bbef4cda2d8f40b7fdc29308f33ebaec15c089a0e25d050a801e50e24a185aa6"
     },
     {
       "path": "fields/diversity/ROUTES.md",
