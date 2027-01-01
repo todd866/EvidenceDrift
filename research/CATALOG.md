@@ -331,6 +331,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the rest of the face predict the fossil brow?](fields/face/BRIDGE.md)
 * [Does resource scarcity predict the injuries a brow might prevent?](fields/face/CALTRAUMA.md)
 * [Does a projecting brow come with a square chin?](fields/face/CANDELA.md)
+* [Did coastal conflict put more pressure on the brow?](fields/face/COASTTRAUMA.md)
 * [What happens after a blow meets the brow?](fields/face/COMPLIANT.md)
 * [Does the part of the brow that sticks out most do the most work?](fields/face/CONTACTMAP.md)
 * [Which face would we give the people who brought shells inland?](fields/face/CONTEMPORARIES.md)
