@@ -3943,7 +3943,17 @@
         "pmc:pmc2817219",
         "pmc:pmc3746121"
       ],
-      "sha256": "ae0a34a9871433b247b56421042810cea61b2d749756c12cd4a38afe88a6edf9"
+      "sha256": "a7d8da6f3637900c924e0936d44ce56a493d8d0dee3642fe4f0f009ab2079fbe"
+    },
+    {
+      "path": "fields/ecology/CAPSTAY.md",
+      "title": "Did capuchins still look for danger when food was at stake?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s10764-010-9419-1"
+      ],
+      "sha256": "a7d35a7766addf3456c5ceff6ff0c9ff0de4f76637d1db9bb84887a8b549bc27"
     },
     {
       "path": "fields/ecology/CARNIVOREGAP.md",

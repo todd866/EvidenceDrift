@@ -362,6 +362,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did more people on the coast mean more teachers?](fields/ecology/CAMPS.md)
 * [Could coastal generalists leave a specialised shell midden?](fields/ecology/CAPEHARVEST.md)
 * [Did alarm calls help capuchins get food when rivals could monopolise it?](fields/ecology/CAPFOOD.md)
+* [Did capuchins still look for danger when food was at stake?](fields/ecology/CAPSTAY.md)
 * [Which predators could have shared a landscape with early humans?](fields/ecology/CARNIVOREGAP.md)
 * [Which shells travelled inland?](fields/ecology/CARRIED.md)
 * [When does it help to change partners?](fields/ecology/CATCHTIMING.md)
