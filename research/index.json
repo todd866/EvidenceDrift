@@ -4637,6 +4637,16 @@
       "sha256": "75eddd2cfa4dc5ee894e2e2e65e816344d86f7457c6a25564909a4480bdf0f03"
     },
     {
+      "path": "fields/face/BROWSINUS.md",
+      "title": "What lies behind the point of contact?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:21280876"
+      ],
+      "sha256": "e6569833c364f1462ae7ba176c47a7dd61e491a6a024923a8b59c92c4ddf8b49"
+    },
+    {
       "path": "fields/face/BROWSPREAD.md",
       "title": "When the same average load favours different brows",
       "review": "open",
