@@ -404,6 +404,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How could a fisherman value independence and take orders at sea?](fields/ecology/TEACHERS.md)
 * [Did everyone need to meet on the same beach?](fields/ecology/TEMARAFAMILIES.md)
 * [Three surviving caves and a missing meeting ground](fields/ecology/TEMARASHORE.md)
+* [Could a reply get back before the season ended?](fields/ecology/TEMARATIDES.md)
 * [Did the people who brought shells inland bury their dead with them?](fields/ecology/TERRACE.md)
 * [Who could afford to stay by the sea?](fields/ecology/TIDES.md)
 * [Who could wait out the tide?](fields/ecology/TIDEWALK.md)
