@@ -22,6 +22,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How unusual was the two-response reversal?](fields/acute-response/ARM_GAP.md)
 * [What reached the WHO Essential Medicines application?](fields/acute-response/ARM_LINKS.md)
 * [Which trial supplied the effect?](fields/acute-response/ARM_TRACE.md)
+* [Which astrocytoma model does Figure 3 validate?](fields/acute-response/ASTROCHOICE.md)
 * [Which baseline produced the savings attributed to antidepressant treatment?](fields/acute-response/ATWORCBASE.md)
 * [How did a year's estimated savings become a week's?](fields/acute-response/ATWORCUNITS.md)
 * [How many independent studies support ear stimulation for depression?](fields/acute-response/AURICULAR.md)
