@@ -2050,6 +2050,18 @@
       "sha256": "d02f06a10e4b594f0167f5c8c9537d1d795b2c4eff99f9f5207d3c568ac862b8"
     },
     {
+      "path": "fields/acute-response/RISKGATE.md",
+      "title": "A quality filter can select the trial where staying in treatment matters most",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmc:pmc4164382",
+        "pmc:pmc4169791"
+      ],
+      "sha256": "3c54d23c01e07195d5c6e67bcf8db03a96f49f328964ae4ce82945a0d8a8b2db"
+    },
+    {
       "path": "fields/acute-response/RISKPAIR.md",
       "title": "Can the same trial be low risk and high risk?",
       "review": "open",
