@@ -2449,6 +2449,17 @@
       "sha256": "1021278b1b2365c0be8ad3a5766430e1d69dd7e2252206aa9fd80ae2717d8e74"
     },
     {
+      "path": "fields/acute-response/SOLUTIONLINK.md",
+      "title": "How hard is it to reverse the SOLUTION comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s1092852917000025",
+        "pmid:31990207"
+      ],
+      "sha256": "149e5cb89e08c49033055eac458fd3d084d145cc75c60314055605a99323632c"
+    },
+    {
       "path": "fields/acute-response/STARBURDEN.md",
       "title": "Did illness burden improve in every STAR*D nonremitter group?",
       "review": "open",

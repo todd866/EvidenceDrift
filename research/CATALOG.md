@@ -214,6 +214,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the review's own subgroup analysis support functional recovery?](fields/acute-response/SMIT_APPENDIX.md)
 * [Did the trials measure a return to ordinary activities?](fields/acute-response/SMIT_DOMAINS.md)
 * [How much of a treatment success is a mood response?](fields/acute-response/SOLUTIONJOINT.md)
+* [How hard is it to reverse the SOLUTION comparison?](fields/acute-response/SOLUTIONLINK.md)
 * [Did illness burden improve in every STAR*D nonremitter group?](fields/acute-response/STARBURDEN.md)
 * [What does symptom remission miss in STAR*D?](fields/acute-response/STARCOUNT.md)
 * [How many responders stayed on treatment?](fields/acute-response/STAY_RESPONSE.md)
