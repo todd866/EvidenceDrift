@@ -1,0 +1,7 @@
+k where top tensile mean falls and top compressive mean rises
+all four settings, each with five nested masks
+[(46, 2661)]
+100 3000 min T C and max T C (%) -6.88182 -0.27100 -2.59686 3.82901
+500 1500 min T C and max T C (%) -5.39260 1.21637 -3.66521 3.36771
+1000 1000 min T C and max T C (%) -4.90077 2.16334 -4.12555 3.04338
+100000 191015 min T C and max T C (%) 1.84451 2.38012 3.89157 4.24286

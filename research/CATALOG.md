@@ -563,6 +563,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does a deeper brow contain more bone?](fields/face/BROWDEPTH.md)
 * [Where does stiffening a brow make the most difference?](fields/face/BROWENERGY.md)
 * [Did the same amount of bone stretch at the same time?](fields/face/BROWEXTENT.md)
+* [Does a projecting brow shift the load elsewhere?](fields/face/BROWFIELD.md)
 * [How much of the brow's support lies outside the strip?](fields/face/BROWFRAME.md)
 * [Can the brow keep less energy yet move more at the rear?](fields/face/BROWFREE.md)
 * [Does a projecting brow still help when the contact surface is smoother?](fields/face/BROWPAD.md)
