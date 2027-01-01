@@ -1,5 +1,7 @@
 # Which ancestral branch was closer to Neanderthals?
 
+[Follow-up with the released cobraa-path decoder](PATHCONTROL.md) checks both the divergence gap and the frequency of low-A regions. The fixed-tree example below produces too few low-A regions with that decoder.
+
 > **Working reanalysis · open for review.** AI-assisted digitisation and sensitivity analysis. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Archaic%20affinity). The most useful check would rerun the original ancestry decoder on simulated genomes with known local mutation rates and archaic relationships.
 
 The [80/20 study](https://www.nature.com/articles/s41588-025-02117-1) proposes that the larger ancestral branch, A, also gave rise to the ancestors of Neanderthals and Denisovans. **I recover a substantial association in both panels of Figure 5. Its interpretation depends on whether sorting DNA by inferred ancestry also sorts it by other causes of divergence.**
