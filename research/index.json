@@ -275,6 +275,16 @@
       "sha256": "ee65298356fca4f6ecc36094b86cfb9dc7045492ecd3050e56dde44f453d0d72"
     },
     {
+      "path": "fields/acute-response/COUNT_BOUND.md",
+      "title": "How many older participants would fix the sign of the depression result?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc9068169"
+      ],
+      "sha256": "ef7e4de7252393aa055849cd57c0263fec1832da940d5bc97a00ff660374400b"
+    },
+    {
       "path": "fields/acute-response/COURSE_LINKS.md",
       "title": "Can the evidence tell us whether a patient was offered human support?",
       "review": "open",
