@@ -381,6 +381,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who could still enter the forager sample?](fields/ecology/SELECTION.md)
 * [Who can return a favour?](fields/ecology/SHAREDCREDIT.md)
 * [Which part of a coastal community would we find?](fields/ecology/SHELFAREA.md)
+* [Did people choose larger shells at El Mnasra?](fields/ecology/SHELLSIZE.md)
 * [When everyone needs the same shore](fields/ecology/SHOALS.md)
 * [Could a craft reach several inland communities while all its shore sites went underwater?](fields/ecology/SHORECHAIN.md)
 * [Who gets remembered when a crew comes home?](fields/ecology/SKIPPERS.md)

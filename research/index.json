@@ -4053,6 +4053,17 @@
       "sha256": "cfbdb7367b653e945b22c525259c427c19774a05bc329595e3376c6c9138c852"
     },
     {
+      "path": "fields/ecology/SHELLSIZE.md",
+      "title": "Did people choose larger shells at El Mnasra?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0338785.s007",
+        "doi:10.1371/journal.pone.0338785.s008"
+      ],
+      "sha256": "767a7843fbcd24c2114986f0d34e63ce11ac6fe746f4330e5eb0bca42346ceee"
+    },
+    {
       "path": "fields/ecology/SHOALS.md",
       "title": "When everyone needs the same shore",
       "review": "open",
