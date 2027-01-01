@@ -431,6 +431,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who went without while the store filled?](fields/ecology/RESERVES.md)
 * [Did the same people come back together?](fields/ecology/RETIES.md)
 * [The people who could come back](fields/ecology/RETURN.md)
+* [When the same partners meet across several activities](fields/ecology/ROLECYCLES.md)
 * [What did the hearth add to a coastal camp?](fields/ecology/ROOTS.md)
 * [When does comparing routes help?](fields/ecology/ROUTEPRACTICE.md)
 * [How far did inland connections reach?](fields/ecology/ROUTES.md)

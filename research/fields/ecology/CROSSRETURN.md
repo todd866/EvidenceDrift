@@ -1,6 +1,8 @@
 # Who gets food beyond a primate's closest partners?
 
 > **Working reanalysis · open for review.** AI-assisted comparison of published chimpanzee counts and three open Alaska networks. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Sharing%20across%20relationships). A key linking numeric Alaska layers to resource names and the denominators of the Taï percentages would help.
+[Follow-up preserving each participant’s roles](ROLECYCLES.md) shows how the choice of partners changes both the count of reverse links and the number of pairs eligible to have them.
+
 
 A chimpanzee can favour a close partner whenever that partner is present and still share food with a wide circle. **At least 78 of 89 pairs recorded sharing in the Taï partner analysis fell outside the study's mutual grooming preference category.** A close bond may help explain who gets a share on a particular occasion. Most of the distinct relationships through which food moved still need an account.
 

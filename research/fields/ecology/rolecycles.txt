@@ -1,0 +1,18 @@
+Kaktovi observed cross and eligible 68 297
+single, rigid, forced pairs 1537 1523 68
+fixed partners (pairs, configurations) [(68, 3), (70, 6), (72, 3)]
+seed, cross min/mean/max, eligible min/mean/max, pooled proportion 17 57 75.94 86 259 278.14 304 0.2730
+seed, cross min/mean/max, eligible min/mean/max, pooled proportion 43 63 76.6 86 259 276.26 298 0.2773
+seed, cross min/mean/max, eligible min/mean/max, pooled proportion 91 63 76.86 89 257 277.34 298 0.2771
+Venetie observed cross and eligible 88 267
+single, rigid, forced pairs 1261 1243 83
+fixed partners (pairs, configurations) [(85, 3), (86, 7), (87, 4), (88, 1), (89, 3), (90, 2)]
+seed, cross min/mean/max, eligible min/mean/max, pooled proportion 17 56 70.58 88 163 181.5 197 0.3889
+seed, cross min/mean/max, eligible min/mean/max, pooled proportion 43 54 68.8 83 162 181.9 204 0.3782
+seed, cross min/mean/max, eligible min/mean/max, pooled proportion 91 56 70.28 79 157 180.92 208 0.3885
+Wainwright observed cross and eligible 195 572
+single, rigid, forced pairs 2433 2414 191
+fixed partners (pairs, configurations) [(194, 3), (195, 11), (196, 15), (197, 15), (198, 12), (199, 4)]
+seed, cross min/mean/max, eligible min/mean/max, pooled proportion 17 139 156.9 171 381 411.66 427 0.3811
+seed, cross min/mean/max, eligible min/mean/max, pooled proportion 43 136 158.6 175 383 413.94 434 0.3831
+seed, cross min/mean/max, eligible min/mean/max, pooled proportion 91 143 157.24 179 384 412.4 440 0.3813
