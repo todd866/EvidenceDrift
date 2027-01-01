@@ -3575,6 +3575,16 @@
       "sha256": "d02f06a10e4b594f0167f5c8c9537d1d795b2c4eff99f9f5207d3c568ac862b8"
     },
     {
+      "path": "fields/acute-response/RGBINPUT.md",
+      "title": "Did the breast cancer AI learn tumour grade or tumour size?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc9235492"
+      ],
+      "sha256": "cc282209b5c4597eb0b2a6321852557eedc9a3854e26fe9e08a3ba322f2e10b9"
+    },
+    {
       "path": "fields/acute-response/RISKGATE.md",
       "title": "A quality filter can select the trial where staying in treatment matters most",
       "review": "open",
