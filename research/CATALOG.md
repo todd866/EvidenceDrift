@@ -448,6 +448,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the Cape flood coincide with a genetic merger?](fields/diversity/CAPEMERGER.md)
 * [A coastal route passes several caves. Who was using them?](fields/diversity/CARMEL.md)
 * [How much of the 80/20 ancestry result survives a change of model?](fields/diversity/COBRAAFIT.md)
+* [Do the Black and Caspian seas distinguish possible contact zones?](fields/diversity/CONTACTLAND.md)
 * [Could one early encounter explain ancestry in Neanderthals thousands of kilometres apart?](fields/diversity/CONTACTMAP.md)
 * [What part of the face does the ancient marker predict?](fields/diversity/CREST.md)
 * [Did Gulf islanders and mainland potters live within a generation of each other?](fields/diversity/DALMA.md)
