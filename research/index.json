@@ -5012,6 +5012,16 @@
       "sha256": "2cd8c6814334598a4a6e9b3381d1b8401610139bd0e360e9cbdd7d4377753fcb"
     },
     {
+      "path": "fields/diversity/NEANDTIES.md",
+      "title": "How robust is the western Neanderthal lead in living genomes?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2534576123"
+      ],
+      "sha256": "de9e834d7fe587142d230322c22f519ae525ca3367f3230ee9ff7faf73c69950"
+    },
+    {
       "path": "fields/diversity/NEANDWINDOW.md",
       "title": "Can a Neanderthal who lived during the proposed contact period resolve its duration?",
       "review": "open",
@@ -5019,7 +5029,7 @@
       "sources": [
         "doi:10.1073/pnas.2534576123"
       ],
-      "sha256": "fcb303ec1ad7e948cbfad381378fb94c9e078b8f23d10e303a57b31fb985bc7e"
+      "sha256": "f7befad22df5d9c33a1c040d31ed19eb4a53c65868d94ef8c000847fdf699820"
     },
     {
       "path": "fields/diversity/NEGEV.md",
