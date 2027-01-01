@@ -433,6 +433,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)
 * [Can one missing ancestral population reconcile two genetic maps?](fields/diversity/HUBBASAL.md)
 * [Which hub predicts a missing region?](fields/diversity/HUBBLIND.md)
+* [Where does early coastal coverage disappear from the hub map?](fields/diversity/HUBCOAST.md)
 * [Which ancient groups distinguish a second gateway at Hormuz?](fields/diversity/HUBCONTRAST.md)
 * [Does a 75% ancestry cutoff give comparable accuracy across groups?](fields/diversity/HUBERROR.md)
 * [A genetic ranking can survive while the map loses most of its comparisons](fields/diversity/HUBLINK.md)

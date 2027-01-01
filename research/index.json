@@ -4953,6 +4953,16 @@
       "sha256": "85b5699b36efa7513f17f9b121c97863664a25557172c5a7d9ac21fa60554029"
     },
     {
+      "path": "fields/diversity/HUBCOAST.md",
+      "title": "Where does early coastal coverage disappear from the hub map?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-024-46161-7"
+      ],
+      "sha256": "9ed213948e9dc2fd312b8a540c2276600f7461299415e9a18387fad9b1793ef6"
+    },
+    {
       "path": "fields/diversity/HUBCONTRAST.md",
       "title": "Which ancient groups distinguish a second gateway at Hormuz?",
       "review": "open",
@@ -5385,7 +5395,7 @@
         "doi:10.1086/657397",
         "pmc:pmc7115999"
       ],
-      "sha256": "d71a114318d15c044d4bc929267ea3536d03f6f431196ea8567d2b14d2a495ed"
+      "sha256": "90e87e87e0b2e4fe8815e17de7dd661ff865ea302cdb07e834eee21403ffaa17"
     },
     {
       "path": "fields/diversity/PAIRED.md",
