@@ -1,5 +1,7 @@
 # Do fossils with ear canal growths have less projecting brows?
 
+[Who got wet when the whole settlement ate fish?](WETEARS.md)
+
 > **Working note · open for review.** AI-assisted comparison of published measurements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20and%20ear%20links). The small overlap and specimen matches need independent review.
 
 [What do the leg bones of Minatogawa I and IV add?](MINATO.md)

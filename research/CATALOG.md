@@ -213,6 +213,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Do fossils with ear canal growths have less projecting brows?](fields/ear-canal/BROW_EAR.md)
 * [Did the Minatogawa people with ear growths have lighter skeletons?](fields/ear-canal/MINATO.md)
 * [What does an ear canal record?](fields/ear-canal/README.md)
+* [Who got wet when the whole settlement ate fish?](fields/ear-canal/WETEARS.md)
 
 ## fields/ecology
 
