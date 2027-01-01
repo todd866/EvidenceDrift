@@ -1,0 +1,23 @@
+Frontal A delta -19/100 percent of absent, present -25.333 -33.929
+Frontal B delta -1/25 percent of absent, present -10.000 -11.111
+Zygoma A delta -3/500 percent of absent, present -3.468 -3.593
+Zygoma B delta 3/1000 percent of absent, present 2.586 2.521
+Maxilla A delta 1/10 percent of absent, present 12.500 11.111
+Maxilla B delta -1/20 percent of absent, present -2.381 -2.439
+A negative MPa magnitude delta -11/25
+B positive MPa magnitude delta 3/50
+B negative MPa magnitude delta -3/50
+minimum forehead fraction for nonincrease in each weighted summary
+printed raw 10/29 3/43 joint 0.34483
+printed relative 75/227 15/73 joint 0.33040
+printed squared 1700/4189 141/6221 joint 0.40582
+two raw 11/29 2/17 joint 0.37931
+two relative 1639/4501 316/1009 joint 0.36414
+two squared 935/2114 47/1187 joint 0.44229
+literal raw 10/19 2/17 joint 0.52632
+literal relative 149/284 316/1009 joint 0.52465
+literal squared 1700/2879 47/1187 joint 0.59048
+A + 2B change ranges, then forehead fraction for nonincrease
+printed [-27/100,-27/100] [0,0] [0,0] 0
+two [-3/10,-6/25] [-3/1000,3/1000] [-3/100,3/100] 1/9
+literal [-3/10,-6/25] [-3/1000,3/1000] [-3/25,3/25] 1/3

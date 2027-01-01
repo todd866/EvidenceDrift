@@ -421,6 +421,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What struck the forehead at Jebel Sahaba?](fields/face/SAHABA.md)
 * [Would the same brow look different in another collection?](fields/face/SCORES.md)
 * [What would make protection against blows less valuable on a busy shore?](fields/face/SHORESTATUS.md)
+* [Could a more fragile forehead reduce deformation behind it?](fields/face/SINUSLOAD.md)
 * [How much bone sits in front of the frontal sinus?](fields/face/SINUSWALL.md)
 * [Can an allele track higher skull density and a lower heel estimate?](fields/face/SKULLHEEL.md)
 * [How much can limb bone tell us about the skull?](fields/face/SKULLSHARE.md)
