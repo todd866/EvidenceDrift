@@ -539,6 +539,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who gets to fight again in a maritime polity?](fields/face/BOUTS.md)
 * [Can the rest of the face predict the fossil brow?](fields/face/BRIDGE.md)
 * [Does the projecting side of a brow cover more empty space?](fields/face/BROWAIR.md)
+* [Does a projecting brow help when the blow comes from the side?](fields/face/BROWANGLE.md)
 * [How hard does a bite load the brow?](fields/face/BROWBITE.md)
 * [What changes when the brow pushes back?](fields/face/BROWBOUNCE.md)
 * [Can we recover the forehead fracture curves?](fields/face/BROWCURVE.md)

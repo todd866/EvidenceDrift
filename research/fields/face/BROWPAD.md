@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted sensitivity check on one CT strip. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20contact%20contour).
 
+[Oblique impacts](BROWANGLE.md) reverse the central result even without smoothing at one of two tested tilts.
+
 **The apparent central benefit reverses.** In the [original experiment](BROWPROJECT.md), moving the middle of the brow forward reduced a measure of stretching at the back of the bone. Change only how far each spring travels before it starts to push and the original shape can do better.
 
 ## What moved the comparison?

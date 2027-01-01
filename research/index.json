@@ -5809,6 +5809,16 @@
       "sha256": "227c87c9e79834ebb39f131c38b50e8d16842d9804f0de881bc987554345d6e9"
     },
     {
+      "path": "fields/face/BROWANGLE.md",
+      "title": "Does a projecting brow help when the blow comes from the side?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/brv.12112"
+      ],
+      "sha256": "9200c6d9e66ac06657f58307a34a650bd810f979c78c6ec96aa27b5e14134264"
+    },
+    {
       "path": "fields/face/BROWBITE.md",
       "title": "How hard does a bite load the brow?",
       "review": "open",
@@ -5880,7 +5890,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "18de8235d586803710efec6846cf0f7c2bdb89b826c22f3d31eb48fe8263e6de"
+      "sha256": "d044e48b1de9ea7bb50e37e9f129abe71847abd50c870f9b4ab8338599619e01"
     },
     {
       "path": "fields/face/BROWPADS.md",
