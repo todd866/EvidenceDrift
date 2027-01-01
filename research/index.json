@@ -1001,6 +1001,18 @@
       "sha256": "fb2d3401f7fe8efd0a3230da3fcd13b9af5877ccf5c88891b27d40485428f3a8"
     },
     {
+      "path": "fields/acute-response/HMCR100.md",
+      "title": "One hundred missing from a denominator changed a Cochrane result",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4164382",
+        "pmc:pmc4169791",
+        "pmid:17559729"
+      ],
+      "sha256": "d733e0d89067b9369e9555b72d5c82750c5da36d8841f9722bc000ce401e8c73"
+    },
+    {
       "path": "fields/acute-response/HUS_VERSIONS.md",
       "title": "What counted as remission in the Pakistan depression trial?",
       "review": "open",
