@@ -1866,6 +1866,17 @@
       "sha256": "75578f56bad245d74cb640606be9142c86f32faac88193111c2fda4f66efc852"
     },
     {
+      "path": "fields/acute-response/KIDNEYFOLD.md",
+      "title": "Does the same kidney cancer model win when the evaluation cohorts stop voting?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0351905",
+        "doi:10.1371/journal.pone.0351905.s006"
+      ],
+      "sha256": "83dce43f3c4d61db4c3a8d3a2d4d501e89c1b5a54679482c31cc98744965f002"
+    },
+    {
       "path": "fields/acute-response/KRANZLER.md",
       "title": "Which patients count as responders in the sertraline comparison?",
       "review": "open",
