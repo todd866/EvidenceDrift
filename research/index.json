@@ -5027,7 +5027,7 @@
         "doi:10.1038/s41586-023-05726-0",
         "pmc:pmc6592271"
       ],
-      "sha256": "abb86ef412a5ac1af0439a745d03f24f586bf7c2f34c53f31301428a2b880d59"
+      "sha256": "5b6aa1604527558daf9bbd21dc10bc684ec36943a2c124635635355327bc489a"
     },
     {
       "path": "fields/diversity/GULFMARGIN.md",
@@ -5368,6 +5368,16 @@
         "pmc:pmc8557420"
       ],
       "sha256": "ef0cf9e698b6a2e4bed9cc2273d4541dd39aaa002a33df409fac52693e50011e"
+    },
+    {
+      "path": "fields/diversity/MORTUARY.md",
+      "title": "Did burial customs travel with people?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-023-05726-0"
+      ],
+      "sha256": "da1c979a4b2e9514155808da50129df48345b94f8ed021eb9d8ff2362ac4e1ad"
     },
     {
       "path": "fields/diversity/MOTHERSAHUL.md",

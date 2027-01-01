@@ -1,0 +1,67 @@
+Table S4 pairs 47
+rows, locality bins, patterns, PC1 and PC3 %, worst score and loading differences 47 27 15 [40.076 16.616] 4.99e-06 4.99e-07
+sizes [('Goyet', 10), ('Dolní Věstonice', 4), ('Sunghir', 3), ('Hohle Fels', 3), ('Grotta Continenza', 3), ('Kostenki', 2), ('Maszycka', 2)]
+totals [12 11 19 21 23  1  8  4]
+burials, PC1 sign matches 23 47
+columns [2, 3, 6, 7] PC1 share 0.4647 sign mismatches 4 ['Kostenki 12', 'Reclau Viver GER-8', 'Goyet Q-2', 'Uzzo 96']
+columns [2, 3] PC1 share 0.7839 sign mismatches 6 ['Kostenki 12', 'Reclau Viver GER-8', 'Goyet Q-2', 'Pincevent', 'Rigney 1', 'Uzzo 96']
+cluster region rows localities burial GGO ochre
+ElMirón SWE 1 1 1 0 1
+Fournol SWE 2 2 1 2 0
+Fournol WE 3 3 0 0 0
+GoyetQ116-1 CWE 2 1 0 0 0
+GoyetQ2 CEE 2 1 0 0 0
+GoyetQ2 CWE 8 6 0 1 2
+GoyetQ2 WE 1 1 0 0 0
+Kostenki EE 5 2 5 3 4
+Villabruna SE 8 6 8 5 7
+Věstonice CEE 6 3 6 6 5
+Věstonice SE 2 2 2 2 2
+Věstonice/Fournol CWE 7 1 0 0 0
+cross-locality pairs with same region 96 discordant burial 13 distinct locality pairs [('Dolní Věstonice', 'Maszycka'), ('El Mirón 1', 'Reclau Viver GER-8'), ('Krems-Wachtberg ind3', 'Maszycka'), ('Maszycka', 'Pavlov 1')]
+cross-locality pairs with same cluster 44 discordant burial 3 distinct locality pairs [('Fournol 85', 'Mollet III GER-33'), ('La Rochette', 'Mollet III GER-33'), ('Le Piage II', 'Mollet III GER-33')]
+alpha rows localities 0.1 47 27
+all 47 [0.2661 0.2661 0.2673]
+region 47 [0.101  0.2965 0.2292]
+cluster 37 [0.0638 0.2683 0.1802]
+both 34 [0.1    0.2212 0.208 ]
+alpha rows localities 0.1 34 24
+all 34 [0.2628 0.2727 0.2698]
+region 34 [0.064  0.2565 0.2235]
+cluster 34 [0.052  0.281  0.2027]
+both 34 [0.0719 0.2099 0.2167]
+alpha rows localities 0.5 47 27
+all 47 [0.2655 0.2655 0.2667]
+region 47 [0.0979 0.2629 0.2116]
+cluster 37 [0.07   0.2413 0.1749]
+both 34 [0.0961 0.2094 0.2049]
+alpha rows localities 0.5 34 24
+all 34 [0.2623 0.2719 0.2691]
+region 34 [0.0671 0.2342 0.211 ]
+cluster 34 [0.0588 0.2501 0.1936]
+both 34 [0.0677 0.1973 0.2109]
+alpha rows localities 1.0 47 27
+all 47 [0.2649 0.2649 0.2661]
+region 47 [0.1032 0.248  0.2045]
+cluster 37 [0.0809 0.2293 0.1761]
+both 34 [0.1078 0.2116 0.2087]
+alpha rows localities 1.0 34 24
+all 34 [0.2618 0.271  0.2684]
+region 34 [0.0773 0.2272 0.206 ]
+cluster 34 [0.0707 0.236  0.1918]
+both 34 [0.0814 0.2004 0.2133]
+cluster minus region Brier, negative favours cluster
+recode, merge, gaps False False [-0.02789 -0.02156 -0.03672]
+single omission min max, wins [-0.06889 -0.04059 -0.06657] [ 0.01364  0.02019 -0.00662] [25 25 27]
+cluster fails on burial without ['Maszycka', 'Reclau Viver GER-8']
+recode, merge, gaps False True [-0.02742 -0.04059 -0.03498]
+single omission min max, wins [-0.03753 -0.05138 -0.06596] [ 0.01579  0.00208 -0.00055] [25 25 26]
+recode, merge, gaps True False [ 0.03401 -0.02156 -0.03672]
+single omission min max, wins [ 0.01285 -0.04059 -0.06657] [ 0.07791  0.02019 -0.00662] [ 0 25 27]
+recode, merge, gaps True True [ 0.01285 -0.04059 -0.03498]
+single omission min max, wins [-0.03581 -0.05138 -0.06596] [ 0.05766  0.00208 -0.00055] [ 2 25 26]
+Gravettian clusters
+Věstonice ['CEE', 'SE'] 8 5 [8 8 7]
+Fournol ['SWE', 'WE'] 5 5 [1 2 0]
+Věstonice/Fournol ['CWE'] 7 1 [0 0 0]
+score counts 329 56
