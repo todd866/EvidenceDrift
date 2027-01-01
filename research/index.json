@@ -2656,6 +2656,14 @@
       "sha256": "1e7d80b62e96be08add5faaa89964eb18537f4b1bbceea30d820958b1ecf85b1"
     },
     {
+      "path": "fields/acute-response/POLICYSEARCH.md",
+      "title": "What survives a search for the best treatment rule?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "7212dd59703ad84ee16cb8653e320c14abdf7763aa1842a8fcbecb22be26de22"
+    },
+    {
       "path": "fields/acute-response/POMET.md",
       "title": "When does counting unpaid care change the funding decision?",
       "review": "open",
