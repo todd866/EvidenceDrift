@@ -3892,6 +3892,16 @@
       "sha256": "d4489ff17f93e9ca99ced3cd80811309677c4a480daec8f97775924c53be5415"
     },
     {
+      "path": "fields/face/RING.md",
+      "title": "Do wider faces predict fewer knockout losses?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc9544882"
+      ],
+      "sha256": "73eb9ccd37f773aa5c8254c54235b3b476d261e866cffc89afba496f24980f6f"
+    },
+    {
       "path": "fields/face/ROLES.md",
       "title": "Who swims and who gets hit?",
       "review": "open",
@@ -3936,7 +3946,7 @@
       "sources": [
         "doi:10.1007/s10439-023-03369-w"
       ],
-      "sha256": "b1f10ba2f2a7742df6925195d1108d87d23a7ffeb9668b2163e42689223e869c"
+      "sha256": "7bc929235b600b94d05bb346d5f5cebf4d15071b0a8176a12fd64bfc2471c98b"
     },
     {
       "path": "fields/face/TAILS.md",

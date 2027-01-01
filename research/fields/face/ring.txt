@@ -1,0 +1,24 @@
+file rows 4566
+both faces all measures 1365 methods {1.0: 617, 2.0: 425, 3.0: 207}
+contests, participants, mean lossKO % 1249 498 17.01
+with counts, participants, mean lossKO % 833 467 16.51
+manbrow SD 0.212 KO unadjusted -0.26 [-2.06,1.53] adjusted -1.23 [-3.02,0.56] win 2.64 [0.75,4.54]
+count subset KO -1.47 [-3.53,0.59] taken -0.87 [-2.41,0.67] takedowns 0.12 [-0.01,0.24]
+within 3 SD 1232 -1.30 [-3.14,0.54] win 1.96 [-0.20,4.11] full sample other loss -1.41 [-3.36,0.53]
+corner adjusted manbrow win 2.79 [0.92,4.66] KO -1.26 [-3.04,0.51]
+manlid SD 0.235 KO unadjusted -0.54 [-2.39,1.30] adjusted -1.21 [-3.03,0.62] win 2.14 [0.09,4.20]
+count subset KO -1.07 [-3.32,1.18] taken 0.39 [-1.46,2.23] takedowns -0.01 [-0.11,0.10]
+within 3 SD 1215 -1.63 [-3.35,0.08] win 2.08 [-0.25,4.42] full sample other loss -0.94 [-2.99,1.11]
+corner adjusted manlid win 2.20 [0.15,4.26] KO -1.22 [-3.04,0.60]
+FWHRbrow SD 0.143 KO unadjusted 0.15 [-1.80,2.10] adjusted -0.51 [-2.44,1.41] win 0.26 [-1.72,2.25]
+count subset KO -0.54 [-2.74,1.66] taken 0.48 [-1.06,2.03] takedowns 0.07 [-0.04,0.18]
+within 3 SD 1232 -0.60 [-2.51,1.32] win 0.72 [-1.27,2.71] full sample other loss 0.25 [-1.73,2.23]
+corner adjusted FWHRbrow win 0.34 [-1.60,2.29] KO -0.53 [-2.46,1.39]
+FWHRlid SD 0.165 KO unadjusted 0.19 [-1.67,2.05] adjusted -0.55 [-2.38,1.28] win 0.52 [-1.53,2.56]
+count subset KO -0.57 [-2.70,1.56] taken 1.22 [-0.21,2.65] takedowns 0.05 [-0.07,0.16]
+within 3 SD 1221 -0.43 [-2.24,1.38] win 0.99 [-1.15,3.14] full sample other loss 0.03 [-1.84,1.90]
+corner adjusted FWHRlid win 0.52 [-1.50,2.55] KO -0.55 [-2.39,1.29]
+all face-complete win manbrow 3.03 [1.31,4.75] ratio only 2.24 [0.67,3.81]
+all face-complete win manlid 2.50 [0.56,4.44] ratio only 2.36 [0.44,4.29]
+all face-complete win FWHRbrow 0.77 [-1.06,2.61] ratio only 0.26 [-1.60,2.11]
+all face-complete win FWHRlid 0.88 [-1.04,2.79] ratio only 0.43 [-1.45,2.31]

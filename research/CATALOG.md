@@ -371,6 +371,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the brow intercept contact before it reaches the eye?](fields/face/RIM.md)
 * [How far does the upper rim stand behind the eye?](fields/face/RIMDEPTH.md)
 * [Did the whole face become more gracile together?](fields/face/RIMS.md)
+* [Do wider faces predict fewer knockout losses?](fields/face/RING.md)
 * [Who swims and who gets hit?](fields/face/ROLES.md)
 * [What struck the forehead at Jebel Sahaba?](fields/face/SAHABA.md)
 * [Would the same brow look different in another collection?](fields/face/SCORES.md)
