@@ -2608,6 +2608,20 @@
       "sha256": "673234e522141de11a951a0a3a8da620f5ff42b478df269fb57a37a5cd2f922f"
     },
     {
+      "path": "fields/acute-response/MYELOMA.md",
+      "title": "Zero false positives in the abstract, twelve in the supplement",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-026-52109-2",
+        "doi:10.1080/15384047.2026.2766689",
+        "pmid:32687454",
+        "pmid:37726723",
+        "pmid:39544032"
+      ],
+      "sha256": "33e0bcd4f5ae0a570ad74282ff9be64e0a2e11502b57ed00d29a629d9465c783"
+    },
+    {
       "path": "fields/acute-response/NEDDPAIR.md",
       "title": "What evidence connects NEDD4 to two cancers and to patient outcomes?",
       "review": "open",
