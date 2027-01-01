@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted reconstruction of paired responses and exact enumeration of a published simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Chimpanzee%20playback). Replication against the original simulation code would be welcome.
 
+[Capuchin alarm calls](CAPFOOD.md) offer a related case where listeners moving may still leave food inaccessible to the caller.
+
 **Ten of twelve chimpanzees approached the room broadcasting food grunts first. Six of those ten ate there first. Four ate in the other room first.** The two animals that approached the silent side first also ate on that side first. Every animal has a first feeding site recorded. These data cannot tell us whether any animal originally intended to feed.
 
 In [O’Bryan et al.](https://doi.org/10.1007/s10329-021-00936-4), each chimpanzee already knew about both food sites. An approach could involve looking through the doorway or entering. A recording could draw an animal over, only for the animal to find that the apparent caller was absent. The authors themselves raise that possibility in the [discussion](https://bpb-us-e1.wpmucdn.com/blogs.rice.edu/dist/5/9711/files/2021/11/playback_manuscript.pdf). Investigating company can have value even when there is little to learn about food location.

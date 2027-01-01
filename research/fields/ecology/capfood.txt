@@ -1,0 +1,15 @@
+1 2 14 147 9.524%
+3 4 9 240 3.750%
+5 6 2 112 1.786%
+outcome tables 532
+outcome 10 range 0 10 first higher per follow 3 first higher per call 6
+outcome 4 range 0 4 first higher per follow 2 first higher per call 3
+outcome 7 range 0 7 first higher per follow 3 first higher per call 4
+quantity allocations 702
+-3.9602 points (12, 2, 0, 0) (0, 2, 0, 0)
+12.1495 points (0, 0, 14, 0) (0, 0, 0, 2)
+fewest calls in smallest band for reversal 6
+cap 0 2.9041 points (0, 14, 0, 0) (0, 2, 0, 0)
+cap 3 1.1881 points (3, 11, 0, 0) (0, 2, 0, 0)
+cap 5 0.0440 points (5, 9, 0, 0) (0, 2, 0, 0)
+cap 6 -0.5280 points (6, 8, 0, 0) (0, 2, 0, 0)
