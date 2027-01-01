@@ -4963,6 +4963,16 @@
       "sha256": "69b26d6f2e26776ed6837b40fea377d552a556c2cff6f9a479130b9b49e5d7f0"
     },
     {
+      "path": "fields/diversity/HUBLINK.md",
+      "title": "A genetic ranking can survive while the map loses most of its comparisons",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-024-46161-7"
+      ],
+      "sha256": "53c9f595835b4e5c5a5d78d34fb7eb049e953284a30d262a905418ab1cfad139"
+    },
+    {
       "path": "fields/diversity/HUBNETWORK.md",
       "title": "Could two Gulf gateways leave the genetic signature of one inland source?",
       "review": "open",
@@ -5009,7 +5019,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "bf58ab564ead793d77d2a558540942ef04def863f1325e455e04462fd9929d48"
+      "sha256": "f0f59bdc685efe37eef610deb969abccb1a2e311acf4adca92d4b3906cf0acfe"
     },
     {
       "path": "fields/diversity/HUBSOUTH.md",
