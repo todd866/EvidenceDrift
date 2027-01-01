@@ -4431,6 +4431,19 @@
       "sha256": "ac62a6a9219df7ff238af64446f797aa2965750317e09052677b01a14d9db9b9"
     },
     {
+      "path": "fields/face/SINUSLOAD.md",
+      "title": "Could a more fragile forehead reduce deformation behind it?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1155/2015/848079",
+        "doi:10.3389/fphys.2017.00493",
+        "pmc:pmc4606157",
+        "pmid:21280876"
+      ],
+      "sha256": "21b1b0169a6dd92271486762f45c6b028de7b1d71dd33417018858b76ea1dc99"
+    },
+    {
       "path": "fields/face/SINUSWALL.md",
       "title": "How much bone sits in front of the frontal sinus?",
       "review": "open",
