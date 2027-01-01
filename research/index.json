@@ -1755,6 +1755,18 @@
       "sha256": "89923eb514b801fdf141810afe4991fbabc741c7fd51c17b4b420a2aaa5f7670"
     },
     {
+      "path": "fields/acute-response/QOFLEEDS.md",
+      "title": "What did paying practices to look for depression change?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1136/bmjopen-2014-005178",
+        "pmc:pmc4139660",
+        "pmid:25881283"
+      ],
+      "sha256": "658e0ae3857a53dff82cf9d91b6040de928b0b514e736b9bcd1848ddf30a148e"
+    },
+    {
       "path": "fields/acute-response/QUALITY_TRADE.md",
       "title": "When symptom and quality-of-life scores agree, who left treatment?",
       "review": "open",
