@@ -112,6 +112,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the network explain the motivational interviewing estimate?](fields/acute-response/MI_LEAF.md)
 * [Which group was in the numerator?](fields/acute-response/MI_ORDER.md)
 * [How many trials supplied the eight depression estimates?](fields/acute-response/MI_UNITS.md)
+* [NICE doubled the dropout counts in a depression trial](fields/acute-response/MORAD13.md)
 * [What changed when other papers cited Gardner?](fields/acute-response/NEED_CITATION.md)
 * [Can there be more remitters than responders?](fields/acute-response/NESTING.md)
 * [Does picking more winners improve the expected response?](fields/acute-response/NETWORK.md)

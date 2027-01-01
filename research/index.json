@@ -1273,6 +1273,16 @@
       "sha256": "75e9418ba0e9943f16ed2c6dbc82593e5819191125dfcee819d5a3363e2f0cd9"
     },
     {
+      "path": "fields/acute-response/MORAD13.md",
+      "title": "NICE doubled the dropout counts in a depression trial",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1192/bjp.bp.112.113696"
+      ],
+      "sha256": "8119c3573911e738acf9ce99b4911bd976bdf81087edb2d669a3784a8aa54b67"
+    },
+    {
       "path": "fields/acute-response/NEED_CITATION.md",
       "title": "What changed when other papers cited Gardner?",
       "review": "open",
