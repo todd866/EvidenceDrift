@@ -2223,6 +2223,24 @@
       "sha256": "01f78cb5dec99609b12f74b0796989359dbd080657b415308a9b9c12bc7562f0"
     },
     {
+      "path": "fields/acute-response/LISCOPE.md",
+      "title": "Can two panel scores tell us which gastric cancer marker works?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc13441121",
+        "pmc:pmc6094918",
+        "pmc:pmc6580317",
+        "pmc:pmc6856571",
+        "pmc:pmc7345955",
+        "pmc:pmc8464305",
+        "pmc:pmc8674396",
+        "pmid:29098316",
+        "pmid:32629833"
+      ],
+      "sha256": "2af8c953c062e403ab5f9f0263cc11f51ac9cdf590446dfbfb1d1aef900dfdd7"
+    },
+    {
       "path": "fields/acute-response/LOGMID.md",
       "title": "Which disagreements reached the NICE depression committee?",
       "review": "open",
