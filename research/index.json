@@ -4991,7 +4991,20 @@
         "doi:10.1038/s41562-023-01803-6",
         "doi:10.1038/s42003-020-01372-8"
       ],
-      "sha256": "e0deb9afb6facd4b2e3f9bebd991e852ba9beded8586ff8f3e6feb1fc59daf66"
+      "sha256": "69ab0d88907267914b1060aaecd7a0c297966cd6a9062c444b9eb01a9bdd0a66"
+    },
+    {
+      "path": "fields/diversity/BEADSHORE.md",
+      "title": "What reached Cro-Magnon from the Atlantic?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2011.06.005",
+        "doi:10.1038/s41562-023-01803-6",
+        "doi:10.25921/fd45-gt74",
+        "doi:10.4000/paleo.7180"
+      ],
+      "sha256": "e0196b7ab27adb2c958c75f93f2f6ae9adf5d36cd7b98b43ea4911d14cf0ac92"
     },
     {
       "path": "fields/diversity/BUHAIS.md",
