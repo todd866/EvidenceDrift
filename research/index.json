@@ -2490,6 +2490,17 @@
       "sha256": "9d3fcbbae4bbc4a99e4d8c04eb09ffcdfed275d2ebd5ea3b9d54211471f2469d"
     },
     {
+      "path": "fields/acute-response/PSICONT.md",
+      "title": "Which scales show the bigger treatment gap? It depends on how much improvement counts",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1056/nejmoa2032994",
+        "pmc:pmc10278160"
+      ],
+      "sha256": "acd0bfd9b536f49dadd43c3d94a62cc056ed17f7119cf6c38b230cca06d111b8"
+    },
+    {
       "path": "fields/acute-response/PSIDESIGN.md",
       "title": "Can a depression scale explain a difference between four trials?",
       "review": "open",
