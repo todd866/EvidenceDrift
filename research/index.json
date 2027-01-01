@@ -357,6 +357,21 @@
       "sha256": "4dfeb25d22f8003ef2d76988f873f86f5068c56d9982003c8183ab2e765d69ca"
     },
     {
+      "path": "fields/acute-response/CEBCROWS.md",
+      "title": "Which children were actually studied?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s0033291717000198",
+        "doi:10.1023/a:1026072316380",
+        "doi:10.1037/a0030417",
+        "doi:10.1080/15374416.2013.787623",
+        "doi:10.1177/0004867419877948",
+        "doi:10.1177/10634266040120040101"
+      ],
+      "sha256": "1fa5a36f2f854ac938992958f8634a72fb3143793ab8d40e86da0353b7d66211"
+    },
+    {
       "path": "fields/acute-response/CEBCTIME.md",
       "title": "Which students did the seven-year alcohol result describe?",
       "review": "open",
