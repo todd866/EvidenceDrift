@@ -4858,7 +4858,7 @@
         "doi:10.25921/rd66-5820",
         "pmc:pmc8478944"
       ],
-      "sha256": "6cbaddb95530c7a8cd1eb9fa9e19eff5160469e2614a7af177f97f0130861b2b"
+      "sha256": "ecba4924af2a3f75e44f1ec3acd069acbb926c6ce4956b420fbfd4a4e9705825"
     },
     {
       "path": "fields/ecology/SHOREHOSTS.md",
@@ -4870,6 +4870,21 @@
         "doi:10.25921/rd66-5820"
       ],
       "sha256": "461a749bebebe543a90393d74cacf90b666213e95188e8987c479bd84b29fc89"
+    },
+    {
+      "path": "fields/ecology/SHOREWATER.md",
+      "title": "How much of the meeting ground is open water today?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0261282",
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820",
+        "doi:10.5281/zenodo.5571936",
+        "doi:10.5281/zenodo.7254221",
+        "pmc:pmc8478944"
+      ],
+      "sha256": "25a275a0d42bd436b25456c4d3d4ad821bd97ea95aa324bcc2035ca2e44cdafc"
     },
     {
       "path": "fields/ecology/SKIPPERS.md",
