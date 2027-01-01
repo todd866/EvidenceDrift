@@ -155,6 +155,21 @@
       "sha256": "e43ec824d91d9797ffdcdb090859305da3c03c38d138ca561cc2efe50c3b156a"
     },
     {
+      "path": "fields/acute-response/ATWORCUNITS.md",
+      "title": "How did a year's estimated savings become a week's?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s1092852919000853",
+        "pmc:pmc10508062",
+        "pmc:pmc11166150",
+        "pmid:39463173",
+        "pmid:40101997",
+        "pmid:40372923"
+      ],
+      "sha256": "f2941e239c82a336e15fc9a8c34525f671a79f79bd07dbc42061adc398c8aa35"
+    },
+    {
       "path": "fields/acute-response/B1_JOINT.md",
       "title": "One placebo arm changes how much the trials appear to disagree",
       "review": "open",
