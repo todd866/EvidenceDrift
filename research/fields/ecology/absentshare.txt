@@ -1,0 +1,25 @@
+category kg crew residual crew%
+sperm 20514 8345 12169 40.680
+rest 19589 14186 5403 72.418
+all 40103 22531 17572 56.183
+corporate and craft 14918 percent 37.199
+component shortfall 2
+kg per hunter-hour, crew, all due, all minus rotating 0.39034 0.43491 0.41232
+whale count, kg, crew kg, crew%, crew kg/h at fixed effort
+0.0 19589.0 14186.0 72.418 0.2458
+3.0 40103.0 22531.0 56.183 0.3903
+6.0 60617.0 30876.0 50.936 0.5349
+7.0 67455.0 33657.67 49.896 0.5831
+8.0 74293.0 36439.33 49.048 0.6313
+12.3 103696.4 48400.5 46.675 0.8385
+added kg at break-even 26602.75261506276
+added 3 crew% range 50.471 51.283 sequences below half 0 of 27
+added 4 crew% range 49.4 50.272 sequences below half 61 of 81
+added 5 crew% range 48.54 49.437 sequences below half 243 of 243
+whale crew percentage point shift and first count below half
+-5 5
+-2 6
+0 7
+2 9
+5 15
+10 None
