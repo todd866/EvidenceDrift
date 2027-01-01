@@ -513,6 +513,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What can one early tooth tell us about the first fishers of Timor?](fields/ecology/WALLACEA.md)
 * [Who could use the water after people arrived?](fields/ecology/WATERHOLE.md)
 * [How precise a calendar would a crossing community need?](fields/ecology/WINDWEEK.md)
+* [Did chimpanzees ask for food from the stranger they saw give it away?](fields/ecology/WITNESS.md)
 * [What would the hunters leave if the wood disappeared?](fields/ecology/WOODLAND.md)
 * [Who could refuse the owner of the landing?](fields/ecology/WORLDS.md)
 * [Which shells show signs of wear at El Mnasra?](fields/ecology/WORNSIZE.md)

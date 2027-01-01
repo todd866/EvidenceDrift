@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted reconstruction of published percentages. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Ta%C3%AF%20meat%20access). Counts by hunting role and outcome for each analysis sample would resolve the main uncertainty.
 
+[A separate experiment](WITNESS.md) connects recorded attention to the witness’s own choice of whom to ask for food.
+
 Imagine reaching the carcass after a hunt in Taï Forest, Côte d’Ivoire. You missed the chase. Can you tell who helped by watching who gets meat?
 
 **A complete, unsuccessful request could tell you much more than a visible transfer.** In [Samuni and colleagues (2018)](https://www.nature.com/articles/s42003-018-0142-3), 97% of hunters who begged received meat, compared with 70% of bystanders who begged. Taking these percentages literally, a share is 1.39 times as likely for a hunter. Going without a share is ten times as likely for a bystander. These are multipliers on prior odds in opposite directions. A bystander here is someone who did not hunt. The imagined observer is a third animal.

@@ -5412,7 +5412,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "2429d552accc01a28aa2805c43c39546a95266a4f25ff3364a1e0334370afffb"
+      "sha256": "2886a750ccaba5134b4917e9adf1f21955287bd49ea0ff878aab0f5dc2f31ae4"
     },
     {
       "path": "fields/ecology/TEACHERS.md",
@@ -5570,6 +5570,16 @@
         "pmc:pmc6579762"
       ],
       "sha256": "c986771b8de643b42f260c01a9260565965cff83c10266096f8c7ce48092188d"
+    },
+    {
+      "path": "fields/ecology/WITNESS.md",
+      "title": "Did chimpanzees ask for food from the stranger they saw give it away?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s10071-008-0151-6"
+      ],
+      "sha256": "282753038e5a088737a190300b904da52d45dbb79e56f7d413824ab4fff7d4bf"
     },
     {
       "path": "fields/ecology/WOODLAND.md",
