@@ -331,6 +331,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which communities were connected by sea?](fields/diversity/BAJOLINKS.md)
 * [Did fishing change when pots appeared in Babitonga Bay?](fields/diversity/BAYDIET.md)
 * [What part of the face does the ancient marker predict?](fields/diversity/CREST.md)
+* [Could the same place have stayed near the sea throughout the Eurasian expansion?](fields/diversity/GULFMARGIN.md)
 * [How much of a family survives in one patch of a cemetery?](fields/diversity/GURGY.md)
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)
 * [Did different islands make contact at different times?](fields/diversity/ISLANDDATES.md)

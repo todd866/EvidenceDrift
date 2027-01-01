@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of published population summaries and environmental estimates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Southwest%20Asian%20hub). The most useful additions would be alternative ancient West Eurasian ancestry estimates and independent palaeodrainage routes through the Gulf basin.
 
+[A shoreline check](GULFMARGIN.md) compares a fixed candidate near Hormuz with upland locations as sea level changes.
+
 **I would put a changing Southwest Asian population network near the centre of the later expansion across Eurasia.** The genetic gradient below favours the Gulf–Zagros region over the Levant in several comparisons. It struggles to separate a Gulf basin from an upland source. A population could receive people from several directions, persist through a contraction, then supply migrants when other habitats opened. The source of a later expansion can differ from the place where most of its ancestors previously lived.
 
 ## Three different histories in the same genomes
