@@ -1,0 +1,82 @@
+arcsec 15 cell km 0.4633 0.3841
+band 1 ka h snap C E D CE CED dry_today km2_6km submerged_km2
+100 -36.28 0.204 2.974 3.191 3.075 3.357 5.633 inf 0.356 0.356
+100 -9.29 0.204 0.785 1.168 0.806 1.168 4.584 4.584 2.313 1.246
+105 -34.36 0.204 2.915 2.973 2.996 2.973 5.633 inf 0.356 0.356
+104 -31.71 0.204 2.590 2.973 2.612 2.973 5.633 inf 0.712 0.712
+103 -29.47 0.204 2.590 2.914 2.612 2.973 5.633 inf 0.712 0.712
+102 -25.03 0.204 2.372 2.589 2.335 2.756 5.467 68.800 1.068 1.068
+101 -17.72 0.204 1.770 1.987 1.408 2.154 5.045 11.016 1.602 1.602
+100 -19.49 0.204 1.770 2.154 1.733 2.154 5.370 28.932 1.246 1.246
+99 -17.26 0.204 1.770 1.987 1.408 2.154 5.045 11.016 1.602 1.602
+98 -21.19 0.204 1.988 2.371 1.871 2.371 5.370 40.137 1.246 1.246
+97 -22.19 0.204 1.988 2.451 2.010 2.538 5.370 58.976 1.068 1.068
+96 -27.74 0.204 2.372 2.589 2.473 2.756 5.467 inf 0.890 0.890
+95 -34.24 0.204 2.915 2.973 2.996 2.973 5.633 inf 0.356 0.356
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 5 0 0 None None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 6 11 0 2 None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 7 11 0 1 None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 8 11 0 1 None
+any km2, submerged km2 2.491 2.491
+all km2, submerged km2 0.000 0.000
+band 2 ka h snap C E D CE CED dry_today km2_6km submerged_km2
+100 -36.28 0.204 1.988 2.312 2.010 2.371 5.300 40.137 1.780 1.780
+100 -9.29 0.204 0.183 0.182 0.204 0.784 4.562 4.562 5.161 1.246
+105 -34.36 0.204 1.850 1.987 2.010 2.154 5.300 38.470 1.958 1.958
+104 -31.71 0.204 1.770 1.987 1.733 2.154 5.045 28.932 2.313 2.313
+103 -29.47 0.204 1.770 1.849 1.733 2.036 5.045 27.867 2.313 2.313
+102 -25.03 0.204 1.386 1.770 1.270 1.770 5.045 9.812 2.847 2.847
+101 -17.72 0.204 0.785 1.168 0.589 1.168 4.750 4.859 4.271 3.203
+100 -19.49 0.204 0.785 1.168 0.668 1.168 4.750 5.461 3.737 3.381
+99 -17.26 0.204 0.785 1.168 0.589 1.168 4.750 4.859 4.271 3.203
+98 -21.19 0.204 1.169 1.386 0.806 1.552 4.750 8.143 3.381 3.381
+97 -22.19 0.204 1.169 1.386 1.131 1.552 5.045 8.143 3.025 3.025
+96 -27.74 0.204 1.386 1.770 1.408 1.770 5.045 14.627 2.491 2.491
+95 -34.24 0.204 1.850 1.987 2.010 2.154 5.300 38.470 1.958 1.958
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 5 4 2 None None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 6 11 3 1 None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 7 11 3 1 None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 8 11 3 1 None
+any km2, submerged km2 5.161 4.093
+all km2, submerged km2 1.068 1.068
+arcsec 30 cell km 0.9266 0.7682
+band 1 ka h snap C E D CE CED dry_today km2_6km submerged_km2
+100 -36.28 0.157 3.295 3.309 3.332 3.453 5.970 inf 0.712 0.712
+100 -9.29 0.157 1.323 1.338 1.083 1.670 5.304 9.748 1.424 1.424
+105 -34.36 0.157 3.295 3.309 3.332 3.453 5.970 inf 0.712 0.712
+104 -31.71 0.157 3.295 3.309 2.564 3.453 5.970 inf 0.712 0.712
+103 -29.47 0.157 3.295 3.309 2.564 3.453 6.233 inf 0.000 0.000
+102 -25.03 0.157 2.526 2.541 2.287 2.874 6.233 inf 0.000 0.000
+101 -17.72 0.157 2.091 2.106 1.360 2.249 5.637 77.812 0.712 0.712
+100 -19.49 0.157 2.091 2.106 2.010 2.249 5.637 77.812 0.712 0.712
+99 -17.26 0.157 2.091 2.106 1.360 2.249 5.637 77.812 0.712 0.712
+98 -21.19 0.157 2.526 2.541 2.129 2.874 5.637 77.812 0.712 0.712
+97 -22.19 0.157 2.526 2.541 2.129 2.874 5.637 77.812 0.712 0.712
+96 -27.74 0.157 2.526 2.541 2.564 2.874 6.233 inf 0.000 0.000
+95 -34.24 0.157 3.295 3.309 3.332 3.453 5.970 inf 0.712 0.712
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 5 0 0 None None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 6 8 0 None None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 7 11 0 2 None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 8 11 0 2 None
+any km2, submerged km2 1.424 1.424
+all km2, submerged km2 0.000 0.000
+band 2 ka h snap C E D CE CED dry_today km2_6km submerged_km2
+100 -36.28 0.157 2.249 2.106 2.129 2.249 5.637 72.348 1.424 1.424
+100 -9.29 0.157 0.119 0.134 0.157 1.046 4.934 4.934 4.271 1.424
+105 -34.36 0.157 2.249 2.106 2.129 2.249 5.637 66.330 1.424 1.424
+104 -31.71 0.157 2.249 2.106 2.010 2.249 5.637 39.009 1.424 1.424
+103 -29.47 0.157 2.091 2.106 2.010 2.249 5.583 32.341 1.424 1.424
+102 -25.03 0.157 1.323 1.338 1.360 1.670 5.583 10.952 1.424 1.424
+101 -17.72 0.157 1.046 0.902 0.925 1.046 5.583 7.341 2.136 2.136
+100 -19.49 0.157 1.046 0.902 1.083 1.046 5.583 7.341 2.136 2.136
+99 -17.26 0.157 0.887 0.902 0.925 1.046 5.583 7.341 2.136 2.136
+98 -21.19 0.157 1.323 1.338 1.083 1.670 5.583 7.341 2.136 2.136
+97 -22.19 0.157 1.323 1.338 1.083 1.670 5.583 9.748 2.136 2.136
+96 -27.74 0.157 1.972 1.338 1.360 1.972 5.583 29.007 1.424 1.424
+95 -34.24 0.157 2.249 2.106 2.129 2.249 5.637 66.330 1.424 1.424
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 5 0 0 None None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 6 11 0 1 None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 7 11 0 1 None
+budget, dates reachable, dates with exposed option, min cells, min exposed cells 8 11 4 1 None
+any km2, submerged km2 2.847 2.847
+all km2, submerged km2 0.712 0.712
