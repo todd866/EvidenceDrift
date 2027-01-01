@@ -459,6 +459,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which part of a coastal community would we find?](fields/ecology/SHELFAREA.md)
 * [Did people choose larger shells at El Mnasra?](fields/ecology/SHELLSIZE.md)
 * [When everyone needs the same shore](fields/ecology/SHOALS.md)
+* [Did the water's edge make coordination especially valuable?](fields/ecology/SHOREBANDS.md)
 * [Who could supply a meeting on the Témara shore?](fields/ecology/SHORECARRY.md)
 * [Could a craft reach several inland communities while all its shore sites went underwater?](fields/ecology/SHORECHAIN.md)
 * [How much cooperation would the shore require?](fields/ecology/SHORECHOICE.md)
