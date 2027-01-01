@@ -207,6 +207,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [One antidepressant trial, four R packages](fields/acute-response/TEACHING.md)
 * [When the clinical team and the model disagree about depression treatment](fields/acute-response/TEAM_CHOICE.md)
 * [What counts as remission if the patient still needs care?](fields/acute-response/TEN_YEAR.md)
+* [Two Cochrane reviews agree on 250 patients and disagree on who got which drug](fields/acute-response/THASE250.md)
 * [How many citations actually compare admission with discharge?](fields/acute-response/TRAJECTORY.md)
 * [Can the earlier trials pick the winner in a later trial?](fields/acute-response/TRANSFER.md)
 * [Which postpartum depression result reached the evidence review?](fields/acute-response/TRIPPD.md)
