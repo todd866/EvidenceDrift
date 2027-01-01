@@ -383,6 +383,14 @@
       "sha256": "1a4c14fd607e5b8b37f6d19bf9018eb0971c5c0abe52075bb68c62e6812ebb8b"
     },
     {
+      "path": "fields/acute-response/CUTOFF_CHECK.md",
+      "title": "Did four arms of one depression trial use four remission rules?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "f7d0fd753bd95239acdef14d8714d7d5bcae532af9e4bbbe96c59dc434d6f919"
+    },
+    {
       "path": "fields/acute-response/DBT_LINEAGE.md",
       "title": "Can a defence mechanism tell us how long therapy should last?",
       "review": "open",
