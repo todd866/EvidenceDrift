@@ -142,6 +142,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did recording a depression score change prescribing?](fields/acute-response/PROMDEP.md)
 * [Does the apparent benefit depend on which studies reach print?](fields/acute-response/PUBLICATION.md)
 * [When symptom and quality-of-life scores agree, who left treatment?](fields/acute-response/QUALITY_TRADE.md)
+* [How one trial supplies five wins in an antidepressant ranking](fields/acute-response/RANK_TRIAL.md)
 * [Would the same depression trial look positive on a different scale?](fields/acute-response/RATERS.md)
 * [Can the depression scales that disagree survive a source check?](fields/acute-response/RATER_CHECK.md)
 * [A recovery questionnaire can agree with a clinician today and tell us little about six months from now](fields/acute-response/RDQ_LINK.md)
