@@ -586,6 +586,19 @@
       "sha256": "31a21b2f6747edcbf54eebdacfcd0248ffbe87c96ff89629c445404ceb152a21"
     },
     {
+      "path": "fields/acute-response/CPSSUNIT.md",
+      "title": "What does 0.24 mean for children’s PTSD symptoms?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10594594",
+        "pmc:pmc8094402",
+        "pmid:22654944",
+        "pmid:34392115"
+      ],
+      "sha256": "9c1f936c0e45bb7f8e38d5671a9aeab25a74356821cdd914472c02443895725d"
+    },
+    {
       "path": "fields/acute-response/CTI_MEDIATION.md",
       "title": "Did family relationships prevent later admissions?",
       "review": "open",
