@@ -2965,6 +2965,14 @@
       "sha256": "c2279480ce8cc2321be3bda5c10d9f2d8f8f3baeaaedb72ed50b13891e677dc2"
     },
     {
+      "path": "fields/acute-response/RASJOINT.md",
+      "title": "Can every pair of symptoms agree while the arm comparison reverses?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "e4abe8e5b3d4a6b3ef78b822cd579f5d97f1348adcf407aaba963b51689921c5"
+    },
+    {
       "path": "fields/acute-response/RASOLUTE.md",
       "title": "Did people live longer, feel better, or both?",
       "review": "open",
