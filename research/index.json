@@ -3412,6 +3412,16 @@
       "sha256": "29d6309fbf88ec5c088cda93b4b4412c2ce35a4015f01f6a2ffc4dfa9e770e47"
     },
     {
+      "path": "fields/ecology/WINDWEEK.md",
+      "title": "How precise a calendar would a crossing community need?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6579762"
+      ],
+      "sha256": "c986771b8de643b42f260c01a9260565965cff83c10266096f8c7ce48092188d"
+    },
+    {
       "path": "fields/ecology/WOODLAND.md",
       "title": "What would the hunters leave if the wood disappeared?",
       "review": "open",
