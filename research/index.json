@@ -3504,6 +3504,14 @@
       "sha256": "25713fa42498e4dec5fa2080288e0079516819af19de14dc1951cd1a7ad996f3"
     },
     {
+      "path": "fields/face/COHORTS.md",
+      "title": "Why the share of divers rose as the number of younger divers fell",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "7585ce661f31e8afb8dbfca8fc91d622da155c5c6f8e73ac156482c2c1497896"
+    },
+    {
       "path": "fields/face/COMPLIANT.md",
       "title": "What happens after a blow meets the brow?",
       "review": "open",
@@ -3649,7 +3657,7 @@
         "doi:10.1038/s41562-018-0394-4",
         "pmc:pmc12129667"
       ],
-      "sha256": "d569ec408e2716fc1463f4cf0d275295fcd2595e60b62a75d1e8fe3f16080be0"
+      "sha256": "1331919839c06c4a5b033068feca314a7bd601e2b4d1456788cf6133ef64851a"
     },
     {
       "path": "fields/face/JOINT.md",
