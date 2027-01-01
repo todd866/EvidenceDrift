@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Fdiversity%2FREADME.md). Please use public evidence only.
 
+[Could a Southwest Asian hub have shaped the Out of Africa signal?](OOAHUB.md)
+
 [Oakhurst continuity across a change in stone technology](OAKFLOW.md)
 
 [How strongly could the branches separate two ancestral habitats?](ROUTES.md)
