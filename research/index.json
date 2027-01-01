@@ -2329,6 +2329,17 @@
       "sha256": "d4064fb3278e8006aeeee5bfe9f6d44a3397c9d7c483a48d4c5a0776dc7d5aee"
     },
     {
+      "path": "fields/acute-response/OPTIMACOUNT.md",
+      "title": "How many breast tumours actually received conflicting risk calls in OPTIMA prelim?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/jnci/djw050",
+        "pmc:pmc5939629"
+      ],
+      "sha256": "4c31b91b5efb0d85811fbfea0783dbbc5e007d705179fd46358bf1e8fbea35d5"
+    },
+    {
       "path": "fields/acute-response/OTHER_MBI.md",
       "title": "What does the average of ten different mindfulness programmes tell us?",
       "review": "open",
