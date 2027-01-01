@@ -1850,6 +1850,14 @@
       "sha256": "9dd24c9666da66bfab384d8b8f96c0257ba935064d0356528a4ca756af114170"
     },
     {
+      "path": "fields/acute-response/STAY_RESPONSE.md",
+      "title": "How many responders stayed on treatment?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "26632b70ab6f53c80c924e2a39a282f7b366e45a9f1150b5c71a8388820fe642"
+    },
+    {
       "path": "fields/acute-response/STRATA.md",
       "title": "What disappeared when two trials became one row?",
       "review": "open",
