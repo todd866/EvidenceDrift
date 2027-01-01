@@ -1,0 +1,41 @@
+Altai raw marks 1570 y above plot 1 min x 0.4171
+case nLow nHigh xLow xHigh dLow dHigh floor excess
+primary 283 922 0.5080 0.9769 19.8923 11.1915 0.6329 3.5718
+all 283 922 0.5080 0.9769 19.8923 11.1915 0.6329 3.5718
+inner 226 783 0.4910 0.9856 20.5945 10.8366 0.6515 4.4746
+wide 390 1082 0.5467 0.9587 19.1219 11.5432 0.6305 3.0120
+clip30 283 922 0.5080 0.9769 19.3718 11.0452 0.6255 3.2647
+omit extremes 132 538 0.5447 0.9625 18.8015 11.8005 0.6000 2.2489
+fraction error 0.0000 floor=0.6329 excess=3.5718
+fraction error 0.0500 floor=0.5892 excess=2.6345
+fraction error 0.1000 floor=0.5677 excess=2.0749
+fraction error 0.2000 floor=0.5291 excess=0.9558
+fraction error 0.5080 floor=0.4374 excess=0.0000
+single series 7 0.5728..0.6779 7 above half
+omit one series 7 0.6253..0.6402 7 above half
+quarter error in both distances 0.6131
+symmetric distance error to allow half 1.453
+Denisovan raw marks 1572 y above plot 0 min x 0.4171
+case nLow nHigh xLow xHigh dLow dHigh floor excess
+primary 285 922 0.5078 0.9769 20.3145 11.2331 0.6422 3.9315
+all 285 922 0.5078 0.9769 20.3145 11.2331 0.6422 3.9315
+inner 228 783 0.4910 0.9856 21.0084 10.8685 0.6597 4.8405
+wide 393 1082 0.5467 0.9587 19.5278 11.5849 0.6412 3.3596
+clip30 285 922 0.5078 0.9769 19.6099 11.0832 0.6303 3.4457
+omit extremes 133 538 0.5444 0.9625 19.4439 11.8310 0.6202 2.8450
+fraction error 0.0000 floor=0.6422 excess=3.9315
+fraction error 0.0500 floor=0.5986 excess=2.9907
+fraction error 0.1000 floor=0.5772 excess=2.4290
+fraction error 0.2000 floor=0.5387 excess=1.3057
+fraction error 0.5078 floor=0.4470 excess=0.0000
+single series 7 0.6239..0.6724 7 above half
+omit one series 7 0.6377..0.6445 7 above half
+quarter error in both distances 0.6232
+symmetric distance error to allow half 1.5992
+fixed tree CV | H low/high | same-sites D low/high | independent-sites D low/high
+0 14.786 7.879 16.390 12.943 13.987 14.008
+0.1 15.040 7.779 16.950 12.709 14.654 13.722
+0.2 15.801 7.495 18.421 12.123 16.331 12.997
+0.3 16.903 7.097 20.497 11.323 18.674 12.091
+0.4 18.230 6.653 22.774 10.508 21.263 11.169
+0.5 19.670 6.198 25.116 9.731 23.793 10.305
