@@ -3651,6 +3651,16 @@
       "sha256": "5f2d136c196049d4cf15ff47b5eddd8c43a07a2afa68121401c54f04aa9d6c34"
     },
     {
+      "path": "fields/acute-response/SYMPTOMWEIGHTS.md",
+      "title": "How much improvement survives removing the order of visits?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s43018-026-01120-7"
+      ],
+      "sha256": "b3eb8ed09d6cbbf490f9261f8bd0b6489d9a253daea2daeab091a75cc25995b8"
+    },
+    {
       "path": "fields/acute-response/TBCRC.md",
       "title": "How much better did patients feel in TBCRC049?",
       "review": "open",

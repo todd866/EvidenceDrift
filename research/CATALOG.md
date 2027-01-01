@@ -313,6 +313,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What looks most closely related to coercion?](fields/acute-response/SWISS_PROJECTION.md)
 * [What did “better tolerated” mean in a switching pathway?](fields/acute-response/SWITCH_GUIDE.md)
 * [What did a better symptom score conceal in TBCRC049?](fields/acute-response/SYMPTOMDIMS.md)
+* [How much improvement survives removing the order of visits?](fields/acute-response/SYMPTOMWEIGHTS.md)
 * [How much better did patients feel in TBCRC049?](fields/acute-response/TBCRC.md)
 * [Did the best outcomes occur together in TBCRC049?](fields/acute-response/TBSTATE.md)
 * [One antidepressant trial, four R packages](fields/acute-response/TEACHING.md)
