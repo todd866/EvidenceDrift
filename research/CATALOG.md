@@ -399,6 +399,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did people choose larger shells at El Mnasra?](fields/ecology/SHELLSIZE.md)
 * [When everyone needs the same shore](fields/ecology/SHOALS.md)
 * [Could a craft reach several inland communities while all its shore sites went underwater?](fields/ecology/SHORECHAIN.md)
+* [Who gains most from a promise of shelter?](fields/ecology/SHOREHOSTS.md)
 * [Who gets remembered when a crew comes home?](fields/ecology/SKIPPERS.md)
 * [How wet was the inland alternative around 105,000 years ago?](fields/ecology/SPRINGS.md)
 * [How long did people stay at Blombos?](fields/ecology/STAYS.md)
