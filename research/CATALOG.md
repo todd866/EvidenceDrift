@@ -411,6 +411,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which bones would a swimmer benefit from losing?](fields/face/TRIM.md)
 * [Where do skull density and head shape point to the same part of the genome?](fields/face/VAULTJOIN.md)
 * [Which skull density and shape markers travel together?](fields/face/VAULTLD.md)
+* [How often do the forehead shape and skull density markers come apart?](fields/face/VAULTPHASE.md)
 * [Can an internal partition protect a lighter brow wall?](fields/face/WALLBRACE.md)
 * [How much bone could a supported brow wall spare?](fields/face/WALLBUDGET.md)
 * [Which sailors would survive a requirement for dates?](fields/face/WHALERS.md)
