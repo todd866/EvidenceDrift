@@ -480,6 +480,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does the spacing of genetic markers change the Ust’-Ishim clock?](fields/diversity/USTSITES.md)
 * [Can repeated contact explain both Ust’-Ishim measurements?](fields/diversity/USTSPAN.md)
 * [What could a later crossing bring to Sahul?](fields/diversity/VOYAGES.md)
+* [Did one coastal trip supply two inland sites in Jordan?](fields/diversity/WADIAGHAR.md)
 * [How much of the first voyage can present-day DNA recover?](fields/diversity/WALLACEA.md)
 * [How much of a food network can disappear from view?](fields/diversity/WHALEREACH.md)
 * [Who distributed the catch beyond the hunting crews?](fields/diversity/WHALESHARES.md)

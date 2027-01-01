@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted reanalysis of reported radiocarbon measurements from Tor Fawaz, southern Jordan. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Tor%20Fawaz). Refits between fragments and measurements on separate growth bands would help.
 
+[Could one coastal trip have supplied both Tor Fawaz and Wadi Aghar?](WADIAGHAR.md)
+
 **Scallop shell reached an inland rockshelter. A single collection remains plausible.** The three fragments have ages compatible with the broad interval assigned to early occupation. One repeat measurement changes whether their dates allow simultaneous shell formation. Even a difference of centuries between shell ages could arise if someone collected older material on a beach.
 
 That distinction matters for reconstructing exchange during the expansion into Eurasia. Repeated deliveries could sustain obligations between distant communities. A single object carried inland and broken into pieces could leave a similar count. [Genetic gradients](HUBNETWORK.md) also struggle to resolve a coastal connection. Here the evidence concerns actual material movement along a different part of the route.
