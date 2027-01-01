@@ -4995,7 +4995,7 @@
         "doi:10.1038/s41597-024-03031-7",
         "doi:10.7910/dvn/ffidcw"
       ],
-      "sha256": "cb75a7e43609563abec57969141f861478b85e78d75629eb007735f8665c0616"
+      "sha256": "21d4ef3b4f6dbb2c4848133764f1a892cb5e9eefac3042902f9c017aa6d41405"
     },
     {
       "path": "fields/diversity/HUBBASAL.md",
@@ -5461,6 +5461,16 @@
         "pmc:pmc7115999"
       ],
       "sha256": "e781772bec62ebca6d70700af0dbc84237463c31ab5665f80eaf350941a86386"
+    },
+    {
+      "path": "fields/diversity/OSTUNI.md",
+      "title": "Marine ornaments and inland ancestry at Ostuni",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.25921/fd45-gt74"
+      ],
+      "sha256": "947c049972ca82532c8b90fb82fc6870c5498a2074738742c3b4881cb49ac984"
     },
     {
       "path": "fields/diversity/PAIRED.md",
