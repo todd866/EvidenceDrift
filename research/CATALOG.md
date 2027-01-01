@@ -351,6 +351,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who could stop the fishing?](fields/ecology/RUNS.md)
 * [Did people stay on the South African coast all year?](fields/ecology/SEASONS.md)
 * [Who could still enter the forager sample?](fields/ecology/SELECTION.md)
+* [Who can return a favour?](fields/ecology/SHAREDCREDIT.md)
 * [Which part of a coastal community would we find?](fields/ecology/SHELFAREA.md)
 * [When everyone needs the same shore](fields/ecology/SHOALS.md)
 * [Could a craft reach several inland communities while all its shore sites went underwater?](fields/ecology/SHORECHAIN.md)

@@ -3717,6 +3717,16 @@
       "sha256": "eefedb95f6f230cb0223c614ebad3ed24fe4358782e679d263fcf00687b92a95"
     },
     {
+      "path": "fields/ecology/SHAREDCREDIT.md",
+      "title": "Who can return a favour?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1257/aer.99.3.979"
+      ],
+      "sha256": "d4e2fd2bd02ef428f4dc289f2df8d2f6ac048aaab00de4d2c243cf95bf6d27be"
+    },
+    {
       "path": "fields/ecology/SHELFAREA.md",
       "title": "Which part of a coastal community would we find?",
       "review": "open",
