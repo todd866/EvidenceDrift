@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted reanalysis of published allele-sharing statistics. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Bacho%20Kiro%20affinities). A repeat with recent Neanderthal segments masked and the same markers across contrasts would help distinguish histories.
 
+[How does ancestry change between occupations of Bacho Kiro?](NEANDSITES.md)
+
 [How close were the tools used to classify these genomes?](HUBTOOLS.md)
 
 [What happened when the long Oase Neanderthal regions were removed?](BACHOMASK.md)
