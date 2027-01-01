@@ -1,0 +1,28 @@
+sender names after exclusions, union 53 95
+places, matches, households total/matched, estimated using (tenths) total/matched, matched fraction
+61 19 13333 6323 12598 10970 0.87077
+13 13 2107 2107 8970 8970 1.0
+48 6 11226 4216 3628 2000 0.55127
+omit Bethel 1 60 18 11437 4427 11078 9450 0.85304
+omit Bethel 14 47 5 9330 2320 2108 480 0.2277
+comparing within regions after excluding Bethel
+0 4427 3755.429 251 819
+1 5040 4906.19 58 819
+2 9450 9228.667 13 819
+place matches for alternate Kalskag assignments
+Lower Kalskag 61 20 13333 6398 12598 10990 0.87236
+Upper Kalskag 61 20 13333 6383 12598 10980 0.87157
+matched shift in tenths, share, at least observed -5 0.85542 21
+matched shift in tenths, share, at least observed 5 0.88591 7
+remove largest matched places
+1 60 18 12379 5369 7728 6100 0.78934
+3 58 16 10297 3287 5348 3720 0.69559
+5 56 14 10045 3035 4148 2520 0.60752
+10 51 9 9552 2542 2558 930 0.36357
+same region counts: metric, observed sum, mean, at least observed, placements
+False 0 6323 4032.61 251 9009
+False 1 5120 4946.19 349 9009
+False 2 10970 9398.667 13 9009
+True 0 6323 4090.68 886 20700
+True 1 5120 4940.933 669 20700
+True 2 10970 9438.667 22 20700
