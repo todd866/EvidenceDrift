@@ -319,6 +319,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can we recognise a repeated way of threading shells?](fields/ecology/BEADJOINS.md)
 * [Did a shared style travel farther than the people who made it?](fields/ecology/BEADS.md)
 * [What disappeared when shell deposits thinned at Blombos?](fields/ecology/BLOMBOS.md)
+* [Who could see a boat master's generosity?](fields/ecology/BOATLEDGER.md)
 * [Did Neanderthals rely more on seafood as the shore moved?](fields/ecology/BRAVA.md)
 * [Could two fishing communities exchange partners and keep eating differently?](fields/ecology/BRITTANY.md)
 * [A shell beneath a later shore](fields/ecology/BURIEDSHORE.md)
