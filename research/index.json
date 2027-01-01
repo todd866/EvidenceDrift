@@ -4640,6 +4640,19 @@
       "sha256": "c96d8f0c33460cb685425f7c3359e5e5089adaef6a72856f52c34274452ea940"
     },
     {
+      "path": "fields/diversity/BACHOFLINT.md",
+      "title": "How far did the stone at Bacho Kiro travel?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0307435",
+        "doi:10.1371/journal.pone.0307435.t001",
+        "doi:10.1371/journal.pone.0307435.t004",
+        "doi:10.1371/journal.pone.0307435.t005"
+      ],
+      "sha256": "3fe040509add3abff496c62e529bb9c2687a244032f479e38654e5b1b8f49ec8"
+    },
+    {
       "path": "fields/diversity/BACHOMASK.md",
       "title": "Does recent Neanderthal ancestry explain the link between Oase and Bacho Kiro?",
       "review": "open",
@@ -5087,7 +5100,7 @@
         "doi:10.1038/s41586-021-03335-3",
         "pmc:pmc12184710"
       ],
-      "sha256": "8ae6b6a4952517cc9023c9806bd4ea34ac19230dcdc4e85a800efe6fdbeb290f"
+      "sha256": "a139c98fd0a175db5a8ca5850645a872fbe13a03c6cd235ffc7bdc948031d5c4"
     },
     {
       "path": "fields/diversity/NEANDSPAN.md",
