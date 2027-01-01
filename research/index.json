@@ -1496,6 +1496,17 @@
       "sha256": "2330789c7bd534328fbd8c3c18542f27bd869b72a600abdb76cc6a9cf51e652c"
     },
     {
+      "path": "fields/acute-response/LEAGUECHECK.md",
+      "title": "Does the comparison table support the claim about dance therapy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11266190",
+        "pmc:pmc12890675"
+      ],
+      "sha256": "e666ac1cc1073852e152c8bd70ed5126b1c7212344969d4a0e65ef3c3d62fcf5"
+    },
+    {
       "path": "fields/acute-response/LEBANON.md",
       "title": "Where the Lebanon trial correction stopped",
       "review": "open",
