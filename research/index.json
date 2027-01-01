@@ -145,6 +145,16 @@
       "sha256": "73876fda95fc0ec8223ad4ac1473b51fcd26df1cf00770176cd2e3143652953d"
     },
     {
+      "path": "fields/acute-response/ATWORCBASE.md",
+      "title": "Which baseline produced the savings attributed to antidepressant treatment?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s1092852919000853"
+      ],
+      "sha256": "e43ec824d91d9797ffdcdb090859305da3c03c38d138ca561cc2efe50c3b156a"
+    },
+    {
       "path": "fields/acute-response/B1_JOINT.md",
       "title": "One placebo arm changes how much the trials appear to disagree",
       "review": "open",
