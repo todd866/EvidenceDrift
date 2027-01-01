@@ -1,0 +1,18 @@
+relative to uplifted comparator, count per radius and per disc area
+14 2 1.061 2.652
+7 1 1.061 5.303
+9 1 1.364 6.818
+numerical input digest 4e4792446833caaac09605ef508e483c1d8168bbce1e8e7d0e039e3229df7163
+prose total, summed periods, single, settlement, single percent 1699 1702 1307 293 76.93
+table total, single, settlement, indeterminate 1706 1306 300 802
+all M N ratio minimum M-minus-N 683 122 5.598 -280
+settlement M N ratio minimum M-minus-N 160 6 26.667 22
+single M N ratio minimum M-minus-N 496 107 4.636 -275
+human bone M N ratio minimum M-minus-N 14 2 7.0 -17
+organics M N ratio minimum M-minus-N 72 10 7.2 4
+M and N settlement shares, gap points, odds ratio 23.426 4.918 18.508 5.915
+assignments 420
+M and N settlement shares, gap points, odds ratio 22.760 17.730 5.029 1.367
+M and N settlement shares, gap points, odds ratio 25.499 4.225 21.273 7.758
+extra N settlements or M other rows to reach parity separately 10 200
+extra N settlements to reach parity from named periods only 30
