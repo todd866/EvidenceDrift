@@ -3454,6 +3454,16 @@
       "sha256": "4fb67cd07758db60de3c74a2e02bdb85508fb5f21b9e9783eb72443a69b5868d"
     },
     {
+      "path": "fields/ecology/SHORECHAIN.md",
+      "title": "Could a craft reach several inland communities while all its shore sites went underwater?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.25921/fd45-gt74"
+      ],
+      "sha256": "925b3ffe52b4e0d12cb37f92e8a0c192eb7a700229cc18f6b840f8d19b782e0c"
+    },
+    {
       "path": "fields/ecology/SKIPPERS.md",
       "title": "Who gets remembered when a crew comes home?",
       "review": "open",
