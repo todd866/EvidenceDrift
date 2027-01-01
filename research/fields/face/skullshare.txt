@@ -1,0 +1,24 @@
+panel component leg arm arm_leg projection_leg projection_arm R2 gain_over_arm
+main genetic 0.44 0.58 0.78 -0.031665 0.6046987 0.3367926 0.0003926
+one SE grid min and max R2 and max gain 0.240242 0.630426 0.181526
+arm_leg minus skull_leg, upper SE, conservative normal lower endpoint 0.34 0.166 0.01464
+main residual 0.2 0.24 0.55 0.097491 0.1863799 0.0642294 0.0066294
+both_size genetic 0.46 0.58 0.8 -0.0111111 0.5888889 0.3364444 4.44e-05
+one SE grid min and max R2 and max gain 0.242089 0.619806 0.173582
+arm_leg minus skull_leg, upper SE, conservative normal lower endpoint 0.34 0.157 0.03228
+both_size residual 0.22 0.25 0.53 0.1216799 0.1855097 0.073147 0.010647
+main phenotypic 0.31 0.4 0.64 0.0914634 0.3414634 0.164939 0.004939
+threshold 0.05 order body excluding head, legs, arms, skull
+hits 31 28 26 26
+discordant 0 0 0 1
+rs9533090 T -0.1 -0.05 0.04 5.85E-03
+union four, skull with any limb, skull with both, skull alone among four 42 21 14 4
+threshold 0.00019 order body excluding head, legs, arms, skull
+hits 9 7 6 10
+discordant 0 0 0 0
+union four, skull with any limb, skull with both, skull alone among four 17 3 1 6
+threshold 0.0001893939393939394 order body excluding head, legs, arms, skull
+hits 9 7 6 10
+discordant 0 0 0 0
+union four, skull with any limb, skull with both, skull alone among four 17 3 1 6
+external allele and spine/neck signs T –0.11 –0.05

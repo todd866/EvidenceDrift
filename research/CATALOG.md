@@ -398,6 +398,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Would the same brow look different in another collection?](fields/face/SCORES.md)
 * [What would make protection against blows less valuable on a busy shore?](fields/face/SHORESTATUS.md)
 * [How much bone sits in front of the frontal sinus?](fields/face/SINUSWALL.md)
+* [How much can limb bone tell us about the skull?](fields/face/SKULLSHARE.md)
 * [What might political life leave in a jaw?](fields/face/SOCIETY.md)
 * [Where do blows land when nobody has to report an injury?](fields/face/SPARRING.md)
 * [What did the swimmers do on land?](fields/face/SWIMCHANGE.md)
