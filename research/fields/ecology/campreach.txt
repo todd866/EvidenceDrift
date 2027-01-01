@@ -1,0 +1,104 @@
+S3 pairs outside_pct weight outside_pct 477 62.05 17555 46.9
+feasible size distributions and capacities 57 22 34 44 50 51 52 53
+cut pairs largest camps_at_least connected_pairs_pct worst_largest_drop1 drop2
+1 477 53 7 100.0 49 45
+2 352 46 4 75.76 45 44
+4 279 46 4 75.76 45 44
+8 224 46 4 75.76 45 33
+16 174 46 4 75.76 23 22
+32 122 23 2 23.15 11 11
+64 82 12 1 11.39 11 9
+128 43 10 1 6.02 8 5
+256 19 4 1 1.38 4 3
+top 24 weight and all below 16 7064 1122
+cut surviving_pairs outside_lower outside_upper
+1 477 296 296
+2 352 171 296
+4 279 98 242
+8 224 43 189
+16 174 25 142
+32 122 19 96
+64 82 13 64
+128 43 3 36
+256 19 0 19
+cut conservative outside floor after worst two deletions using weight totals
+8 224 43 29 14
+16 174 25 22 3
+24 138 22 21 1
+28 130 21 20 1
+32 122 19 20 0
+64 82 13 19 0
+common weights 24 and 28 3 2
+mean_degree_cap cut actual_degree largest worst_drop_two
+4 39 4.0 12 11
+6 19 5.925 45 22
+8 9 7.962 46 33
+10 5 9.811 46 33
+12 3 11.321 46 44
+camps_at_least cut drop1 drop2
+2 34 18 12
+3 29 12 4
+4 21 12 1
+5 1 0 0
+6 1 0 0
+7 1 0 0
+cut minimum and maximum largest after dropping two, median and count below two-camp guarantee
+1 45 51 51 0 1378
+2 44 46 44 0 1378
+4 44 46 44 0 1378
+8 33 46 44 0 1378
+16 22 46 44 23 1378
+32 11 23 22 943 1378
+64 9 12 12 1378 1378
+128 5 10 10 1378 1378
+256 3 4 4 1378 1378
+S4 pairs outside_pct weight outside_pct 458 43.89 15224 31.43
+feasible size distributions and capacities 1 23 33 37
+cut pairs largest camps_at_least connected_pairs_pct worst_largest_drop1 drop2
+1 458 37 3 100.0 36 35
+2 420 37 3 100.0 36 35
+4 394 37 3 100.0 36 32
+8 377 36 3 94.59 34 30
+16 370 35 3 89.34 31 29
+32 117 27 2 54.05 25 20
+64 34 8 1 9.91 7 5
+128 16 4 1 2.7 3 3
+256 3 2 1 0.45 2 2
+top 24 weight and all below 16 4307 265
+cut surviving_pairs outside_lower outside_upper
+1 458 201 201
+2 420 163 201
+4 394 137 201
+8 377 120 193
+16 370 113 189
+32 117 0 93
+64 34 0 22
+128 16 0 11
+256 3 0 3
+cut conservative outside floor after worst two deletions using weight totals
+8 377 120 56 64
+16 370 113 56 57
+24 339 82 53 29
+28 218 3 45 0
+32 117 0 27 0
+64 34 0 11 0
+common weights 24 and 28 59 56
+mean_degree_cap cut actual_degree largest worst_drop_two
+4 37 3.838 23 14
+6 33 5.622 27 20
+8 30 7.243 28 24
+10 29 8.757 35 25
+12 28 11.784 35 28
+camps_at_least cut drop1 drop2
+2 36 32 30
+3 29 8 3
+cut minimum and maximum largest after dropping two, median and count below two-camp guarantee
+1 35 35 35 0 666
+2 35 35 35 0 666
+4 32 35 35 0 666
+8 30 35 34 0 666
+16 29 35 33 0 666
+32 20 27 25 2 666
+64 5 8 8 666 666
+128 3 4 4 666 666
+256 2 2 2 666 666
