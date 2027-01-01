@@ -138,6 +138,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the same depression results favour either treatment in older people?](fields/acute-response/LUNG_SEVEN.md)
 * [Who recovered when the work question did not apply?](fields/acute-response/LUR_JOINT.md)
 * [How much of the Mayuge treatment gap changed with the interview?](fields/acute-response/MAYUGE.md)
+* [Who changed their assessment between weeks four and six?](fields/acute-response/MEDRETURN.md)
 * [What did the combination arm actually add?](fields/acute-response/MED_CONTRAST.md)
 * [Which patients determine the drug ranking?](fields/acute-response/METHODS.md)
 * [Who counted as treated in MIND-IT?](fields/acute-response/MIND_CARE.md)
