@@ -4283,6 +4283,17 @@
       "sha256": "925b3ffe52b4e0d12cb37f92e8a0c192eb7a700229cc18f6b840f8d19b782e0c"
     },
     {
+      "path": "fields/ecology/SHORECHOICE.md",
+      "title": "How much cooperation would the shore require?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820"
+      ],
+      "sha256": "4145d2ab6f451ac53dac93698c77238fe1c6efcaf4acb7e9a96034f528321b2a"
+    },
+    {
       "path": "fields/ecology/SHOREHOSTS.md",
       "title": "Who gains most from a promise of shelter?",
       "review": "open",
