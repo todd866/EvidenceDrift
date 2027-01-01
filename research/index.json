@@ -2545,6 +2545,18 @@
       "sha256": "9f43d5aa563e4b0d9a99e867b40aa5bf152daca570142b2015bcb0b8c1fa275e"
     },
     {
+      "path": "fields/acute-response/SMDUNITS.md",
+      "title": "The numbers match. What does 0.24 measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10358040",
+        "pmc:pmc10594594",
+        "pmc:pmc5846185"
+      ],
+      "sha256": "fa5c752fbe55810e6463b5b691420c1dd655455f7633751bbae01547d6bf721e"
+    },
+    {
       "path": "fields/acute-response/SMIT.md",
       "title": "Does the evidence support improved functioning in serious mental illness?",
       "review": "open",
