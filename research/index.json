@@ -3977,6 +3977,17 @@
       "sha256": "98f5ea3c3ac63ce261657e813f07ed38a4805e858213f1fe2faa0b85b19f1b63"
     },
     {
+      "path": "fields/diversity/RANISCLOCK.md",
+      "title": "Could most Neanderthal contact have happened before a Gulf departure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11839475",
+        "pmc:pmc8557420"
+      ],
+      "sha256": "d465c97ed34ef81631bc301035aa3fec45a2b45992abfd1e1a716c2249572715"
+    },
+    {
       "path": "fields/diversity/README.md",
       "title": "Can contemporary variation locate a Pleistocene population source?",
       "review": "open",
