@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted sensitivity analysis of [Samuni and colleagues](https://www.nature.com/articles/s42003-018-0142-3). [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Watching%20food%20requests). Observations of who could see each handoff would help most.
 
+[A bonobo experiment](BONCHOICE.md) asks whom a witness approaches after seeing a transfer interrupted.
+
 A chimpanzee arrives after a hunt and sees another animal asking for meat. If the witness wants to know who helped hunt, the most informative part of the encounter may come at the end. Walking away early can change what an empty hand means.
 
 In Taï Forest, 97% of hunters who begged received meat, compared with 70% of bystanders who begged. Given a **known unsuccessful request**, the odds that the requester was a bystander rather than a hunter multiply by 0.30/0.03 = 10. A witness who sees half the successful transfers gets a multiplier of only **1.26** when it sees no handoff.

@@ -4100,6 +4100,17 @@
       "sha256": "d6418125831eff47989a62974c3cd92da434f3e0137d4742490fcfc490118e76"
     },
     {
+      "path": "fields/ecology/BONCHOICE.md",
+      "title": "Did bonobos move toward the person who seized the toy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.cub.2017.11.061",
+        "pmid:39600132"
+      ],
+      "sha256": "c8295e8250ac16ac2a31ef43325491ff445f5e87cb67bdefaf1f71500714ed86"
+    },
+    {
       "path": "fields/ecology/BRAVA.md",
       "title": "Did Neanderthals rely more on seafood as the shore moved?",
       "review": "open",
@@ -4956,7 +4967,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "2b4fffd0e8740e486fa3581b7a7b03b51600be17c6d7521a19e032b89be29154"
+      "sha256": "595f28f59b5dbdfdbf6dde5c3d8f1bd75aa7ce4c8dbe3fcd59401df55dcd5319"
     },
     {
       "path": "fields/ecology/MNASRA.md",
