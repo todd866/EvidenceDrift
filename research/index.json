@@ -2692,6 +2692,20 @@
       "sha256": "d1c01f0b4188718aa3f07968d7129478c12edfe13335b60defdab9a8a4ec0c1d"
     },
     {
+      "path": "fields/acute-response/NEOSPHERE.md",
+      "title": "Which treatment was the control in NeoSphere?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00545688",
+        "pmc:pmc8138752",
+        "pmid:27179402",
+        "pmid:32101663",
+        "pmid:37022687"
+      ],
+      "sha256": "d6c0e1fd8db5753cab9a1d324f6f9d7cf6e2ff1fd3ec3468a239b3185a02a3c1"
+    },
+    {
       "path": "fields/acute-response/NEOTRACE.md",
       "title": "Does making more tumours disappear predict how much longer patients live?",
       "review": "open",
