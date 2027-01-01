@@ -151,6 +151,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which antidepressant looked better when the outcome changed?](fields/acute-response/HMCR.md)
 * [One hundred missing from a denominator changed a Cochrane result](fields/acute-response/HMCR100.md)
 * [Which patients helped choose the cancer model?](fields/acute-response/HOLDSCREEN.md)
+* [Can the myeloma survival curves have the medians printed beside them?](fields/acute-response/HUSCURVE.md)
 * [What counted as remission in the Pakistan depression trial?](fields/acute-response/HUS_VERSIONS.md)
 * [What counts as a successful return to work?](fields/acute-response/IBBIS.md)
 * [Why a random marker can give p below 0.001 in a breast cancer survival plot](fields/acute-response/ICAMSPLIT.md)

@@ -1755,6 +1755,18 @@
       "sha256": "e786167f3ecce81c76d060847b75b2be10113a4906b79766456ab33875f60b98"
     },
     {
+      "path": "fields/acute-response/HUSCURVE.md",
+      "title": "Can the myeloma survival curves have the medians printed beside them?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s00277-011-1276-2",
+        "pmc:pmc3168480",
+        "pmc:pmc6301687"
+      ],
+      "sha256": "00f55dfa3e7539bef6a016e2cc78440ffe40d1ec3e68826ac708c6170feb65e4"
+    },
+    {
       "path": "fields/acute-response/HUS_VERSIONS.md",
       "title": "What counted as remission in the Pakistan depression trial?",
       "review": "open",
