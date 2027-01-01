@@ -112,6 +112,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What was added when patients were offered peer support?](fields/acute-response/PEER_VERSIONS.md)
 * [Did the peer programme prevent hospital admissions?](fields/acute-response/PEER_WARD.md)
 * [Did antidepressant decision support prevent stopping or switching?](fields/acute-response/PETRUSHKA.md)
+* [Can a depression trial tell us which half did better?](fields/acute-response/PHQ_HALF.md)
 * [What doubled in the discharge trial used by NICE?](fields/acute-response/PILOT_MEANS.md)
 * [When does counting unpaid care change the funding decision?](fields/acute-response/POMET.md)
 * [What did PoNDER save?](fields/acute-response/PONDER_COST.md)

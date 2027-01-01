@@ -1249,6 +1249,17 @@
       "sha256": "a36c4673f76e2b5c1c39331722c512bbca74e6aa2656948ea4c268cda3e07f37"
     },
     {
+      "path": "fields/acute-response/PHQ_HALF.md",
+      "title": "Can a depression trial tell us which half did better?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1046/j.1525-1497.2001.016009606.x",
+        "doi:10.5281/zenodo.7254845"
+      ],
+      "sha256": "a919471cee152c9e16374e54973667c74fe2a787fcfa091d0f7af4bd4cf7f0ff"
+    },
+    {
       "path": "fields/acute-response/PILOT_MEANS.md",
       "title": "What doubled in the discharge trial used by NICE?",
       "review": "open",
