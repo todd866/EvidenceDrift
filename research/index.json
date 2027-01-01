@@ -4998,7 +4998,17 @@
         "pmc:pmc12885488",
         "pmc:pmc8557420"
       ],
-      "sha256": "3eb7db3d7dc9aa835e411a54882c9ac2673fde65698b74a0b9f5affde88778a1"
+      "sha256": "2cd8c6814334598a4a6e9b3381d1b8401610139bd0e360e9cbdd7d4377753fcb"
+    },
+    {
+      "path": "fields/diversity/NEANDWINDOW.md",
+      "title": "Can a Neanderthal who lived during the proposed contact period resolve its duration?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2534576123"
+      ],
+      "sha256": "fcb303ec1ad7e948cbfad381378fb94c9e078b8f23d10e303a57b31fb985bc7e"
     },
     {
       "path": "fields/diversity/NEGEV.md",
