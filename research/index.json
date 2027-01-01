@@ -6149,7 +6149,7 @@
         "doi:10.1111/brv.12112",
         "doi:10.3389/fbioe.2022.831595"
       ],
-      "sha256": "62c8141ef2ebdf3ed5dc652d23f5facd513e4ced9f058b7dd11c34c4888f356f"
+      "sha256": "41661b66ee2b1e3c630689f465278a17f52d3a609c6dd4815f11b76ac20ae72b"
     },
     {
       "path": "fields/face/BROWSECOND.md",
@@ -6194,6 +6194,16 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "6518b10757b796b959d4cdf770a0fb099320df6a7b033e497d988f249a0dc74d"
+    },
+    {
+      "path": "fields/face/BROWWIDE.md",
+      "title": "Does the rest of the skull change what the brow does?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/brv.12112"
+      ],
+      "sha256": "3e4fe796ed16bc8444863205eac68c1e5496350327864d3ac3546b3e79ac86d1"
     },
     {
       "path": "fields/face/CALTRAUMA.md",
