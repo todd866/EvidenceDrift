@@ -795,6 +795,20 @@
       "sha256": "2cdecede80cea88d9f62f97b572384b64499e95682aea968dd9032f68715c9d1"
     },
     {
+      "path": "fields/acute-response/ESCCHAIN.md",
+      "title": "Two odds ratios reappear as risk ratios across three antidepressant reviews",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.65801/pcp.3553",
+        "pmc:pmc10675869",
+        "pmc:pmc13720856",
+        "pmc:pmc4164382",
+        "pmid:38001423"
+      ],
+      "sha256": "c0f53b2c70ce9229141bd320df922ecd92e817aff9633e769834000e853defc4"
+    },
+    {
       "path": "fields/acute-response/EXIT_MIX.md",
       "title": "How often does better retention coexist with more side-effect withdrawals?",
       "review": "open",
