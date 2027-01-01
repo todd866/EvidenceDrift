@@ -1,0 +1,25 @@
+boat gap 206 degree contrast floor 15177.4168 ceiling 0.933783
+2 0.0 mutual, gap cap, contrast cap 0.8999 271.4446 144752.7691
+4 0.0 mutual, gap cap, contrast cap 0.991 20.842 11722.0083
+6 0.5 mutual, gap cap, contrast cap 0.8003 382.0118 226139.3187
+6 0.8 mutual, gap cap, contrast cap 0.6057 754.0833 446394.2659
+coupling 0 base 2490 variation 2180
+slack 0 remaining 563 mutual range 0.86457 0.92154 best 563 0 0 0
+slack 25 remaining 720 mutual range 0.86457 0.92997 best 716 4 0 0
+slack 50 remaining 897 mutual range 0.86457 0.93872 best 871 26 0 0
+slack 100 remaining 1321 mutual range 0.86457 0.95687 best 1157 138 26 0
+coupling 0.5 base 6725 variation 6576
+slack 0 remaining 4859 mutual range 0.77541 0.91631 best 1741 1640 550 928
+slack 25 remaining 5095 mutual range 0.77541 0.92511 best 1741 1640 674 1040
+slack 50 remaining 5333 mutual range 0.77541 0.93396 best 1741 1640 799 1153
+slack 100 remaining 5821 mutual range 0.77541 0.95432 best 1741 1640 1063 1377
+coupling 0.8 base 6797 variation 6778
+slack 0 remaining 6341 mutual range 0.52493 0.91339 best 1741 1640 1280 1680
+slack 25 remaining 6428 mutual range 0.52493 0.92072 best 1741 1640 1367 1680
+slack 50 remaining 6507 mutual range 0.52493 0.93169 best 1741 1640 1446 1680
+slack 100 remaining 6638 mutual range 0.52493 0.95336 best 1741 1640 1577 1680
+coupling 1 base 6803 variation 6792
+slack 0 remaining 6545 mutual range 0.316 0.91243 best 1741 1640 1484 1680
+slack 25 remaining 6595 mutual range 0.316 0.9208 best 1741 1640 1534 1680
+slack 50 remaining 6640 mutual range 0.316 0.9318 best 1741 1640 1579 1680
+slack 100 remaining 6716 mutual range 0.316 0.95222 best 1741 1640 1655 1680

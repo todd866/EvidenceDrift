@@ -3694,6 +3694,17 @@
       "sha256": "1727937109e33c22c4b6d7748b5d42db57e93a1082c05512753e58c04b1f9ab1"
     },
     {
+      "path": "fields/ecology/BOATBALANCE.md",
+      "title": "How much reciprocal sharing leaves room for boat masters?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3014574",
+        "pmc:pmc3398706"
+      ],
+      "sha256": "1decc3b66f4d1a524eec3075581b6e9b3e412a05f93bfcd141eb0472e4f04b17"
+    },
+    {
       "path": "fields/ecology/BOATLEDGER.md",
       "title": "Who could see a boat master's generosity?",
       "review": "open",
@@ -3722,7 +3733,7 @@
       "sources": [
         "pmc:pmc3014574"
       ],
-      "sha256": "2c747f0c472f2608da6b9c126a969bbb8e6d3d149c8397585a7f8ab9b05ece89"
+      "sha256": "d6418125831eff47989a62974c3cd92da434f3e0137d4742490fcfc490118e76"
     },
     {
       "path": "fields/ecology/BRAVA.md",

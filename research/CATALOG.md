@@ -338,6 +338,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can we recognise a repeated way of threading shells?](fields/ecology/BEADJOINS.md)
 * [Did a shared style travel farther than the people who made it?](fields/ecology/BEADS.md)
 * [What disappeared when shell deposits thinned at Blombos?](fields/ecology/BLOMBOS.md)
+* [How much reciprocal sharing leaves room for boat masters?](fields/ecology/BOATBALANCE.md)
 * [Who could see a boat master's generosity?](fields/ecology/BOATLEDGER.md)
 * [How much sharing crossed the boat master's circle without a return tie?](fields/ecology/BOATMUTUAL.md)
 * [Did food travel both ways, or did people remember both directions together?](fields/ecology/BOATRECALL.md)
