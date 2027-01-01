@@ -675,6 +675,17 @@
       "sha256": "4ae9cad56d7ca35f9ddc87f7a19b72bed7029f9daf2273987241bbd13facbb28"
     },
     {
+      "path": "fields/acute-response/EQUAL_ARMS.md",
+      "title": "When do identical counts warrant an audit?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmc:pmc11299154"
+      ],
+      "sha256": "af36d86ece9efbd2fb889ed424d62a1a7a8ea6b0208c9e181ff64c370f7046bf"
+    },
+    {
       "path": "fields/acute-response/EXIT_MIX.md",
       "title": "How often does better retention coexist with more side-effect withdrawals?",
       "review": "open",

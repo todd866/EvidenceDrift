@@ -62,6 +62,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Was the first return to hospital compulsory?](fields/acute-response/ENRICH_ORDER.md)
 * [Did the questionnaire and interview show different treatment effects?](fields/acute-response/EP_SCALE.md)
 * [Does the same depression questionnaire mean the same thing in both trial arms?](fields/acute-response/EP_TRANSFER.md)
+* [When do identical counts warrant an audit?](fields/acute-response/EQUAL_ARMS.md)
 * [How often does better retention coexist with more side-effect withdrawals?](fields/acute-response/EXIT_MIX.md)
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
 * [Can a six-point difference hide disagreement about a quarter of patients?](fields/acute-response/FIXED.md)
