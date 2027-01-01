@@ -5190,7 +5190,7 @@
         "pmc:pmc3769933",
         "pmc:pmc4289685"
       ],
-      "sha256": "7f71e9a033d4aa7c46cbc71d9863241f418a497d09242efe5d236d0a9495947e"
+      "sha256": "9ac9fd95e21d2ec6b8e725894a2b484f46a30c76feff18603ba41e4bc5686977"
     },
     {
       "path": "fields/diversity/COBRAAFIT.md",
@@ -5534,6 +5534,17 @@
         "doi:10.1371/journal.pone.0256761.s005"
       ],
       "sha256": "25773ab4a2bcd03858b8d3fc4e682b0f0da4f234ede315ca9ce9e9bd9537a3a3"
+    },
+    {
+      "path": "fields/diversity/LABELSHIFT.md",
+      "title": "What does 92% agreement tell us about a single variant or a health outcome?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10383154",
+        "pmc:pmc11291859"
+      ],
+      "sha256": "c5f79a4786e35cfec0a233aa9a90b40cb315638178de7f0f00cf8d19acab657a"
     },
     {
       "path": "fields/diversity/LANDFALL.md",
