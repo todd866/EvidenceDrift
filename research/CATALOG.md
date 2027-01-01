@@ -135,6 +135,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can a six-point difference hide disagreement about a quarter of patients?](fields/acute-response/FIXED.md)
 * [What did the seven randomised patients tell us about fluoxetine?](fields/acute-response/FLIRT.md)
 * [A retracted trial in four NICE depression plots](fields/acute-response/FLUOTRACE.md)
+* [How did a combined gastric cancer test become two top-ranked biomarkers?](fields/acute-response/GASREPEAT.md)
 * [How many different breast cancer signals do 199 replicated gene sets represent?](fields/acute-response/GENEGEOMETRY.md)
 * [How surprising are 47 reversed breast cancer signatures?](fields/acute-response/GENETAIL.md)
 * [Do replicated gene signatures agree about the same patient?](fields/acute-response/GENEVOTES.md)

@@ -1522,6 +1522,19 @@
       "sha256": "d61d2a7d9b44792af0833d5e2e69dd32ee4c2a0f3a922915fa468cd0270dafdb"
     },
     {
+      "path": "fields/acute-response/GASREPEAT.md",
+      "title": "How did a combined gastric cancer test become two top-ranked biomarkers?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc13097200",
+        "pmc:pmc7359391",
+        "pmc:pmc7412919",
+        "pmid:29098316"
+      ],
+      "sha256": "619a07a38579cf99151e9dc3bc3110deef178f1602b78d30b5f2ba9fc3b8893e"
+    },
+    {
       "path": "fields/acute-response/GENEGEOMETRY.md",
       "title": "How many different breast cancer signals do 199 replicated gene sets represent?",
       "review": "open",
