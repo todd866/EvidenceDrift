@@ -3586,6 +3586,16 @@
       "sha256": "784d56172b4c44c4a3ec4077f69a9c5ee88dd6d2e1116e5c17d4e57d3cc4cf39"
     },
     {
+      "path": "fields/face/DIVERHIP.md",
+      "title": "Did Jeju divers have lighter bones at the hip?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:16626996"
+      ],
+      "sha256": "92d01ae2a8efb1790424b9072b5ef152914fbda4d9b181087e4643c38bb78651"
+    },
+    {
       "path": "fields/face/ESTEEM.md",
       "title": "Who has to fight when a community gets more powerful?",
       "review": "open",
@@ -3958,7 +3968,7 @@
         "pmid:1746069",
         "pmid:8781846"
       ],
-      "sha256": "52515fe1e48c68877445b805d29ef3ee53c1fc8ec1c5f817dc64bbe312402581"
+      "sha256": "ff9995134b73c9db1fcfefee7f78d6166b072d9e18dca2df28b7d02bda576876"
     },
     {
       "path": "fields/face/WHALERS.md",
