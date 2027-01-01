@@ -224,6 +224,17 @@
       "sha256": "274c04a5ce347caf16c7c9c0747c3656f08c8e5401d07482055627073c1dc54c"
     },
     {
+      "path": "fields/acute-response/BOULDERJOINT.md",
+      "title": "When response rates stay steady, do the same people stay better?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/bjc.12347",
+        "doi:10.5281/zenodo.5645184"
+      ],
+      "sha256": "5bfb44b86aa98799ebcd22e794b8d7e19781f016e20b8bb0c305b82f1447a472"
+    },
+    {
       "path": "fields/acute-response/BREX_COST.md",
       "title": "Whose costs fell?",
       "review": "open",
