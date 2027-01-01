@@ -6,6 +6,8 @@ Imagine two island communities where a tenth of women dive. In one, recruits com
 
 **Who learned to dive matters for interpreting a genetic signal shared across an island.** The [Jeju study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12129667/) reports evidence of selection and an association between rs66930627 and maximum diastolic pressure during a simulated dive. The researchers propose that diving during pregnancy could have favoured the C allele. They did not measure a reproductive advantage from carrying it. I asked how large that advantage would need to be if diving alone explained the fitted recent change.
 
+[Historical age counts](COHORTS.md) show how quickly the workforce changed. On Jeju, the number of divers under 50 fell from 12,190 in 1970 to 58 in 2016. Neither count tells us how many women dived during pregnancy.
+
 ## Specialists in generalism
 
 [Singh and Glowacki](https://doi.org/10.1016/j.evolhumbehav.2022.07.003) propose diverse histories of social organisation among Late Pleistocene foragers. [Roberts and Stewart](https://doi.org/10.1038/s41562-018-0394-4) ask how humans occupied such a range of environments while specialising locally. Here is a further possibility at the household scale. A community can draw on the skills of divers, boat builders and inland hunters while few individuals master all three. Rights to a reef might stay in particular families for generations while marriage connects those families to the rest of the population. A change in access could redistribute skills much faster than it changes ancestry.
