@@ -447,6 +447,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who makes a community a generalist?](fields/ecology/HUNTWIDTH.md)
 * [What could a coastal camp do that an inland camp could not?](fields/ecology/INLAND.md)
 * [Did marine fish reach inland Timor alongside the people whose teeth were tested?](fields/ecology/INLANDFISH.md)
+* [How often did the shore reach an inland shelter?](fields/ecology/INLANDLIMPETS.md)
 * [Who keeps a coastal skill alive after the last visit?](fields/ecology/INLANDRELAY.md)
 * [Did the walking route disappear before the sea reached the springs?](fields/ecology/ISLANDCUT.md)
 * [Was the Jaco channel open when the first fish accumulated at Asitau Kuru?](fields/ecology/JACO.md)
