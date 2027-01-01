@@ -33,6 +33,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did the control group actually receive?](fields/acute-response/CHOICE_AUDIT.md)
 * [How much of the depression benefit of health coaching survives a check of the trial rows?](fields/acute-response/COACHING.md)
 * [How much of the twelve-month depression result was measured at nine months?](fields/acute-response/COACHING_TIME.md)
+* [What did adding depression treatment to cardiac screening buy?](fields/acute-response/CODIACS.md)
 * [Did detained patients report coercion eight times as often?](fields/acute-response/COERCION_ODDS.md)
 * [How many patients reported coercion and relief together?](fields/acute-response/COERCION_OVERLAP.md)
 * [Can two measures of coercion agree across countries and classify different patients?](fields/acute-response/COERCION_PAIRS.md)
