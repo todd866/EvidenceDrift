@@ -358,6 +358,16 @@
       "sha256": "19911cb4832f07b0bda5edaf98e2f4b372ce375ca78349af6809ba604713c469"
     },
     {
+      "path": "fields/acute-response/BITREPLAY.md",
+      "title": "Can the other patients in a batch change a breast cancer recommendation?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc9235492"
+      ],
+      "sha256": "b10444c3efec60ea9d973982e08f790ce5d9ed86551f21a529e775596625d8b1"
+    },
+    {
       "path": "fields/acute-response/BOULDERCHOICE.md",
       "title": "Did the better forecast pick the better therapy?",
       "review": "open",
