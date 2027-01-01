@@ -437,6 +437,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could a single episode of Neanderthal contact look prolonged?](fields/diversity/MAPCLOCK.md)
 * [How many maternal lines would a late crossing to Sahul have to carry?](fields/diversity/MOTHERSAHUL.md)
 * [Where did the fishing families go when fewer mounds were built?](fields/diversity/MOUNDCOUNTS.md)
+* [How precisely can we date early gene flow into Neanderthals?](fields/diversity/NEANDRETURN.md)
 * [Did the later Boker Tachtit tools come early enough to reach Bulgaria?](fields/diversity/NEGEV.md)
 * [Can later movement reverse the genetic signal of an exit route?](fields/diversity/NILEFLOW.md)
 * [Can ancient East African herders tell us which side of Sinai?](fields/diversity/NILEHERD.md)

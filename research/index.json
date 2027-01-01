@@ -4966,6 +4966,18 @@
       "sha256": "3e055c492b6bc412bf5ff7ccdb3ca7f601faa1f03dddb5883ab58a2c0b8031e5"
     },
     {
+      "path": "fields/diversity/NEANDRETURN.md",
+      "title": "How precisely can we date early gene flow into Neanderthals?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1126/science.adi1768",
+        "pmc:pmc12885488",
+        "pmid:29371468"
+      ],
+      "sha256": "db2b2820918c594aae65135efc8f38128f2f98131f0dc646e4727b366948cf9d"
+    },
+    {
       "path": "fields/diversity/NEGEV.md",
       "title": "Did the later Boker Tachtit tools come early enough to reach Bulgaria?",
       "review": "open",
@@ -5046,7 +5058,7 @@
         "doi:10.1086/657397",
         "pmc:pmc7115999"
       ],
-      "sha256": "81e344431933117a36692200a706a1b0fad2daf998c1e77f9cca857cb774943d"
+      "sha256": "d71a114318d15c044d4bc929267ea3536d03f6f431196ea8567d2b14d2a495ed"
     },
     {
       "path": "fields/diversity/PAIRED.md",

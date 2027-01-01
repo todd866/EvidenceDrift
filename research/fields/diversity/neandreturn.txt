@@ -1,0 +1,19 @@
+ka, percent, BF>1, BF>=5, correct time, correct fraction (percentages), joint min max, joint with BF>=5 min max (counts of 300)
+60 0.25 100 100 87 86 217 259 216 259
+60 0.5 100 100 99 65 190 196 189 196
+80 0.25 100 97 69 86 163 208 153 208
+80 0.5 100 100 87 59 136 178 135 178
+100 0.25 99 66 51 75 78 154 0 154
+100 0.5 100 99 68 48 46 145 42 145
+120 0.25 86 14 35 59 21 106 0 43
+120 0.5 100 72 45 34 0 103 0 103
+140 0.25 74 3 48 55 84 145 0 10
+140 0.5 96 27 60 46 27 139 0 82
+when no threshold-5 false positives in 5000 independent trials, 95% upper limit 0.000599
+shared high-scoring settings [(100, 0.25), (100, 0.5), (120, 0.5), (120, 0.75), (140, 0.75)]
+Vindija peak (100, 0.5) 123 sum 625 peak share among listed 0.1968
+equal grid mean ratio lower and upper limit treating displayed ratios as exact 15.625 29.625
+compatible positive null counts at 300 per model if ratios rounded to nearest integer [1, 2]
+Chagyrskaya peak (120, 0.5) 67 sum 202 peak share among listed 0.3317
+equal grid mean ratio lower and upper limit treating displayed ratios as exact 5.05 22.55
+compatible positive null counts at 300 per model if ratios rounded to nearest integer [1, 2, 3, 4]
