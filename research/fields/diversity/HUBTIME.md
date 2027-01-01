@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted study of age, geography and later movements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Hub%20timing).
 
+[Which hub predicts a missing region?](HUBBLIND.md)
+
 [What did Gulf communities make locally during this interval?](BAHRA.md)
 
 **The clearest Gulf advantage comes from groups dating to 5,000–10,000 years ago.** Among the eleven older groups the Levant reference leads, weakly. Neither observation dates the origin of the gradient. Even the oldest group mean falls nearly ten millennia short of the proposed 70,000–45,000-year hub.
