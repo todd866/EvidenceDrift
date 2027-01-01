@@ -244,6 +244,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Whose functioning is available to compare with symptoms?](fields/acute-response/SDS_REGISTRY.md)
 * [What did the seven inconclusive disability results rule out?](fields/acute-response/SDS_WIDTH.md)
 * [Why do four depression effects shrink by roughly the square root of group size?](fields/acute-response/SD_PATH.md)
+* [Did the review find greater antidepressant benefit in more severe postpartum depression?](fields/acute-response/SEVERITYCLAIM.md)
 * [How much of a depression trial fits its severity label?](fields/acute-response/SEVERITYSHAPE.md)
 * [Does reducing suicidal thoughts mean reducing suicidal behaviour?](fields/acute-response/SEVERITY_BANDS.md)
 * [How surprising is the 57-point severity split after looking across outcomes?](fields/acute-response/SEVSEARCH.md)
