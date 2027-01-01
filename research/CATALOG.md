@@ -359,6 +359,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could a Southwest Asian hub have shaped the Out of Africa signal?](fields/diversity/OOAHUB.md)
 * [How much of an old coastal contrast must survive recent mixing?](fields/diversity/PAIRED.md)
 * [Does a second settlement still help when crossings cost lives?](fields/diversity/PASSAGE.md)
+* [Can the released ancestry decoder find an archaic affinity without two modern stems?](fields/diversity/PATHCONTROL.md)
 * [Could a network of landings survive the loss of a settlement?](fields/diversity/PERSISTENCE.md)
 * [Did two Borneo maritime communities form 250 years apart?](fields/diversity/PORTDATES.md)
 * [Which travellers came back?](fields/diversity/PULSEROLES.md)
