@@ -4228,6 +4228,17 @@
       "sha256": "5ffddd1fdf75b01e2fb55b90c8c4beda41a775a73ea1a8f9aa82ea232cc86c08"
     },
     {
+      "path": "fields/ecology/MACAQUEPAIRS.md",
+      "title": "Can the same partner groom you and threaten you?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.7717/peerj.4271/supp-21",
+        "pmc:pmc5775753"
+      ],
+      "sha256": "534b92af34a4421da82bd8a4490b010819454ed6f3ec1c3a68567d9b3cda5227"
+    },
+    {
       "path": "fields/ecology/MARAS.md",
       "title": "How old is the cord at Abri du Maras?",
       "review": "open",
