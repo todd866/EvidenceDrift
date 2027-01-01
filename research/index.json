@@ -3655,6 +3655,16 @@
       "sha256": "de522d9871a84806216b045d138cd515326c063723c32c25f80e8a57d8122200"
     },
     {
+      "path": "fields/ecology/CREWCALENDAR.md",
+      "title": "Did sharing precede a place on the crew?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3294417"
+      ],
+      "sha256": "8e3222d48338453bb09a1ebf27be2c76300824bd4ae77065c4449dd409ad21fc"
+    },
+    {
       "path": "fields/ecology/CREWS.md",
       "title": "Who could put twenty boats to sea?",
       "review": "open",
