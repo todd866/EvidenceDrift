@@ -2874,6 +2874,16 @@
       "sha256": "905661c38889560189f7dcda3ef7e44dc540d2c813dae8ea3b0800c04a1d6071"
     },
     {
+      "path": "fields/ecology/HOSTDAYS.md",
+      "title": "Who can afford to wait for the wind to turn?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6579762"
+      ],
+      "sha256": "6dfbd156298bb6bcb54db5f7ef0f856b1d46dff998bcb090804634b4b1dec67d"
+    },
+    {
       "path": "fields/ecology/HOSTS.md",
       "title": "Could you inherit a place to go?",
       "review": "open",
