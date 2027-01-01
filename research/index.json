@@ -3984,6 +3984,16 @@
       "sha256": "3a3862ec916bcdf7478f798ed21d0f8ff4c494cd2b99211b2cabeb4e10c202c0"
     },
     {
+      "path": "fields/diversity/HUBBASAL.md",
+      "title": "Can one missing ancestral population reconcile two genetic maps?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10963722"
+      ],
+      "sha256": "ac10020743733161cd606c58dae35005f8895764f33c85870446613b385a754a"
+    },
+    {
       "path": "fields/diversity/HUBPOWER.md",
       "title": "Could we tell Hormuz from the Iranian uplands if we knew which was right?",
       "review": "open",
@@ -4002,7 +4012,7 @@
         "pmc:pmc10963722",
         "pmc:pmc6822619"
       ],
-      "sha256": "de6f5e9a3998538728bf41e59029f0b196b09edf767970a5d0ba386a187278e1"
+      "sha256": "6071298df01dc1c8cc66bbf6fe43d945510dc6f0b54aa5cdbb694512bfc98a69"
     },
     {
       "path": "fields/diversity/ISLANDDATES.md",
