@@ -114,6 +114,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How a safety analysis can miss 174 people and keep its headline result](fields/acute-response/ESCTEA.md)
 * [How often does better retention coexist with more side-effect withdrawals?](fields/acute-response/EXIT_MIX.md)
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
+* [How often can arbitrary specimen labels produce a significant cancer comparison?](fields/acute-response/FIELDJACK.md)
 * [Does cancer stand out after counting the papers searched?](fields/acute-response/FIELDRATE.md)
 * [Can the wrong severity label fit most people in a trial?](fields/acute-response/FINITEB1.md)
 * [Can a six-point difference hide disagreement about a quarter of patients?](fields/acute-response/FIXED.md)
