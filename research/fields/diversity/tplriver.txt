@@ -1,0 +1,40 @@
+Ca vertices, length, closest gap, river to closest 168 349.44 55.92 349.44
+Ca to any drainage 100 median/p90 km [0.51 1.54]
+Ca to any drainage 1000 median/p90 km [0.53 1.81]
+Ca to any drainage 10000 median/p90 km [ 0.94 59.88]
+level 0 direct km 260.61 eligible/connected 6191 3205
+100 exit lon/lat altitude, last km, river km, ratio 104.502 20.048 489.359 115.434 230.355 0.63
+1000 exit lon/lat altitude, last km, river km, ratio 104.548 20.069 386.622 119.833 225.893 0.623
+10000 exit lon/lat altitude, last km, river km, ratio 104.49 20.531 188.346 118.135 268.223 0.531
+level -28 direct km 297.33 eligible/connected 6191 3205
+100 exit lon/lat altitude, last km, river km, ratio 104.077 20.115 1109.258 70.436 414.772 0.547
+1000 exit lon/lat altitude, last km, river km, ratio 104.548 20.069 386.622 119.833 332.448 0.534
+10000 exit lon/lat altitude, last km, river km, ratio 104.473 20.544 198.822 116.912 377.117 0.478
+level -65 direct km 407.23 eligible/connected 6191 3205
+100 exit lon/lat altitude, last km, river km, ratio 103.919 19.452 308.791 99.564 555.256 0.554
+  price 0.25 foot/river/cost km 8.06 755.11 196.84
+  price 0.5 foot/river/cost km 99.56 555.26 377.19
+  price 0.75 foot/river/cost km 115.32 528.76 511.89
+  price 1 foot/river/cost km 119.91 523.39 643.3
+1000 exit lon/lat altitude, last km, river km, ratio 104.044 19.423 249.378 109.696 538.223 0.553
+  price 0.25 foot/river/cost km 24.08 711.93 202.07
+  price 0.5 foot/river/cost km 109.7 538.22 378.81
+  price 0.75 foot/river/cost km 115.32 528.76 511.89
+  price 1 foot/river/cost km 119.91 523.39 643.3
+10000 exit lon/lat altitude, last km, river km, ratio 104.473 20.544 198.822 116.912 597.919 0.486
+  price 0.25 foot/river/cost km 92.32 671.64 260.23
+  price 0.5 foot/river/cost km 116.91 597.92 415.87
+  price 0.75 foot/river/cost km 119.11 593.88 564.51
+  price 1 foot/river/cost km 119.94 593.01 712.95
+spacing, stops, first profitable crossing count 15 35 13
+spacing, stops, first profitable crossing count 30 17 6
+spacing, stops, first profitable crossing count 60 8 3
+level -80 direct km 491.63 eligible/connected 6191 3205
+100 exit lon/lat altitude, last km, river km, ratio 104.077 20.115 1109.258 70.436 737.109 0.571
+1000 exit lon/lat altitude, last km, river km, ratio 104.548 20.069 386.622 119.833 654.786 0.568
+10000 exit lon/lat altitude, last km, river km, ratio 104.49 20.531 188.346 118.135 697.116 0.536
+smaller window
+level -65 direct km 407.23 eligible/connected 6191 3205
+100 exit lon/lat altitude, last km, river km, ratio 103.919 19.452 308.791 99.564 555.256 0.554
+1000 exit lon/lat altitude, last km, river km, ratio 104.044 19.423 249.378 109.696 538.223 0.553
+10000 exit lon/lat altitude, last km, river km, ratio 104.473 20.544 198.822 116.912 597.919 0.486
