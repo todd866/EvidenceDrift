@@ -948,6 +948,16 @@
       "sha256": "1a4c14fd607e5b8b37f6d19bf9018eb0971c5c0abe52075bb68c62e6812ebb8b"
     },
     {
+      "path": "fields/acute-response/CTRISK.md",
+      "title": "Can the steps and censor marks describe the same 27 people?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12376455"
+      ],
+      "sha256": "9680387b5dfa155a0f109814a8557566d073efb516d3f72c77e815cea96d6b27"
+    },
+    {
       "path": "fields/acute-response/CUTMIX.md",
       "title": "When raising a depression screening threshold appears to find more cases",
       "review": "open",

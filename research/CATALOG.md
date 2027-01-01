@@ -86,6 +86,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What does 0.24 mean for children’s PTSD symptoms?](fields/acute-response/CPSSUNIT.md)
 * [Did family relationships prevent later admissions?](fields/acute-response/CTI_MEDIATION.md)
 * [Did the benefit last after the worker left?](fields/acute-response/CTI_RETURN.md)
+* [Can the steps and censor marks describe the same 27 people?](fields/acute-response/CTRISK.md)
 * [When raising a depression screening threshold appears to find more cases](fields/acute-response/CUTMIX.md)
 * [Did four arms of one depression trial use four remission rules?](fields/acute-response/CUTOFF_CHECK.md)
 * [Can a defence mechanism tell us how long therapy should last?](fields/acute-response/DBT_LINEAGE.md)
