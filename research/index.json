@@ -1055,6 +1055,18 @@
       "sha256": "bda69de65824605ad60645e37ec2a8292ac0171274349a9899ef9b7d541da85c"
     },
     {
+      "path": "fields/acute-response/ONCOLOGY.md",
+      "title": "Which cancer patients were behind the advice on perioperative anxiety?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.2337/dc13-2918",
+        "pmc:pmc13613263",
+        "pmc:pmc8452833"
+      ],
+      "sha256": "d4064fb3278e8006aeeee5bfe9f6d44a3397c9d7c483a48d4c5a0776dc7d5aee"
+    },
+    {
       "path": "fields/acute-response/PAIRED.md",
       "title": "Did the same people improve twice?",
       "review": "open",
