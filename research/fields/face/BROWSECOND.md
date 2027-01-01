@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted comparison of two CT-derived strips. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Second%20skull%20impact). Independent anatomical registration and measured contact profiles would help most.
 
+[A timing analysis](BROWEXTENT.md) counts how many rear elements experience high strain at once and how many do so at any point.
+
 **The clearest benefit on the first scan reversed on the second.** With straight contact and no smoothing, moving the brow forward lowered central rear tensile strain by 10.6% on the UNC strip. On the main Halle reconstruction it raised the same statistic by 19.3%. All four Halle reconstructions gave increases under that loading.
 
 This narrows the claim we can make about [protective buttressing](https://doi.org/10.1111/brv.12112). Adding projection at fixed bone volume can relieve one highly strained spot while exposing more surrounding bone to stretching. Which effect matters for survival would depend on how local damage starts and spreads. This model has no damage rule.
