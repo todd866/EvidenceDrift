@@ -4944,6 +4944,18 @@
       "sha256": "4fb67cd07758db60de3c74a2e02bdb85508fb5f21b9e9783eb72443a69b5868d"
     },
     {
+      "path": "fields/ecology/SHOREBANDS.md",
+      "title": "Did the water's edge make coordination especially valuable?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0261282",
+        "doi:10.5281/zenodo.5571936",
+        "doi:10.5281/zenodo.7254221"
+      ],
+      "sha256": "4f2cd7616e5c5d6260847d71d8946482e7d5140256368056ebca292ec96be849"
+    },
+    {
       "path": "fields/ecology/SHORECARRY.md",
       "title": "Who could supply a meeting on the Témara shore?",
       "review": "open",
@@ -5022,7 +5034,7 @@
         "doi:10.25921/fd45-gt74",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "2168903e57c8138ba676b228bcd77e332b75259967a7ed2c9b2584b13abe7d2e"
+      "sha256": "c577b5aa8bb99cef6b10f6f6b17fe77e6a6586c299d8fd31b27bd248238b70d5"
     },
     {
       "path": "fields/ecology/SHOREWATER.md",

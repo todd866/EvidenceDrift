@@ -36,6 +36,8 @@ Consider the 103-thousand-year central estimate on the fine grid, using excavati
 
 In this example the H–D meeting must move depending on who can carry. Independent enumeration gives only five nonempty sets of failures that one instruction can cover, the four individual cases and the combined C-or-M case. Thus two instructions cannot suffice. A shared observation, a familiar routine or a messenger could select a plan. The count assumes coordination is available without charging for arranging it. It cannot date language or show that these meetings occurred.
 
+[A comparison with inland meeting strips](SHOREBANDS.md) asks whether the benefit of replanning is specific to the water’s edge.
+
 ## How the check works
 
 Any connected chain can be reduced to at most three meetings. Start with one locality, repeatedly add a meeting that reaches at least one new locality and discard the rest. Dropping meetings saves stock. For each attendance group the code keeps the largest feasible sets of carriers at a single cell, allowing any eligible party to carry zero. It enumerates whole-ration allocations, adds loads across meetings and finds the smallest set of plans covering all four single failures. Dividing a ration into smaller portions could change the reserve calculation.
