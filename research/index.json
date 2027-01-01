@@ -3936,7 +3936,18 @@
         "doi:10.1017/s0003598x0009325x",
         "doi:10.15184/aqy.2025.13"
       ],
-      "sha256": "b9669d815faca4ee2b8a458d35326c70749f69cbcc942f9b0b180f97e9075bf8"
+      "sha256": "417c9290dca1fd2680632a75b9b9166c67d9e65a1159614d52b40d98378192e3"
+    },
+    {
+      "path": "fields/diversity/BAHRAAGE.md",
+      "title": "Were Gulf potters and boat users contemporaries?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s0003598x0009325x",
+        "doi:10.15184/aqy.2025.13"
+      ],
+      "sha256": "d4922244e258c017e6197f265ad0272567736e63086dcb53f17434bb2ba51c88"
     },
     {
       "path": "fields/diversity/BAJOLINKS.md",
