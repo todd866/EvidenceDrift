@@ -704,6 +704,32 @@
       "sha256": "58e337727cd9e0a0219affbe18c221b6c16488b3ea14af6e7b21255306c16f6d"
     },
     {
+      "path": "fields/acute-response/GLOBAL_RATINGS.md",
+      "title": "Whose global judgment enters depression trial results?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00105989",
+        "nct:nct00406848",
+        "nct:nct00452543",
+        "nct:nct00592384",
+        "nct:nct00775203",
+        "nct:nct01000805",
+        "nct:nct01070329",
+        "nct:nct01254305",
+        "nct:nct01337609",
+        "nct:nct01627782",
+        "nct:nct02133001",
+        "nct:nct03227224",
+        "nct:nct04423757",
+        "pmc:pmc2719441",
+        "pmc:pmc3794470",
+        "pmc:pmc7993020",
+        "pmid:19724732"
+      ],
+      "sha256": "cfc987d8d7b0a4ec571a24df7d2e805337614212c5b4cdd8fa477b5abc3158e3"
+    },
+    {
       "path": "fields/acute-response/GRISELDA.md",
       "title": "How much does the extraction change the comparison?",
       "review": "open",

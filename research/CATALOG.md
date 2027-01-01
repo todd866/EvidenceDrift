@@ -64,6 +64,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
 * [Can a six-point difference hide disagreement about a quarter of patients?](fields/acute-response/FIXED.md)
 * [Can 22 controls have more total scatter than all 32?](fields/acute-response/GETWELL.md)
+* [Whose global judgment enters depression trial results?](fields/acute-response/GLOBAL_RATINGS.md)
 * [How much does the extraction change the comparison?](fields/acute-response/GRISELDA.md)
 * [How 78% reached a Medicare Advantage policy](fields/acute-response/GUIDED_POLICY.md)
 * [Which studies counted as recent in antidepressant genetic testing?](fields/acute-response/GUIDED_POOL.md)
