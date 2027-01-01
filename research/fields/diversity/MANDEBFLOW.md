@@ -2,6 +2,8 @@
 
 > **Working source audit and simulation · open for review.** AI-assisted check of a published drift table and a separate experiment on coordinated travel. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Red%20Sea%20return). The most useful additions would be dated local channel profiles and a current field for the same shoreline.
 
+[Could local carriers keep shipments moving?](MANDEBRELAY.md)
+
 **A route with shorter individual crossings can take longer to repeat.** In one scenario the six-leg chain takes at least 63 hours out and back, compared with 38 hours for four legs. Both estimates depend strongly on when neighbouring channels change direction. The result changes if travellers can sustain a different speed or spend longer on the water.
 
 ## What the published drift experiment counts

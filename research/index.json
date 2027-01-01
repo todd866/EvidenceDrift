@@ -4301,7 +4301,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "b29f378e000b36214d8223c189383cd7672c7a98ce2d513456dd9fd53303b564"
+      "sha256": "3a62f13626846b47fefb0aab7d6b2e5d6de590c23efa37fd42407276bd772eff"
     },
     {
       "path": "fields/diversity/MANDEBGAP.md",
@@ -4313,6 +4313,14 @@
         "doi:10.25921/rd66-5820"
       ],
       "sha256": "04996e1bb64469cfcdf69e1ea4e326b6a0419a01b9198f54145f52b99aab1fdb"
+    },
+    {
+      "path": "fields/diversity/MANDEBRELAY.md",
+      "title": "Which islands matter for a chain of local carriers?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "8a64c3879ffb6e8f4307ae61aca462610f1fd786e3ceb256e88a04de5aabe81d"
     },
     {
       "path": "fields/diversity/MAPCLOCK.md",
