@@ -50,3 +50,5 @@ The historical point extends beyond age. A seasonal shore could host children an
 ## Reproduce
 
 Run `sh replay_rozel.sh` here with curl, uv and elan. The [replay](replay_rozel.sh) checks three download hashes and compares [results](rozel.txt) and chart. [Python](rozel.py) reads the published measurements, checks the Portuguese indices against the paired rows and varies thresholds and observation rates. [Tests](test_rozel.py) cover pairing, spread and the inverse demographic calculation. [Lean](Rozel.lean) checks the conditional fallback bounds and the incompatibility of the two widths with one common width at ±10%.
+
+[Compare distance to the ancient shore at the three track sites](TRACKSHORE.md).

@@ -6013,7 +6013,7 @@
         "doi:10.1016/j.jhevol.2021.102997",
         "pmc:pmc12229643"
       ],
-      "sha256": "276fe7a1771818837c3a10d2010aded090b2c1d773c36c27ee12059e34686d14"
+      "sha256": "82468dbcba59e8035af236882949f1591e43127c45ff9ed798f164d6b5cb2d3b"
     },
     {
       "path": "fields/diversity/SAHULCALENDAR.md",
@@ -6205,6 +6205,14 @@
         "pmid:31450172"
       ],
       "sha256": "0290a8c77bcc1f86d1027d39ca223cd66f275d7fb7bffcb8cb32ae0cb1dd93d7"
+    },
+    {
+      "path": "fields/diversity/TRACKSHORE.md",
+      "title": "How close were three Neanderthal track sites to the sea?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "4c4f9f358264a1b6eb629e4d56ba1ea73d933f3f6f35c9b4a82c994557ec4ec4"
     },
     {
       "path": "fields/diversity/TRACTMASS.md",
