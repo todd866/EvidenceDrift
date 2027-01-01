@@ -474,6 +474,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How early do we see low diversity in Eurasia?](fields/diversity/EARLYDIV.md)
 * [How secure is the genetic link between Goyet and Tianyuan?](fields/diversity/GOYET.md)
 * [Which inference survives when population boundaries are fuzzy?](fields/diversity/GRADIENTS.md)
+* [Who changes their plans when a market fails?](fields/diversity/GULFLEARN.md)
 * [Could the same place have stayed near the sea throughout the Eurasian expansion?](fields/diversity/GULFMARGIN.md)
 * [Where would maritime exchange networks meet?](fields/diversity/GULFMARKET.md)
 * [What could a meeting place transmit across different political economies?](fields/diversity/GULFPHASE.md)
