@@ -1,0 +1,61 @@
+rows, minimum age, rows with either under seven 2102 6.71 52
+bonobo age > 0 all directed, contact 1368 456
+mixed pairs, F and M acts, F and M contacts 153 623 294 172 134
+F share of acts and of contacts, contact given F, given M 0.6794 0.5621 0.2761 0.4558
+group all F higher, tied, M higher 10 0 3
+group contact F higher, tied, M higher 7 3 3
+group both directions counts, pooled gap, within, mix (pp) 600 294 161 134 -18.745 -13.327 -5.417
+group contact fraction where both acted F higher, tied, M higher 3 0 8
+pair all F higher, tied, M higher 69 54 30
+pair contact F higher, tied, M higher 44 86 23
+pair both directions counts, pooled gap, within, mix (pp) 445 231 129 104 -16.033 -9.425 -6.608
+pair contact fraction where both acted F higher, tied, M higher 17 6 15
+pair within omit group min max pp -13.015 -6.981
+omit one group F contact share 0.5336 0.6524 above half 13
+largest group acts F M contacts F M 69 114 35 61 rest 554 180 137 73
+largest group share of contacts 0.3137
+chimp age > 0 all directed, contact 1875 737
+mixed pairs, F and M acts, F and M contacts 370 177 863 67 333
+F share of acts and of contacts, contact given F, given M 0.1702 0.1675 0.3785 0.3859
+group all F higher, tied, M higher 2 1 6
+group contact F higher, tied, M higher 2 0 7
+group both directions counts, pooled gap, within, mix (pp) 177 863 67 333 -0.733 -3.158 2.424
+group contact fraction where both acted F higher, tied, M higher 5 0 4
+pair all F higher, tied, M higher 16 178 176
+pair contact F higher, tied, M higher 17 261 92
+pair both directions counts, pooled gap, within, mix (pp) 172 372 66 192 -13.241 -8.591 -4.650
+pair contact fraction where both acted F higher, tied, M higher 21 13 22
+pair within omit group min max pp -14.774 0.782
+omit one group F contact share 0.1293 0.2381 above half 0
+largest group acts F M contacts F M 25 334 2 125 rest 152 529 65 208
+largest group share of contacts 0.3175
+bonobo age > 12 all directed, contact 558 171
+mixed pairs, F and M acts, F and M contacts 85 221 144 48 55
+F share of acts and of contacts, contact given F, given M 0.6055 0.4660 0.2172 0.3819
+group all F higher, tied, M higher 6 1 4
+group contact F higher, tied, M higher 4 2 5
+group both directions counts, pooled gap, within, mix (pp) 217 141 48 54 -16.178 -5.329 -10.849
+group contact fraction where both acted F higher, tied, M higher 3 0 5
+pair all F higher, tied, M higher 36 30 19
+pair contact F higher, tied, M higher 18 53 14
+pair both directions counts, pooled gap, within, mix (pp) 156 105 34 39 -15.348 5.493 -20.841
+pair contact fraction where both acted F higher, tied, M higher 10 4 7
+pair within omit group min max pp 1.474 10.526
+omit one group F contact share 0.4176 0.7073 above half 1
+largest group acts F M contacts F M 39 88 19 43 rest 182 56 29 12
+largest group share of contacts 0.6019
+chimp age > 12 all directed, contact 1569 662
+mixed pairs, F and M acts, F and M contacts 326 161 707 61 296
+F share of acts and of contacts, contact given F, given M 0.1855 0.1709 0.3789 0.4187
+group all F higher, tied, M higher 2 1 6
+group contact F higher, tied, M higher 2 0 7
+group both directions counts, pooled gap, within, mix (pp) 161 707 61 296 -3.979 -4.189 0.210
+group contact fraction where both acted F higher, tied, M higher 4 0 5
+pair all F higher, tied, M higher 15 164 147
+pair contact F higher, tied, M higher 15 236 75
+pair both directions counts, pooled gap, within, mix (pp) 156 337 60 183 -15.841 -11.165 -4.676
+pair contact fraction where both acted F higher, tied, M higher 16 13 18
+pair within omit group min max pp -18.417 -2.419
+omit one group F contact share 0.1280 0.2360 above half 0
+largest group acts F M contacts F M 23 248 2 105 rest 138 459 59 191
+largest group share of contacts 0.2997

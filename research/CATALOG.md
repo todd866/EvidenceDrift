@@ -404,6 +404,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did voyages become more frequent when imported stone became common?](fields/ecology/OBSIDIAN.md)
 * [What did people carry to the springs before the sea came in?](fields/ecology/OFFSHORE.md)
 * [When should separate crews compare their work?](fields/ecology/PAIRWINDOW.md)
+* [Which disputes involved physical contact?](fields/ecology/PANCONTACT.md)
 * [Which part of the cave kept the evidence of a journey to the sea?](fields/ecology/PANGA.md)
 * [Did choosing a generous partner pay?](fields/ecology/PARTNERGAIN.md)
 * [When several camps need the same partner](fields/ecology/PARTNERS.md)
