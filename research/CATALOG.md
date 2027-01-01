@@ -265,6 +265,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How did three depression scale points become a large effect?](fields/acute-response/SOFTRACE.md)
 * [How much of a treatment success is a mood response?](fields/acute-response/SOLUTIONJOINT.md)
 * [How hard is it to reverse the SOLUTION comparison?](fields/acute-response/SOLUTIONLINK.md)
+* [What gets left out of a leave-one-out analysis?](fields/acute-response/SSRIPOOL.md)
 * [Did illness burden improve in every STAR*D nonremitter group?](fields/acute-response/STARBURDEN.md)
 * [What does symptom remission miss in STAR*D?](fields/acute-response/STARCOUNT.md)
 * [How many responders stayed on treatment?](fields/acute-response/STAY_RESPONSE.md)
