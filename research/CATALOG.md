@@ -314,6 +314,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did a boat change for the crew?](fields/ecology/OARS.md)
 * [Did voyages become more frequent when imported stone became common?](fields/ecology/OBSIDIAN.md)
 * [What did people carry to the springs before the sea came in?](fields/ecology/OFFSHORE.md)
+* [When should separate crews compare their work?](fields/ecology/PAIRWINDOW.md)
 * [Which part of the cave kept the evidence of a journey to the sea?](fields/ecology/PANGA.md)
 * [When several camps need the same partner](fields/ecology/PARTNERS.md)
 * [Who gets to watch the pilot?](fields/ecology/PILOTS.md)
