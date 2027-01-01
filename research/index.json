@@ -4279,7 +4279,18 @@
         "doi:10.1111/2041-210x.13678",
         "pmc:pmc5533724"
       ],
-      "sha256": "9d88e5a0a0b2dc541edaaa07342ae305a0c57a6ba505c87839e9f2efd1b49ed5"
+      "sha256": "00c6bc159c1d7cf79da881db935d853b840a8be263d95037092edc778787d217"
+    },
+    {
+      "path": "fields/diversity/AASPLIT.md",
+      "title": "How much mammoth is in a “mammoth diet”?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-019-41033-3",
+        "pmc:pmc5533724"
+      ],
+      "sha256": "368c86301531f9877e1fcbf53bcff5a75dd381f285abf63d8834b2e525d56af6"
     },
     {
       "path": "fields/diversity/ARCHAICLINK.md",

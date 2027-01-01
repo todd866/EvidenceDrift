@@ -1,0 +1,39 @@
+prey means before enrichment
+[[-19.45    8.825]
+ [-16.45   10.567]
+ [-20.7    12.6  ]
+ [-20.7     6.   ]]
+sample / mammoth % of total if 40-50% of land meat and no aquatic / at 20% land meat
+BK3-07-01 24.21 30.26 8 10
+BK3-12-01 21.58 26.97 8 10
+BK3-11-01 20.53 25.66 8 10
+sample / observed N / land N upper bound before carbon / min aquatic endpoint if no meat, free C / land range with carbon or meat share >1
+BK3-07-01 15.4 14.9 24.409 (8.735, 14.782)
+BK3-12-01 16.8 14.65 32.473 (8.878, 14.426)
+BK3-11-01 15.8 14.55 28.518 (8.867, 14.302)
+BK3-07-08 13.0 16.65 - outside
+BK3-08-02 11.5 14.75 - (10.382, 13.919)
+BK3-08-03 13.5 15.1 - (10.806, 14.202)
+BK3-07-07 9.4 15.35 - (10.356, 14.739)
+BK3-08-07 14.2 15.3 - (9.193, 15.166)
+BK3-08-09 7.8 15.0 - (8.678, 14.925)
+central
+sample / observed N / max N land meat only / max N land mixed / plant N floor no fish / aquatic N floor at 20% land meat (free C, -19, -23)
+BK3-07-01 15.4 16.304 14.782 13.867 25.449 26.399 27.143
+BK3-12-01 16.8 16.065 14.426 17.269 38.467 40.361 41.105
+BK3-11-01 15.8 16.017 14.302 15.168 32.489 34.721 35.465
+high enrichment
+sample / observed N / max N land meat only / max N land mixed / plant N floor no fish / aquatic N floor at 20% land meat (free C, -19, -23)
+BK3-07-01 15.4 17.404 15.448 12.18 24.064 25.013 25.757
+BK3-12-01 16.8 17.165 15.019 15.98 36.812 38.706 39.451
+BK3-11-01 15.8 17.117 14.866 14.008 30.696 32.927 33.671
+without ivory
+sample / observed N / max N land meat only / max N land mixed / plant N floor no fish / aquatic N floor at 20% land meat (free C, -19, -23)
+BK3-07-01 15.4 10.252 10.295 16.984 31.242 44.46 38.876
+BK3-12-01 16.8 11.382 11.208 19.65 45.537 55.519 53.197
+BK3-11-01 15.8 11.608 11.349 17.311 40.221 50.69 48.373
+individual prey
+sample / observed N / max N land meat only / max N land mixed / plant N floor no fish / aquatic N floor at 20% land meat (free C, -19, -23)
+BK3-07-01 15.4 16.363 14.782 13.867 25.449 26.399 27.143
+BK3-12-01 16.8 16.27 14.426 17.269 38.467 40.361 41.105
+BK3-11-01 15.8 16.251 14.302 15.168 32.489 34.721 35.465
