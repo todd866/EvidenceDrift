@@ -1,0 +1,27 @@
+condition successes/1000 near/1000 improve/1000 improvements_per_1000_person_rounds missed_success_fraction_floor
+CT_off 333 185 29 5.365 0.160647
+IT_off 483 106 89 9.434 0.000000
+NT_off 441 80 71 5.68 0.333614
+CT_on 391 216 22 4.752 0.363806
+IT_on 393 178 22 3.916 0.478143
+NT_on 381 110 43 4.73 0.355731
+storage on minus off: log odds best_error log_unique mean_error
+CT 0.316 -0.047 -0.292 -0.302
+IT -0.541 0.133 -0.344 -0.271
+NT -0.228 0.051 -0.224 -0.237
+person_rounds minimum_missing_trials 51 35
+condition feasible_cell_sizes min_n max_n smallest_missed_fraction
+CT_off 68 18 282 0.163265
+IT_off 36 29 288 0.000000
+NT_off 40 59 297 0.335878
+CT_on 41 46 289 0.364486
+IT_on 40 56 305 0.480000
+NT_on 38 42 291 0.357143
+person_rounds minimum_missing_trials 48 59
+condition feasible_cell_sizes min_n max_n smallest_missed_fraction
+CT_off 27 27 153 0.214286
+IT_off 12 60 178 0.054795
+NT_off 12 59 177 0.375000
+CT_on 13 69 179 0.403846
+IT_on 15 84 191 0.509434
+NT_on 17 84 215 0.395349
