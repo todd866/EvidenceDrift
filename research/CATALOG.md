@@ -41,6 +41,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many independent cohorts support the review of involuntary care?](fields/acute-response/COERCION_REVIEW.md)
 * [How many older participants would fix the sign of the depression result?](fields/acute-response/COUNT_BOUND.md)
 * [Can the evidence tell us whether a patient was offered human support?](fields/acute-response/COURSE_LINKS.md)
+* [When antidepressant use rose, did symptoms improve?](fields/acute-response/COVPAIRS.md)
 * [Did family relationships prevent later admissions?](fields/acute-response/CTI_MEDIATION.md)
 * [Did the benefit last after the worker left?](fields/acute-response/CTI_RETURN.md)
 * [When raising a depression screening threshold appears to find more cases](fields/acute-response/CUTMIX.md)
