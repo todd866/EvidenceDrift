@@ -290,6 +290,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who inherits the house, and who takes over the fishery?](fields/ecology/SUCCESSION.md)
 * [How could a fisherman value independence and take orders at sea?](fields/ecology/TEACHERS.md)
 * [Who could afford to stay by the sea?](fields/ecology/TIDES.md)
+* [Who could wait out the tide?](fields/ecology/TIDEWALK.md)
 * [When did the shore become a separate camp?](fields/ecology/TRANSECT.md)
 * [How far out did the fishers of eastern Timor have to go?](fields/ecology/TUNA.md)
 * [What can one early tooth tell us about the first fishers of Timor?](fields/ecology/WALLACEA.md)
