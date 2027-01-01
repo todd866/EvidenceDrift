@@ -354,6 +354,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could a network of landings survive the loss of a settlement?](fields/diversity/PERSISTENCE.md)
 * [Did two Borneo maritime communities form 250 years apart?](fields/diversity/PORTDATES.md)
 * [Which travellers came back?](fields/diversity/PULSEROLES.md)
+* [Could most Neanderthal contact have happened before a Gulf departure?](fields/diversity/RANISCLOCK.md)
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
 * [How much ancestral habitat separation could recent gene flow hide?](fields/diversity/ROUTES.md)
 * [Seven days at sea, six months on the route](fields/diversity/SAHULCALENDAR.md)
