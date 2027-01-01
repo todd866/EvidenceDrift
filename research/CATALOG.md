@@ -25,6 +25,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How did a year's estimated savings become a week's?](fields/acute-response/ATWORCUNITS.md)
 * [How many independent studies support ear stimulation for depression?](fields/acute-response/AURICULAR.md)
 * [One placebo arm changes how much the trials appear to disagree](fields/acute-response/B1_JOINT.md)
+* [How precise can an association based on 120 bankruptcy records be?](fields/acute-response/BANKRUPTCY.md)
 * [Which emergency visits went into the review?](fields/acute-response/BASKET_ED.md)
 * [Does the hospitalisation conclusion depend on which count we use?](fields/acute-response/BASKET_POOL.md)
 * [Which Welcome Basket participants went back into hospital?](fields/acute-response/BASKET_RETURN.md)

@@ -205,6 +205,19 @@
       "sha256": "6b3402002b9681469ed18dacefec5e152a8440c437d6c80f75424cb2b6b63354"
     },
     {
+      "path": "fields/acute-response/BANKRUPTCY.md",
+      "title": "How precise can an association based on 120 bankruptcy records be?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jamanetworkopen.2026.20981",
+        "pmc:pmc11363076",
+        "pmc:pmc11802485",
+        "pmc:pmc13409012"
+      ],
+      "sha256": "0bc479bc36a467f92e1fd7f16098221821400d3969cba36e4a4c466e39846ed7"
+    },
+    {
       "path": "fields/acute-response/BASKET_ED.md",
       "title": "Which emergency visits went into the review?",
       "review": "open",
