@@ -269,6 +269,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did more people on the coast mean more teachers?](fields/ecology/CAMPS.md)
 * [Could coastal generalists leave a specialised shell midden?](fields/ecology/CAPEHARVEST.md)
 * [Which shells travelled inland?](fields/ecology/CARRIED.md)
+* [When does it help to change partners?](fields/ecology/CATCHTIMING.md)
 * [When the shore moved, which part of the cave did people use?](fields/ecology/CAVEFLOOR.md)
 * [Did people pass up stone close to home?](fields/ecology/CENTROIDS.md)
 * [Which families shared the channel?](fields/ecology/CHANNELS.md)

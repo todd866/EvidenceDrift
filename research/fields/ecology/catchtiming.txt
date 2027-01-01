@@ -1,0 +1,32 @@
+seven total 687
+median high low tied 30 42 47
+matches by year 1 1 1 2 1 1 0 2 1 0 2 1 0 1 2 2 2
+fixed min, average, max, flexible 4 7.857 15 20
+pair counts, by less and more frequent direction [(0, 0), (0, 0), (0, 1), (0, 1), (0, 1), (0, 2), (0, 2), (0, 2), (0, 2), (0, 2), (0, 2), (1, 1), (1, 2), (1, 2), (1, 3), (1, 3), (1, 3), (1, 3), (1, 3), (2, 3), (3, 4)]
+bidirectional, sustained at raid payoffs 6, 2, -1 10 0 2 0
+discount, sustainable fixed, sustainable flexible 1/2 0 0
+discount, sustainable fixed, sustainable flexible 2/3 7 7
+discount, sustainable fixed, sustainable flexible 3/4 7 7
+discount, sustainable fixed, sustainable flexible 4/5 15 15
+discount, sustainable fixed, sustainable flexible 9/10 15 18
+flex minus best fixed, delete one year 3 6
+training ties, later min and max, later best, flexible, later average 4 6 11 12 14 7.286
+mean high low tied 49 70 0
+matches by year 2 3 3 3 2 3 2 3 2 0 3 2 1 3 2 2 3
+fixed min, average, max, flexible 19 24.571 32 39
+pair counts, by less and more frequent direction [(0, 7), (1, 5), (1, 6), (1, 8), (2, 4), (2, 4), (2, 4), (2, 4), (2, 5), (2, 5), (2, 5), (2, 7), (2, 10), (3, 4), (3, 7), (3, 8), (4, 4), (4, 6), (4, 6), (5, 5), (5, 6)]
+bidirectional, sustained at raid payoffs 6, 2, -1 20 0 20 0
+discount, sustainable fixed, sustainable flexible 1/2 0 0
+discount, sustainable fixed, sustainable flexible 2/3 32 37
+discount, sustainable fixed, sustainable flexible 3/4 32 39
+discount, sustainable fixed, sustainable flexible 4/5 32 39
+discount, sustainable fixed, sustainable flexible 9/10 32 39
+flex minus best fixed, delete one year 5 7
+training ties, later min and max, later best, flexible, later average 2 12 14 18 20 12.286
+over four Savoonga Point Hope [2002, 2003, 2008, 2010, 2016]
+over four Savoonga Wainwright [2000, 2002, 2003, 2008, 2010, 2013, 2016]
+mean tolerance, neutral, fixed, flexible, sustained fixed and flexible 0 0 32 39 32 39
+mean tolerance, neutral, fixed, flexible, sustained fixed and flexible 1/4 20 26 30 26 29
+mean tolerance, neutral, fixed, flexible, sustained fixed and flexible 1/2 39 17 24 17 17
+mean tolerance, neutral, fixed, flexible, sustained fixed and flexible 3/4 61 10 14 0 0
+mean tolerance, neutral, fixed, flexible, sustained fixed and flexible 1 64 10 12 0 0
