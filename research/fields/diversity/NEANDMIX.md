@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted audit of public analysis code and archived preprint estimates. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Chagyrskaya%20match%20denominators). The most useful missing information is the distribution of sampled derived-site counts within each site and sequencing method.
 
+[Follow-up — the best matches challenge the six-or-60 model.](NEANDTAIL.md)
+
 **The captured early genomes are hard to explain with a single match probability when segments carry similar amounts of information. Our conclusion changes when some segments carry very little.** The paper's 15-site cutoff alone cannot settle which simulation is closer to the data.
 
 [Iasi et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12184710/) describe an unusual group of segments in the earliest modern Eurasian genomes. Some match a Neanderthal from Chagyrskaya Cave especially poorly. One historical possibility is that people moving through Eurasia repeatedly encountered different communities whose descendants later became rare. Another is that measurements with different precision make a single population look more varied. Both could happen together.

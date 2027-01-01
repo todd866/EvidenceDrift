@@ -446,6 +446,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can uneven DNA evidence imitate a second source of Neanderthal ancestry?](fields/diversity/NEANDMIX.md)
 * [How precisely can we date early gene flow into Neanderthals?](fields/diversity/NEANDRETURN.md)
 * [Would two encounters look like 20,000 years of contact?](fields/diversity/NEANDSPAN.md)
+* [The best DNA matches challenge our explanation for the poorest ones](fields/diversity/NEANDTAIL.md)
 * [How robust is the western Neanderthal lead in living genomes?](fields/diversity/NEANDTIES.md)
 * [Can a Neanderthal who lived during the proposed contact period resolve its duration?](fields/diversity/NEANDWINDOW.md)
 * [Did the later Boker Tachtit tools come early enough to reach Bulgaria?](fields/diversity/NEGEV.md)
