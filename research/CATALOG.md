@@ -370,6 +370,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which ancestral branch was closer to Neanderthals?](fields/diversity/ARCHAICLINK.md)
 * [How old is an adaptation shared along a coast?](fields/diversity/ARCTICAGES.md)
 * [What changed at Bacho Kiro between 45,000 and 35,000 years ago?](fields/diversity/BACHO.md)
+* [Does recent Neanderthal ancestry explain the link between Oase and Bacho Kiro?](fields/diversity/BACHOMASK.md)
 * [What did Gulf communities make for themselves?](fields/diversity/BAHRA.md)
 * [Were Gulf potters and boat users contemporaries?](fields/diversity/BAHRAAGE.md)
 * [Which communities were connected by sea?](fields/diversity/BAJOLINKS.md)

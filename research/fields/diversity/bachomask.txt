@@ -1,0 +1,18 @@
+Mb from coordinates, printed Mb, cM, span fraction 236.262 236.263 246.074 0.082006
+markers before after removed fraction 95587 88793 6794 0.071077
+panel, masked columns, blue columns, overlap, blue inside, blue outside, masked fraction of blue
+Oase 537.0 2025.0 520.0 0.96834 0.25 0.25679
+early A 537.0 1254.0 111.0 0.2067 0.18987 0.08852
+early B 537.0 1102.0 109.0 0.20298 0.16495 0.09891
+early C 537.0 1007.0 83.0 0.15456 0.15349 0.08242
+later 537.0 1676.0 109.0 0.20298 0.2603 0.06504
+per interval blue coverage [0.9828 1.     0.9259 0.973  1.     1.     0.9133]
+shift control n mean 95th max >=observed 100000 275.406 367.0 501 0
+settings 108 min [5.3600e+02 1.4560e+03 5.0500e+02 9.4096e-01 1.5666e-01 2.3436e-01] max [5.4200e+02 2.2170e+03 5.2500e+02 9.7388e-01 2.8233e-01 3.5270e-01]
+minimum blue run in columns, baseline blue, overlap, share, range across settings
+5 1660 520 0.3133 0.2759 0.4734
+10 1033 520 0.5034 0.4411 0.671
+20 649 505 0.7781 0.7407 0.8948
+30 509 480 0.943 0.9183 0.9637
+40 471 444 0.9427 0.9184 0.961
+50 471 444 0.9427 0.9242 0.961

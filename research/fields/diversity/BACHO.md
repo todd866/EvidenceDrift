@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted reanalysis of published allele-sharing statistics. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Bacho%20Kiro%20affinities). A repeat with recent Neanderthal segments masked and the same markers across contrasts would help distinguish histories.
 
+[What happened when the long Oase Neanderthal regions were removed?](BACHOMASK.md)
+
 **Three early people from a Bulgarian cave each share more alleles with Tianyuan in China than with Kostenki in Russia. A later person from the same cave shows the reverse.** The clearest change in direct comparisons is on the Kostenki side. A simple account in which a connection with the east disappeared misses that asymmetry.
 
 [Hajdinjak and colleagues](https://doi.org/10.1038/s41586-021-03335-3) report early remains dating to 45,930–42,580 calibrated years ago and a later individual around 35,000 years ago. The early group reaches the closing part of the [proposed Southwest Asian hub period](OOAHUB.md). These people were already in Europe. The cave tells us about relationships after dispersal and cannot locate their earlier meeting places.
