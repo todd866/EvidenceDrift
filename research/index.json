@@ -2715,6 +2715,17 @@
       "sha256": "a47956cfda08ebd398eea4d6ba1a3078f60ae7b73ad7d7dce1a1de31e323fde8"
     },
     {
+      "path": "fields/acute-response/VIVREREMIT.md",
+      "title": "How many VIVRE remitters missed the trial's symptom threshold?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct04448431",
+        "pmid:37227402"
+      ],
+      "sha256": "2ac0691e355dbd0a494e14fd4184373cae8ac0be782fbfe5d8395fe33b8692be"
+    },
+    {
       "path": "fields/acute-response/VIVREWORK.md",
       "title": "Better functioning in workers, or better functioning at work?",
       "review": "open",
