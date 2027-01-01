@@ -10,6 +10,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/acute-response
 
+* [Did the chosen breast cancer model win on both published criteria?](fields/acute-response/AAMRANK.md)
 * [Which visit supplied the sick leave estimate?](fields/acute-response/ABSENCE.md)
 * [How many patients changed their account when the group looked stable?](fields/acute-response/ADMISSION_FLOWS.md)
 * [When two scales agree on the gain, do they agree on the patients?](fields/acute-response/ADOPT_JOINT.md)

@@ -36,6 +36,17 @@
       "sha256": "17e872893d5e8b7b81b90a21caae0bdff2a5b7cde4bcd249ff068239a227680c"
     },
     {
+      "path": "fields/acute-response/AAMRANK.md",
+      "title": "Did the chosen breast cancer model win on both published criteria?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0340586",
+        "doi:10.1371/journal.pone.0340586.s010"
+      ],
+      "sha256": "57155d1909ce1895e5eea886abdec520d333282378c42b8259bad44295fe98ac"
+    },
+    {
       "path": "fields/acute-response/ABSENCE.md",
       "title": "Which visit supplied the sick leave estimate?",
       "review": "open",
