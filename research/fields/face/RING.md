@@ -1,5 +1,7 @@
 # Do wider faces predict fewer knockout losses?
 
+[How timing changes the record of tactics, and what predicts wins for unseen pairs](REMATCH.md)
+
 > **Working analysis · open for review.** AI-assisted reanalysis of an open contest archive. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Facial%20ratios%20and%20stoppages). Independent checks of inclusion and dependence across bouts would help.
 
 One way to earn standing in public fights is to win. Another is to survive a hard blow and come back. A society could reward both. The distinction matters for a history in which [organised contests](CONTESTS.md) helped maintain facial reinforcement even after weapons changed lethal conflict.

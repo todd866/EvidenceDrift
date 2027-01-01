@@ -367,6 +367,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What does the UBE2O brow association measure?](fields/face/PROFILE_BROW.md)
 * [What kinds of life shape a jaw?](fields/face/README.md)
 * [What happens to the rest of the head when the brow takes a blow?](fields/face/RECOIL.md)
+* [When the outcome helps create the fighting style we record](fields/face/REMATCH.md)
 * [Did the same part of the forehead replicate?](fields/face/REPLICATION.md)
 * [Can the brow intercept contact before it reaches the eye?](fields/face/RIM.md)
 * [How far does the upper rim stand behind the eye?](fields/face/RIMDEPTH.md)
