@@ -2222,6 +2222,17 @@
       "sha256": "502bf84179f7696671ca53919bc73757f98fcbc8ba9590d11f4d24cfcbb13332"
     },
     {
+      "path": "fields/acute-response/TWOWAVES.md",
+      "title": "Can a trial summary tell us who stayed better?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmid:2236453"
+      ],
+      "sha256": "1d06a1a463a600443f53552d126ab4ce5efec70121c4baa211e232ee0e82c5e0"
+    },
+    {
       "path": "fields/acute-response/UGANDA_CAPACITY.md",
       "title": "How many extra people can two fewer sessions reach?",
       "review": "open",
