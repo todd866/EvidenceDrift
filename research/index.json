@@ -784,6 +784,17 @@
       "sha256": "af36d86ece9efbd2fb889ed424d62a1a7a8ea6b0208c9e181ff64c370f7046bf"
     },
     {
+      "path": "fields/acute-response/ESC4111.md",
+      "title": "The abstract gives a larger escitalopram advantage than the trial counts support",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10675869",
+        "pmid:38001423"
+      ],
+      "sha256": "2cdecede80cea88d9f62f97b572384b64499e95682aea968dd9032f68715c9d1"
+    },
+    {
       "path": "fields/acute-response/EXIT_MIX.md",
       "title": "How often does better retention coexist with more side-effect withdrawals?",
       "review": "open",
