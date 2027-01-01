@@ -246,6 +246,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did telephone support prevent new cases or help existing symptoms resolve?](fields/acute-response/POST_PEER.md)
 * [Who was still well six weeks later?](fields/acute-response/PRIME_PATHS.md)
 * [Did recording a depression score change prescribing?](fields/acute-response/PROMDEP.md)
+* [Which ovarian cancer proteins survived the discovery cutoff?](fields/acute-response/PROTEOMEAXIS.md)
 * [What survives when people leave a fluoxetine trial?](fields/acute-response/PROTOCOL62.md)
 * [Could missing assessments erase the psilocybin response difference?](fields/acute-response/PSIBOUNDS.md)
 * [Which scales show the bigger treatment gap? It depends on how much improvement counts](fields/acute-response/PSICONT.md)

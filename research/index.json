@@ -2866,6 +2866,16 @@
       "sha256": "859669db0a51a6606831ad73b7b2be5b674c1368e4f2fb55000b5cafd015338b"
     },
     {
+      "path": "fields/acute-response/PROTEOMEAXIS.md",
+      "title": "Which ovarian cancer proteins survived the discovery cutoff?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10414761"
+      ],
+      "sha256": "bc81ce0b315daddcd089f3c4d6ccecab51cf9f9bba438227aa42f638b39f6a23"
+    },
+    {
       "path": "fields/acute-response/PROTOCOL62.md",
       "title": "What survives when people leave a fluoxetine trial?",
       "review": "open",
