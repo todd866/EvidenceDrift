@@ -1,0 +1,14 @@
+group any escape_given_any escape only only_given_no_escape (%)
+natural 52.273 52.174 27.273 25.000 34.375
+feeding 29.524 25.806 7.619 21.905 23.711
+on 23.333 28.571 6.667 16.667 17.857
+adjacent 58.824 40.000 23.529 35.294 46.154
+far 25.926 14.286 3.704 22.222 23.077
+escape gap (points) due to any and conditional shares 8.870 10.784
+escape reference tail 0.040930
+only reference tail 0.359667
+any reference tail 0.031607
+escape_given_any reference tail 0.383488
+adjacent minus on bounds (points) 24.286 38.235
+adjacent minus far bounds (points) 21.693 34.686
+any-response tail range 0.018938 0.138470
