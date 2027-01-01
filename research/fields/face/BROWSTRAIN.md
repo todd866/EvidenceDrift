@@ -43,6 +43,8 @@ The default CT threshold is 1,500, the step is 0.1 and strain is sampled every 0
 
 The model uses small-strain linear elasticity, a uniform material and an isolated strip. It measures the symmetric displacement gradient at element centres. It can miss peaks within an element, and no mesh convergence or tissue damage is established. The [static reinforcement study](BROWREAR.md) changes stiffness under other supports. The [physical impact data](BROWPEAK.md) distinguish peak force from fracture onset. Together they motivate reporting outcomes separately before inferring protection, let alone a history of fighting.
 
+[A projection experiment](BROWPROJECT.md) changes the outer shape at constant volume and allows individual contact points to release.
+
 ## Replay
 
 Run `sh replay_browstrain.sh` here with curl, uv and Lean 4.36.0. [Replay](replay_browstrain.sh) checks the source archive via the [reader](rim.py). [Code](browstrain.py) directly advances contact and verifies peak force ratios where a [prior run](browfree.txt) exists. [Results](browstrain.txt) give original A and rearranged B. The last two columns count increases along paired lines or at shared positions. −1 indicates no pairing. [Tests](test_browstrain.py) include a separate strain calculation using opposite face centroids, rigid motion, shear and the summary checks. [Lean](BrowStrain.lean) checks the counting bound conditional on the four exception counts.
