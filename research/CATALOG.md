@@ -39,6 +39,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much worse could bouldering therapy be at one year?](fields/acute-response/BOULDERMARGIN.md)
 * [How often does the apparent trade-off survive shuffling therapy labels?](fields/acute-response/BOULDERNULL.md)
 * [Four long-term bouldering trials or two sets of patients?](fields/acute-response/BOULDERREVIEW.md)
+* [Both scales found 19 responders. Only 12 were the same people.](fields/acute-response/BOULDERSCALE.md)
 * [Whose costs fell?](fields/acute-response/BREX_COST.md)
 * [Did patients function better at work?](fields/acute-response/BREX_DOMAINS.md)
 * [What connects ECT to sham in the depression response network?](fields/acute-response/BRIDGEAUDIT.md)
