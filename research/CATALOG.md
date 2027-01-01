@@ -434,6 +434,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could the same place have stayed near the sea throughout the Eurasian expansion?](fields/diversity/GULFMARGIN.md)
 * [How much of a family survives in one patch of a cemetery?](fields/diversity/GURGY.md)
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)
+* [Which older coastal genomes could inform the inland map?](fields/diversity/HUBARCHIVE.md)
 * [Can one missing ancestral population reconcile two genetic maps?](fields/diversity/HUBBASAL.md)
 * [Which hub predicts a missing region?](fields/diversity/HUBBLIND.md)
 * [Where does early coastal coverage disappear from the hub map?](fields/diversity/HUBCOAST.md)
