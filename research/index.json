@@ -4269,6 +4269,17 @@
       "sha256": "534b92af34a4421da82bd8a4490b010819454ed6f3ec1c3a68567d9b3cda5227"
     },
     {
+      "path": "fields/ecology/MACAQUETRAUMA.md",
+      "title": "Who gets called over, and who gets hurt?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6884145",
+        "pmid:34351528"
+      ],
+      "sha256": "8f3b0f0af4aa95912904ea32b13fc84f56a39dbaa0925f4f2cb36c71a73bb5e2"
+    },
+    {
       "path": "fields/ecology/MARAS.md",
       "title": "How old is the cord at Abri du Maras?",
       "review": "open",
