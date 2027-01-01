@@ -197,6 +197,17 @@
       "sha256": "4f0f14d2e570e5e34b619766225259766bf0cd2f2d510f483317e5346515a349"
     },
     {
+      "path": "fields/acute-response/COACHING_TIME.md",
+      "title": "How much of the twelve-month depression result was measured at nine months?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10964774",
+        "pmc:pmc5998171"
+      ],
+      "sha256": "d665adf80d4a8c94ba19d0730d305c768bcb6c670fce0608cb0d709dd1641e18"
+    },
+    {
       "path": "fields/acute-response/COERCION_ODDS.md",
       "title": "Did detained patients report coercion eight times as often?",
       "review": "open",
