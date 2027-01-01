@@ -2470,6 +2470,16 @@
       "sha256": "61492a2761a20913e1ab16d337d61cf7e4c663bb4e30d5bb700bd6b700e798a1"
     },
     {
+      "path": "fields/acute-response/PSIBOUNDS.md",
+      "title": "Could missing assessments erase the psilocybin response difference?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct03866174"
+      ],
+      "sha256": "9d3fcbbae4bbc4a99e4d8c04eb09ffcdfed275d2ebd5ea3b9d54211471f2469d"
+    },
+    {
       "path": "fields/acute-response/PUBLICATION.md",
       "title": "Does the apparent benefit depend on which studies reach print?",
       "review": "open",
