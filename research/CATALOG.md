@@ -395,6 +395,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 ## fields/provenance
 
 * [Which Navier–Stokes claim does the Lean statement encode?](fields/provenance/NS388.md)
+* [Which conclusions transfer from the arithmetic and Newtonian theorems?](fields/provenance/SCOPE391.md)
 
 ## fields/recorded
 

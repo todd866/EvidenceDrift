@@ -4014,6 +4014,14 @@
       "sha256": "bb47f693ef5355637c894f66613787e6ea9b696b380d1a3336ef57109f869d0d"
     },
     {
+      "path": "fields/provenance/SCOPE391.md",
+      "title": "Which conclusions transfer from the arithmetic and Newtonian theorems?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "f297d7d83bd23890bc90adfcf35c76f468c8a75b51d9c6a09ec10551488717fb"
+    },
+    {
       "path": "fields/recorded/COLUMNS.md",
       "title": "Which side of the statewide average?",
       "review": "open",
