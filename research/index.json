@@ -934,6 +934,17 @@
       "sha256": "20da55919c5d7ea26f59f9e449af72de21a29a75a1b4c7de7df3c1ea5d941c95"
     },
     {
+      "path": "fields/acute-response/ECTMATCH.md",
+      "title": "Can the Swedish pregnancy ECT results be recovered from the matched counts?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/acps.13623",
+        "pmid:37852926"
+      ],
+      "sha256": "4bce78d4b062e402f861e6faf6089261ed78dadb0c4aa88b6d83d6b2f2aed254"
+    },
+    {
       "path": "fields/acute-response/ECTUNITS.md",
       "title": "What does 43% mean in the pregnancy ECT evidence?",
       "review": "open",
