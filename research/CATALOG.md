@@ -339,6 +339,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When different childhoods lead to similar meals](fields/ecology/COBERN.md)
 * [The shore moved. What stayed in the same place?](fields/ecology/CORRIDORS.md)
 * [Could people settle disputes at home and still raid their neighbours?](fields/ecology/COUNCILS.md)
+* [Did sharing precede a place on the crew?](fields/ecology/CREWCALENDAR.md)
 * [Who could put twenty boats to sea?](fields/ecology/CREWS.md)
 * [What kept a fully connected group waiting?](fields/ecology/CROSSSEARCH.md)
 * [Where did hundreds of rounds go before the breakthrough?](fields/ecology/CROSSSTAGE.md)
