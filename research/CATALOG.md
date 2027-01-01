@@ -303,6 +303,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could relatives on opposite sides of the bay eat differently?](fields/ecology/ESTATES.md)
 * [What changed when people brought more shellfish home?](fields/ecology/ESTUARY.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)
+* [When the household that fishes also receives fish](fields/ecology/FISHROLES.md)
 * [How many fishing communities can we compare on similar terms?](fields/ecology/FISHSTORE.md)
 * [A dietary pattern that two histories predict equally well](fields/ecology/FORECAST.md)
 * [Who would stand by an old work partner?](fields/ecology/FRIENDS.md)
