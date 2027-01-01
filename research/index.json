@@ -809,6 +809,19 @@
       "sha256": "c0f53b2c70ce9229141bd320df922ecd92e817aff9633e769834000e853defc4"
     },
     {
+      "path": "fields/acute-response/ESCDROP.md",
+      "title": "The dropout rule does not reproduce the published robustness checks",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "doi:10.65801/pcp.3553",
+        "pmc:pmc10675869",
+        "pmc:pmc4164382"
+      ],
+      "sha256": "99abaa6b554c5f4959041f936d12801a5b09a32807a927edf4c5818ef67b14c8"
+    },
+    {
       "path": "fields/acute-response/EXIT_MIX.md",
       "title": "How often does better retention coexist with more side-effect withdrawals?",
       "review": "open",
