@@ -38,6 +38,8 @@ The corrected categories reproduce the published Pearson comparison against the 
 
 The corrected mother and offspring columns each sum to 65, but their sample standard deviations are 16.8 and 9.6 percentage points, respectively. The text gives the opposite order. The bounds above survive a swap within pairs. Pooling also hides changes of −10, +2 and +11 in responses by family. These are counts per opportunity, with no adjustment for how often partners asked. Fixed testing order and prior experience limit any causal comparison.
 
+[A subsequent experiment](TOOLVIEW.md) separates offering a tool from knowing which one a partner needs.
+
 ## Reproduce
 
 Run `sh replay_toolfixed.sh` here with Python 3.11+, curl and Lean 4.36.0. [Replay](replay_toolfixed.sh) fetches and verifies both source files. [Code](toolfixed.py) uses the [earlier extractor](toolrank.py) and a manual transcription of the corrected image. The hash pins the image and does not verify its transcription. [Output](toolfixed.txt) gives the conditional ranges. [Tests](test_toolfixed.py) check capacity, pair relabelling, the Pearson calculation and signed ranks. [Lean](ToolFixed.lean) checks the capacity argument and sum of six lower bounds.
