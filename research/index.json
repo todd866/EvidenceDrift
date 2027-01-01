@@ -824,6 +824,20 @@
       "sha256": "3d2f683637824577fc092d201819f97a0a12e5ff24f32ee690855a3a39e4ac55"
     },
     {
+      "path": "fields/acute-response/LEBANON.md",
+      "title": "Where the Lebanon trial correction stopped",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pmed.1004231",
+        "doi:10.5281/zenodo.7254845",
+        "pmc:pmc10643260",
+        "pmc:pmc9223343",
+        "pmc:pmc9811068"
+      ],
+      "sha256": "96fa8e81dc918d3d9febb5f0e4bfc183ee29dbb8e13b9e68fd902dedb04a4cea"
+    },
+    {
       "path": "fields/acute-response/LEICESTER.md",
       "title": "Did the trial count response and remission separately?",
       "review": "open",
