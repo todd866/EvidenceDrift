@@ -372,6 +372,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who could see a boat master's generosity?](fields/ecology/BOATLEDGER.md)
 * [How much sharing crossed the boat master's circle without a return tie?](fields/ecology/BOATMUTUAL.md)
 * [Did food travel both ways, or did people remember both directions together?](fields/ecology/BOATRECALL.md)
+* [Did bonobos move toward the person who seized the toy?](fields/ecology/BONCHOICE.md)
 * [Did Neanderthals rely more on seafood as the shore moved?](fields/ecology/BRAVA.md)
 * [Could two fishing communities exchange partners and keep eating differently?](fields/ecology/BRITTANY.md)
 * [A shell beneath a later shore](fields/ecology/BURIEDSHORE.md)
