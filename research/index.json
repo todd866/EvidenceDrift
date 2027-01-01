@@ -1578,6 +1578,18 @@
       "sha256": "d5f85c4c1320336777449f731c55daa8cb8957b6d883fd1e7f42fa5f3c816aa3"
     },
     {
+      "path": "fields/acute-response/GITRACE.md",
+      "title": "Did three biomarkers from one cohort enter the colorectal forest plot three times?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc13097200",
+        "pmc:pmc6573007",
+        "pmc:pmc6829842"
+      ],
+      "sha256": "be7d1a84701ce98864ac0dcfea6ed5220841a3764a846442fecf0a14fa2f46c1"
+    },
+    {
       "path": "fields/acute-response/GLIOMA.md",
       "title": "Do eight antidepressant comparisons support a protective effect against glioma?",
       "review": "open",
