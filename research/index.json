@@ -1714,6 +1714,14 @@
       "sha256": "859669db0a51a6606831ad73b7b2be5b674c1368e4f2fb55000b5cafd015338b"
     },
     {
+      "path": "fields/acute-response/PROTOCOL62.md",
+      "title": "What survives when people leave a fluoxetine trial?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "61492a2761a20913e1ab16d337d61cf7e4c663bb4e30d5bb700bd6b700e798a1"
+    },
+    {
       "path": "fields/acute-response/PUBLICATION.md",
       "title": "Does the apparent benefit depend on which studies reach print?",
       "review": "open",
