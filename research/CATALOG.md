@@ -192,6 +192,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did paying practices to look for depression change?](fields/acute-response/QOFLEEDS.md)
 * [When symptom and quality-of-life scores agree, who left treatment?](fields/acute-response/QUALITY_TRADE.md)
 * [How one trial supplies five wins in an antidepressant ranking](fields/acute-response/RANK_TRIAL.md)
+* [Who was the school programme tested on?](fields/acute-response/RAPCHAIN.md)
 * [What lasted after the school programme?](fields/acute-response/RAPFOLLOW.md)
 * [Would the same depression trial look positive on a different scale?](fields/acute-response/RATERS.md)
 * [Can the depression scales that disagree survive a source check?](fields/acute-response/RATER_CHECK.md)
