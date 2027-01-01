@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted audit of published simulation summaries. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Early%20gene%20flow). Per-replicate model choices and rejection counts would resolve the remaining ranges.
 
+[Could one encounter have reached both Neanderthal lineages?](CONTACTMAP.md)
+
 [Would two encounters look like 20,000 years of contact?](NEANDSPAN.md)
 
 **People could have left a genetic record in Neanderthals even if few of their descendants joined the later expansion across Eurasia.** This makes early contact an important part of the Out of Africa reconstruction. The evidence for another episode of contact is stronger than the evidence for its exact date and size.

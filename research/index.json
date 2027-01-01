@@ -5106,6 +5106,17 @@
       "sha256": "19f16886e5a476a2ed74fdd156fb0d6f9cd87070afdf7aa06be19d1571f18dcf"
     },
     {
+      "path": "fields/diversity/CONTACTMAP.md",
+      "title": "Could one early encounter explain ancestry in Neanderthals thousands of kilometres apart?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.2534576123",
+        "pmc:pmc12885488"
+      ],
+      "sha256": "e52d11ec04c886402622969829cfb0368d0d15aaf1de77cda7cf7ea842c12fbe"
+    },
+    {
       "path": "fields/diversity/CREST.md",
       "title": "What part of the face does the ancient marker predict?",
       "review": "open",
@@ -5558,7 +5569,7 @@
         "pmc:pmc12885488",
         "pmid:29371468"
       ],
-      "sha256": "8353ba200725e6197fa8e2ea0514ee0a359efead187f7cb92a32ae6bb69c306f"
+      "sha256": "d94d39c283a86e679a19de6c45a5f5bf2029c6a452589bc4b94e38c317ccc6e5"
     },
     {
       "path": "fields/diversity/NEANDSITES.md",
