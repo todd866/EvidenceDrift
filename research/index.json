@@ -1355,6 +1355,16 @@
       "sha256": "ba6592649eb8b98218cecd3ca602326292715b9cd7a5a09fca50ae452cf56af4"
     },
     {
+      "path": "fields/acute-response/INTERVALTRAIL.md",
+      "title": "Which errors reached the depression guideline from earlier reviews?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6314717"
+      ],
+      "sha256": "c0d8431baac5cfb1de73fff9b2bc94a2487295c38dfd6f8cd9770ee4b0c39f5b"
+    },
+    {
       "path": "fields/acute-response/ITALY_MOMENTS.md",
       "title": "Could both Italian tables describe the same patient scores?",
       "review": "open",
