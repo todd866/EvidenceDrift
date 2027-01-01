@@ -5074,6 +5074,18 @@
       "sha256": "373a3bc99bb1a74a1a4cbbb0e37d8b4e3852d53e1cbb06d4ea7686109c064fbd"
     },
     {
+      "path": "fields/diversity/CARMEL.md",
+      "title": "A coastal route passes several caves. Who was using them?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.quascirev.2023.108379",
+        "doi:10.1016/j.quascirev.2025.109620",
+        "pmid:15970310"
+      ],
+      "sha256": "b2ebae9c4c481bb0cc806392d9e05106d5db53af2d0e686cc4d708998e356b41"
+    },
+    {
       "path": "fields/diversity/COBRAAFIT.md",
       "title": "How much of the 80/20 ancestry result survives a change of model?",
       "review": "open",
@@ -5906,7 +5918,7 @@
         "doi:10.25921/fd45-gt74",
         "pmid:15970310"
       ],
-      "sha256": "cd422c517340ed549938f0a7fd7ba4a56cdf9c13a5c4f0bc36b7ddd678a0c09f"
+      "sha256": "508e4f37539124b242392180d27337c694ae985fa46b7bf07f52a8de8e6e3dbf"
     },
     {
       "path": "fields/diversity/SOQOTRA.md",

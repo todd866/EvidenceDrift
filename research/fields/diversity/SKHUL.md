@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted route modelling and figure audit. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Skhul%20shells). Dated shell beds along western Carmel and Haifa Bay would help distinguish these histories.
 
+[Can the routes distinguish Skhul from neighbouring caves?](CARMEL.md)
+
 **The answer changes with what people wanted from the coast.** When the sea was low, visiting the Skhul area added little distance to a trip from inland Qafzeh to the nearest shore. When the sea rose, a shorter option opened toward Haifa Bay. Yet if people specifically sought the western Carmel shore, the Skhul area stayed close to the cheapest route in both scenarios.
 
 A household could carry news, gifts or obligations on a journey it already had reason to make. At a convenient stop, repeated contact could be cheap even when the trip itself was long. A local host offering water, shelter or access to a productive patch might influence where visitors went. The same geometry also permits travellers to gather shells without meeting anyone. We cannot infer who controlled access from transport costs.
