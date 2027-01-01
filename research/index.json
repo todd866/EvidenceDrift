@@ -3702,7 +3702,17 @@
         "pmc:pmc3014574",
         "pmc:pmc3398706"
       ],
-      "sha256": "f15a9d7caacb8a0bbdb2e9adbf7b9661cf3281eb8e51717112e653bbd75a45da"
+      "sha256": "2f48fd7150d0ea6dbf5d4a15cf2fd4bbc66f89f259e204b5507a7bed5faff034"
+    },
+    {
+      "path": "fields/ecology/BOATRECALL.md",
+      "title": "Did food travel both ways, or did people remember both directions together?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc3014574"
+      ],
+      "sha256": "2c747f0c472f2608da6b9c126a969bbb8e6d3d149c8397585a7f8ab9b05ece89"
     },
     {
       "path": "fields/ecology/BRAVA.md",
