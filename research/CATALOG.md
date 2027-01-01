@@ -409,6 +409,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How far did the stone at Bacho Kiro travel?](fields/diversity/BACHOFLINT.md)
 * [Does recent Neanderthal ancestry explain the link between Oase and Bacho Kiro?](fields/diversity/BACHOMASK.md)
 * [Did people overwinter at Bacho Kiro?](fields/diversity/BACHOSEASON.md)
+* [How local were the horses that recorded Bacho Kiro summers?](fields/diversity/BACHOSR.md)
 * [What did Gulf communities make for themselves?](fields/diversity/BAHRA.md)
 * [Were Gulf potters and boat users contemporaries?](fields/diversity/BAHRAAGE.md)
 * [Which communities were connected by sea?](fields/diversity/BAJOLINKS.md)

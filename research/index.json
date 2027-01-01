@@ -4696,7 +4696,17 @@
         "doi:10.1371/journal.pone.0307435",
         "pmc:pmc8457653"
       ],
-      "sha256": "b06e2c34416d53fef413ef984741e217d6a198d6f705e01bc7932946855b850d"
+      "sha256": "583dfd85f25e3333866f5b418fbee104014a6ba3a2d5643aba4880617d19ba4b"
+    },
+    {
+      "path": "fields/diversity/BACHOSR.md",
+      "title": "How local were the horses that recorded Bacho Kiro summers?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8457653"
+      ],
+      "sha256": "2d60084f33177dffc12fb20ed15b97f4bf2c1f3e25859f8412620c847bcdd196"
     },
     {
       "path": "fields/diversity/BAHRA.md",
