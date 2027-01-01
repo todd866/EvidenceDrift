@@ -3851,6 +3851,17 @@
       "sha256": "13f1ebb56de6ca7fd760d52d5c09e3ae651a180d4a901267b6c3f20fcf6c7f17"
     },
     {
+      "path": "fields/diversity/OOAHUB.md",
+      "title": "Could a Southwest Asian hub have shaped the Out of Africa signal?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1086/657397",
+        "pmc:pmc7115999"
+      ],
+      "sha256": "d086597d6c0be86566f2cd33c296dce4d29446da6c805164b0b63467135aa0dc"
+    },
+    {
       "path": "fields/diversity/PAIRED.md",
       "title": "How much of an old coastal contrast must survive recent mixing?",
       "review": "open",
@@ -3912,7 +3923,7 @@
         "doi:10.1093/molbev/msaa140",
         "pmc:pmc10208968"
       ],
-      "sha256": "eb5b12c2bae8fc3f0a1e54afe1d1a7df898e74ee92c24827adcda8b5f02c667a"
+      "sha256": "34617a628c0d9a7d42e5bdd3e3534490d8e573e54eaa9657c20571d64cd3aeda"
     },
     {
       "path": "fields/diversity/ROUTES.md",
