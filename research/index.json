@@ -1192,6 +1192,17 @@
       "sha256": "b32a6d44793a692f320dd4867d67262b7ae7b01b62eab745a0e469fcbb308c1b"
     },
     {
+      "path": "fields/acute-response/ELFPAIRS.md",
+      "title": "Can identical ROC curves hide opposite results within a hospital?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.7937/6rda-p940",
+        "pmc:pmc13564370"
+      ],
+      "sha256": "ac66ce6986cf6c79fbc3cdc4babb233ea536610a6f1f18eddec255a8a64887e5"
+    },
+    {
       "path": "fields/acute-response/ELFTISSUE.md",
       "title": "How much platinum response can we predict without looking at the slide?",
       "review": "open",
