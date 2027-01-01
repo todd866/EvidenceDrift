@@ -1753,6 +1753,16 @@
       "sha256": "24e629fdabbbda06d76ccbe8dbc4c3b92bfeab3b73a045fa24a3e112396d9f97"
     },
     {
+      "path": "fields/acute-response/LUNGSCALE.md",
+      "title": "Mouse and human cell measurements share seven runs of scaled values",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-023-05793-3"
+      ],
+      "sha256": "c4a94b59f0e34cf6c81a8e3d2301cd81ae31fbb607e293dbae688c95381a29c0"
+    },
+    {
       "path": "fields/acute-response/LUNG_SEVEN.md",
       "title": "Can the same depression results favour either treatment in older people?",
       "review": "open",
