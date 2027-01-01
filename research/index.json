@@ -416,6 +416,17 @@
       "sha256": "4eb8cd6c39aef6a33eed38e9eecdabc86fafd6c4e8d7a3eab4a039982d2d9bf6"
     },
     {
+      "path": "fields/acute-response/COVPAIRS.md",
+      "title": "When antidepressant use rose, did symptoms improve?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0108114",
+        "pmc:pmc2791714"
+      ],
+      "sha256": "31a21b2f6747edcbf54eebdacfcd0248ffbe87c96ff89629c445404ceb152a21"
+    },
+    {
       "path": "fields/acute-response/CTI_MEDIATION.md",
       "title": "Did family relationships prevent later admissions?",
       "review": "open",
