@@ -4278,6 +4278,17 @@
       "sha256": "ff9995134b73c9db1fcfefee7f78d6166b072d9e18dca2df28b7d02bda576876"
     },
     {
+      "path": "fields/face/VAULTJOIN.md",
+      "title": "Where do skull density and head shape point to the same part of the genome?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10319806",
+        "pmc:pmc10654897"
+      ],
+      "sha256": "77be4c93d79b7a6ff3cf8323047f9033872418164654d6f0200703af3480f8b4"
+    },
+    {
       "path": "fields/face/WALLBRACE.md",
       "title": "Can an internal partition protect a lighter brow wall?",
       "review": "open",

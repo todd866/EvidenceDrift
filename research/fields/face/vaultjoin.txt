@@ -1,0 +1,29 @@
+density rows groups vault leads identical IDs 78 59 30 0
+minimum within-chromosome spacing of shape leads 268287
+shape lead, closest density marker within 1Mb or ALX1/HMGA2 follow-up, bp, peak segment, repeated segments
+rs6739488 rs72962911 85310 1 [1]
+rs7626244 rs74394007 782367 5 []
+rs3799970 rs17423748 133624 1 [1]
+rs9491697 rs1963689 30492 3 []
+rs296418 rs11759873 14590 11 [1, 3, 10]
+rs202055590 rs4383904 92707 1 [7]
+rs1581525 rs6965195 4919 12 []
+rs7813717 rs10108399 149874 1 [1]
+rs61920200 rs10843202 477139 1 []
+rs10843158 rs10843202 208852 1 [1, 2, 3, 5, 15]
+rs151174669 rs10875906 16988570 11 [1]
+rs11609649 rs4842705 4836264 5 [5, 11]
+rs12940346 rs72856781 14873 1 [6, 10, 12]
+radius_bp n repeated_any repeated_peak local_peak repeated_local_peak
+10000 1 0 0 1 0
+50000 4 2 0 3 0
+100000 6 4 1 3 0
+250000 9 7 4 3 0
+500000 10 7 4 3 0
+1000000 11 7 4 4 0
+inf 30 20 14 17 6
+nearest count at offsets: radius, observed, min median max of 82 common shifts 1 to 5 Mb by 100 kb both directions
+50000 4 0 0.0 1
+100000 6 0 0.0 1
+250000 9 0 0.5 1
+500000 10 0 1.0 2
