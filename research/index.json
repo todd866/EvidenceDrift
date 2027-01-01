@@ -5307,7 +5307,7 @@
         "doi:10.1017/rdc.2020.68",
         "pmid:31450172"
       ],
-      "sha256": "e98f445c139e86c57a32ecabf0960e7d219046af22907795abc7ad61bc04dd80"
+      "sha256": "0290a8c77bcc1f86d1027d39ca223cd66f275d7fb7bffcb8cb32ae0cb1dd93d7"
     },
     {
       "path": "fields/diversity/TRACTMASS.md",
@@ -5421,6 +5421,17 @@
         "pmc:pmc8556419"
       ],
       "sha256": "36bde775d0246543073ce57f0c6fa4214382a6167b5b4509e6a9193048e927e9"
+    },
+    {
+      "path": "fields/diversity/WADIAGHAR.md",
+      "title": "Did one coastal trip supply two inland sites in Jordan?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s41982-021-00107-3",
+        "pmid:31450172"
+      ],
+      "sha256": "17cf692c8d34592f1d1dac3ec00838a93e943f29bc60695b2425daff27a5c64b"
     },
     {
       "path": "fields/diversity/WALLACEA.md",
