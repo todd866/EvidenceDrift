@@ -1,0 +1,20 @@
+Tapera %, Cabecuda %, difference and descriptive 95% limits in points
+(6, 71, 3, 62) (8.45, 4.84, 3.61, -5.97, 12.95)
+(5, 71, 3, 62) (7.04, 4.84, 2.2, -7.14, 11.19)
+(3, 71, 2, 62) (4.23, 3.23, 1.0, -7.28, 8.83)
+(3, 71, 3, 62) (4.23, 4.84, -0.61, -9.51, 7.51)
+(3, 55, 2, 62) (5.45, 3.23, 2.23, -6.35, 11.91)
+all middle conditional on recorded totals by sex
+5 1 4901/20944 0.234
+4 1 9802/32725 0.29953
+2 1 754/1575 0.47873
+3 0 87/170 0.51176
+minimum male comparator denominator giving higher Tapera skull fraction
+2 2 29 30
+2 2 36 37
+3 2 29 44
+3 2 36 55
+one-sided 95% upper probability with zero observed
+10 25.89
+37 7.78
+71 4.13
