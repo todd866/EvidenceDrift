@@ -197,6 +197,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many citations actually compare admission with discharge?](fields/acute-response/TRAJECTORY.md)
 * [Can the earlier trials pick the winner in a later trial?](fields/acute-response/TRANSFER.md)
 * [Which postpartum depression result reached the evidence review?](fields/acute-response/TRIPPD.md)
+* [Can a trial summary tell us who stayed better?](fields/acute-response/TWOWAVES.md)
 * [How many extra people can two fewer sessions reach?](fields/acute-response/UGANDA_CAPACITY.md)
 * [What continued after group therapy ended in Uganda?](fields/acute-response/UGANDA_COURSE.md)
 * [Can a clinic drop two sessions of group therapy?](fields/acute-response/UGANDA_POLICY.md)
