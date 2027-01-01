@@ -97,6 +97,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How often does including costs outside health care change a depression decision?](fields/acute-response/DEPRESSION_PERSPECTIVE.md)
 * [Which of the nine depression funding reversals survive source tracing?](fields/acute-response/DEPRESSION_SOURCES.md)
 * [Can a depression severity score identify who has depression?](fields/acute-response/DK_DETECT.md)
+* [Did the prostate cancer survival advantage last beyond five years?](fields/acute-response/DMCLOCK.md)
 * [Would the patient have improved on the same dose?](fields/acute-response/DOSE_PATH.md)
 * [What persists after psychotherapy for depression?](fields/acute-response/DURATION_RR.md)
 * [Did the depression guideline compare the treatment sequence it describes?](fields/acute-response/DUTCH_COURSE.md)
