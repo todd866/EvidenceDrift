@@ -403,6 +403,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does brow protection carry over to a second skull?](fields/face/TRANSFER.md)
 * [Which bones would a swimmer benefit from losing?](fields/face/TRIM.md)
 * [Can an internal partition protect a lighter brow wall?](fields/face/WALLBRACE.md)
+* [How much bone could a supported brow wall spare?](fields/face/WALLBUDGET.md)
 * [Which sailors would survive a requirement for dates?](fields/face/WHALERS.md)
 
 ## fields/fest
