@@ -3847,6 +3847,18 @@
       "sha256": "752e21410afb4c9346824df93b1f260a26db721717540d9266f0779e7c94aed1"
     },
     {
+      "path": "fields/acute-response/ROCROUTE.md",
+      "title": "How many cancers survive the first diagnostic decision?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1155/humu/5946608",
+        "doi:10.1186/s12880-026-02573-z",
+        "pmid:42890555"
+      ],
+      "sha256": "1701a58da7847934f76b64335043909ccd49cbbd3866d2b17cef5ec83d277f36"
+    },
+    {
       "path": "fields/acute-response/RTORDER.md",
       "title": "Is there a natural order from oesophageal cancer to brain metastases?",
       "review": "open",
