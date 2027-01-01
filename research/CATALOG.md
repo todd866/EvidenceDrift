@@ -444,6 +444,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does an inherited feature of the visible brow point to where bone could protect the eye?](fields/face/CURVATURE.md)
 * [Who uses force when other people settle a dispute?](fields/face/DISPUTES.md)
 * [Did Jeju divers have lighter bones at the hip?](fields/face/DIVERHIP.md)
+* [Can a nearby genetic marker trace the spread of a diving variant?](fields/face/DIVERPHASE.md)
 * [Who has to fight when a community gets more powerful?](fields/face/ESTEEM.md)
 * [A face records several histories](fields/face/EVIDENCE.md)
 * [Whose violence survives in a lagoon cemetery?](fields/face/FOREARMS.md)
