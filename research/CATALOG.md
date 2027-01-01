@@ -496,6 +496,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could a connected coast leave all its meeting places underwater?](fields/ecology/SHORECUTS.md)
 * [Where was the water relative to the caves?](fields/ecology/SHOREDGE.md)
 * [Who gains most from a promise of shelter?](fields/ecology/SHOREHOSTS.md)
+* [How many trips could lie behind a season of shellfish?](fields/ecology/SHORESEASON.md)
 * [When the party bringing water has none to spare](fields/ecology/SHORESTOCK.md)
 * [How much of the meeting ground is open water today?](fields/ecology/SHOREWATER.md)
 * [Who gets remembered when a crew comes home?](fields/ecology/SKIPPERS.md)
