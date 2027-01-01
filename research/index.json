@@ -4281,6 +4281,17 @@
       "sha256": "f60c05d1eb869f4922d968b9041dbd7e31efea0ea6d6a45b9e7b134172f65489"
     },
     {
+      "path": "fields/acute-response/TBRANK.md",
+      "title": "Does a step from 8 to 9 count the same as a step from 3 to 4?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s43018-026-01120-7",
+        "pmc:pmc13035468"
+      ],
+      "sha256": "389e6bc24ef8b209571d3cffba17a51caf73087f6f4344eebaeec249eaf12aa6"
+    },
+    {
       "path": "fields/acute-response/TBSTATE.md",
       "title": "Did the best outcomes occur together in TBCRC049?",
       "review": "open",
