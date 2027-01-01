@@ -110,6 +110,17 @@
       "sha256": "158cf7eb798738a15ff94e003c20e18a3dcec598502cca2b859e51e2ef31bc98"
     },
     {
+      "path": "fields/acute-response/ARM_GAP.md",
+      "title": "How unusual was the two-response reversal?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmc:pmc4947714"
+      ],
+      "sha256": "0b67126b4551ccf39084d16d22c04ac71ff329675fec6a898614d77c78a1aaff"
+    },
+    {
       "path": "fields/acute-response/ARM_LINKS.md",
       "title": "What reached the WHO Essential Medicines application?",
       "review": "open",
