@@ -1,0 +1,31 @@
+P range 2.8e-45 0.049
+all 209 p>.05 0 under 3500 208 lower99 positive 201 both time screens 200 upper95 under 198
+Wallacea 183 p>.05 0 under 3500 182 lower99 positive 175 both time screens 174 upper95 under 172
+older Lembata Onge Thai 12174.30 +/- 2424.87 SE 0.026
+shared 112 p>.05 0 under 3500 112 lower99 positive 112 both time screens 112 upper95 under 110
+generation 25 point below 3500 all Wallacea / shared 182 112
+generation 27 point below 3500 all Wallacea / shared 182 112
+generation 30 point below 3500 all Wallacea / shared 181 112
+generation 32 point below 3500 all Wallacea / shared 179 112
+variation % target pair residual 88.977 0.929 10.094
+omit one target range % 86.927 90.992
+ordered, clear across all pairs 60 5
+west minus east yr min mean max 244.8 337.8 480.3
+west/east split % of total 19.101
+toy step cM 0.5 young weight range 0.139 0.790 next interval drop years 74.4 184.0
+toy step cM 1.0 young weight range 0.084 0.686 next interval drop years 129.4 361.4
+toy step cM 2.0 young weight range 0.028 0.430 next interval drop years 197.6 681.2
+Aru 1752.8 1918.9 2126.2
+Kei 1624.0 1873.3 2015.6
+Tanimbar 2071.4 2135.2 2216.2
+Huaulu 1755.3 1850.4 1925.1
+Sawai 1183.7 1336.8 1538.7
+North Maluku 1257.4 1373.9 1616.8
+Sanana 1126.7 1266.2 1386.5
+Alor 1581.4 1744.9 1992.1
+Lembata 1612.7 1902.9 2155.4
+Rote 1928.3 2035.7 2199.4
+Manggarai 2187.8 2320.0 2434.6
+Bena 2265.0 2559.6 2824.5
+Daa 1325.2 1495.5 1614.6
+South Sulawesi 1610.0 2060.5 2302.6
