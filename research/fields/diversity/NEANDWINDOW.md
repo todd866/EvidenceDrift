@@ -2,6 +2,8 @@
 
 > **Working source audit and simulation · open for review.** AI-assisted comparison of published genome summaries and synthetic ancestry counts. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Denisova%2017%20timing). A calibration of segment detection by length in each population would help most.
 
+[How robust is the western Neanderthal lead in living genomes?](NEANDTIES.md)
+
 **Denisova 17 lived close enough in time to make early contact easier to detect, provided his ancestors took part.** That last condition matters. In a model where the later contact affected only the ancestors of western Neanderthals, an eastern genome can have exactly the right date and provide no information about the duration of that contact.
 
 [Massilani and colleagues](https://doi.org/10.1073/pnas.2534576123) report a roughly 37-fold coverage genome from Denisova Cave. Their D17 belongs with the older eastern Neanderthal D5 from the same cave. A later Neanderthal from nearby Chagyrskaya is genetically closer to western Neanderthals. Geographic proximity through time can therefore be a poor guide to which population carried a signal.
