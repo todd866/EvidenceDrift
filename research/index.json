@@ -2558,6 +2558,18 @@
       "sha256": "dc4216ca03cdd21c6879a7604c810ae1c15fcebd223a32239f79a7d4dbd51f1d"
     },
     {
+      "path": "fields/acute-response/MRJOINT.md",
+      "title": "Can the three-year and five-year changes share the original baseline?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/vvnswtgdz8.1",
+        "pmc:pmc13036590",
+        "pmc:pmc9900470"
+      ],
+      "sha256": "10dfc95e213cef0e706bb208340a50932cc806a83960d510b20f00f83dcec56e"
+    },
+    {
       "path": "fields/acute-response/MRLN.md",
       "title": "Who survived without recurrence and could swallow after radiotherapy?",
       "review": "open",
