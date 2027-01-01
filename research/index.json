@@ -3895,7 +3895,7 @@
         "pmc:pmc12662211",
         "pmid:39666853"
       ],
-      "sha256": "e9f35e8b32b7e6e2339ff2ffb530644f4c6ec13a50c93341565a8c8304512918"
+      "sha256": "3334a7b0f6674a5ff29f8399e7e75f1f2c6df6750762647efcfdee0920eb3f9b"
     },
     {
       "path": "fields/diversity/LANDINGS.md",
@@ -3941,6 +3941,17 @@
         "pmc:pmc8557420"
       ],
       "sha256": "ef0cf9e698b6a2e4bed9cc2273d4541dd39aaa002a33df409fac52693e50011e"
+    },
+    {
+      "path": "fields/diversity/MOTHERSAHUL.md",
+      "title": "How many maternal lines would a late crossing to Sahul have to carry?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12184710",
+        "pmc:pmc12662211"
+      ],
+      "sha256": "f7d9082abd873c29ae0742ac4491048f57b68bb6e2244ab4f4f3e506f80f2701"
     },
     {
       "path": "fields/diversity/MOUNDCOUNTS.md",
