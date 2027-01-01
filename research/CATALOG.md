@@ -111,6 +111,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which cancer patients were behind the advice on perioperative anxiety?](fields/acute-response/ONCOLOGY.md)
 * [What does the average of ten different mindfulness programmes tell us?](fields/acute-response/OTHER_MBI.md)
 * [Did the same people improve twice?](fields/acute-response/PAIRED.md)
+* [Would choosing by retention change the drug selected in another trial?](fields/acute-response/PAIRED_EXIT.md)
 * [Same prevalence, same patients?](fields/acute-response/PAIRED_SCREEN.md)
 * [What happened to six-month benefit in Pathways to Wellness?](fields/acute-response/PATHWAYS.md)
 * [Who decides when the relationship ends?](fields/acute-response/PEER_CHOICE.md)
