@@ -375,6 +375,17 @@
       "sha256": "7d88882277b9a0eb95856219b090b61117bcf51e05a8eb6da5b037ef344ef09c"
     },
     {
+      "path": "fields/acute-response/BOULDERSCALE.md",
+      "title": "Both scales found 19 responders. Only 12 were the same people.",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/bjc.12347",
+        "doi:10.5281/zenodo.5645184"
+      ],
+      "sha256": "b968b0c6ead51d6d79ea4f3cf54e8adce001d3a0a0d8cd468996c874346addfe"
+    },
+    {
       "path": "fields/acute-response/BREX_COST.md",
       "title": "Whose costs fell?",
       "review": "open",
