@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of published population summaries and environmental estimates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Southwest%20Asian%20hub). The most useful additions would be alternative ancient West Eurasian ancestry estimates and independent palaeodrainage routes through the Gulf basin.
 
+[How strongly do masked haplotypes favour a northern exit?](NILEMASK.md)
+
 [A shoreline check](GULFMARGIN.md) compares a fixed candidate near Hormuz with upland locations as sea level changes.
 
 **I would put a changing Southwest Asian population network near the centre of the later expansion across Eurasia.** The genetic gradient below favours the Gulf–Zagros region over the Levant in several comparisons. It struggles to separate a Gulf basin from an upland source. A population could receive people from several directions, persist through a contraction, then supply migrants when other habitats opened. The source of a later expansion can differ from the place where most of its ancestors previously lived.
@@ -14,7 +16,7 @@
 | Roughly 70,000–45,000 years | [Vallini and colleagues](https://www.nature.com/articles/s41467-024-46161-7) propose a population hub after a major expansion from Africa. | Geography depends on how much ancestry persisted locally through later movements. The candidate region includes Mesopotamia, the Gulf basin, Zagros and southern Caspian. |
 | Roughly 49,000–45,000 years | [Ranis and Zlatý kůň genomes](https://www.nature.com/articles/s41586-024-08420-x) link early European people to a shared episode of Neanderthal admixture. | Evidence of shared ancestry close to a later radiation. The segments alone cannot put that contact on the Persian Plateau. Earlier people outside Africa could have left few descendants in later samples. |
 
-The deep model challenges an isolated, homogeneous origin story. Other [structured African histories](https://www.nature.com/articles/s41586-023-06055-y) fit aspects of genomic variation with enduring exchange. Which populations correspond to fossil groups remains open. The [Thomas Quarry fossils](https://www.nature.com/articles/s41586-025-09914-y) help constrain morphology in North Africa near the much earlier divergence of the modern and archaic branches. Assigning a fossil to a numbered fraction of a statistical model would require an additional argument.
+The deep model challenges an isolated, homogeneous origin story. Other [structured African histories](STEM.md) fit aspects of genomic variation with enduring exchange. Which populations correspond to fossil groups remains open. The [Thomas Quarry fossils](https://www.nature.com/articles/s41586-025-09914-y) help constrain morphology in North Africa near the much earlier divergence of the modern and archaic branches. Assigning a fossil to a numbered fraction of a statistical model would require an additional argument.
 
 A late hub can help explain **shared drift among descendants**. Suppose two lineages have a given probability of remaining distinct after a founder movement and another conditional probability of remaining distinct during a later contraction. Their combined survival is the product. Survival of 0.9 then 0.8 gives the same 0.72 as 0.8 then 0.9. A single total cannot allocate the loss. Dated genomes, segment lengths and comparisons with other branches can distinguish histories that this summary cannot.
 

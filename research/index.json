@@ -4365,6 +4365,16 @@
       "sha256": "3e055c492b6bc412bf5ff7ccdb3ca7f601faa1f03dddb5883ab58a2c0b8031e5"
     },
     {
+      "path": "fields/diversity/NILEMASK.md",
+      "title": "Does sharing more haplotypes point to an exit through Egypt?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4457944"
+      ],
+      "sha256": "61cc1fa0231fe5db940e3902a810279d530660deecddd2a77b26385039970b05"
+    },
+    {
       "path": "fields/diversity/OAKFLOW.md",
       "title": "How much movement could Oakhurst’s genetic continuity conceal?",
       "review": "open",
@@ -4383,7 +4393,7 @@
         "doi:10.1086/657397",
         "pmc:pmc7115999"
       ],
-      "sha256": "d39d1b85a67744083453eb16d5b1b6e8743dc52f68476edbfb48c031e0e8c7c1"
+      "sha256": "43b894343774d2ed4c0cf518ad06ad69dabd427f875f3d2e43eecbe92fdd1c63"
     },
     {
       "path": "fields/diversity/PAIRED.md",

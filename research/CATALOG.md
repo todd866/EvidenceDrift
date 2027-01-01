@@ -385,6 +385,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could a single episode of Neanderthal contact look prolonged?](fields/diversity/MAPCLOCK.md)
 * [How many maternal lines would a late crossing to Sahul have to carry?](fields/diversity/MOTHERSAHUL.md)
 * [Where did the fishing families go when fewer mounds were built?](fields/diversity/MOUNDCOUNTS.md)
+* [Does sharing more haplotypes point to an exit through Egypt?](fields/diversity/NILEMASK.md)
 * [How much movement could Oakhurst’s genetic continuity conceal?](fields/diversity/OAKFLOW.md)
 * [Could a Southwest Asian hub have shaped the Out of Africa signal?](fields/diversity/OOAHUB.md)
 * [How much of an old coastal contrast must survive recent mixing?](fields/diversity/PAIRED.md)
