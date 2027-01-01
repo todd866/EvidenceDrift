@@ -3764,6 +3764,19 @@
       "sha256": "995d958b45040c5fcd30ad77749ab828d55959e5ee17ebaa7c00a65d85c4f44f"
     },
     {
+      "path": "fields/acute-response/STATGEL.md",
+      "title": "How did a rat-cell gel become evidence for simvastatin in human cancer cells?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1128/iai.67.9.4794-4800.1999",
+        "doi:10.3892/ijo.2011.1273",
+        "pmc:pmc3584570",
+        "pmc:pmc96811"
+      ],
+      "sha256": "4fad670bb951800215f2fbf5c486decaee5850f1b1d9be25843d7da600619c9e"
+    },
+    {
       "path": "fields/acute-response/STAY_RESPONSE.md",
       "title": "How many responders stayed on treatment?",
       "review": "open",
