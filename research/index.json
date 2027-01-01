@@ -2825,6 +2825,16 @@
       "sha256": "25c17cc7eb7260b8e11c3a8a83473ce3f62cf8c902c3c1a9b177542735def5b7"
     },
     {
+      "path": "fields/ecology/CROSSWAIT.md",
+      "title": "When does a network of camps speed up discovery?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7048420"
+      ],
+      "sha256": "71cefa30ac815d276975024bef2f11f574f0dcab47e37581eb6852c1c49ec39d"
+    },
+    {
       "path": "fields/ecology/DENS.md",
       "title": "Who had the run of a coastal cave?",
       "review": "open",

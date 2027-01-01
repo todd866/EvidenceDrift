@@ -266,6 +266,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [The shore moved. What stayed in the same place?](fields/ecology/CORRIDORS.md)
 * [Could people settle disputes at home and still raid their neighbours?](fields/ecology/COUNCILS.md)
 * [Who could put twenty boats to sea?](fields/ecology/CREWS.md)
+* [When does a network of camps speed up discovery?](fields/ecology/CROSSWAIT.md)
 * [Who had the run of a coastal cave?](fields/ecology/DENS.md)
 * [How many people could a narrow coast support?](fields/ecology/DENSITY.md)
 * [Could a family return to the same camp in both seasons?](fields/ecology/DIGGING.md)
