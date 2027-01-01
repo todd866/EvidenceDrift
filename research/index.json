@@ -3234,6 +3234,16 @@
       "sha256": "eccc121b5b22270c78c1f4838cd5a4de947de357cd6809305795b1d9ac34c5e7"
     },
     {
+      "path": "fields/face/ATTEMPTS.md",
+      "title": "What does a successful takedown tell us about the face?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/ab.22027"
+      ],
+      "sha256": "d1645aa08c5cd7ef75fb9184685758c0afca825c91f2bb57fe3d023a411079f9"
+    },
+    {
       "path": "fields/face/AXIS.md",
       "title": "Which inherited differences could change the eye’s exposure?",
       "review": "open",
@@ -3414,7 +3424,7 @@
         "doi:10.1002/ab.22027",
         "pmc:pmc9544882"
       ],
-      "sha256": "6cfc4e805fcd61f0c05acb6dc43c8e01a6f2719147fe7d81ed94209d8f935b0e"
+      "sha256": "14941a22db359c17af577740f05b2956cc702fc7f2a520fe923fbbed2ebcb6d5"
     },
     {
       "path": "fields/face/GRIP.md",

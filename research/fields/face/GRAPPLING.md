@@ -1,5 +1,7 @@
 # Does a higher win rate mean a face can take a blow?
 
+[What does a successful takedown tell us about the face?](ATTEMPTS.md)
+
 > **Working reanalysis · open for review.** AI-assisted calculations from a public sports dataset. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Fighting%20outcomes%20and%20loss%20counts). A crosswalk between the dates and competition coverage of the loss counts would help.
 
 A fighter could win more often by avoiding a blow, by keeping an opponent on the ground or by continuing after a hard impact. Those histories have very different implications for the evolution of facial bones. **In these records a facial proportion predicts some variation in career wins. The evidence that the advantage comes mainly from withstanding blows is weak.**
