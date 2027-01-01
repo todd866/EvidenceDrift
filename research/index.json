@@ -6285,7 +6285,7 @@
       "sources": [
         "doi:10.1038/s41586-023-06557-9"
       ],
-      "sha256": "97d0800a70704a8ae0d5232691dec864c49cb57bb598cfa1393a64903d88310f"
+      "sha256": "e30502d2223d05c6070d08dc163a07720703a79d1decd6a56f7b602fdb2d4ce7"
     },
     {
       "path": "fields/diversity/TPLSHORE.md",
@@ -6298,6 +6298,17 @@
         "pmc:pmc10264382"
       ],
       "sha256": "67d0a0d9b13b78867cda8a3f4accb4e8f3997ddcbc8e11e990de1972d6682d98"
+    },
+    {
+      "path": "fields/diversity/TPLTRUNK.md",
+      "title": "Where could a coastal network follow a major river inland?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-018-19601-w",
+        "doi:10.1086/657397"
+      ],
+      "sha256": "3ef2d7859afa2ffb9420a2cf84835dcc1e053c4c8509db1a6d4402b7b2b6e63a"
     },
     {
       "path": "fields/diversity/TRACKSHORE.md",
