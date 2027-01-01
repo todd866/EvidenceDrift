@@ -4950,7 +4950,7 @@
       "sources": [
         "doi:10.1038/s41467-024-46161-7"
       ],
-      "sha256": "d306d521bc3798dd800b253b4223ccd335faf7bbc193deeee5bd47a0c2f34fc7"
+      "sha256": "69b26d6f2e26776ed6837b40fea377d552a556c2cff6f9a479130b9b49e5d7f0"
     },
     {
       "path": "fields/diversity/HUBNETWORK.md",
@@ -4992,6 +4992,14 @@
         "pmc:pmc6822619"
       ],
       "sha256": "6071298df01dc1c8cc66bbf6fe43d945510dc6f0b54aa5cdbb694512bfc98a69"
+    },
+    {
+      "path": "fields/diversity/HUBSIM.md",
+      "title": "What changes when the Basal Eurasian growth rate changes?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "bf58ab564ead793d77d2a558540942ef04def863f1325e455e04462fd9929d48"
     },
     {
       "path": "fields/diversity/HUBSOUTH.md",

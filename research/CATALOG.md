@@ -437,6 +437,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much does one family influence the Gulf gateway comparison?](fields/diversity/HUBOASIS.md)
 * [Could we tell Hormuz from the Iranian uplands if we knew which was right?](fields/diversity/HUBPOWER.md)
 * [How much does one Bronze Age cemetery matter to a much older map?](fields/diversity/HUBPROXY.md)
+* [What changes when the Basal Eurasian growth rate changes?](fields/diversity/HUBSIM.md)
 * [How much southern evidence moves the hub map?](fields/diversity/HUBSOUTH.md)
 * [When does the genetic map favour the Gulf?](fields/diversity/HUBTIME.md)
 * [Did the same people carry the same tools across Eurasia?](fields/diversity/HUBTOOLS.md)
