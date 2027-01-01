@@ -3447,6 +3447,19 @@
       "sha256": "bebe8346de88b9deaa054d3276b1e451bae3446e13069960a4430b412db30171"
     },
     {
+      "path": "fields/acute-response/RTORDER.md",
+      "title": "Is there a natural order from oesophageal cancer to brain metastases?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s10637-020-00992-5",
+        "doi:10.1186/s12885-025-15038-3",
+        "pmc:pmc12570484",
+        "pmc:pmc7838650"
+      ],
+      "sha256": "e2cc63b322b116e99bc108ab6331bafe9ebc804c73c884d411a9f6ec61cd8a37"
+    },
+    {
       "path": "fields/acute-response/RULENULL.md",
       "title": "How often do 8,000 fits agree by chance?",
       "review": "open",
