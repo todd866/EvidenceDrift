@@ -241,6 +241,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many settlers do the skulls add?](fields/diversity/TEOUMA.md)
 * [What could a later crossing bring to Sahul?](fields/diversity/VOYAGES.md)
 * [How much of the first voyage can present-day DNA recover?](fields/diversity/WALLACEA.md)
+* [Who distributed the catch beyond the hunting crews?](fields/diversity/WHALESHARES.md)
 * [Who carried the knowledge when families moved?](fields/diversity/WITNESSES.md)
 
 ## fields/ear-canal

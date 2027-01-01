@@ -1,0 +1,16 @@
+Use attempt harvest receive give
+All resources 59 53 53 59 51
+Marine mammals 58 25 21 58 48
+Bowhead whale 57 18 5 57 45
+Beluga whale 56 19 9 55 40
+Caribou 58 38 34 48 42
+Minimum maximum in 61 surveyed households
+27 41 bowhead receive and give without bowhead attempt
+20 34 bowhead receive and give without marine attempt
+37 40 give both whales
+36 40 receive and give both whales
+15 37 receive and give both without marine harvest
+11 34 receive and give both without marine attempt
+2 34 also give caribou
+28 40 give both whales and caribou
+12 34 give both whales and harvest caribou
