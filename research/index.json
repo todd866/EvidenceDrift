@@ -4428,6 +4428,14 @@
       "sha256": "368c86301531f9877e1fcbf53bcff5a75dd381f285abf63d8834b2e525d56af6"
     },
     {
+      "path": "fields/diversity/ARABSHORE.md",
+      "title": "Where could we still walk the Arabian coast of 55,000 years ago?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "7bd5d6f48d9938896eead8fb3301f98611d35c663656eaeabb5b9a1659991f09"
+    },
+    {
       "path": "fields/diversity/ARCHAICLINK.md",
       "title": "Which ancestral branch was closer to Neanderthals?",
       "review": "open",
@@ -4568,7 +4576,7 @@
         "doi:10.1016/0012-821x(96",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "0185e710557d5129f975e9187743b9ec74fb92956ea78188024156338a48e369"
+      "sha256": "fa15fbbadadbe8158b17361104aa06df551efe3f0b454ef7b5155dae6bc75220"
     },
     {
       "path": "fields/diversity/GURGY.md",
