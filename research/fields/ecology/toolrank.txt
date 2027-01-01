@@ -1,0 +1,12 @@
+mother obtained (21, 19, 20) prompted (13, 14, 14) requests [(16, 22, 23), (16, 23, 22), (22, 16, 23), (22, 23, 16), (23, 16, 22), (23, 22, 16)]
+active after request 41 / 61
+offspring obtained (24, 19, 19) prompted (23, 17, 14) requests [(23, 20, 24), (23, 24, 20), (24, 20, 23), (24, 23, 20)]
+active after request 54 / 67
+higher obtained (0, 20, 16) prompted (0, 18, 14) requests [(2, 22, 22)]
+active after request 32 / 46
+lower obtained (3, 6, 3) prompted (0, 0, 0) requests [(0, 2, 6), (0, 6, 2), (2, 0, 6), (2, 6, 0), (6, 0, 2), (6, 2, 0)]
+active after request 0 / 8
+role total 182 pooled 176 gap 6
+omit pair 1 higher minus lower acquisitions 27
+omit pair 2 higher minus lower acquisitions 10
+omit pair 3 higher minus lower acquisitions 11
