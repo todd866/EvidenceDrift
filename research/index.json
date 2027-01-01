@@ -4447,7 +4447,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "7bd5d6f48d9938896eead8fb3301f98611d35c663656eaeabb5b9a1659991f09"
+      "sha256": "bfcd362908e611a14e7195be2be0c95d4783712b42e6b541d0c14f5598c916a4"
     },
     {
       "path": "fields/diversity/ARCHAICLINK.md",
@@ -4580,6 +4580,16 @@
         "doi:10.1017/s0003598x0009325x"
       ],
       "sha256": "bfa44dcfda1a5666a930430285a3e703cebecda64323d72dcdbc0452a4a42e45"
+    },
+    {
+      "path": "fields/diversity/DIBAB.md",
+      "title": "Which survey points support the 45,700-year-old shoreline at Dibab?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/8w93mxns6x.1"
+      ],
+      "sha256": "6a6093f09f0f25deb10bc9f613e7cbe3bce3973fd9891b3249eba4f762592f84"
     },
     {
       "path": "fields/diversity/GULFMARGIN.md",
