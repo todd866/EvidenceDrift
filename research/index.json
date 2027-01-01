@@ -4377,6 +4377,20 @@
       "sha256": "72aab3bb4640bf1de1e3e09ef6697260166a80c760302482e1474bf12e27370a"
     },
     {
+      "path": "fields/face/BROWBITE.md",
+      "title": "How hard does a bite load the brow?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/ajpa.1330860102",
+        "doi:10.1038/s41559-018-0528-0",
+        "doi:10.7717/peerj.2242",
+        "doi:10.7717/peerj.2242/table-6",
+        "doi:10.7717/peerj.2242/table-9"
+      ],
+      "sha256": "2ce7824ae0ad31e5a8dfadee780c7a9179055b6fafa19f6a3662f40673279659"
+    },
+    {
       "path": "fields/face/BROWDEPTH.md",
       "title": "Does a deeper brow contain more bone?",
       "review": "open",
