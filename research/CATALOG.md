@@ -406,6 +406,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does a deeper brow contain more bone?](fields/face/BROWDEPTH.md)
 * [Where does stiffening a brow make the most difference?](fields/face/BROWENERGY.md)
 * [How much of the brow's support lies outside the strip?](fields/face/BROWFRAME.md)
+* [When the brow determines where the pressure goes](fields/face/BROWPADS.md)
 * [Does the part of the brow that touches first carry more load?](fields/face/BROWPAIRS.md)
 * [When the same average load favours different brows](fields/face/BROWSPREAD.md)
 * [Does resource scarcity predict the injuries a brow might prevent?](fields/face/CALTRAUMA.md)
