@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of published summaries. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Basal%20reference).
 
+[Which periods supply the geographical contrast?](HUBTIME.md)
+
 An unsampled lineage called Basal Eurasian figures in reconstructions of the first movements across Eurasia. How much ancestry it contributed depends on how researchers represent that missing population. **Changing one shared reference can move the estimated shares a long way while preserving a geographical ranking.** It also leaves a striking discrepancy between two studies.
 
 ## Two estimates of the same broad history
