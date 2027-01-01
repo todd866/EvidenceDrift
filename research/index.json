@@ -3834,7 +3834,7 @@
         "doi:10.6084/m9.figshare.7128524.v1",
         "pmc:pmc6191705"
       ],
-      "sha256": "1011e811e57ea71acca7f3499d22404c985db0b942fd16c2a303a7f8b9940423"
+      "sha256": "bf8e958a9c80d4b3a1bf5b6c10879757f4cce35c6dfe2550ccfa7074b500a592"
     },
     {
       "path": "fields/ecology/CROSSSEARCH.md",
@@ -4637,6 +4637,16 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "7add1ba01fe1ddfa316eecddd68f066a4be4f7f051e8ec971c37c2cd09b5ad7c"
+    },
+    {
+      "path": "fields/ecology/ROLECYCLES.md",
+      "title": "When the same partners meet across several activities",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.1604401113"
+      ],
+      "sha256": "62bfca0736f50749922b634ecd2def94d94f25dcef59d03e5875ea8426fb4a3a"
     },
     {
       "path": "fields/ecology/ROOTS.md",
