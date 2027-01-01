@@ -1,0 +1,13 @@
+all rows 3648 four broad labels 3636 other 12
+broad agreement 3631 of 3636
+without Chinese and Japanese rows 3064 of 3069
+D Hispanic share, broad denominator and all 411 412 421
+Chinese/Japanese, one pooled label vs refit 407 561 of 567
+n | endpoints | halfway | near centre | uniform average
+1 0.55 0.525 0.505 0.525
+11 0.6331226 0.5673946 0.5135329 0.5671163
+101 0.8437554 0.6928885 0.5401257 0.6857261
+501 0.9876175 0.8687307 0.588601 0.8239311
+1001 0.9992446 0.9433251 0.6241782 0.874065
+5001 1.0 0.9997986 0.7602884 0.9435951
+10001 1.0 0.9999997 0.8413689 0.9601108

@@ -449,6 +449,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When would a short Gulf crossing have been worth organising?](fields/diversity/BUHAIS.md)
 * [Did the Cape flood coincide with a genetic merger?](fields/diversity/CAPEMERGER.md)
 * [A coastal route passes several caves. Who was using them?](fields/diversity/CARMEL.md)
+* [Can ancestry be easy to detect without sharp population boundaries?](fields/diversity/CLINES.md)
 * [How much of the 80/20 ancestry result survives a change of model?](fields/diversity/COBRAAFIT.md)
 * [Do the Black and Caspian seas distinguish possible contact zones?](fields/diversity/CONTACTLAND.md)
 * [Could one early encounter explain ancestry in Neanderthals thousands of kilometres apart?](fields/diversity/CONTACTMAP.md)
