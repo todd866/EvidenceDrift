@@ -2715,6 +2715,16 @@
       "sha256": "a47956cfda08ebd398eea4d6ba1a3078f60ae7b73ad7d7dce1a1de31e323fde8"
     },
     {
+      "path": "fields/acute-response/VIVREWORK.md",
+      "title": "Better functioning in workers, or better functioning at work?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct04448431"
+      ],
+      "sha256": "da4d835c7cc3d1ec21f2051266bd63477741c6efa41e129c8131d0d4520daf02"
+    },
+    {
       "path": "fields/acute-response/VORT_DEN.md",
       "title": "How two unknown outcomes can change the highest ranked antidepressant",
       "review": "open",
