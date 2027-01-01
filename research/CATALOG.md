@@ -413,6 +413,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When did the shore and the interior exchange people?](fields/face/TIDEORDER.md)
 * [Does brow protection carry over to a second skull?](fields/face/TRANSFER.md)
 * [Which bones would a swimmer benefit from losing?](fields/face/TRIM.md)
+* [How often does a head shape marker also predict the heel measurement?](fields/face/VAULTHEEL.md)
 * [Where do skull density and head shape point to the same part of the genome?](fields/face/VAULTJOIN.md)
 * [Which skull density and shape markers travel together?](fields/face/VAULTLD.md)
 * [How often do the forehead shape and skull density markers come apart?](fields/face/VAULTPHASE.md)
