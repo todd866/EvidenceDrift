@@ -4068,6 +4068,16 @@
       "sha256": "9b39207278c304973253531535f7bff1b3371354b7902543443ce34ab3d72a6c"
     },
     {
+      "path": "fields/ecology/GRUNTCHOICE.md",
+      "title": "The first place a chimpanzee looks and the first place it eats",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s10329-021-00936-4"
+      ],
+      "sha256": "08ebd3478c3bd84f4d6334fd6cb913206769815c33effd7dfd2de8545e6e9c98"
+    },
+    {
       "path": "fields/ecology/HARBOUR.md",
       "title": "The harbour recovered. Who came back?",
       "review": "open",
@@ -4300,7 +4310,7 @@
         "pmc:pmc6884145",
         "pmid:34351528"
       ],
-      "sha256": "8f3b0f0af4aa95912904ea32b13fc84f56a39dbaa0925f4f2cb36c71a73bb5e2"
+      "sha256": "cf9fd571b1534c4b5bd8cdd48c6464e447c9cd1996525ef17d1bec69d5a4af36"
     },
     {
       "path": "fields/ecology/MARAS.md",

@@ -376,6 +376,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did people at Klasies River process giant buffalo as well as seals?](fields/ecology/GIANTPREY.md)
 * [A coast at 100,000 years ago and the severity of the last glaciation](fields/ecology/GLACIAL.md)
 * [Could herds stay on the exposed Agulhas Plain year-round?](fields/ecology/GRAZERS.md)
+* [The first place a chimpanzee looks and the first place it eats](fields/ecology/GRUNTCHOICE.md)
 * [The harbour recovered. Who came back?](fields/ecology/HARBOUR.md)
 * [Did the sea provide more when the land provided less?](fields/ecology/HARVEST.md)
 * [Who kept the fire going at Klasies River?](fields/ecology/HEARTHS.md)
