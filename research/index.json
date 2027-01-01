@@ -1893,6 +1893,16 @@
       "sha256": "341a1b0cf37f32fc528694a4f432ed97f42180011d6571623f976b42d52153e6"
     },
     {
+      "path": "fields/acute-response/SWITCH_GUIDE.md",
+      "title": "What did “better tolerated” mean in a switching pathway?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:29477251"
+      ],
+      "sha256": "fad0b1ae87087a4489b371b55b8b3761adfdd0b6b8ee8da386d492f8983fd050"
+    },
+    {
       "path": "fields/acute-response/TEAM_CHOICE.md",
       "title": "When the clinical team and the model disagree about depression treatment",
       "review": "open",
