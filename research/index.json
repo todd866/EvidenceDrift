@@ -784,6 +784,17 @@
       "sha256": "c847eed9bf305f239650868871cec9472f004b2c030332e82ecd62ebeea42f1f"
     },
     {
+      "path": "fields/acute-response/FLUOTRACE.md",
+      "title": "A retracted trial in four NICE depression plots",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0232415",
+        "doi:10.17632/83rthbp8ys.2"
+      ],
+      "sha256": "d61d2a7d9b44792af0833d5e2e69dd32ee4c2a0f3a922915fa468cd0270dafdb"
+    },
+    {
       "path": "fields/acute-response/GETWELL.md",
       "title": "Can 22 controls have more total scatter than all 32?",
       "review": "open",

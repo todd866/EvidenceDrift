@@ -72,6 +72,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
 * [Can the wrong severity label fit most people in a trial?](fields/acute-response/FINITEB1.md)
 * [Can a six-point difference hide disagreement about a quarter of patients?](fields/acute-response/FIXED.md)
+* [A retracted trial in four NICE depression plots](fields/acute-response/FLUOTRACE.md)
 * [Can 22 controls have more total scatter than all 32?](fields/acute-response/GETWELL.md)
 * [Whose global judgment enters depression trial results?](fields/acute-response/GLOBAL_RATINGS.md)
 * [How much does the extraction change the comparison?](fields/acute-response/GRISELDA.md)
