@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted comparison of genetic and terrain models. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Hormuz%20shoreline%20sensitivity). Particularly useful evidence would be dated sediment cores and local vertical-motion estimates around the Strait of Hormuz.
 
+[Crossing the eastern Gulf](BUHAIS.md) compares tool dates and the changing incentive to organise a short water crossing.
+
 A group living deep in the Gulf basin might have had to move repeatedly to stay close to marine food. Near the mouth of the Gulf, a community could have kept returning to the same stretch of ground as the sea rose and fell. **A location now under water near Hormuz fits that second history almost as well as the upland maximum fits the genetic gradient.** Neither location is an identified settlement.
 
 I would reconstruct a network of potentially complementary places. The uplands could offer refuge, exposed lowlands could connect drainages, and the mouth could retain access to marine resources. Boat use, exchange or political control could make one part of that network important without leaving the most descendants there. The genetic map provides little leverage on which of those activities occurred.
