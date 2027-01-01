@@ -4289,6 +4289,18 @@
       "sha256": "77be4c93d79b7a6ff3cf8323047f9033872418164654d6f0200703af3480f8b4"
     },
     {
+      "path": "fields/face/VAULTLD.md",
+      "title": "Which skull density and shape markers travel together?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10319806",
+        "pmc:pmc10654897",
+        "pmc:pmc4063697"
+      ],
+      "sha256": "2db9d74179736255787c7de5ef1049e815d5762d8cdf3d32e41e0f9a05663a13"
+    },
+    {
       "path": "fields/face/WALLBRACE.md",
       "title": "Can an internal partition protect a lighter brow wall?",
       "review": "open",
