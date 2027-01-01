@@ -297,6 +297,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Two sample sizes appear as response counts in NICE’s depression review](fields/acute-response/VERSIANI.md)
 * [How can a subgroup contain more cases than the whole trial pool?](fields/acute-response/VIL_SHIFT.md)
 * [Did younger adults have the same risk?](fields/acute-response/VIL_TRACE.md)
+* [How many final-visit remitters also met the three-visit rule?](fields/acute-response/VISITCHOICE.md)
 * [How many VIVRE remitters missed the trial's symptom threshold?](fields/acute-response/VIVREREMIT.md)
 * [Better functioning in workers, or better functioning at work?](fields/acute-response/VIVREWORK.md)
 * [How many trials showed better mood scores with vortioxetine?](fields/acute-response/VORTFIVE.md)
