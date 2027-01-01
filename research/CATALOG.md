@@ -221,6 +221,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What disappears when a hospital visit stands in for a year of self-harm?](fields/acute-response/SHIFT460.md)
 * [Can the same NICE table show both a health gain and a loss?](fields/acute-response/SHIFT_COST.md)
 * [When the abstract changes which side of zero a result falls on](fields/acute-response/SMDSCREEN.md)
+* [The numbers match. What does 0.24 measure?](fields/acute-response/SMDUNITS.md)
 * [Does the evidence support improved functioning in serious mental illness?](fields/acute-response/SMIT.md)
 * [Did the review's own subgroup analysis support functional recovery?](fields/acute-response/SMIT_APPENDIX.md)
 * [Did the trials measure a return to ordinary activities?](fields/acute-response/SMIT_DOMAINS.md)
