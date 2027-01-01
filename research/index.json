@@ -110,6 +110,17 @@
       "sha256": "0189077915481a6bc5a08bb9bc5e57e956987b26f6d2799e06884a57780dca8d"
     },
     {
+      "path": "fields/acute-response/AITREADERS.md",
+      "title": "How often did both assisted readers catch the extra cancer?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41591-026-04277-x",
+        "doi:10.5281/zenodo.17625634"
+      ],
+      "sha256": "21d2d92d5d53e9b8c1e3c1ad539180e84a9fd3151ed8afc3ac58e23dfa696d22"
+    },
+    {
       "path": "fields/acute-response/ALERT_CUT.md",
       "title": "What would a suicide screening service gain from a better ranking?",
       "review": "open",

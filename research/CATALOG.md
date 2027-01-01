@@ -17,6 +17,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When did keeping age change the antidepressant warning?](fields/acute-response/AGE_MARGINS.md)
 * [Did both reports of the same agomelatine trial count?](fields/acute-response/AGO_PAIR.md)
 * [Thirty more breast cancers detected. Which ones changed sides?](fields/acute-response/AITIC.md)
+* [How often did both assisted readers catch the extra cancer?](fields/acute-response/AITREADERS.md)
 * [What would a suicide screening service gain from a better ranking?](fields/acute-response/ALERT_CUT.md)
 * [Does a psychiatric alert change care?](fields/acute-response/ALERT_PATH.md)
 * [How much precision can 17 low Apgar scores support?](fields/acute-response/APGARINFO.md)
