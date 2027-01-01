@@ -59,6 +59,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did the coercion review carry forward?](fields/acute-response/COERCION_REUSE.md)
 * [How many independent cohorts support the review of involuntary care?](fields/acute-response/COERCION_REVIEW.md)
 * [Does a better cognitive test score mean better performance at work?](fields/acute-response/CONNECTWLQ.md)
+* [Can the listed trials identify a single treatment ranking?](fields/acute-response/CONTRASTCUT.md)
 * [How many older participants would fix the sign of the depression result?](fields/acute-response/COUNT_BOUND.md)
 * [Can the evidence tell us whether a patient was offered human support?](fields/acute-response/COURSE_LINKS.md)
 * [When antidepressant use rose, did symptoms improve?](fields/acute-response/COVPAIRS.md)
