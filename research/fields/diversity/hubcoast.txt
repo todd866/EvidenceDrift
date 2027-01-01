@@ -1,0 +1,164 @@
+include Black Sea False near / all for listed, estimated, selected
+ancient central 25 3/78 3/66 3/54
+ancient central 50 6/78 5/66 5/54
+ancient central 100 9/78 8/66 8/54
+ancient central 200 16/78 14/66 14/54
+ancient lower 25 3/78 3/66 3/54
+ancient lower 50 6/78 5/66 5/54
+ancient lower 100 9/78 8/66 8/54
+ancient lower 200 15/78 14/66 14/54
+ancient upper 25 3/78 3/66 3/54
+ancient upper 50 8/78 7/66 7/54
+ancient upper 100 10/78 9/66 9/54
+ancient upper 200 17/78 15/66 15/54
+ancient 0 25 3/78 3/66 3/54
+ancient 0 50 8/78 7/66 7/54
+ancient 0 100 11/78 10/66 9/54
+ancient 0 200 20/78 17/66 16/54
+ancient -80 25 3/78 3/66 3/54
+ancient -80 50 6/78 5/66 5/54
+ancient -80 100 9/78 8/66 8/54
+ancient -80 200 15/78 14/66 14/54
+records central 25 15/369 15/350 15/288
+records central 50 31/369 27/350 27/288
+records central 100 40/369 36/350 36/288
+records central 200 67/369 62/350 62/288
+records lower 25 15/369 15/350 15/288
+records lower 50 31/369 27/350 27/288
+records lower 100 40/369 36/350 36/288
+records lower 200 66/369 62/350 62/288
+records upper 25 15/369 15/350 15/288
+records upper 50 49/369 45/350 45/288
+records upper 100 57/369 53/350 53/288
+records upper 200 84/369 79/350 79/288
+records 0 25 15/369 15/350 15/288
+records 0 50 49/369 45/350 45/288
+records 0 100 59/369 55/350 53/288
+records 0 200 88/369 82/350 80/288
+records -80 25 15/369 15/350 15/288
+records -80 50 31/369 27/350 27/288
+records -80 100 40/369 36/350 36/288
+records -80 200 66/369 62/350 62/288
+modern central 25 26/136 7/45 6/27
+modern central 50 30/136 8/45 7/27
+modern central 100 45/136 14/45 11/27
+modern central 200 59/136 18/45 14/27
+older10k central 25 1/24 1/14 1/11
+older10k central 50 2/24 1/14 1/11
+older10k central 100 3/24 2/14 2/11
+older10k central 200 4/24 3/14 3/11
+older20k central 25 0/14 0/8 0/6
+older20k central 50 0/14 0/8 0/6
+older20k central 100 0/14 0/8 0/6
+older20k central 200 0/14 0/8 0/6
+younger central 25 2/54 2/52 2/43
+younger central 50 4/54 4/52 4/43
+younger central 100 6/54 6/52 6/43
+younger central 200 12/54 11/52 11/43
+central oldest-panel min km 255.5 nearest retained >20ka 256.5 external Crimea and Iberia km [822.3  78. ]
+central ancient losses at cutoff within 100 km []
+lower oldest-panel min km 255.9 nearest retained >20ka 267.0 external Crimea and Iberia km [829.4  78. ]
+lower ancient losses at cutoff within 100 km []
+upper oldest-panel min km 255.4 nearest retained >20ka 255.9 external Crimea and Iberia km [822.3  78. ]
+upper ancient losses at cutoff within 100 km []
+0 oldest-panel min km 62.4 nearest retained >20ka 121.5 external Crimea and Iberia km [623.7  78. ]
+0 ancient losses at cutoff within 100 km ['Yana']
+-80 oldest-panel min km 255.5 nearest retained >20ka 255.5 external Crimea and Iberia km [815.8  78. ]
+-80 ancient losses at cutoff within 100 km []
+within 100 km and over 20ka by age, nearest surface
+stage 0 oldest within 100km BP 14525.0 oldest overall 45000.0 oldest within 200km 15411.0
+stage 1 oldest within 100km BP 12700.0 oldest overall 35208.0 oldest within 200km 15411.0
+stage 2 oldest within 100km BP 12700.0 oldest overall 35208.0 oldest within 200km 15411.0
+all removed by cutoff nearest distances [(516, 'TepeAbdulHosein_N'), (521, 'Anatolia_PPN'), (595, 'ShahrISokhta_BA'), (601, 'Wezmeh_N'), (671, 'Yana'), (1177, 'Udegram_IA'), (1180, 'Katelai_IA'), (1182, 'Loebanr_IA'), (1199, 'Namazga_C'), (1359, 'Bustan_BA'), (1566, 'Sarazm_C'), (2327, 'MA1')]
+record and group oldest within 100km BP 14649.0 14525.0
+west Indian Ocean box lat 10..30 lon 40..75
+[(0, 0), (0, 0), (0, 0)]
+[(1, 4), (1, 3), (0, 0)]
+stage 0 within 100 km [('Taforalt_Iberomaurusian', 14525, 49)]
+stage 1 within 100 km []
+stage 2 within 100 km [('Continenza_Mesolithic', 10553, 81), ('Ebla_EMBA', 4212, 86), ('Hazor_MLBA', 3533, 29), ('Israel_PPNB', 8700, 52), ('Megiddo_MLBA', 3581, 16), ('Natufian_EpiP', 12700, 20), ('Pki_In_C', 5950, 26), ('Sidon_MBA', 3706, 2)]
+oldest [('AR33K', 33592, 454), ('Bacho_Kiro_IUP', 44307, 256), ('Bacho_Kiro_UP', 34950, 256), ('GoyetQ116-1', 35208, 670), ('Kostenki14', 38052, 1549), ('Krems', 30850, 529), ('MA1', 24320, 2327), ('Muierii', 34415, 507), ('Sunghir', 34169, 1376), ('Tianyuan', 39565, 963), ('Ust_Ishim', 44366, 1401), ('Vestonice16', 29800, 546), ('Yana', 31850, 671), ('ZlatyKun', 45000, 652)]
+modern within 100 km removed by cutoff ['Brahmin', 'Makrani', 'Saami']
+modern within 100 km kept ['British', 'Cretan', 'Druze', 'Estonian', 'Finnish', 'Greek', 'Icelandic', 'Italian_North', 'Orcadian', 'Sardinian', 'Tuscan']
+include Black Sea True near / all for listed, estimated, selected
+ancient central 25 3/78 3/66 3/54
+ancient central 50 6/78 5/66 5/54
+ancient central 100 9/78 8/66 8/54
+ancient central 200 18/78 16/66 16/54
+ancient lower 25 3/78 3/66 3/54
+ancient lower 50 6/78 5/66 5/54
+ancient lower 100 9/78 8/66 8/54
+ancient lower 200 17/78 16/66 16/54
+ancient upper 25 3/78 3/66 3/54
+ancient upper 50 8/78 7/66 7/54
+ancient upper 100 10/78 9/66 9/54
+ancient upper 200 18/78 16/66 16/54
+ancient 0 25 3/78 3/66 3/54
+ancient 0 50 8/78 7/66 7/54
+ancient 0 100 11/78 10/66 9/54
+ancient 0 200 23/78 19/66 18/54
+ancient -80 25 3/78 3/66 3/54
+ancient -80 50 6/78 5/66 5/54
+ancient -80 100 9/78 8/66 8/54
+ancient -80 200 17/78 16/66 16/54
+records central 25 15/369 15/350 15/288
+records central 50 31/369 27/350 27/288
+records central 100 41/369 37/350 37/288
+records central 200 86/369 81/350 81/288
+records lower 25 15/369 15/350 15/288
+records lower 50 31/369 27/350 27/288
+records lower 100 41/369 37/350 37/288
+records lower 200 85/369 81/350 81/288
+records upper 25 15/369 15/350 15/288
+records upper 50 49/369 45/350 45/288
+records upper 100 58/369 54/350 54/288
+records upper 200 86/369 81/350 81/288
+records 0 25 15/369 15/350 15/288
+records 0 50 49/369 45/350 45/288
+records 0 100 60/369 56/350 54/288
+records 0 200 94/369 85/350 83/288
+records -80 25 15/369 15/350 15/288
+records -80 50 31/369 27/350 27/288
+records -80 100 41/369 37/350 37/288
+records -80 200 85/369 81/350 81/288
+modern central 25 28/136 9/45 8/27
+modern central 50 32/136 10/45 9/27
+modern central 100 47/136 16/45 13/27
+modern central 200 62/136 21/45 17/27
+older10k central 25 1/24 1/14 1/11
+older10k central 50 2/24 1/14 1/11
+older10k central 100 3/24 2/14 2/11
+older10k central 200 5/24 4/14 4/11
+older20k central 25 0/14 0/8 0/6
+older20k central 50 0/14 0/8 0/6
+older20k central 100 0/14 0/8 0/6
+older20k central 200 0/14 0/8 0/6
+younger central 25 2/54 2/52 2/43
+younger central 50 4/54 4/52 4/43
+younger central 100 6/54 6/52 6/43
+younger central 200 13/54 12/52 12/43
+central oldest-panel min km 226.4 nearest retained >20ka 237.6 external Crimea and Iberia km [39.2 78. ]
+central ancient losses at cutoff within 100 km []
+lower oldest-panel min km 229.0 nearest retained >20ka 237.6 external Crimea and Iberia km [39.2 78. ]
+lower ancient losses at cutoff within 100 km []
+upper oldest-panel min km 224.4 nearest retained >20ka 229.0 external Crimea and Iberia km [39.2 78. ]
+upper ancient losses at cutoff within 100 km []
+0 oldest-panel min km 62.4 nearest retained >20ka 121.5 external Crimea and Iberia km [34.2 78. ]
+0 ancient losses at cutoff within 100 km ['Yana']
+-80 oldest-panel min km 226.4 nearest retained >20ka 226.4 external Crimea and Iberia km [39.2 78. ]
+-80 ancient losses at cutoff within 100 km []
+within 100 km and over 20ka by age, nearest surface
+stage 0 oldest within 100km BP 14525.0 oldest overall 45000.0 oldest within 200km 15411.0
+stage 1 oldest within 100km BP 12700.0 oldest overall 35208.0 oldest within 200km 15411.0
+stage 2 oldest within 100km BP 12700.0 oldest overall 35208.0 oldest within 200km 15411.0
+all removed by cutoff nearest distances [(407, 'Anatolia_PPN'), (516, 'TepeAbdulHosein_N'), (595, 'ShahrISokhta_BA'), (601, 'Wezmeh_N'), (671, 'Yana'), (1177, 'Udegram_IA'), (1180, 'Katelai_IA'), (1182, 'Loebanr_IA'), (1199, 'Namazga_C'), (1359, 'Bustan_BA'), (1566, 'Sarazm_C'), (2327, 'MA1')]
+record and group oldest within 100km BP 14649.0 14525.0
+west Indian Ocean box lat 10..30 lon 40..75
+[(0, 0), (0, 0), (0, 0)]
+[(1, 4), (1, 3), (0, 0)]
+stage 0 within 100 km [('Taforalt_Iberomaurusian', 14525, 49)]
+stage 1 within 100 km []
+stage 2 within 100 km [('Continenza_Mesolithic', 10553, 81), ('Ebla_EMBA', 4212, 86), ('Hazor_MLBA', 3533, 29), ('Israel_PPNB', 8700, 52), ('Megiddo_MLBA', 3581, 16), ('Natufian_EpiP', 12700, 20), ('Pki_In_C', 5950, 26), ('Sidon_MBA', 3706, 2)]
+oldest [('AR33K', 33592, 454), ('Bacho_Kiro_IUP', 44307, 226), ('Bacho_Kiro_UP', 34950, 238), ('GoyetQ116-1', 35208, 670), ('Kostenki14', 38052, 729), ('Krems', 30850, 529), ('MA1', 24320, 2327), ('Muierii', 34415, 444), ('Sunghir', 34169, 1282), ('Tianyuan', 39565, 963), ('Ust_Ishim', 44366, 1401), ('Vestonice16', 29800, 546), ('Yana', 31850, 671), ('ZlatyKun', 45000, 652)]
+modern within 100 km removed by cutoff ['Brahmin', 'Makrani', 'Saami']
+modern within 100 km kept ['Abkhasian', 'British', 'Cretan', 'Druze', 'Estonian', 'Finnish', 'Georgian', 'Greek', 'Icelandic', 'Italian_North', 'Orcadian', 'Sardinian', 'Tuscan']
