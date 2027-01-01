@@ -1618,6 +1618,14 @@
       "sha256": "7f057a361dd30704cbb90046c23a1e765cab7313e930c9fd1450fb9be4122ce8"
     },
     {
+      "path": "fields/acute-response/RANK_TRIAL.md",
+      "title": "How one trial supplies five wins in an antidepressant ranking",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "f29dea693ba26386658abbe27bf71ed4619553d2362c20fabae5d84aebe65d40"
+    },
+    {
       "path": "fields/acute-response/RATERS.md",
       "title": "Would the same depression trial look positive on a different scale?",
       "review": "open",
