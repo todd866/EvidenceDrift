@@ -166,6 +166,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did anyone ask whether the patient wanted admission?](fields/acute-response/LIDZ_PRESSURE.md)
 * [Can a symptom trajectory stand in for functional response?](fields/acute-response/LINKED.md)
 * [Which disagreements reached the NICE depression committee?](fields/acute-response/LOGMID.md)
+* [Did the colon trial prediction result repeat in lung cancer?](fields/acute-response/LUNGPOLICY.md)
 * [Mouse and human cell measurements share seven runs of scaled values](fields/acute-response/LUNGSCALE.md)
 * [Can the same depression results favour either treatment in older people?](fields/acute-response/LUNG_SEVEN.md)
 * [Who recovered when the work question did not apply?](fields/acute-response/LUR_JOINT.md)
