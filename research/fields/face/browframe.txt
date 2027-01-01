@@ -1,0 +1,93 @@
+depth, extra slices, end counts, back 56 0 78 95 0
+depth, extra slices, end counts, back 56 2 134 167 7
+depth, extra slices, end counts, back 56 4 195 113 88
+depth, extra slices, end counts, back 56 8 80 0 400
+depth, extra slices, end counts, back 215 0 78 95 0
+depth, extra slices, end counts, back 215 2 118 160 0
+depth, extra slices, end counts, back 215 4 172 270 0
+depth, extra slices, end counts, back 215 8 364 483 0
+added slices each side, held, bricks 0 False 4483
+compliance 1.7804 3.1692 1.3818
+original energy % 100.0000 100.0000 100.0000
+retained centre, mix 323 323
+forward % 1.5631 5.5583 0.7562
+transfer centre % 2.2378 9.0486 1.4102
+transfer mix % 5.0406 7.1009 3.0066
+crossover %, centre minus mix at 60% 53.0374 0.2888
+added slices each side, held, bricks 0 True 4483
+compliance 0.2616 0.5546 0.1996
+original energy % 100.0000 100.0000 100.0000
+retained centre, mix 173 155
+forward % 1.4067 8.7065 0.1789
+transfer centre % 1.9223 9.7417 1.5563
+transfer mix % 6.1319 7.6373 5.1630
+crossover %, centre minus mix at 60% 65.0002 -0.3006
+refit centre % 0.0781 14.8882 0.1191
+refit mix % 9.1984 10.3881 7.1132
+crossover %, centre minus mix at 60% 64.1636 -0.5228
+added slices each side, held, bricks 2 False 7074
+compliance 1.3647 2.3853 1.1302
+original energy % 78.4143 84.9227 79.2878
+retained centre, mix 247 263
+forward % 1.2535 4.6095 0.5004
+transfer centre % 1.2834 7.4969 0.9464
+transfer mix % 4.0195 6.0692 2.6184
+crossover %, centre minus mix at 60% 60.6875 -0.0250
+refit centre % 1.3863 7.9066 0.9882
+refit mix % 4.1906 6.1207 3.0399
+crossover %, centre minus mix at 60% 57.6193 0.1003
+added slices each side, held, bricks 2 True 7074
+compliance 0.4517 0.9870 0.4027
+original energy % 79.6266 80.4756 78.3490
+retained centre, mix 190 182
+forward % 0.9100 5.6778 0.1376
+transfer centre % 1.0015 8.8838 0.9016
+transfer mix % 4.9205 7.2987 3.5179
+crossover %, centre minus mix at 60% 67.3353 -0.3560
+refit centre % 0.2010 11.2299 0.2430
+refit mix % 6.8200 7.9509 4.3376
+crossover %, centre minus mix at 60% 62.0306 -0.1754
+added slices each side, held, bricks 4 False 10019
+compliance 1.2750 2.1830 1.0170
+original energy % 73.0227 81.0353 72.8146
+retained centre, mix 241 251
+forward % 1.0609 4.5188 0.3497
+transfer centre % 1.1424 7.1301 0.8680
+transfer mix % 3.8644 5.8661 2.5536
+crossover %, centre minus mix at 60% 63.5492 -0.1231
+refit centre % 1.2342 7.6074 0.8679
+refit mix % 4.2030 5.8782 3.0072
+crossover %, centre minus mix at 60% 59.6282 0.0159
+added slices each side, held, bricks 4 True 10019
+compliance 0.5863 1.1067 0.5068
+original energy % 72.9441 78.2694 72.2823
+retained centre, mix 189 189
+forward % 0.8748 5.3408 0.1242
+transfer centre % 0.8269 8.5670 0.7464
+transfer mix % 4.4061 7.0579 3.0688
+crossover %, centre minus mix at 60% 66.1627 -0.2749
+refit centre % 0.2613 10.6721 0.2653
+refit mix % 5.5601 7.9343 3.6644
+crossover %, centre minus mix at 60% 61.3676 -0.0969
+added slices each side, held, bricks 8 False 19478
+compliance 1.2087 1.9988 0.9595
+original energy % 67.5649 76.8088 67.8950
+retained centre, mix 233 233
+forward % 1.0037 4.2669 0.3187
+transfer centre % 1.0980 6.7659 0.8425
+transfer mix % 3.7636 5.7105 2.4838
+crossover %, centre minus mix at 60% 67.1098 -0.2281
+refit centre % 1.2335 7.3289 0.7899
+refit mix % 4.2823 5.6347 3.0238
+crossover %, centre minus mix at 60% 60.9233 -0.0400
+added slices each side, held, bricks 8 True 19478
+compliance 0.7432 1.2240 0.6386
+original energy % 65.1358 74.7348 64.8746
+retained centre, mix 192 196
+forward % 0.7544 4.9677 0.1132
+transfer centre % 0.7402 8.0204 0.6629
+transfer mix % 3.8511 6.5821 2.6848
+crossover %, centre minus mix at 60% 64.0841 -0.1636
+refit centre % 0.3010 9.8415 0.3227
+refit mix % 4.5660 7.5430 3.0859
+crossover %, centre minus mix at 60% 60.4574 -0.0266
