@@ -347,6 +347,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does a higher win rate mean a face can take a blow?](fields/face/GRAPPLING.md)
 * [Which brother grows stronger?](fields/face/GRIP.md)
 * [When does a projecting brow take shape?](fields/face/GROWTH.md)
+* [Could a small diving workforce change an island's gene frequencies?](fields/face/ISLANDWORK.md)
 * [Where does extra bone projection help the eye most?](fields/face/JOINT.md)
 * [Can time on land change the skeleton of a swimmer?](fields/face/JUMPS.md)
 * [Does a robust jaw take a bigger load?](fields/face/KLASIES.md)
