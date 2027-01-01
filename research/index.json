@@ -1271,6 +1271,16 @@
       "sha256": "3d6c39f7e7116dfa48173e7ccd7a4de00bfc2fbd5be0c6383e62f2280da0bb5b"
     },
     {
+      "path": "fields/acute-response/PAIRED_EXIT.md",
+      "title": "Would choosing by retention change the drug selected in another trial?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:29477251"
+      ],
+      "sha256": "0d0162d27ecf66ba16815d537a9ee6dc7402998b25aed8b4df95b941c6ded63f"
+    },
+    {
       "path": "fields/acute-response/PAIRED_SCREEN.md",
       "title": "Same prevalence, same patients?",
       "review": "open",
