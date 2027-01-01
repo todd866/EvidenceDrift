@@ -2,6 +2,8 @@
 
 > **Working terrain reconstruction and source audit · open for review.** AI-assisted comparison using public elevation data, a global sea-level reconstruction and published terrace measurements. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Oman%20terrace%20location). The most useful additions would be the original survey positions and local offshore sediment profiles.
 
+[Follow-up using the original survey and laboratory reports](DIBAB.md) reproduces the reported terrace heights and finds a 284 m separation from the sediment coordinates.
+
 **Two stretches of the same margin offer very different opportunities to find old coastal activity.** Near Dibab, Oman, our model places about 87% of a former coastal strip above today's sea. Near Sohar the corresponding figure is under 2%. Modern land surveys could miss almost the entire coastal landscape in one area while reaching much of it in another.
 
 ![Within the circles the former 10 km coastal strip is largely dry near Dibab and nearly all submerged near Sohar.](arabshore.png)

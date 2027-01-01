@@ -1,0 +1,28 @@
+point / nearest survey m / group
+Base 0.63 BASE
+DCalc 1.53 D_CALC 1 FLOOR
+OSL 284.20 D_CALC 1 ROOF
+Dibab 15.86 BR1 floor
+group n mean SD / distances min and max to DCalc, OSL and Dibab (m)
+D_CALC 1 FLOOR 17 4.13412 0.18762 1.53 7.84 286.06 295.23 119.69 126.04
+D_CALC 1 ROOF 21 4.93657 0.07102 4.47 11.35 284.20 288.68 124.32 131.23
+BR1 floor 34 4.30421 0.18395 69.67 104.86 309.28 334.50 15.86 50.52
+BR1 roof 36 5.89733 0.18102 67.44 103.51 303.79 331.56 16.53 53.78
+Terrace 1 Dibbab 200 80.82747 0.43241 340.39 518.66 431.37 647.79 230.00 398.83
+Terrace 2 Dibbab 77 100.29742 0.21228 476.36 541.58 513.26 592.76 370.84 430.45
+base raw / corrected / distance from centroid to printed station
+70.5427 70.3268 1.69
+survey bounds on displacement to printed OSL assuming at most 10 m error per position
+264.20 308.68
+OSL lab code, dose, dose rate, printed age and SD, age from rounded inputs
+BG4580 20.87 0.46 45,715 ±4,075 45370
+Beta / published centre and ± in years / conventional 14C and ± / calibrated 95 and 68 limits / midpoint 95 / half-width 68
+439496 43900 590 40900 590 42875 44885 43265 44395 43880.0 565.0
+439497 30700 120 27050 120 30515 30885 30645 30815 30700.0 85.0
+487288 40640 280 36560 280 39970 41300 40286 40981 40635.0 347.5
+487289 19730 500 16900 50 19490 19975 19572 19829 19732.5 128.5
+DCalc older minus younger sea level across lab 95% age ranges, min max m
+1 False 31.08 38.98
+1 True -6.44 61.94
+5 False 33.12 39.62
+5 True -17.01 65.62
