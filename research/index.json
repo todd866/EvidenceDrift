@@ -4431,7 +4431,7 @@
         "doi:10.1073/pnas.2014657118",
         "pmc:pmc9021735"
       ],
-      "sha256": "5e8a46807428e57eacb596545cc6aa96077bcc305d21028c9bf34c4c394bf327"
+      "sha256": "e2a5b6f752cb54c38d0a94c471fa705ca4eaad8e0a3406ba89766b8457e69ae5"
     },
     {
       "path": "fields/diversity/ISLANDDATES.md",
@@ -4582,6 +4582,18 @@
         "doi:10.1038/s41598-021-02888-7"
       ],
       "sha256": "3e055c492b6bc412bf5ff7ccdb3ca7f601faa1f03dddb5883ab58a2c0b8031e5"
+    },
+    {
+      "path": "fields/diversity/NEGEV.md",
+      "title": "Did the later Boker Tachtit tools come early enough to reach Bulgaria?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.qeh.2024.100037",
+        "doi:10.1017/rdc.2020.41",
+        "pmc:pmc8237571"
+      ],
+      "sha256": "679f3ae95dac78e503e077639ba51c87bb848dc36a5f3a7465c567ea58595c72"
     },
     {
       "path": "fields/diversity/NILEFLOW.md",

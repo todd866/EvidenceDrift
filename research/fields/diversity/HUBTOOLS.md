@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted comparison of published site tables. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Hub%20tool%20proxies). Closer sites, revised layer chronologies and evidence of local manufacture could change this comparison.
 
+[Which charcoal dates the proposed departure?](NEGEV.md)
+
 **Of the four genome entries linked to the proposed Initial Upper Palaeolithic expansion around 45,000–40,000 years ago, only Bacho Kiro has a tool attribution that the paper does not mark as borrowed from elsewhere.** The closest listed archaeological comparisons for Ust’-Ishim and Tianyuan are over 800 km away. Oase has two possible labels, with the closest sites favouring the alternative.
 
 [Vallini and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC9021735/) propose repeated expansions from a population hub and explicitly mark six of the eleven entries in Table 1 as relying on nearby sites of similar age. We measured the distances to all 21 proxy rows listed for those six in [Supplementary Table S1, pp. 3–6](https://pmc-oa-opendata.s3.amazonaws.com/PMC9021735.1/evac045_supplementary_data.pdf#page=3). The labels describe broad ways of making stone tools. Initial Upper Palaeolithic (IUP) here includes Levallois reduction alongside blade production. The authors use Upper Palaeolithic (UP) for industries with standardised blades and bladelets. S denotes Szeletian.
