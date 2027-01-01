@@ -4506,6 +4506,17 @@
       "sha256": "8e81121d7e2580a3762a49f7b27e204aba2b8b0a224c5d47b97686c38638c8ab"
     },
     {
+      "path": "fields/face/HALLEFRONT.md",
+      "title": "Does distributed brow support help on a second skull?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/joa.12384",
+        "doi:10.5281/zenodo.6108435"
+      ],
+      "sha256": "c0fa549b1d3dd63d9694e5c24b636af61b465173594cb172a07bcfe46bcf518b"
+    },
+    {
       "path": "fields/face/ISLANDWORK.md",
       "title": "Could a small diving workforce change an island's gene frequencies?",
       "review": "open",
