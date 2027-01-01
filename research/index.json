@@ -4357,6 +4357,17 @@
       "sha256": "21f7984401f44347ec8b371b7fb283ca1541ab28fe5b377958e1df66ca4f4210"
     },
     {
+      "path": "fields/face/BITEJOINT.md",
+      "title": "How much bite force survives a jaw joint constraint?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1098/rsos.241879",
+        "doi:10.7717/peerj.2242"
+      ],
+      "sha256": "9d9d14004cef524c96a3e719c2b99ffe06d008dcf1cfacab4f7296d2f0ce814f"
+    },
+    {
       "path": "fields/face/BOUTS.md",
       "title": "Who gets to fight again in a maritime polity?",
       "review": "open",
