@@ -1,0 +1,99 @@
+Contrebandiers 12 possible dates and number of rows by date 95 to 105 8 9 10 11 10 10 10 10 11 11 9
+El Mnasra 6 possible dates and number of rows by date 95 to 105 5 4 4 4 4 4 4 5 5 5 5
+El Harhoura 2 2 possible dates and number of rows by date 95 to 105 1 1 1 1 1 1 1 2 2 1 1
+Dar es-Soltan 2 1 possible dates and number of rows by date 95 to 105 1 1 1 1 1 1 1 1 1 1 1
+Dar es-Soltan 1 1 possible dates and number of rows by date 95 to 105 0 0 0 0 0 0 0 0 0 1 1
+arcsec 15 location differences km 1.314 0.037 0.01 0.214
+papers 95 candidate sq km total and underwater today 32.567 20.643
+papers 100 candidate sq km total and underwater today 35.414 14.949
+papers 105 candidate sq km total and underwater today 32.567 20.643
+papers always candidate sq km total and underwater today 24.025 12.101
+papers ever candidate sq km total and underwater today 48.761 23.491
+papers age CEH all chain bypass on shore, then on any dry cell
+95 3.592 5.633 3.592 5.249 2.542 4.562 2.325 4.177
+96 3.426 5.467 3.277 5.092 2.542 4.562 2.325 4.177
+97 3.426 5.370 3.239 5.083 2.542 4.562 2.325 4.177
+98 3.426 5.370 3.239 4.767 2.542 4.562 2.325 4.177
+99 3.426 5.045 3.100 4.767 2.542 4.562 2.325 4.177
+100 3.426 5.370 3.239 4.767 2.542 4.562 2.325 4.177
+101 3.426 5.045 3.100 4.767 2.542 4.562 2.325 4.177
+102 3.426 5.467 3.239 5.092 2.542 4.562 2.325 4.177
+103 3.592 5.633 3.592 5.092 2.542 4.562 2.325 4.177
+104 3.592 5.633 3.592 5.092 2.542 4.562 2.325 4.177
+105 3.592 5.633 3.592 5.249 2.542 4.562 2.325 4.177
+central 4 accessible counts then H essential with no common shore, and of those with dry bypass 11 0 11 0 11 0 11 0 11 0
+central 5 accessible counts then H essential with no common shore, and of those with dry bypass 11 0 11 4 11 11 11 11 7 7
+central 6 accessible counts then H essential with no common shore, and of those with dry bypass 11 11 11 11 11 11 11 11 0 0
+with_bounds 4 accessible counts then H essential with no common shore, and of those with dry bypass 28 0 28 0 33 0 33 0 28 0
+with_bounds 5 accessible counts then H essential with no common shore, and of those with dry bypass 33 7 33 13 33 33 33 33 20 20
+with_bounds 6 accessible counts then H essential with no common shore, and of those with dry bypass 33 33 33 33 33 33 33 33 0 0
+inventory 95 candidate sq km total and underwater today 26.338 16.906
+inventory 100 candidate sq km total and underwater today 27.94 12.457
+inventory 105 candidate sq km total and underwater today 26.338 16.906
+inventory always candidate sq km total and underwater today 19.398 9.966
+inventory ever candidate sq km total and underwater today 38.795 19.754
+inventory age CEH all chain bypass on shore, then on any dry cell
+95 4.507 6.300 3.996 5.314 2.998 5.191 2.320 4.151
+96 4.369 6.300 3.394 5.066 2.998 5.191 2.320 4.151
+97 4.019 6.133 3.213 5.066 2.998 5.191 2.320 4.151
+98 4.019 6.035 3.213 4.763 2.998 5.191 2.320 4.151
+99 3.767 5.967 3.074 4.763 2.998 5.191 2.320 4.151
+100 4.019 6.035 3.213 4.763 2.998 5.191 2.320 4.151
+101 3.767 5.967 3.074 4.763 2.998 5.191 2.320 4.151
+102 4.369 6.300 3.394 5.066 2.998 5.191 2.320 4.151
+103 4.369 6.300 3.584 5.066 2.998 5.191 2.320 4.151
+104 4.507 6.300 3.671 5.066 2.998 5.191 2.320 4.151
+105 4.507 6.300 3.996 5.314 2.998 5.191 2.320 4.151
+central 4 accessible counts then H essential with no common shore, and of those with dry bypass 2 0 11 0 11 0 11 0 11 0
+central 5 accessible counts then H essential with no common shore, and of those with dry bypass 11 0 11 4 11 0 11 11 7 7
+central 6 accessible counts then H essential with no common shore, and of those with dry bypass 11 2 11 11 11 11 11 11 0 0
+with_bounds 4 accessible counts then H essential with no common shore, and of those with dry bypass 10 0 25 0 33 0 33 0 25 0
+with_bounds 5 accessible counts then H essential with no common shore, and of those with dry bypass 31 0 33 13 33 0 33 33 20 20
+with_bounds 6 accessible counts then H essential with no common shore, and of those with dry bypass 33 10 33 33 33 33 33 33 0 0
+arcsec 30 location differences km 1.314 0.037 0.01 0.214
+papers 95 candidate sq km total and underwater today 24.914 17.796
+papers 100 candidate sq km total and underwater today 22.067 12.101
+papers 105 candidate sq km total and underwater today 24.914 17.796
+papers always candidate sq km total and underwater today 16.372 9.966
+papers ever candidate sq km total and underwater today 30.609 18.508
+papers age CEH all chain bypass on shore, then on any dry cell
+95 4.212 5.970 4.117 5.970 2.779 4.934 2.564 4.513
+96 3.826 6.233 3.998 5.201 2.779 4.934 2.564 4.513
+97 3.826 5.637 3.444 5.321 2.779 4.934 2.564 4.513
+98 3.826 5.637 3.444 5.321 2.779 4.934 2.564 4.513
+99 3.826 5.637 3.444 5.321 2.779 4.934 2.564 4.513
+100 3.826 5.637 3.444 5.321 2.779 4.934 2.564 4.513
+101 3.826 5.637 3.444 5.321 2.779 4.934 2.564 4.513
+102 3.826 6.233 3.444 5.201 2.779 4.934 2.564 4.513
+103 4.212 6.233 3.998 5.201 2.779 4.934 2.564 4.513
+104 4.212 5.970 4.117 5.201 2.779 4.934 2.564 4.513
+105 4.212 5.970 4.117 5.970 2.779 4.934 2.564 4.513
+central 4 accessible counts then H essential with no common shore, and of those with dry bypass 7 0 8 0 11 0 11 0 8 0
+central 5 accessible counts then H essential with no common shore, and of those with dry bypass 11 0 11 0 11 11 11 11 11 11
+central 6 accessible counts then H essential with no common shore, and of those with dry bypass 11 8 11 11 11 11 11 11 0 0
+with_bounds 4 accessible counts then H essential with no common shore, and of those with dry bypass 18 0 19 0 33 0 33 0 19 0
+with_bounds 5 accessible counts then H essential with no common shore, and of those with dry bypass 33 0 33 7 33 33 33 33 26 26
+with_bounds 6 accessible counts then H essential with no common shore, and of those with dry bypass 33 24 33 33 33 33 33 33 0 0
+inventory 95 candidate sq km total and underwater today 14.237 11.389
+inventory 100 candidate sq km total and underwater today 22.067 12.101
+inventory 105 candidate sq km total and underwater today 14.237 11.389
+inventory always candidate sq km total and underwater today 9.966 7.118
+inventory ever candidate sq km total and underwater today 27.762 16.372
+inventory age CEH all chain bypass on shore, then on any dry cell
+95 5.271 7.125 4.155 6.008 3.537 5.176 2.664 4.550
+96 4.638 6.505 4.068 5.301 3.537 5.176 2.664 4.550
+97 4.638 6.475 3.537 5.358 3.537 5.176 2.664 4.550
+98 4.638 6.475 3.537 5.358 3.537 5.176 2.664 4.550
+99 4.068 6.475 3.434 5.358 3.537 5.176 2.664 4.550
+100 4.638 6.475 3.434 5.358 3.537 5.176 2.664 4.550
+101 4.068 6.475 3.434 5.358 3.537 5.176 2.664 4.550
+102 4.638 6.505 3.537 5.301 3.537 5.176 2.664 4.550
+103 5.271 6.505 4.068 5.301 3.537 5.176 2.664 4.550
+104 5.271 7.125 4.155 5.301 3.537 5.176 2.664 4.550
+105 5.271 7.125 4.155 6.008 3.537 5.176 2.664 4.550
+central 4 accessible counts then H essential with no common shore, and of those with dry bypass 0 0 6 0 11 0 11 0 6 0
+central 5 accessible counts then H essential with no common shore, and of those with dry bypass 7 0 11 0 11 0 11 11 11 11
+central 6 accessible counts then H essential with no common shore, and of those with dry bypass 11 0 11 9 11 11 11 11 2 2
+with_bounds 4 accessible counts then H essential with no common shore, and of those with dry bypass 0 0 16 0 33 0 33 0 16 0
+with_bounds 5 accessible counts then H essential with no common shore, and of those with dry bypass 18 0 33 7 33 0 33 33 26 26
+with_bounds 6 accessible counts then H essential with no common shore, and of those with dry bypass 33 6 33 24 33 33 33 33 9 9

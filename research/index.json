@@ -4283,6 +4283,18 @@
       "sha256": "c7ec778af1e6369962a03d07e5577ec7ff2117d35f8465527ee8d33372a0a824"
     },
     {
+      "path": "fields/ecology/TEMARAFAMILIES.md",
+      "title": "Did everyone need to meet on the same beach?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-025-95573-y",
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820"
+      ],
+      "sha256": "a5ccdeaacbad21023265fb1ceded12c195e6a6ef3839b125eb68714fc0525015"
+    },
+    {
       "path": "fields/ecology/TEMARASHORE.md",
       "title": "Three surviving caves and a missing meeting ground",
       "review": "open",
