@@ -38,6 +38,8 @@ The [boat-master comparison](BOATMUTUAL.md) bounds one-way relationships in the 
 
 A reconstruction of an older coast faces a related problem. Several traces of the same relationship can survive together because they share a witness or a deposit. The useful question is which observations could have survived independently. No survey error rate here is a preservation estimate for ancient sites.
 
+[Adding household variation and the boat-master surplus](BOATBALANCE.md) excludes the 99.1% example when the model must reproduce those summaries in expectation.
+
 ## Calculation and replay
 
 Let N count possible directions, A and B the giving and receiving totals, C their overlap, and x and y the two false positive probabilities. Conditional independence between households gives an expected true count
