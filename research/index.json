@@ -170,6 +170,20 @@
       "sha256": "f2941e239c82a336e15fc9a8c34525f671a79f79bd07dbc42061adc398c8aa35"
     },
     {
+      "path": "fields/acute-response/AURICULAR.md",
+      "title": "How many independent studies support ear stimulation for depression?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10972554",
+        "pmc:pmc4828906",
+        "pmc:pmc5930128",
+        "pmc:pmc6314717",
+        "pmid:23117749"
+      ],
+      "sha256": "db189945ca25ad627a276e5cbc8c2b73e8599768fd536843829058232ee378ef"
+    },
+    {
       "path": "fields/acute-response/B1_JOINT.md",
       "title": "One placebo arm changes how much the trials appear to disagree",
       "review": "open",

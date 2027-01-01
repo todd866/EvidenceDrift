@@ -22,6 +22,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which trial supplied the effect?](fields/acute-response/ARM_TRACE.md)
 * [Which baseline produced the savings attributed to antidepressant treatment?](fields/acute-response/ATWORCBASE.md)
 * [How did a year's estimated savings become a week's?](fields/acute-response/ATWORCUNITS.md)
+* [How many independent studies support ear stimulation for depression?](fields/acute-response/AURICULAR.md)
 * [One placebo arm changes how much the trials appear to disagree](fields/acute-response/B1_JOINT.md)
 * [Which emergency visits went into the review?](fields/acute-response/BASKET_ED.md)
 * [Does the hospitalisation conclusion depend on which count we use?](fields/acute-response/BASKET_POOL.md)
