@@ -401,6 +401,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many different shores do thirty dated entries represent?](fields/ecology/RANGES.md)
 * [Where could a family stay while the shore moved?](fields/ecology/REACHES.md)
 * [Which parts of an ancestral environment can medicine recover?](fields/ecology/README.md)
+* [What could a receiver learn from a gift to someone else?](fields/ecology/RECEIVERCHANGE.md)
 * [Did the people at Abdur share a shoreline at the same time?](fields/ecology/REEFCLOCK.md)
 * [What does a stone point lose when the shaft disappears?](fields/ecology/REFERENCE.md)
 * [Where could children keep learning through a drought?](fields/ecology/REFUGE.md)
