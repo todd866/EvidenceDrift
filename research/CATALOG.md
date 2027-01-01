@@ -544,6 +544,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did two Borneo maritime communities form 250 years apart?](fields/diversity/PORTDATES.md)
 * [Which travellers came back?](fields/diversity/PULSEROLES.md)
 * [How far from the sea were the people who wore shells at Qafzeh?](fields/diversity/QAFCLOCK.md)
+* [How well can a cut mark date a meal at Qesem Cave?](fields/diversity/QESEMMARKS.md)
 * [Could most Neanderthal contact have happened before a Gulf departure?](fields/diversity/RANISCLOCK.md)
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
 * [Which parts of the ancient Red Sea coast can a land survey still reach?](fields/diversity/REDBANDS.md)
