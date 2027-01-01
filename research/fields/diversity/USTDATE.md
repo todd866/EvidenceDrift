@@ -4,6 +4,8 @@
 
 **The Siberian bone gives a useful time marker. Turning its DNA into a date for one meeting with Neanderthals is much harder.** Two methods applied to this genome give sharply different evidence for two episodes of contact. The possibility of freshwater food affects the age of the bone, but leaves the distance in time between the genetic estimates unchanged.
 
+**Follow-up.** [Measuring both clocks on the same simulated tracts](USTPAIR.md) shows why hiding the segment signal by adding breaks can worsen agreement with the site-pair date.
+
 ## Three readings of one genome
 
 [Fu and colleagues, Supplement 18](https://www.eva.mpg.de/documents/Nature/Fu_Genome_Nature_2014_Suppl_2066008.pdf#page=105) estimated 331 ± 99 generations from a single episode to the person's death. The [Ranis study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11839475/) revisited Ust’-Ishim alongside two early European genomes. We extracted the Siberian rows of [Tables 13.1 and 13.2](https://pmc-oa-opendata.s3.amazonaws.com/PMC11839475.1/41586_2024_8420_MOESM1_ESM.pdf#page=107). Ages below use 29 years per generation and an illustrative bone age of 44,239 calendar years before present.
