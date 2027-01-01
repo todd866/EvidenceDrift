@@ -3298,6 +3298,16 @@
       "sha256": "59cb3756822123fcfe56241175d28f526237fdc4b505e149d8b111839b0e8352"
     },
     {
+      "path": "fields/acute-response/STROMAFIELDS.md",
+      "title": "How many independent samples support the breast cancer comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-026-73163-4"
+      ],
+      "sha256": "c6506d532af053bdaa2d21faf844ce6efad49de59333e7a1305d212f7b1bc1cf"
+    },
+    {
       "path": "fields/acute-response/STUDENT_COURSE.md",
       "title": "How many students had lower depression scores at both visits?",
       "review": "open",
