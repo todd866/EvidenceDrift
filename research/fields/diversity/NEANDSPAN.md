@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted comparison of hypothetical histories of human ancestry in Neanderthals. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Early%20contact%20duration). A useful extension would run the original ten genetic summaries on simulated histories with different contact durations.
 
+[What changes with a genome from inside the contact period?](NEANDWINDOW.md)
+
 **Two short bursts of gene flow can leave almost the same distribution of ancestry lengths as sustained contact.** In a deliberately matched example, even a classifier given both histories and all their parameters would choose correctly at most 50.93% of the time using the simulated length counts. Chance is 50%.
 
 For a reconstruction of life around 100,000 years ago, that leaves room for very different social histories. Neighbouring groups could maintain ties across generations. Alternatively, groups could meet during separate expansions and lose contact in between. Even steady contact need not produce steady gene flow. People could share food, routes and techniques much more often than they had children together.
