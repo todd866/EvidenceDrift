@@ -3957,6 +3957,20 @@
       "sha256": "59cb3756822123fcfe56241175d28f526237fdc4b505e149d8b111839b0e8352"
     },
     {
+      "path": "fields/acute-response/STROKEPATH.md",
+      "title": "Did the same head and neck cohort enter the stroke estimate twice?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12882525",
+        "pmc:pmc5836583",
+        "pmc:pmc6662340",
+        "pmc:pmc9367378",
+        "pmid:38142934"
+      ],
+      "sha256": "d8986e4de270ca0f2f6f770b7f777bf015e295a938b0412bd8cab066f94cc68c"
+    },
+    {
       "path": "fields/acute-response/STROMAFIELDS.md",
       "title": "How many independent samples support the breast cancer comparison?",
       "review": "open",

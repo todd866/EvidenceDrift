@@ -338,6 +338,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many responders stayed on treatment?](fields/acute-response/STAY_RESPONSE.md)
 * [What disappeared when two trials became one row?](fields/acute-response/STRATA.md)
 * [Does the subgroup test support choosing CBT over mindfulness?](fields/acute-response/STRATIFIED.md)
+* [Did the same head and neck cohort enter the stroke estimate twice?](fields/acute-response/STROKEPATH.md)
 * [How many independent samples support the breast cancer comparison?](fields/acute-response/STROMAFIELDS.md)
 * [How many students had lower depression scores at both visits?](fields/acute-response/STUDENT_COURSE.md)
 * [How much of the evidence for sustained response tracked who stayed well?](fields/acute-response/SUSTAINED_FRAME.md)
