@@ -2466,6 +2466,16 @@
       "sha256": "f5115747e45c15ee196e17a02594dc84e6ec5cbe1f46ae5045fade05d0e972be"
     },
     {
+      "path": "fields/ecology/CAVEFLOOR.md",
+      "title": "When the shore moved, which part of the cave did people use?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2010.07.011"
+      ],
+      "sha256": "c1df150ca75c4a54cfb047cf8e7fc1e4cc3cbb2dc7a7519a66307250ec22630d"
+    },
+    {
       "path": "fields/ecology/CENTROIDS.md",
       "title": "Did people pass up stone close to home?",
       "review": "open",

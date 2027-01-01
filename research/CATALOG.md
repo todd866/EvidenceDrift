@@ -233,6 +233,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could a crew walk away from a powerful host?](fields/ecology/BYPASS.md)
 * [Did more people on the coast mean more teachers?](fields/ecology/CAMPS.md)
 * [Which shells travelled inland?](fields/ecology/CARRIED.md)
+* [When the shore moved, which part of the cave did people use?](fields/ecology/CAVEFLOOR.md)
 * [Did people pass up stone close to home?](fields/ecology/CENTROIDS.md)
 * [Which families shared the channel?](fields/ecology/CHANNELS.md)
 * [What came back when a coastal community rebuilt?](fields/ecology/CHENEGA.md)
