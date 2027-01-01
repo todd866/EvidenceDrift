@@ -2692,6 +2692,18 @@
       "sha256": "d1c01f0b4188718aa3f07968d7129478c12edfe13335b60defdab9a8a4ec0c1d"
     },
     {
+      "path": "fields/acute-response/NEOTRACE.md",
+      "title": "Does making more tumours disappear predict how much longer patients live?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00553358",
+        "pmc:pmc5705192",
+        "pmid:15837982"
+      ],
+      "sha256": "29dfb5e11566c44a39163d0cc633a33eee4598bbff4a42b0aa82cadc5c2e7dac"
+    },
+    {
       "path": "fields/acute-response/NESTING.md",
       "title": "Can there be more remitters than responders?",
       "review": "open",

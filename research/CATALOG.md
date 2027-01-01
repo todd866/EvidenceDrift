@@ -226,6 +226,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Zero false positives in the abstract, twelve in the supplement](fields/acute-response/MYELOMA.md)
 * [What evidence connects NEDD4 to two cancers and to patient outcomes?](fields/acute-response/NEDDPAIR.md)
 * [What changed when other papers cited Gardner?](fields/acute-response/NEED_CITATION.md)
+* [Does making more tumours disappear predict how much longer patients live?](fields/acute-response/NEOTRACE.md)
 * [Can there be more remitters than responders?](fields/acute-response/NESTING.md)
 * [Does picking more winners improve the expected response?](fields/acute-response/NETWORK.md)
 * [How much do repeated trials change antidepressant comparisons?](fields/acute-response/NET_DROP.md)
