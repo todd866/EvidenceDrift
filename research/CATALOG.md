@@ -158,6 +158,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many patients improved, and how many were still being measured?](fields/acute-response/KHAN_CHECK.md)
 * [Does the same kidney cancer model win when the evaluation cohorts stop voting?](fields/acute-response/KIDNEYFOLD.md)
 * [Which patients count as responders in the sertraline comparison?](fields/acute-response/KRANZLER.md)
+* [Did the best symptom scores occur together?](fields/acute-response/LCSSGAP.md)
 * [Does the comparison table support the claim about dance therapy?](fields/acute-response/LEAGUECHECK.md)
 * [Where the Lebanon trial correction stopped](fields/acute-response/LEBANON.md)
 * [Did the trial count response and remission separately?](fields/acute-response/LEICESTER.md)

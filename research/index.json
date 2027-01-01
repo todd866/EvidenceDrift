@@ -1887,6 +1887,19 @@
       "sha256": "2330789c7bd534328fbd8c3c18542f27bd869b72a600abdb76cc6a9cf51e652c"
     },
     {
+      "path": "fields/acute-response/LCSSGAP.md",
+      "title": "Did the best symptom scores occur together?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00102804",
+        "nct:nct01168973",
+        "nct:nct01703091",
+        "nct:nct02411448"
+      ],
+      "sha256": "bc126783a49d5aaf804d1f41fe68fbede61c55e115a87a1ff6716ec5983902d1"
+    },
+    {
       "path": "fields/acute-response/LEAGUECHECK.md",
       "title": "Does the comparison table support the claim about dance therapy?",
       "review": "open",
