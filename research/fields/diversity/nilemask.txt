@@ -1,0 +1,36 @@
+2A counts [ 1776  2156  2590  1890  1322  1474 29933] total 41141
+2A % [ 4.317  5.241  6.295  4.594  3.213  3.583 72.757] 2B % [ 1.697  2.089  2.415  3.525  2.611  2.742 84.922]
+panel occurrences [ 1776  2156  2590  3780  2644  2948 89799] total 105693 % [ 1.68   2.04   2.45   3.576  2.502  2.789 84.962]
+weighted sums with 2A counts, occurrences and 2B bars, target 1 +/- .005
+CEU 0.986042 0.998674 0.998375
+TSI 0.992805 1.002455 1.002148
+CHB 0.964220 1.000941 1.000692
+TSI+CHB 0.987720 0.999986 0.999687
+S4 row, retained %, included error as % of retained
+1 39.7 10.08
+2 22.6 29.20
+3 23.8 28.15
+4 39.4 13.71
+5 37.5 6.67
+S6 percentages by frequency bin: absent, low, middle, high
+TSI+CHB 0
+Egypt [63.61 29.21  3.89  2.6 ] any 36.39
+Ethiopia [77.24 14.5   3.03  4.54] any 22.76
+TSI+CHB 10
+Egypt [64.25 29.86  3.68  1.73] any 35.75
+Ethiopia [79.18 14.5   2.38  3.25] any 20.82
+TSI+CHB 50
+Egypt [64.69 30.72  2.81  1.08] any 35.31
+Ethiopia [70.1  16.88  4.76  7.57] any 29.9
+GIH 0
+Egypt [78.76 10.26  4.3   5.25] any 21.24
+Ethiopia [88.78  5.73  1.67  2.39] any 11.22
+GIH 10
+Egypt [79.47 10.26  4.06  5.01] any 20.53
+Ethiopia [86.16  6.68  1.91  4.06] any 13.84
+GIH 50
+Egypt [79.95 10.02  3.58  5.25] any 20.05
+Ethiopia [81.38  7.64  3.1   6.68] any 18.62
+illustrative pooled mean frequency bounds using normalised baseline bars (%)
+[0.791 4.477]
+[0.786 5.61 ]
