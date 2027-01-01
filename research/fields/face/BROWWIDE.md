@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted reanalysis of one open micro-CT. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Connected%20skull%20impact). Independent measurements at the front and back of the brow under the same contact would be particularly useful.
 
+[A whole-mesh analysis](BROWFIELD.md) finds increased compression at many of the same rear sites that stretched less.
+
 **Moving the brow forward increased rear tensile strain by 19.8% in an isolated strip and reduced it by 6.1% in the largest connected skull reconstruction.** The contact points and the pieces of bone being measured stayed the same. In the larger model the surrounding bone could move, flex and carry load away from the contact.
 
 The change of sign already appeared when I included bone both above and below the strip. Adding either region alone left the projecting shape at a disadvantage by the end of the run.

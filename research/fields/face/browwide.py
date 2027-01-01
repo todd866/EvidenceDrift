@@ -120,7 +120,7 @@ def prepare(mask,amount,taper):
     return model,mass,face,depth-depth.min(),active,B
 
 
-def simulate(prepared,h,end=200):
+def simulate(prepared,h,end=200,observe=None):
     model,mass,face,gaps,active,B = prepared
     upper = np.abs(model[2]).sum((1,3)).max(1)[model[0]]
     assert h*h*(max(upper/mass)+16/(45*mass.min()))<4
@@ -133,6 +133,8 @@ def simulate(prepared,h,end=200):
     force_max = 0.
     history = []
     for i in range(round(end/h)+1):
+        if observe is not None:
+            observe(i,u)
         loads = (8/45)*np.maximum(0.,pos-gaps-u[face,1])
         force = loads.sum()
         force_max = max(force_max,force)
