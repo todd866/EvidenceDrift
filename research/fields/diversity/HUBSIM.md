@@ -2,6 +2,8 @@
 
 > **Working model audit · open for review.** AI-assisted comparison of two public simulation scripts and the accompanying workbook. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Hub%20growth%20rate). The precise settings used to generate the published figure would help resolve which trajectory was intended.
 
+[What happens with linked DNA and estimated ancestry?](HUBLINK.md)
+
 **A large change inside one ancestral branch can have a small effect on the particular comparison we care about.** In the second demographic model, switching one growth rate takes the probability of two basal lineages finding a common ancestor within that branch from 99.73% to 43.77%. For two independent ancestry paths drawn from the [four Bronze Age mixtures](HUBOASIS.md), the effect on that event is under 0.1 percentage point. Estimating the effect on a geographic map would require more than this calculation.
 
 ## Checking the archive

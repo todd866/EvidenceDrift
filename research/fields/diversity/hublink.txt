@@ -1,0 +1,147 @@
+DashtiKozy_BA T east, west, Gumuz, W, B, gain, B increase to .75 [0.5495619 0.5177262 0.4023345 0.797722  0.0139406 4.6246051 0.0103192]
+Dzharkutan_BA T east, west, Gumuz, W, B, gain, B increase to .75 [5.4956190e-01 5.1772620e-01 4.0233450e-01 7.6129660e-01 3.7887200e-02
+ 4.6246051e+00 2.4427000e-03]
+Kashkarchi_BA T east, west, Gumuz, W, B, gain, B increase to .75 [5.4956190e-01 5.1772620e-01 4.0233450e-01 7.7093790e-01 2.6029500e-02
+ 4.6246051e+00 4.5275000e-03]
+SappaliTepe_BA T east, west, Gumuz, W, B, gain, B increase to .75 [0.5440206 0.5177262 0.4023345 0.8140211 0.0322011 5.3884456 0.0118812]
+blocks, bp per block, diploid samples 1024 3000000 81
+trees, sites by arm [[ 8210744 11295007]
+ [ 8602655 11785454]]
+KOS,TIA,UST denominators and shared counts pooled separately
+T east, African proxy, west, gain [0.645838 0.442903 0.570214 2.683494]
+estimated B minus input [0.011753 0.010909 0.006661 0.006804 0.015542 0.011048 0.017772 0.007946]
+rate 0.0026
+disjoint known correct counts [16 16 16 16 16 16 16 16] eligible counts [16 16 16 16 16 16 16 16]
+disjoint proxy correct counts [16 16 16 16 14 16 16 16] eligible counts [ 4  3  0  3  1  9  8 12]
+disjoint basal correct counts [16 16 16 16 14 16 16 16] eligible counts [ 4  3  0  3  1  9  8 12]
+blocks per resample 128 method, finite fraction, success among finite, pair range, eligible fraction, success if eligible
+reference raw 1.0000 0.9982 0.9860 1.0000
+reference known 1.0000 0.9998 0.9990 1.0000
+reference proxy 1.0000 0.9673 0.9325 0.9950 0.3607 0.9906
+reference givenB 1.0000 0.9989 0.9975 1.0000 0.7103 0.9993
+reference basal 1.0000 0.9659 0.9295 0.9950 0.3547 0.9907
+target raw 1.0000 0.9982 0.9880 1.0000
+target known 1.0000 0.9997 0.9990 1.0000
+target proxy 1.0000 0.7635 0.4235 0.9895 0.0000 nan
+target givenB 1.0000 0.9992 0.9945 1.0000 1.0000 0.9992
+target basal 1.0000 0.7441 0.3955 0.9870 0.0000 nan
+blocks per resample 1024 method, finite fraction, success among finite, pair range, eligible fraction, success if eligible
+reference raw 1.0000 1.0000 1.0000 1.0000
+full K [0.6043   0.600431 0.601876 0.602704 0.594739 0.590812 0.591483 0.593922]
+success frequency WEA rows vs WEA2 columns [[1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]]
+mean K gap and block bootstrap interval 0.009588 [0.008335 0.010835]
+reference known 1.0000 1.0000 1.0000 1.0000
+full K [0.615151 0.61622  0.615563 0.615148 0.603166 0.603586 0.602082 0.604359]
+success frequency WEA rows vs WEA2 columns [[1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]]
+mean K gap and block bootstrap interval 0.012222 [0.01064  0.013812]
+reference proxy 1.0000 1.0000 1.0000 1.0000 0.3153 1.0000
+resampled mean W minus input [-0.02725 -0.03189 -0.0188  -0.01978 -0.03568 -0.03393 -0.05258 -0.02205]
+all eight qualify 42
+valid fractions among 16 pairs, quantiles [0.0625 0.25   0.75  ]
+full K [0.618699 0.620157 0.617822 0.61737  0.607336 0.607125 0.607584 0.606621]
+full W [0.77055 0.72975 0.75264 0.79461 0.76191 0.7273  0.71872 0.79198]
+eligibility frequency [0.844  0.12   0.5385 0.991  0.721  0.1135 0.063  0.9895]
+success frequency WEA rows vs WEA2 columns [[1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]]
+mean K gap and block bootstrap interval 0.011345 [0.008582 0.014302]
+reference givenB 1.0000 1.0000 1.0000 1.0000 0.8878 1.0000
+full K [0.614919 0.616393 0.615612 0.61524  0.602938 0.603813 0.602294 0.604418]
+full W [0.80209 0.75902 0.77051 0.81286 0.80362 0.75695 0.76641 0.81331]
+eligibility frequency [1.     0.846  0.9695 1.     1.     0.7845 0.922  1.    ]
+success frequency WEA rows vs WEA2 columns [[1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]]
+mean K gap and block bootstrap interval 0.012176 [0.010355 0.013947]
+reference basal 1.0000 1.0000 1.0000 1.0000 0.3091 1.0000
+full K [0.618791 0.620344 0.617942 0.617505 0.607436 0.607298 0.607741 0.606752]
+full W [0.77011 0.72891 0.75208 0.79394 0.7614  0.72646 0.71797 0.79129]
+eligibility frequency [0.838  0.112  0.526  0.99   0.7095 0.107  0.061  0.9885]
+success frequency WEA rows vs WEA2 columns [[1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]]
+mean K gap and block bootstrap interval 0.011339 [0.008555 0.014321]
+target raw 1.0000 1.0000 1.0000 1.0000
+target known 1.0000 1.0000 1.0000 1.0000
+target proxy 1.0000 0.8935 0.3080 1.0000 0.0000 nan
+target givenB 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+target basal 1.0000 0.8680 0.2380 1.0000 0.0000 nan
+T east, African proxy, west, gain [0.646685 0.445783 0.571363 2.667253]
+estimated B minus input [ 0.002453  0.007262  0.011219 -0.00057   0.019122  0.001571  0.002468
+  0.005961]
+rate 0.0016
+disjoint known correct counts [16 16 16 16 16 16 16 16] eligible counts [16 16 16 16 16 16 16 16]
+disjoint proxy correct counts [14 16 16 15 16 16 16 15] eligible counts [ 0  4 12  3 12  0  8  2]
+disjoint basal correct counts [14 16 16 14 16 16 16 15] eligible counts [ 0  4 12  3 12  0  8  2]
+blocks per resample 128 method, finite fraction, success among finite, pair range, eligible fraction, success if eligible
+reference raw 1.0000 0.9976 0.9810 1.0000
+reference known 1.0000 0.9981 0.9810 1.0000
+reference proxy 1.0000 0.9655 0.9100 0.9990 0.4246 0.9906
+reference givenB 1.0000 0.9944 0.9605 1.0000 0.6431 0.9966
+reference basal 1.0000 0.9656 0.9090 0.9985 0.4258 0.9903
+target raw 1.0000 0.9979 0.9845 1.0000
+target known 1.0000 0.9985 0.9845 1.0000
+target proxy 1.0000 0.7754 0.4070 0.9930 0.0000 nan
+target givenB 1.0000 0.9985 0.9845 1.0000 1.0000 0.9985
+target basal 1.0000 0.7617 0.3905 0.9915 0.0000 nan
+blocks per resample 1024 method, finite fraction, success among finite, pair range, eligible fraction, success if eligible
+reference raw 1.0000 1.0000 1.0000 1.0000
+full K [0.606459 0.602733 0.603366 0.605747 0.596468 0.593449 0.596957 0.595627]
+success frequency WEA rows vs WEA2 columns [[1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]]
+mean K gap and block bootstrap interval 0.008951 [0.007745 0.010195]
+reference known 1.0000 1.0000 1.0000 1.0000
+full K [0.617603 0.61885  0.61716  0.618589 0.605078 0.606656 0.608846 0.606157]
+success frequency WEA rows vs WEA2 columns [[1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]]
+mean K gap and block bootstrap interval 0.011366 [0.009825 0.01295 ]
+reference proxy 1.0000 1.0000 1.0000 1.0000 0.4072 1.0000
+resampled mean W minus input [-0.01332 -0.03252 -0.03193 -0.00085 -0.05125 -0.01433 -0.01197 -0.013  ]
+all eight qualify 172
+valid fractions among 16 pairs, quantiles [0.0625 0.375  1.    ]
+full K [0.618772 0.622292 0.621146 0.618599 0.610662 0.607668 0.609864 0.607734]
+full W [0.78494 0.72877 0.73827 0.81311 0.74624 0.74677 0.75943 0.80041]
+eligibility frequency [0.95   0.129  0.309  0.999  0.439  0.433  0.6625 0.994 ]
+success frequency WEA rows vs WEA2 columns [[1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]]
+mean K gap and block bootstrap interval 0.01122 [0.008481 0.01399 ]
+reference givenB 1.0000 1.0000 1.0000 1.0000 0.7310 1.0000
+full K [0.617989 0.619747 0.617362 0.618776 0.605118 0.607202 0.609126 0.606103]
+full W [0.79148 0.74814 0.7682  0.81159 0.79725 0.75096 0.76602 0.81631]
+eligibility frequency [1.     0.4095 0.95   1.     1.     0.5315 0.9165 1.    ]
+success frequency WEA rows vs WEA2 columns [[1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]]
+mean K gap and block bootstrap interval 0.011581 [0.009705 0.013449]
+reference basal 1.0000 1.0000 1.0000 1.0000 0.4095 1.0000
+full K [0.618748 0.62222  0.621087 0.618554 0.610613 0.607611 0.609823 0.607682]
+full W [0.78503 0.72902 0.73848 0.81328 0.74642 0.74698 0.75959 0.80062]
+eligibility frequency [0.951  0.1315 0.3095 0.999  0.442  0.439  0.666  0.9945]
+success frequency WEA rows vs WEA2 columns [[1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]
+ [1. 1. 1. 1.]]
+mean K gap and block bootstrap interval 0.01122 [0.008494 0.013979]
+target raw 1.0000 1.0000 1.0000 1.0000
+target known 1.0000 1.0000 1.0000 1.0000
+target proxy 1.0000 0.8776 0.2725 1.0000 0.0000 nan
+target givenB 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+target basal 1.0000 0.8624 0.2370 1.0000 0.0000 nan
+archive minus alternate mean corrected K gap bootstrap difference quantiles [-0.003853  0.000136  0.004312]
+archive minus alternate eligible fraction bootstrap difference quantiles [-0.8125 -0.0625  0.625 ]
