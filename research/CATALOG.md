@@ -112,6 +112,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does picking more winners improve the expected response?](fields/acute-response/NETWORK.md)
 * [How much do repeated trials change antidepressant comparisons?](fields/acute-response/NET_DROP.md)
 * [Does follow-up continue when the transition team leaves?](fields/acute-response/NG53_BASIS.md)
+* [Three responder counts change a NICE subtotal. Does the conclusion change?](fields/acute-response/NICE_PAIRS.md)
 * [Did grouping different kinds of support change the depression comparison?](fields/acute-response/NODE_AUDIT.md)
 * [How many alerts would a psychiatric note classifier generate?](fields/acute-response/NOTE_CHECK.md)
 * [Did the same participants improve across visits?](fields/acute-response/OBSERVED_PATHS.md)
