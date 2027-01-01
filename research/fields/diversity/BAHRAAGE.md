@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted check of published calendar ranges. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Bahra%20chronology). The original calibration commands or a documented reason for different shell corrections would help resolve this.
 
+[How closely do the Kuwait contexts overlap with fruit use on Dalma Island?](DALMA.md)
+
 **Overlap between activity at Bahra 1 and H3 in Kuwait remains plausible even if we set aside every shell.** Its timing matters because [local pottery production](BAHRA.md) and [seagoing boats](https://doi.org/10.1017/S0003598X0009325X) together could support repeated exchange. The available dates come from archaeological contexts. They cannot place a specific potter aboard a boat or establish that two households met.
 
 ## Why revisit the shells?

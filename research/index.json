@@ -3957,7 +3957,7 @@
         "doi:10.1017/s0003598x0009325x",
         "doi:10.15184/aqy.2025.13"
       ],
-      "sha256": "d4922244e258c017e6197f265ad0272567736e63086dcb53f17434bb2ba51c88"
+      "sha256": "8033629ea4ffcfe5d8246ae6c951dbbf8d36cf5c63609351ff5b5a9e8f95f3e0"
     },
     {
       "path": "fields/diversity/BAJOLINKS.md",
@@ -4018,6 +4018,16 @@
         "doi:10.6084/m9.figshare.10298396"
       ],
       "sha256": "86e5e7dc8f419ecdb5941101199ed390b2686f2d876923b6d3df92d558e3c58d"
+    },
+    {
+      "path": "fields/diversity/DALMA.md",
+      "title": "Did Gulf islanders and mainland potters live within a generation of each other?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s0003598x0009325x"
+      ],
+      "sha256": "bfa44dcfda1a5666a930430285a3e703cebecda64323d72dcdbc0452a4a42e45"
     },
     {
       "path": "fields/diversity/GULFMARGIN.md",
