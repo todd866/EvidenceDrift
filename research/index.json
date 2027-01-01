@@ -2667,6 +2667,16 @@
       "sha256": "645a3d3d142f32a87251705b5e298f197c1ba79037ed5d09230a28b2300fe2df"
     },
     {
+      "path": "fields/ecology/CAMPREACH.md",
+      "title": "Could two people account for the repeated contacts between camps?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7048420"
+      ],
+      "sha256": "62bcfc2b2f8cd6f528be9ec439bc2698aed6a8a89e0d10fef04c7fadb2bd56ec"
+    },
+    {
       "path": "fields/ecology/CAMPS.md",
       "title": "Did more people on the coast mean more teachers?",
       "review": "open",
