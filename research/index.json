@@ -4672,6 +4672,16 @@
       "sha256": "a60e1b202cc053cfed103ff787a44edb6a9decfcfaf19d7b4581a3887d122516"
     },
     {
+      "path": "fields/ecology/FOODROUTE.md",
+      "title": "A chimpanzee ends up with exclusive access. Did it shut anyone out?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.5061/dryad.5tb2rbp9w"
+      ],
+      "sha256": "b3f60672c3957b8e48aacc0d16526cc7edf8a66c299b1a955336783949a2475c"
+    },
+    {
       "path": "fields/ecology/FORDATA.md",
       "title": "Could crews carrying wallabies break the journey into short crossings?",
       "review": "open",
@@ -5662,7 +5672,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "2ebad340be70e8fc7c714c222f7fb8dde6d996f26b635cdfb2495f9020e324cf"
+      "sha256": "cdfd16c5c4f73acd585e88b4e387d6636b6e1f198eb11a0da1272e2906911607"
     },
     {
       "path": "fields/ecology/TEACHERS.md",

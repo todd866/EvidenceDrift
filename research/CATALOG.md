@@ -426,6 +426,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When the catch is also a message](fields/ecology/FISHBREADTH.md)
 * [When the household that fishes also receives fish](fields/ecology/FISHROLES.md)
 * [How many fishing communities can we compare on similar terms?](fields/ecology/FISHSTORE.md)
+* [A chimpanzee ends up with exclusive access. Did it shut anyone out?](fields/ecology/FOODROUTE.md)
 * [Could crews carrying wallabies break the journey into short crossings?](fields/ecology/FORDATA.md)
 * [A dietary pattern that two histories predict equally well](fields/ecology/FORECAST.md)
 * [Who would stand by an old work partner?](fields/ecology/FRIENDS.md)
