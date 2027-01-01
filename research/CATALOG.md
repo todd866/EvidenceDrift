@@ -156,6 +156,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did recording a depression score change prescribing?](fields/acute-response/PROMDEP.md)
 * [What survives when people leave a fluoxetine trial?](fields/acute-response/PROTOCOL62.md)
 * [Does the apparent benefit depend on which studies reach print?](fields/acute-response/PUBLICATION.md)
+* [What did paying practices to look for depression change?](fields/acute-response/QOFLEEDS.md)
 * [When symptom and quality-of-life scores agree, who left treatment?](fields/acute-response/QUALITY_TRADE.md)
 * [How one trial supplies five wins in an antidepressant ranking](fields/acute-response/RANK_TRIAL.md)
 * [Would the same depression trial look positive on a different scale?](fields/acute-response/RATERS.md)
