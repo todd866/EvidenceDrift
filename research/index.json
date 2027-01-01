@@ -4987,7 +4987,18 @@
         "pmc:pmc12885488",
         "pmid:29371468"
       ],
-      "sha256": "db2b2820918c594aae65135efc8f38128f2f98131f0dc646e4727b366948cf9d"
+      "sha256": "8353ba200725e6197fa8e2ea0514ee0a359efead187f7cb92a32ae6bb69c306f"
+    },
+    {
+      "path": "fields/diversity/NEANDSPAN.md",
+      "title": "Would two encounters look like 20,000 years of contact?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12885488",
+        "pmc:pmc8557420"
+      ],
+      "sha256": "3eb7db3d7dc9aa835e411a54882c9ac2673fde65698b74a0b9f5affde88778a1"
     },
     {
       "path": "fields/diversity/NEGEV.md",
