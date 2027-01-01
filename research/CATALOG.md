@@ -443,6 +443,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What reached Cro-Magnon from the Atlantic?](fields/diversity/BEADSHORE.md)
 * [When would a short Gulf crossing have been worth organising?](fields/diversity/BUHAIS.md)
 * [Did the Cape flood coincide with a genetic merger?](fields/diversity/CAPEMERGER.md)
+* [A coastal route passes several caves. Who was using them?](fields/diversity/CARMEL.md)
 * [How much of the 80/20 ancestry result survives a change of model?](fields/diversity/COBRAAFIT.md)
 * [What part of the face does the ancient marker predict?](fields/diversity/CREST.md)
 * [Did Gulf islanders and mainland potters live within a generation of each other?](fields/diversity/DALMA.md)
