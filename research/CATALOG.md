@@ -231,6 +231,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Why do four depression effects shrink by roughly the square root of group size?](fields/acute-response/SD_PATH.md)
 * [How much of a depression trial fits its severity label?](fields/acute-response/SEVERITYSHAPE.md)
 * [Does reducing suicidal thoughts mean reducing suicidal behaviour?](fields/acute-response/SEVERITY_BANDS.md)
+* [How surprising is the 57-point severity split after looking across outcomes?](fields/acute-response/SEVSEARCH.md)
 * [What disappears when a hospital visit stands in for a year of self-harm?](fields/acute-response/SHIFT460.md)
 * [Can the same NICE table show both a health gain and a loss?](fields/acute-response/SHIFT_COST.md)
 * [When the abstract changes which side of zero a result falls on](fields/acute-response/SMDSCREEN.md)

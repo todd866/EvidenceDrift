@@ -2665,6 +2665,16 @@
       "sha256": "c0dda8c26ecf8fa2eec15d1e1e88e7b0cc1dc26002e407d40c367f8d47c35c57"
     },
     {
+      "path": "fields/acute-response/SEVSEARCH.md",
+      "title": "How surprising is the 57-point severity split after looking across outcomes?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/acps.12886"
+      ],
+      "sha256": "65998d2881dc1387d263cd6f82237538b3e3484494b48eb1b34537df7e48a787"
+    },
+    {
       "path": "fields/acute-response/SHIFT460.md",
       "title": "What disappears when a hospital visit stands in for a year of self-harm?",
       "review": "open",
