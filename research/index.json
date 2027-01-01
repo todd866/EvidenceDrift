@@ -4362,6 +4362,17 @@
       "sha256": "34617a628c0d9a7d42e5bdd3e3534490d8e573e54eaa9657c20571d64cd3aeda"
     },
     {
+      "path": "fields/diversity/REDBANDS.md",
+      "title": "Which parts of the ancient Red Sea coast can a land survey still reach?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0217596",
+        "doi:10.25921/rd66-5820"
+      ],
+      "sha256": "97c59ad99cee46464929ead82e9f6261b423cb47b35f9ecd42bfc4373bb2d2fc"
+    },
+    {
       "path": "fields/diversity/ROUTES.md",
       "title": "How much ancestral habitat separation could recent gene flow hide?",
       "review": "open",
@@ -4490,7 +4501,7 @@
         "doi:10.1016/j.jhevol.2012.03.008",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "365ca390cfbd4318785db585a3879469f6dc6f91312317d54a09fbc7917361e2"
+      "sha256": "1e54721c038371c129c4afb626fc6d9be5e4a20fc6c9acc71b2303b598948764"
     },
     {
       "path": "fields/diversity/TRACTMASS.md",

@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted comparison of modern relief and two sea-level series. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Tihama). Local seismic profiles and dated terraces would improve the reconstruction.
 
+[How does this compare with both Red Sea margins?](REDBANDS.md)
+
 **About 5% of the modelled mainland strip within 10 km of the sea at 55,000 years ago remains above water.** For land 40–60 km from that shore the estimate is 65%. Both results refer to the region within 160 km of the Yemeni stoneworking site Shi’bat Dihya 1 (SD1). A survey confined to dry land today would sample very different fractions of those two landscapes.
 
 [Delagnes and colleagues](https://doi.org/10.1016/j.jhevol.2012.03.008) report a distance of about 120 km to the contemporary sea and warn that later dunes obscure older occupation on the Tihama plain. Their inland interpretation holds up. The site would have been well beyond a routine day trip to the sea on foot. Their discussion leaves open how people used the intervening plain.
