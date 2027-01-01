@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted study of age, geography and later movements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Hub%20timing).
 
+[Does the gradient reach the earliest groups?](HUBHOLDOUT.md)
+
 [Which hub predicts a missing region?](HUBBLIND.md)
 
 [What did Gulf communities make locally during this interval?](BAHRA.md)

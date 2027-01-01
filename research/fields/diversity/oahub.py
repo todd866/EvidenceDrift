@@ -40,7 +40,7 @@ def arc(a,b):
     return 12742*np.arcsin(np.sqrt(np.clip(h,0,1)))
 
 
-def travel(samples,grid,sea,penalty):
+def travel(samples,grid,sea,penalty,extra=None):
     # Half degree cells, 3 x 3 mean elevation, an eight-neighbour graph.
     z = grid.reshape(360,3,720,3).mean((1,3))[20:170,300:660]
     yy,xx = np.indices(z.shape)
@@ -49,6 +49,9 @@ def travel(samples,grid,sea,penalty):
     land = z.ravel()>sea
     cand = np.where(land & (lat.ravel()>15)&(lat.ravel()<45)&
                     (lon.ravel()>25)&(lon.ravel()<75))[0]
+    if extra is not None:
+        assert penalty>0
+        cand=np.unique(np.r_[cand,arc(extra,coords).argmin(1)])
     direct = arc(coords[cand],samples)
     if penalty==1:
         return coords[cand],direct,direct
