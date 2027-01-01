@@ -4578,6 +4578,16 @@
       "sha256": "dc9fab3a31a2cb9c0df89bb52587f5f6c42009768e2e761488411eecfddf5a2a"
     },
     {
+      "path": "fields/acute-response/YAOALL.md",
+      "title": "Can all thirteen classifications agree while the association reverses?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5527481"
+      ],
+      "sha256": "1dfdcf710be13dfdd0641e09f0a4e38008382249c627ec59e573903fde3d2ef6"
+    },
+    {
       "path": "fields/acute-response/YAOOVERLAP.md",
       "title": "Can the same liver cancer table support opposite associations?",
       "review": "open",
