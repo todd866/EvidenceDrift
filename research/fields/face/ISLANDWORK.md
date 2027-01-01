@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted comparison of published model summaries and simulated histories. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Jeju%20selection%20and%20recruitment). A historical estimate of participation during the reproductive years would help most.
 
+[A settlement simulation](DIVERFLOW.md) checks how the timing of arrivals and eligibility for diving change a survey’s estimate.
+
 Imagine two island communities where a tenth of women dive. In one, recruits come from across the island. In the other, experienced divers teach their daughters first. If an inherited physiological difference helps women leave more surviving children only while they work underwater, the second community can concentrate the advantage in families that keep doing the work.
 
 **Who learned to dive matters for interpreting a genetic signal shared across an island.** The [Jeju study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12129667/) reports evidence of selection and an association between rs66930627 and maximum diastolic pressure during a simulated dive. The researchers propose that diving during pregnancy could have favoured the C allele. They did not measure a reproductive advantage from carrying it. I asked how large that advantage would need to be if diving alone explained the fitted recent change.

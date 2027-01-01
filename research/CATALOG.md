@@ -568,6 +568,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does an inherited feature of the visible brow point to where bone could protect the eye?](fields/face/CURVATURE.md)
 * [Who uses force when other people settle a dispute?](fields/face/DISPUTES.md)
 * [Who worked as a diver beyond Jeju?](fields/face/DIVERCOAST.md)
+* [When can a diving sample get the direction of island change wrong?](fields/face/DIVERFLOW.md)
 * [Did Jeju divers have lighter bones at the hip?](fields/face/DIVERHIP.md)
 * [When did the reef open to other families?](fields/face/DIVERKIN.md)
 * [A diver and her two mothers](fields/face/DIVERLINKS.md)
