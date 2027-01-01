@@ -4018,7 +4018,19 @@
       "sources": [
         "doi:10.1080/15564894.2020.1774444"
       ],
-      "sha256": "dd0fdfff8f2564eba4b1d1cef1e8c7dc465732c1291209b5cb4e8394e964200f"
+      "sha256": "1efb12384086424cca26055b88a670323c033c4a1029604c940970bfd57a82bd"
+    },
+    {
+      "path": "fields/ecology/CAPEWALK.md",
+      "title": "How much of the collecting ground near Klasies River is underwater today?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820",
+        "doi:10.5281/zenodo.7254221"
+      ],
+      "sha256": "7fe8e4299d5b5550f176714c73e4f771f94bbbfc362b6b1bce01dea891fa0c51"
     },
     {
       "path": "fields/ecology/CAPFOOD.md",
