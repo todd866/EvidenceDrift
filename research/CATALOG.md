@@ -163,6 +163,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How did a diet intervention reach nearly five standard deviations?](fields/acute-response/REVIEW_SCAN.md)
 * [Do people later agree that hospitalisation was necessary?](fields/acute-response/REVISION_PAIRS.md)
 * [How much of the guideline evidence depends on the interval calculation?](fields/acute-response/SALZER_REVIEWS.md)
+* [One exercise trial changes three NICE comparisons](fields/acute-response/SCALEB1.md)
 * [What would a more elaborate depression score buy?](fields/acute-response/SCORE_PRICE.md)
 * [Can these depression scores have the reported spread?](fields/acute-response/SCORE_RANGE.md)
 * [How often did a symptom result carry over to disability?](fields/acute-response/SDS_CLAIM.md)
