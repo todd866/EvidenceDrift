@@ -250,6 +250,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many people could a narrow coast support?](fields/ecology/DENSITY.md)
 * [Could a family return to the same camp in both seasons?](fields/ecology/DIGGING.md)
 * [Which parts of a fishing coast survive in the Danish inventory?](fields/ecology/DROWNED.md)
+* [Did toolmakers get more edge from stone when the shore moved away?](fields/ecology/EDGEYIELD.md)
 * [Could relatives on opposite sides of the bay eat differently?](fields/ecology/ESTATES.md)
 * [What changed when people brought more shellfish home?](fields/ecology/ESTUARY.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)

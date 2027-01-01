@@ -2638,6 +2638,18 @@
       "sha256": "d61906a49f6621afb6f559fca8d8a75462fbb9d4c55a55c2d4e98e3672001555"
     },
     {
+      "path": "fields/ecology/EDGEYIELD.md",
+      "title": "Did toolmakers get more edge from stone when the shore moved away?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0174051",
+        "doi:10.1371/journal.pone.0174051.s004",
+        "doi:10.1371/journal.pone.0174051.s005"
+      ],
+      "sha256": "5bc8b3507cd1430ee7675ee164072d7e4792d9674bb9add6e943590802cf094c"
+    },
+    {
       "path": "fields/ecology/ESTATES.md",
       "title": "Could relatives on opposite sides of the bay eat differently?",
       "review": "open",
