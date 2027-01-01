@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Facute-response%2FOVSPLIT.md). Please use public evidence only.
 
+**Update.** The [published scores now checked against Table S1](OVSCORES.md) confirm the six shared IDs and give a fixed-score AUC of 0.759 after their removal. The original bound below remains valid.
+
 **At most 28 of the 34 patients described as independent could have new patient IDs under the published eligibility rules.** In [Chowdhury et al., Cell, Figure 3D and STAR Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC10414761/), 29 paired specimens account for only part of the overlap. Another 14 people appear under the same patient IDs with different types of tumour material. That distinction matters when the target is a patient's response to chemotherapy.
 
 ## Reconstructing the split

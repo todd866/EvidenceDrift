@@ -2548,6 +2548,16 @@
       "sha256": "74f0c59c1195d27544b923033fa90f2e81c9a9c9640a870ad2d46d405282d980"
     },
     {
+      "path": "fields/acute-response/OVSCORES.md",
+      "title": "What happens to the ovarian cancer predictor on patients it has never seen?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10414761"
+      ],
+      "sha256": "1a0c02d16362cfd1b0063638143fee68f5cfb115bb36c8cb2c74dcd29c306b46"
+    },
+    {
       "path": "fields/acute-response/OVSPLIT.md",
       "title": "How many ovarian cancer patients were new to the prediction model?",
       "review": "open",
@@ -2555,7 +2565,7 @@
       "sources": [
         "pmc:pmc10414761"
       ],
-      "sha256": "1c8ffbbba3a7f56e2fd1c021ddacdee2661d3bf611e231b591d0a8c547c4a16c"
+      "sha256": "b0d349730ddef2a04386ca31a4e5ad7663c2d5d1c898d34cf8b46ed226a24c6f"
     },
     {
       "path": "fields/acute-response/PAIRED.md",

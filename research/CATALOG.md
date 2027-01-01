@@ -217,6 +217,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How often did the three breast cancer tests of interest to Ireland disagree?](fields/acute-response/OPTIMATHREE.md)
 * [What survives when every pair of breast cancer tests agrees just as often?](fields/acute-response/OPTIMAVOTE.md)
 * [What does the average of ten different mindfulness programmes tell us?](fields/acute-response/OTHER_MBI.md)
+* [What happens to the ovarian cancer predictor on patients it has never seen?](fields/acute-response/OVSCORES.md)
 * [How many ovarian cancer patients were new to the prediction model?](fields/acute-response/OVSPLIT.md)
 * [Did the same people improve twice?](fields/acute-response/PAIRED.md)
 * [How much does changing the survival endpoint change a breast cancer risk estimate?](fields/acute-response/PAIREDCLOCK.md)
