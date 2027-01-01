@@ -1,5 +1,7 @@
 # Did the people and the pots arrive together?
 
+[How much does a marine diet change the chronology?](SEACLOCK.md)
+
 > **Working reconstruction · open for review.** AI-assisted reanalysis of published genetic statistics. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Galheta%20burial%20crosswalk). A crosswalk between the excavation and laboratory burial numbers would be particularly helpful.
 
 A family could keep returning to an old coastal burial place after one of its members married into a community from the highlands. Another family could start using pottery made in a highland tradition while continuing to marry neighbours along the shore. In southern Brazil, **the strongest genetic affinity to the study's Kaingang reference occurs in a late burial at the shell mound, even though it is the nearby fish mound that has the distinctive pottery.**
