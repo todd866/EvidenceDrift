@@ -366,6 +366,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did more people on the coast mean more teachers?](fields/ecology/CAMPS.md)
 * [Could coastal generalists leave a specialised shell midden?](fields/ecology/CAPEHARVEST.md)
 * [Could the same harvest leave both shell deposits at Klasies River?](fields/ecology/CAPETRANSPORT.md)
+* [How much of the collecting ground near Klasies River is underwater today?](fields/ecology/CAPEWALK.md)
 * [Did alarm calls help capuchins get food when rivals could monopolise it?](fields/ecology/CAPFOOD.md)
 * [How did capuchins respond to recorded warnings away from feeding competition?](fields/ecology/CAPSOUND.md)
 * [Did capuchins still look for danger when food was at stake?](fields/ecology/CAPSTAY.md)

@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of square C1 in [Brenner and colleagues](https://doi.org/10.1080/15564894.2020.1774444), roughly 93,000–110,000 years ago. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Klasies%20representation). The calculations use aggregates transcribed from the [accessible Table 3](https://www.researchgate.net/publication/342770376_Coastal_adaptation_at_Klasies_River_main_site_during_MIS_5c-d_93000-110000_years_ago_from_a_southern_Cape_perspective).
 
+[The moving shore](CAPEWALK.md) could have changed the cost of carrying shells. The modern terrain check limits how precisely we can reconstruct that trip.
+
 **Brown mussels gained ground relative to whelks by a factor of 3.20 in minimum counts and 6.51 in shell mass.** The clearest clue to why the measures differ lies in the whelks. Their shell mass per minimum individual fell by 58% between the two deposits. The corresponding drop for mussels was 15%.
 
 ## Follow the same two foods
