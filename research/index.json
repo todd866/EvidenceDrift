@@ -3921,6 +3921,17 @@
       "sha256": "e3fb41c3fad25f8e79d44bf64df98da7295aadefc0f9bf4883adfd45bb18c89f"
     },
     {
+      "path": "fields/ecology/CAPFOOD.md",
+      "title": "Did alarm calls help capuchins get food when rivals could monopolise it?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc2817219",
+        "pmc:pmc3746121"
+      ],
+      "sha256": "ae0a34a9871433b247b56421042810cea61b2d749756c12cd4a38afe88a6edf9"
+    },
+    {
       "path": "fields/ecology/CARNIVOREGAP.md",
       "title": "Which predators could have shared a landscape with early humans?",
       "review": "open",
@@ -4347,7 +4358,7 @@
       "sources": [
         "doi:10.1007/s10329-021-00936-4"
       ],
-      "sha256": "08ebd3478c3bd84f4d6334fd6cb913206769815c33effd7dfd2de8545e6e9c98"
+      "sha256": "dcc07267e44cd0b6d8e31efbb0f802c3818f87437ddb8e3d0670a009c6b0a15e"
     },
     {
       "path": "fields/ecology/HARBOUR.md",
