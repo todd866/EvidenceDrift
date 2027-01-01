@@ -5162,7 +5162,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "9557158cdcd69125a86eb1c58aae764af631c14b35a3352c253d443f8dff223b"
+      "sha256": "dce3a8469f6ba8e0aba368697dcb1d071630216321e5bd0c3f0dee0a1cb6e6bb"
     },
     {
       "path": "fields/diversity/USTSITES.md",
@@ -5171,6 +5171,14 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "33320b51ca2f7371dfed9c446906998a7de6156d8ae9b3fb32c5e8e4fa146d70"
+    },
+    {
+      "path": "fields/diversity/USTSPAN.md",
+      "title": "Can repeated contact explain both Ust’-Ishim measurements?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "2f67ce66e5184739f2b17e9078a5008f4be3b7a3e500e0065ec785bf4793c8ee"
     },
     {
       "path": "fields/diversity/VOYAGES.md",
