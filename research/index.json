@@ -3918,6 +3918,16 @@
       "sha256": "1f47c0309985d4033eb4078f94fe8015ef82849e981608ba4d1fdfe9d3c4277e"
     },
     {
+      "path": "fields/diversity/CAPEMERGER.md",
+      "title": "Did the Cape flood coincide with a genetic merger?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10208968"
+      ],
+      "sha256": "373a3bc99bb1a74a1a4cbbb0e37d8b4e3852d53e1cbb06d4ea7686109c064fbd"
+    },
+    {
       "path": "fields/diversity/COBRAAFIT.md",
       "title": "How much of the 80/20 ancestry result survives a change of model?",
       "review": "open",
@@ -3944,7 +3954,7 @@
         "doi:10.1016/0012-821x(96",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "195a586986d5ed5e554d3f389bd91bb4a308548b19834c614e1de634e5f814b4"
+      "sha256": "0185e710557d5129f975e9187743b9ec74fb92956ea78188024156338a48e369"
     },
     {
       "path": "fields/diversity/GURGY.md",
@@ -3964,6 +3974,16 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "3a3862ec916bcdf7478f798ed21d0f8ff4c494cd2b99211b2cabeb4e10c202c0"
+    },
+    {
+      "path": "fields/diversity/HUBPOWER.md",
+      "title": "Could we tell Hormuz from the Iranian uplands if we knew which was right?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10963722"
+      ],
+      "sha256": "055100f6f0aef40b71143b3f2dd8422c90b03c2f90a91a19afed161a1ea48775"
     },
     {
       "path": "fields/diversity/ISLANDDATES.md",
@@ -4269,7 +4289,7 @@
       "sources": [
         "pmc:pmc10208968"
       ],
-      "sha256": "57e8b9adc4f51fac623c586d2abad2ec4923c7da10024d74049e44d31ea7b4d8"
+      "sha256": "75db36f2b566de50f78880a1b6dcba0323df9f6269cbc92fd28bd8ef1bd01bf0"
     },
     {
       "path": "fields/diversity/SUNDA.md",

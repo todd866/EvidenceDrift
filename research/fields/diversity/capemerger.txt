@@ -1,0 +1,75 @@
+fit ka | central metres | loss in previous 1, 5, 10 kyr (km2, negative = gain) | path
+119.513 -0.57  -134 105 5524 model_fits/merger_with_stem_migration.yaml
+112.290 -41.95  -438 -2168 -2746 validation_models/Gumuz_normalization/merger_with_stem_migration.yaml
+112.920 -39.27  -490 -2139 -2496 validation_models/Nama_map/merger_with_stem_migration.yaml
+115.572 -24.07  -433 -1345 -806 validation_models/Nama_thresholds/merger_with_stem_migration.min_nama_90.yaml
+120.886 3.08  51 669 11936 validation_models/Nama_thresholds/merger_with_stem_migration.min_nama_99.yaml
+111.412 -45.47  -455 -2231 -3259 validation_models/TSI/merger_with_stem_migration.yaml
+113.617 -35.79  -482 -1867 -2049 validation_models/YRI_CEU/merger_with_stem_migration.yaml
+124.078 -1.61  219 4154 41849 validation_models/additional_migrations/merger_with_stem_migration.out.yaml
+150.113 -90.35  -3027 0 -3027 validation_models/deeper_fixed_divergences/merger_with_stem_migration.yaml
+109.060 -45.97  124 -1256 -3026 validation_models/relaxed_divergences/merger_with_stem_migration.yaml
+136 to 120 ka: first half reached by ka | peak loss interval starts ka | loss km2 | fits later than half
+seven 131 132 45484 9
+seven-low 130 131 54514 9
+seven-high 132 134 31371 9
+five 131 132 46315 9
+five-low 129 130 55959 9
+five-high 133 134 29980 9
+ka height m | km2 above water | km2 lost since 136 | % of 136-120 net loss
+136 -123.95 118099 0 0.0
+135 -123.76 118099 0 0.0
+134 -120.26 114630 3469 7.63
+133 -114.38 106865 11235 24.7
+132 -102.14 98508 19591 43.07
+131 -82.93 85032 33068 72.7
+130 -73.72 80803 37297 82.0
+129 -52.95 76691 41408 91.04
+128 -36.13 74878 43221 95.03
+127 -27.1 74157 43942 96.61
+126 -12.72 73246 44854 98.61
+125 -6.65 72958 45141 99.25
+124 -1.18 72783 45317 99.63
+123 1.2 72694 45405 99.83
+122 2.27 72633 45467 99.96
+121 3.13 72573 45527 100.09
+120 2.68 72616 45484 100.0
+119 -4.0 72843 45257 99.5
+118 -7.56 73001 45098 99.15
+117 -14.09 73346 44753 98.39
+116 -22.5 73821 44278 97.35
+115 -26.17 74083 44016 96.77
+114 -33.84 74612 43487 95.61
+113 -38.93 75074 43025 94.6
+112 -43.18 75635 42465 93.36
+111 -47.08 76111 41988 92.31
+110 -46.36 75993 42107 92.58
+midpoint checks: start end half reached by peak starts loss km2
+140 121 131 132 39319
+136 125 131 132 45141
+134 120 131 132 42014
+132 119 131 132 25666
+136 118 131 132 45098
+connected sea level 2.68 lost km2, % formerly within 10 km of sea, % over 40 km from remaining mainland
+all 45414 17.11 46.06
+west 29989 14.72 57.63
+east 15425 21.76 23.57
+connected sea level 8 lost km2, % formerly within 10 km of sea, % over 40 km from remaining mainland
+all 45785 16.97 45.83
+west 30226 14.61 57.31
+east 15558 21.57 23.52
+clock shift kyr | fits later than half (seven) | primary lag kyr
+-5 9 16.487
+0 9 11.487
+5 9 6.487
+ka | land within 1, 5, 10 km of ocean (km2) | 5 km band below connected sea at 120 ka (km2)
+136 1074 4241 7771 4241
+134 1938 6596 10487 6596
+132 987 4279 8046 4278
+131 884 3837 7089 3781
+130 726 3346 6530 3197
+128 620 3286 6566 1843
+125 626 3323 6618 267
+120 659 3420 6775 0
+115 617 3302 6619 1329
+110 630 3271 6506 2353
