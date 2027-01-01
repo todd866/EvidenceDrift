@@ -148,6 +148,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did antidepressant decision support prevent stopping or switching?](fields/acute-response/PETRUSHKA.md)
 * [Can a depression trial tell us which half did better?](fields/acute-response/PHQ_HALF.md)
 * [How a non-significant depression contrast became the largest effect in a review](fields/acute-response/PHQ_SOURCE.md)
+* [What became of the patients in the largest depression remission study?](fields/acute-response/PICWAVES.md)
 * [What doubled in the discharge trial used by NICE?](fields/acute-response/PILOT_MEANS.md)
 * [When does counting unpaid care change the funding decision?](fields/acute-response/POMET.md)
 * [What did PoNDER save?](fields/acute-response/PONDER_COST.md)
