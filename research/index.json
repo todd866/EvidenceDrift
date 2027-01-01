@@ -4046,7 +4046,19 @@
         "doi:10.25921/rd66-5820",
         "doi:10.5281/zenodo.7254221"
       ],
-      "sha256": "37f7dd40d9f05cd883c06c295f946cf2da364721ee90f0f1f45ac507db650634"
+      "sha256": "6ec28fe24bc5d58af02714bcbf0d3c11836b259242d3df4768c20e25fb2d4093"
+    },
+    {
+      "path": "fields/ecology/CAPEDEPTH.md",
+      "title": "A kilometre of apparent shoreline movement in one centimetre of sea-level change",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820",
+        "doi:10.5281/zenodo.7254221"
+      ],
+      "sha256": "0caaa85bc5e718926ed3a08090d30cc2989fc14c8732d5de0e3b3c72e77c243e"
     },
     {
       "path": "fields/ecology/CAPEHARVEST.md",
