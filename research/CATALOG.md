@@ -552,6 +552,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much of the Red Sea shore near Wadi Surdud can we survey on land?](fields/diversity/TIHAMA.md)
 * [How many coastal visits do three scallop fragments imply?](fields/diversity/TORFAWAZ.md)
 * [How close were three Neanderthal track sites to the sea?](fields/diversity/TRACKSHORE.md)
+* [Could recent shared ancestry account for the early diversity contrast?](fields/diversity/TRACTGAP.md)
 * [How much contact disappears below a DNA length cutoff?](fields/diversity/TRACTMASS.md)
 * [How strong is the freshwater evidence at Tianyuan?](fields/diversity/TYFISH.md)
 * [Did Bahrain's population change with its rulers?](fields/diversity/TYLOS.md)
