@@ -4187,6 +4187,17 @@
       "sha256": "0baf539d50ec7484ca2d855e675bf269cfd7081b943b3b86fa2b8c69ed303c52"
     },
     {
+      "path": "fields/face/SKULLSHARE.md",
+      "title": "How much can limb bone tell us about the skull?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4063697",
+        "pmc:pmc4138988"
+      ],
+      "sha256": "f8375cc331817342f4670c152ede9d263b80d2813fd5a36e857d42b6aa63f2b2"
+    },
+    {
       "path": "fields/face/SOCIETY.md",
       "title": "What might political life leave in a jaw?",
       "review": "open",
