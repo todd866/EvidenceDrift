@@ -1,0 +1,47 @@
+Contrebandiers 12 possible dates and number of rows by date 95 to 105 8 9 10 11 10 10 10 10 11 11 9
+El Mnasra 6 possible dates and number of rows by date 95 to 105 5 4 4 4 4 4 4 5 5 5 5
+El Harhoura 2 2 possible dates and number of rows by date 95 to 105 1 1 1 1 1 1 1 2 2 1 1
+Dar es-Soltan 2 1 possible dates and number of rows by date 95 to 105 1 1 1 1 1 1 1 1 1 1 1
+Dar es-Soltan 1 1 possible dates and number of rows by date 95 to 105 0 0 0 0 0 0 0 0 0 1 1
+world20.tif distance m papers then inventory 220 400 253 230 1381 436 246 59
+world.tif distance m papers then inventory 225 400 272 227 1385 436 263 58
+grid 15 papers 100ka ranges over years and diagonals
+centre majority count and link [(0, 0)]
+case 0 cells, any, majority, whole, widths km 71.000-71.000 0.000-0.000 0.000-0.000 0.000-0.000 1.689-1.724 1.934-2.020 2.284-2.315
+dates linking four any, majority, whole 0-0 0-0 0-0 max cells with any non-ocean 0
+centre majority count and link [(0, 0)]
+case 1 cells, any, majority, whole, widths km 55.000-55.000 0.000-0.000 0.000-0.000 0.000-0.000 2.845-2.872 3.004-3.124 3.447-3.474
+dates linking four any, majority, whole 0-0 0-0 0-0 max cells with any non-ocean 0
+centre majority count and link [(7, 1), (8, 1)]
+case 2 cells, any, majority, whole, widths km 77.000-77.000 22.000-23.000 5.000-7.000 0.000-0.000 0.615-0.616 0.916-0.923 1.214-1.218
+dates linking four any, majority, whole 7-7 4-4 0-0 max cells with any non-ocean 23
+grid 15 inventory 100ka ranges over years and diagonals
+centre majority count and link [(0, 0)]
+case 0 cells, any, majority, whole, widths km 72.000-72.000 0.000-0.000 0.000-0.000 0.000-0.000 1.689-1.724 1.934-2.020 2.284-2.315
+dates linking four any, majority, whole 0-0 0-0 0-0 max cells with any non-ocean 0
+centre majority count and link [(0, 0)]
+case 1 cells, any, majority, whole, widths km 56.000-56.000 0.000-0.000 0.000-0.000 0.000-0.000 2.845-2.872 3.004-3.124 3.447-3.474
+dates linking four any, majority, whole 0-0 0-0 0-0 max cells with any non-ocean 0
+centre majority count and link [(7, 1), (8, 1)]
+case 2 cells, any, majority, whole, widths km 77.000-77.000 22.000-23.000 5.000-7.000 0.000-0.000 0.615-0.616 0.916-0.923 1.214-1.218
+dates linking four any, majority, whole 7-7 4-4 0-0 max cells with any non-ocean 23
+grid 30 papers 100ka ranges over years and diagonals
+centre majority count and link [(0, 0)]
+case 0 cells, any, majority, whole, widths km 18.000-18.000 0.000-0.000 0.000-0.000 0.000-0.000 1.619-1.704 2.190-2.361 2.822-2.875
+dates linking four any, majority, whole 0-0 0-0 0-0 max cells with any non-ocean 0
+centre majority count and link [(0, 0)]
+case 1 cells, any, majority, whole, widths km 13.000-13.000 0.000-0.000 0.000-0.000 0.000-0.000 2.810-2.894 3.353-3.387 4.014-4.096
+dates linking four any, majority, whole 0-0 0-0 0-0 max cells with any non-ocean 0
+centre majority count and link [(0, 0)]
+case 2 cells, any, majority, whole, widths km 20.000-20.000 9.000-9.000 0.000-0.000 0.000-0.000 0.756-0.782 1.402-1.416 1.908-1.908
+dates linking four any, majority, whole 6-6 0-0 0-0 max cells with any non-ocean 9
+grid 30 inventory 100ka ranges over years and diagonals
+centre majority count and link [(0, 0)]
+case 0 cells, any, majority, whole, widths km 18.000-18.000 0.000-0.000 0.000-0.000 0.000-0.000 1.619-1.704 2.190-2.361 2.822-2.875
+dates linking four any, majority, whole 0-0 0-0 0-0 max cells with any non-ocean 0
+centre majority count and link [(0, 0)]
+case 1 cells, any, majority, whole, widths km 12.000-12.000 0.000-0.000 0.000-0.000 0.000-0.000 2.810-2.894 3.353-3.387 4.014-4.096
+dates linking four any, majority, whole 0-0 0-0 0-0 max cells with any non-ocean 0
+centre majority count and link [(0, 0)]
+case 2 cells, any, majority, whole, widths km 20.000-20.000 9.000-9.000 0.000-0.000 0.000-0.000 0.756-0.782 1.402-1.416 1.908-1.908
+dates linking four any, majority, whole 6-6 0-0 0-0 max cells with any non-ocean 9

@@ -1,6 +1,8 @@
 # Where was the water relative to the caves?
 
 > **Working reconstruction · open for review.** AI-assisted comparison of cave descriptions, depth contours and mapped coastlines. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Temara%20shoreline%20distance). Surveyed cave entrances and nearby tidal datums would help resolve the disagreement.
+[A satellite check](SHOREWATER.md) puts Contrebandiers much closer to the field distance and changes the higher-water result for coarse cell centres. The central result persists.
+
 
 **Two maps put Contrebandiers Cave more than twice as far from today's sea as the excavation report does.** The disagreement is large enough to matter when deciding whether people gathering near the ancient water could have met on ground that is still dry.
 
