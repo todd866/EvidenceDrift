@@ -5914,7 +5914,7 @@
         "pmid:15319125",
         "pmid:24055886"
       ],
-      "sha256": "897e6a21711ec46aa0148d299a009605bdddd1d9dcae410d4a89b19db29c6992"
+      "sha256": "0f3293b54c9f2d9d0319cef7ab4eded438d5f333731ec9f206cd941f44e4d8d8"
     },
     {
       "path": "fields/face/BROWFRAME.md",
@@ -5957,6 +5957,16 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "e371db2ac98b056d89f18c0bbbfd5c1ac6cb9cea697340b7c85de9ffebe2a1ca"
+    },
+    {
+      "path": "fields/face/BROWPATCH.md",
+      "title": "Does high strain cluster behind a projecting brow?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:31075567"
+      ],
+      "sha256": "729b007805dd5ecc83edd980af038fa3acaebd1b7c8fe74faedca5bfd7c61672"
     },
     {
       "path": "fields/face/BROWPEAK.md",
