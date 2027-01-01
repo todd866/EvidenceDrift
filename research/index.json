@@ -195,6 +195,17 @@
       "sha256": "9fcedd95a96b2434940af9ce9a213ce033320fdfb3fdb7338efa9a6609f5f345"
     },
     {
+      "path": "fields/acute-response/CARE_PATHS.md",
+      "title": "Can every visit favor therapy while persistent improvement favors control?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.70065",
+        "pmid:25331992"
+      ],
+      "sha256": "4dfeb25d22f8003ef2d76988f873f86f5068c56d9982003c8183ab2e765d69ca"
+    },
+    {
       "path": "fields/acute-response/CGI_SCALE.md",
       "title": "Where did the sertraline effect of −2.76 come from?",
       "review": "open",
