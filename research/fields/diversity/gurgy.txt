@@ -1,0 +1,48 @@
+records, first degree, within A or B and same known generation 94 86 40
+n ties covered random-all random-same local-all local-same local-hit matched-same matched-hit
+4 2 15 0.118051 0.054907 0.829787 0.382979 0.308511 0.140358 0.137786
+8 1 25 0.550904 0.256234 2.617021 1.244681 0.574468 0.563804 0.471745
+12 0 30 1.298559 0.603981 5.414894 2.468085 0.819149 1.152406 0.767152
+16 0 33 2.361016 1.098147 8.414894 3.723404 0.989362 1.958029 0.943447
+24 3 35 5.430336 2.525738 14.531915 6.563830 1.000000 4.084376 0.999045
+32 3 36 9.758865 4.539007 21.324468 9.478723 1.000000 6.672817 0.999995
+double weights n=8 links, complete groups by size 2-5, partial links
+234 38 6 0 4 138
+sample, weighted centers with link, with complete group, link but no complete group, with partial group contributing link
+4 29.0 7.0 22.0 22.0
+8 54.0 24.0 30.0 34.0
+12 77.0 44.0 33.0 44.0
+16 93.0 66.0 27.0 65.0
+24 94.0 82.0 12.0 80.0
+32 94.0 92.0 2.0 91.0
+48 94.0 94.0 0.0 90.0
+sample group-size groups random-complete mean-complete mean-touched ever-complete
+4 2 9 0.012354 0.074468 0.755319 2
+4 3 3 0.000090 0.000000 0.297872 0
+4 4 2 0.000001 0.000000 0.276596 0
+4 5 1 0.000000 0.000000 0.106383 0
+sample group-size groups random-complete mean-complete mean-touched ever-complete
+8 2 9 0.057653 0.202128 1.244681 4
+8 3 3 0.001253 0.031915 0.574468 1
+8 4 2 0.000046 0.000000 0.595745 0
+8 5 1 0.000001 0.021277 0.202128 1
+sample group-size groups random-complete mean-complete mean-touched ever-complete
+16 2 9 0.247083 0.585106 2.138298 7
+16 3 3 0.012533 0.234043 1.010638 3
+16 4 2 0.001194 0.000000 1.000000 0
+16 5 1 0.000080 0.127660 0.276596 1
+sample group-size groups random-complete mean-complete mean-touched ever-complete
+24 2 9 0.568291 0.914894 3.244681 7
+24 3 3 0.045299 0.595745 1.382979 3
+24 4 2 0.006969 0.031915 1.265957 1
+24 5 1 0.000774 0.180851 0.382979 1
+sample group-size groups random-complete mean-complete mean-touched ever-complete
+32 2 9 1.021277 1.329787 4.063830 7
+32 3 3 0.111008 0.925532 1.734043 3
+32 4 2 0.023584 0.127660 1.627660 1
+32 5 1 0.003669 0.223404 0.500000 1
+sample group-size groups random-complete mean-complete mean-touched ever-complete
+48 2 9 2.322581 2.468085 5.457447 9
+48 3 3 0.387097 1.521277 2.255319 3
+48 4 2 0.127614 0.234043 1.936170 1
+48 5 1 0.031195 0.404255 0.702128 1
