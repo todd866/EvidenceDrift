@@ -2577,6 +2577,18 @@
       "sha256": "374443535e694e5ab256f4b7a5e1b6e4a7bd0257c323b31ec0ee493df53e3abd"
     },
     {
+      "path": "fields/ecology/ISLANDCUT.md",
+      "title": "Did the walking route disappear before the sea reached the springs?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.quascirev.2026.110307",
+        "doi:10.26186/144600",
+        "doi:10.5194/essd-13-5191-2021"
+      ],
+      "sha256": "61d8cedf94b55c4d2c05140ea9b6a92c62a88e1e45a847ad64d7e460251475dc"
+    },
+    {
       "path": "fields/ecology/JACO.md",
       "title": "Was the Jaco channel open when the first fish accumulated at Asitau Kuru?",
       "review": "open",
@@ -2727,7 +2739,7 @@
       "sources": [
         "doi:10.1016/j.quascirev.2026.110307"
       ],
-      "sha256": "ba19cdfcb34a161f84e34f3aef375f15be90188185d26985ce278a051c5f7d87"
+      "sha256": "6f6a6fe382a71398c893ff3369d2c62d38a39ca63ed41738dfb190ac496d53a5"
     },
     {
       "path": "fields/ecology/PANGA.md",
