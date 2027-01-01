@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted comparison of hypothetical settlement histories. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Diving%20and%20arrival%20timing). Historical evidence on entry into fishing communities would help constrain this model.
 
+[A follow-up](REEFENTRY.md) separates delays in membership from turnover among established divers and checks both against modern Seogwipo records.
+
 A survey recruits equal numbers of divers and other women. A tenth of local women dive. Families arriving from elsewhere initially work on land, and their daughters can enter diving later. **In this example, a recent influx makes an allele look more common in the survey even though it is less common across the island than under gradual settlement.** There is only a short window for that reversal.
 
 The comparison uses the [Jeju study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12129667/) as a scale reference. The authors report C at rs66930627 at 33% in Jeju and 7% in mainland Korea. They report an association with diastolic blood pressure during simulated diving. Neither the occupational frequencies behind the 33% nor an ancient source frequency follows from those figures. [Sample composition](JEJUPOOL.md) matters even in a single generation.

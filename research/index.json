@@ -6089,7 +6089,7 @@
       "sources": [
         "pmc:pmc12129667"
       ],
-      "sha256": "8e8ced1499eb3be98827080fb0fa729604cf65b586dd87d15ef83a23601d2cf4"
+      "sha256": "18a6ca29705d3b507f173008d2036ac3d57301b088b6f2101397d8a0d0463654"
     },
     {
       "path": "fields/face/DIVERHIP.md",
@@ -6459,6 +6459,16 @@
         "pmc:pmc1725037"
       ],
       "sha256": "f18f3c9f0a7232e2fa0f058428c5b10684658b1f078f4d77cd20d4ec6d653eac"
+    },
+    {
+      "path": "fields/face/REEFENTRY.md",
+      "title": "How long would a newcomer have to wait to dive?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12129667"
+      ],
+      "sha256": "7367e99d1423e38500c2ee42008471512428c93cecdde90e7a2040c4479cdbe4"
     },
     {
       "path": "fields/face/REMATCH.md",
