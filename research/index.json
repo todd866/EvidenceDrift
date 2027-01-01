@@ -2623,6 +2623,17 @@
       "sha256": "68468a36e63c9487131387283ba2cd40338019432b9f4a6056bc2887565fb4e3"
     },
     {
+      "path": "fields/acute-response/NHLTIME.md",
+      "title": "Does rounding explain progression-free survival past death in NHL-005?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/3789kn3wds.2",
+        "nct:nct03213977"
+      ],
+      "sha256": "d9eea417da5e1f88c3aceb4a04474f10ca42c4185c2de909ef9b9d410c02239f"
+    },
+    {
       "path": "fields/acute-response/NICE_BRIDGE.md",
       "title": "The same response label, different counts",
       "review": "open",
