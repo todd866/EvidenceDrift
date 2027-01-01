@@ -744,6 +744,14 @@
       "sha256": "aab3f387bdffa258b3137158100b33d9eab2bbc9f206fc69a63452e1f6ed04a8"
     },
     {
+      "path": "fields/acute-response/COLONPOLICY.md",
+      "title": "Did better prediction choose better treatment in the colon trial?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "8ef4a1c5a3fe4403656cb494a10a679dd80575a3cb4fcc10d284557a728e0320"
+    },
+    {
       "path": "fields/acute-response/COLONTIME.md",
       "title": "A colon cancer result that reverses only when the model can recognise the history",
       "review": "open",
