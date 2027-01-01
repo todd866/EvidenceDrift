@@ -1,6 +1,8 @@
 # Did everyone need to meet on the same beach?
 
 > **Working reconstruction · open for review.** AI-assisted comparison of possible meeting networks along the Moroccan Atlantic shore. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Temara%20meeting%20networks). The dates allow many histories of intermittent use.
+[A follow-up on submerged meeting places](SHORECUTS.md) asks how many shared cells must disappear to break the chain and how far inland encounters could still leave a trace on land.
+
 
 A family could collect mussels with one group and visit a different beach with another. News about a productive patch, a marriage proposal or a method of working skins could move between people who rarely saw one another. Even if the families left traces at separate caves, the shore where they learned from each other could be submerged.
 
