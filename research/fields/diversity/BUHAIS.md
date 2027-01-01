@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted archaeological audit and terrain simulation. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Buhais%20and%20Gulf%20routes). The most useful additions would be local sediment histories along the eastern basin and comparable counts of prepared cores from both regions.
 
+[How secure is a proposed 55 ka occupation in northern Arabia?](KAMWATER.md)
+
 A group trying to reach partners across the exposed Gulf basin might walk most of the way, then encounter a narrow channel. How much would it be worth knowing someone with a boat?
 
 **At the preferred date of the Buhais occupation, two published estimates of global sea level give sharply different answers.** At one water level a dry route between our regional reference points runs about 409 km. At the other it runs 905 km. In the second case one modelled crossing of 12.5 km cuts the walking distance to 332 km. Access to a crossing could matter even for people who spent most of their lives inland.

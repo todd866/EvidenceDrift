@@ -365,6 +365,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much does one Bronze Age cemetery matter to a much older map?](fields/diversity/HUBPROXY.md)
 * [When does the genetic map favour the Gulf?](fields/diversity/HUBTIME.md)
 * [Did different islands make contact at different times?](fields/diversity/ISLANDDATES.md)
+* [How firmly can we put people at an Arabian lake 55,000 years ago?](fields/diversity/KAMWATER.md)
 * [Does the genome tell us where people needed water?](fields/diversity/KIDNEY.md)
 * [Did the people who brought shells inland leave descendants at the cave?](fields/diversity/KILIFI.md)
 * [Did the maternal lineages split before the crossing to Sahul?](fields/diversity/LANDFALL.md)
