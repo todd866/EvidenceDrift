@@ -3333,6 +3333,17 @@
       "sha256": "6f6a6fe382a71398c893ff3369d2c62d38a39ca63ed41738dfb190ac496d53a5"
     },
     {
+      "path": "fields/ecology/PAIRWINDOW.md",
+      "title": "When should separate crews compare their work?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1073/pnas.1518798113",
+        "pmc:pmc7048420"
+      ],
+      "sha256": "09d72997e7d77e5d272798452e0dd4eacd0241e971b7b6b566e7ffe019e63bd2"
+    },
+    {
       "path": "fields/ecology/PANGA.md",
       "title": "Which part of the cave kept the evidence of a journey to the sea?",
       "review": "open",
