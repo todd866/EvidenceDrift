@@ -31,3 +31,5 @@ There is a warning in the present-day check. At 0 m the model puts Le Rozel 840 
 Run `sh replay_trackshore.sh` with curl, uv and elan. It verifies input hashes, regenerates the [numbers](trackshore.txt) and figure, runs [tests](test_trackshore.py) and checks [a conditional bound in Lean](TrackShore.lean). A gap of at least 1.8 km leaves at least 0.8 km if the two distances each change adversely by at most 0.5 km. The present-day check gives reason to doubt that assumption as a universal error bound.
 
 See also [who left the tracks](ROZEL.md) and [Red Sea crossing scenarios](MANDEBGAP.md).
+
+[How early would a coastal population have to reach mainland Southeast Asia?](TPLSHORE.md)

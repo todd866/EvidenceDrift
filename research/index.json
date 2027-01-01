@@ -6244,12 +6244,24 @@
       "sha256": "0290a8c77bcc1f86d1027d39ca223cd66f275d7fb7bffcb8cb32ae0cb1dd93d7"
     },
     {
+      "path": "fields/diversity/TPLSHORE.md",
+      "title": "How early would a coastal population have to reach the mainland near Tam Pà Ling?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1126/science.aaz7943",
+        "doi:10.1371/journal.pone.0121193",
+        "pmc:pmc10264382"
+      ],
+      "sha256": "bc669a46672d6a707f80688a20d9594319a0fc0e0b5768fd483da2dcbafb4475"
+    },
+    {
       "path": "fields/diversity/TRACKSHORE.md",
       "title": "How close were three Neanderthal track sites to the sea?",
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "4c4f9f358264a1b6eb629e4d56ba1ea73d933f3f6f35c9b4a82c994557ec4ec4"
+      "sha256": "c1b7006e92cb95cee1f2f6e80bcc8fc2b545c6d33e9ec31331b6e6a12629e502"
     },
     {
       "path": "fields/diversity/TRACTGAP.md",
