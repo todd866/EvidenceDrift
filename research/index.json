@@ -3831,6 +3831,22 @@
       "sha256": "bebe8346de88b9deaa054d3276b1e451bae3446e13069960a4430b412db30171"
     },
     {
+      "path": "fields/acute-response/RNAREVIEWS.md",
+      "title": "Four reviews, one source for the LINC00504 mechanism",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/15384047.2026.2766684",
+        "pmc:pmc11254501",
+        "pmc:pmc12877951",
+        "pmc:pmc13820980",
+        "pmc:pmc9604926",
+        "pmid:34908514",
+        "pmid:36895010"
+      ],
+      "sha256": "752e21410afb4c9346824df93b1f260a26db721717540d9266f0779e7c94aed1"
+    },
+    {
       "path": "fields/acute-response/RTORDER.md",
       "title": "Is there a natural order from oesophageal cancer to brain metastases?",
       "review": "open",
