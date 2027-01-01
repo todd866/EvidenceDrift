@@ -4732,7 +4732,17 @@
       "sources": [
         "doi:10.1038/s41559-024-02322-x"
       ],
-      "sha256": "62959e5f08a3a0ffeb4cd1fedfe37f088121df146a91bfc64ebbeb1159442175"
+      "sha256": "9b2384314f1e1f7e291739aa2d6d0cc4a63f0f94804ff38099193a0b2999c0f2"
+    },
+    {
+      "path": "fields/diversity/SOQTRADE.md",
+      "title": "How much trade can a small ancestry estimate hide?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11009077"
+      ],
+      "sha256": "41e810fa2df1ae2867c2dafa0582b0934575263ef7b2da010f688f39f61c0239"
     },
     {
       "path": "fields/diversity/SOUTH.md",
