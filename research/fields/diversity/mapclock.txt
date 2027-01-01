@@ -1,0 +1,22 @@
+HapMap-to-deCODE 399999 retained true/other/both 340894 323349 319381
+multiplier 5/50/95%, CV 0.5076 0.8152 1.1427 0.2609
+multiplier 5/50/95%, CV 0.6152 0.9864 1.3821 0.2601
+matched cut=0.2 n=240 batches=1420 pulse=79.85 fit=80.27 gain95=1.281 gain>=2.5/4.65/9.3=15/0/0 k<=2.9=1
+swapped cut=0.2 n=240 batches=1347 pulse=95.56 fit=95.93 gain95=1.191 gain>=2.5/4.65/9.3=11/0/0 k<=2.9=0
+matched cut=0.2 n=270 batches=1262 pulse=80.24 fit=80.44 gain95=1.167 gain>=2.5/4.65/9.3=9/1/0 k<=2.9=0
+swapped cut=0.2 n=270 batches=1197 pulse=95.65 fit=95.95 gain95=1.101 gain>=2.5/4.65/9.3=13/1/0 k<=2.9=0
+normalized cut=0.2 n=240 batches=1393 pulse=78.90 fit=79.21 gain95=1.203 gain>=2.5/4.65/9.3=13/0/0 k<=2.9=0
+swapped cut=0.5 n=240 batches=1007 pulse=94.85 fit=96.05 gain95=1.099 gain>=2.5/4.65/9.3=10/0/0 k<=2.9=0
+swapped cut=1.0 n=240 batches=626 pulse=95.11 fit=96.93 gain95=1.261 gain>=2.5/4.65/9.3=6/0/0 k<=2.9=0
+deCODE-to-HapMap 399999 retained true/other/both 340678 346552 334658
+multiplier 5/50/95%, CV 0.8159 1.2008 1.6424 0.2741
+multiplier 5/50/95%, CV 0.6753 0.9925 1.3581 0.2714
+matched cut=0.2 n=240 batches=1419 pulse=80.03 fit=80.39 gain95=1.133 gain>=2.5/4.65/9.3=20/2/0 k<=2.9=2
+swapped cut=0.2 n=240 batches=1443 pulse=64.81 fit=65.00 gain95=1.596 gain>=2.5/4.65/9.3=29/6/1 k<=2.9=3
+matched cut=0.2 n=270 batches=1261 pulse=79.97 fit=80.26 gain95=1.153 gain>=2.5/4.65/9.3=13/1/0 k<=2.9=0
+swapped cut=0.2 n=270 batches=1283 pulse=64.75 fit=64.95 gain95=1.643 gain>=2.5/4.65/9.3=15/5/1 k<=2.9=2
+normalized cut=0.2 n=240 batches=1403 pulse=78.18 fit=78.55 gain95=1.495 gain>=2.5/4.65/9.3=25/3/0 k<=2.9=2
+swapped cut=0.5 n=240 batches=1185 pulse=64.56 fit=65.26 gain95=1.484 gain>=2.5/4.65/9.3=20/2/0 k<=2.9=3
+swapped cut=1.0 n=240 batches=855 pulse=64.28 fit=65.58 gain95=1.722 gain>=2.5/4.65/9.3=21/1/0 k<=2.9=0
+extended k=2.4 cut=0.2 n=240 batches=1342 pulse=74.88 fit=79.88 gain95=29.441 gain>=2.5/4.65/9.3=1281/1167/797 k<=2.9=1014
+extended k=2.9 cut=0.2 n=240 batches=1348 pulse=76.88 fit=80.79 gain95=23.545 gain>=2.5/4.65/9.3=1200/997/586 k<=2.9=815
