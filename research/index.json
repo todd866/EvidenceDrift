@@ -2548,6 +2548,16 @@
       "sha256": "74f0c59c1195d27544b923033fa90f2e81c9a9c9640a870ad2d46d405282d980"
     },
     {
+      "path": "fields/acute-response/OVORDER.md",
+      "title": "Why does the same ovarian cancer score yield AUC 0.50 or 0.98?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10414761"
+      ],
+      "sha256": "09af531241298759d05d11cd078840c43d996b7ef41284e97db41b5a777e159e"
+    },
+    {
       "path": "fields/acute-response/OVSCORES.md",
       "title": "What happens to the ovarian cancer predictor on patients it has never seen?",
       "review": "open",
