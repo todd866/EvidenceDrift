@@ -1276,6 +1276,20 @@
       "sha256": "240f929eea06d1315574fae925ff09f4b9c821bbb9404038e42219ede0538102"
     },
     {
+      "path": "fields/acute-response/HAMDROWS.md",
+      "title": "Did the study labels shift in the depression forest plot?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fpsyt.2026.1962608",
+        "pmid:17559710",
+        "pmid:40935252",
+        "pmid:41707731",
+        "pmid:42035805"
+      ],
+      "sha256": "d673eb7610b7c3792543e654d47089ec5e97cac08a28d1da3430c4455b9ec28b"
+    },
+    {
       "path": "fields/acute-response/HAP_FLOW.md",
       "title": "Did the same people recover, relapse and regain function?",
       "review": "open",
