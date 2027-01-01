@@ -1903,6 +1903,16 @@
       "sha256": "6c453fb52d71f34315721a68192cdeda13d7f9e0e1050b0bcf127cb252db345b"
     },
     {
+      "path": "fields/acute-response/OFBOUNDS.md",
+      "title": "Did students with higher anxiety return at the same rate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12702296"
+      ],
+      "sha256": "9df2df6e6971d61a825fe71e727e7d9f46f4087218e66d8a0413c835b08b454b"
+    },
+    {
       "path": "fields/acute-response/ONCOLOGY.md",
       "title": "Which cancer patients were behind the advice on perioperative anxiety?",
       "review": "open",
