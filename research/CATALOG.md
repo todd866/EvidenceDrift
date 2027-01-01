@@ -393,6 +393,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did people carry to the springs before the sea came in?](fields/ecology/OFFSHORE.md)
 * [When should separate crews compare their work?](fields/ecology/PAIRWINDOW.md)
 * [Which part of the cave kept the evidence of a journey to the sea?](fields/ecology/PANGA.md)
+* [Did choosing a generous partner pay?](fields/ecology/PARTNERGAIN.md)
 * [When several camps need the same partner](fields/ecology/PARTNERS.md)
 * [Who gets to watch the pilot?](fields/ecology/PILOTS.md)
 * [What travelled inland with the shells at Qafzeh?](fields/ecology/QAFZEH.md)
