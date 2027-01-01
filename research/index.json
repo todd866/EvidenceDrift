@@ -2612,6 +2612,17 @@
       "sha256": "e2ad7ada0b758b74db3a3efd2375cba9cce310dd66c230f60ef858fbf0715a27"
     },
     {
+      "path": "fields/acute-response/NHL005.md",
+      "title": "Who had a complete response without high-grade toxicity in NHL-005?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/3789kn3wds.2",
+        "nct:nct03213977"
+      ],
+      "sha256": "68468a36e63c9487131387283ba2cd40338019432b9f4a6056bc2887565fb4e3"
+    },
+    {
       "path": "fields/acute-response/NICE_BRIDGE.md",
       "title": "The same response label, different counts",
       "review": "open",
