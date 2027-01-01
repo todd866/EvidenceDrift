@@ -48,7 +48,7 @@ def build(mask,amount):
     return nodes,points,mass,K,elements,slopes,y==front[x,z]
 
 
-def run(mask,system,site,mode,h,m=250.,k=8.,normal=(0.,1.,0.),return_peaks=False):
+def run(mask,system,site,mode,h,m=250.,k=8.,normal=(0.,1.,0.),return_peaks=False,trace=None):
     normal = np.asarray(normal, dtype=float)
     if normal.shape != (3,) or not np.isclose(normal@normal,1.,rtol=0,atol=1e-12):
         raise ValueError("contact normal must be a unit vector")
@@ -80,7 +80,10 @@ def run(mask,system,site,mode,h,m=250.,k=8.,normal=(0.,1.,0.),return_peaks=False
         count = max(count,int((loads>0).sum()))
         peakforce = max(peakforce,force)
         e = np.einsum('ijk,ik->ij',B,u[active].reshape(-1,24))
-        peak = np.maximum(peak,principal(e))
+        reading = principal(e)
+        if trace is not None:
+            trace[i] = reading[32:,0]
+        peak = np.maximum(peak,reading)
         if i==round(200/h):
             break
         prev,pos = pos,2*pos-prev-h*h*force/m
