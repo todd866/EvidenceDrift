@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted geographic audit of published summaries. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Ancient%20coastal%20coverage). Regional shoreline histories and dated samples from Arabia and the Gulf would improve this comparison.
 
+[Which early near-shore genomes were already published?](HUBARCHIVE.md)
+
 **All eight ancient groups within 100 km of a modelled shore that received ancestry estimates passed the 75% cutoff.** The gap that matters for early human expansion was already present in the starting list. Of 14 groups older than 20,000 years, none lies within even 200 km of a shore in our age-adjusted scenarios.
 
 We previously showed that [estimating ancestry can remove comparisons in a simulation](HUBLINK.md). Here the observed losses at that cutoff were concentrated inland. This weakens one proposed explanation for poor coastal coverage. It leaves open how much information was lost through preservation, discovery, DNA recovery and earlier study selection. These data cannot separate those processes.
