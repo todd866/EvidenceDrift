@@ -3905,6 +3905,17 @@
       "sha256": "4796f95340ff66dc0e07bf073aa49ddcb778c366554d04f107a0bf1ec574d042"
     },
     {
+      "path": "fields/diversity/MAPCLOCK.md",
+      "title": "Could a single episode of Neanderthal contact look prolonged?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11839475",
+        "pmc:pmc8557420"
+      ],
+      "sha256": "ef0cf9e698b6a2e4bed9cc2273d4541dd39aaa002a33df409fac52693e50011e"
+    },
+    {
       "path": "fields/diversity/MOUNDCOUNTS.md",
       "title": "Where did the fishing families go when fewer mounds were built?",
       "review": "open",
