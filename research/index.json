@@ -3105,6 +3105,17 @@
       "sha256": "81681f0afd6b451b0248480f52008623e096b67c78bfa70cad5a54d2a9d0484a"
     },
     {
+      "path": "fields/diversity/SAHULJOIN.md",
+      "title": "Can the same boat make both crossings?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-019-42946-9",
+        "doi:10.25921/fd45-gt74"
+      ],
+      "sha256": "8a408253cffeace27781a498fcc6352e7a2f0dfcbae724de4093f3c20198f05e"
+    },
+    {
       "path": "fields/diversity/SAHULTRANSFER.md",
       "title": "Where does the next boat leave from?",
       "review": "open",
