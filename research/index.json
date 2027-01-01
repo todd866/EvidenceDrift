@@ -2546,6 +2546,18 @@
       "sha256": "7293a16f6e47090ccb8bb2ad23bd4169d1346cc58cefc6ca31244f9bc9b1feeb"
     },
     {
+      "path": "fields/acute-response/MRPATH.md",
+      "title": "Why did no swallowing score worsen between years one and three?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1136/bmj-2025-086050",
+        "doi:10.17632/vvnswtgdz8.1",
+        "pmc:pmc9900470"
+      ],
+      "sha256": "673234e522141de11a951a0a3a8da620f5ff42b478df269fb57a37a5cd2f922f"
+    },
+    {
       "path": "fields/acute-response/NEDDPAIR.md",
       "title": "What evidence connects NEDD4 to two cancers and to patient outcomes?",
       "review": "open",
