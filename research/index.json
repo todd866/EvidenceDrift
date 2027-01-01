@@ -822,6 +822,17 @@
       "sha256": "99abaa6b554c5f4959041f936d12801a5b09a32807a927edf4c5818ef67b14c8"
     },
     {
+      "path": "fields/acute-response/ESCTEA.md",
+      "title": "How a safety analysis can miss 174 people and keep its headline result",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12888-023-05382-8",
+        "pmc:pmc10675869"
+      ],
+      "sha256": "edc0153b5ae7c8ffdb9048ba946d6461241f1d34f5dbd96d0288f2fa4ec5557b"
+    },
+    {
       "path": "fields/acute-response/EXIT_MIX.md",
       "title": "How often does better retention coexist with more side-effect withdrawals?",
       "review": "open",
