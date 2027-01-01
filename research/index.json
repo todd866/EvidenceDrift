@@ -5452,12 +5452,20 @@
       "sha256": "335b0f27ddb3751abb936bf25753d5ca9237afaaf0df3cd78f25e3f82d2212d1"
     },
     {
+      "path": "fields/diversity/GULFPHASE.md",
+      "title": "What could a meeting place transmit across different political economies?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "f4929890403d42482224ae87c68b5533cb79754006f46c547aa66e173c926c97"
+    },
+    {
       "path": "fields/diversity/GULFRELAY.md",
       "title": "Would inland demand draw a maritime network toward Mesopotamia?",
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "79fcd02a4f1770b60584bc25a11d469710499c1ff6aa03cfbcb26554202c5c12"
+      "sha256": "6c5ee1d8b44e21a8e85a8407475329a350f3a64495e71782419d1aff84f4ab29"
     },
     {
       "path": "fields/diversity/GULFSILL.md",
@@ -5473,6 +5481,16 @@
         "doi:10.1594/pangaea.548411"
       ],
       "sha256": "19dcc2a247ce0d645ae9a470af7ca16859392e9e58f7ef8ce603adc6171897fe"
+    },
+    {
+      "path": "fields/diversity/GULFTRACE.md",
+      "title": "How much exchange could a sparse coastal record conceal?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:21998386"
+      ],
+      "sha256": "ecc68e81dad6c35c1d01eed6a2a383f43ef3b47badc47165af03d5ee16fb9220"
     },
     {
       "path": "fields/diversity/GURGY.md",
