@@ -244,6 +244,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [An impossible standard deviation in four NICE plots](fields/acute-response/RECINICE.md)
 * [Six recurrent heart attacks versus none. Why does the review show protection?](fields/acute-response/RECURRENT_MI.md)
 * [Does a matched trial ID mean the treatment comparison survived?](fields/acute-response/REGULATORY.md)
+* [Can the breast cancer survival curves be reconstructed from relapse records?](fields/acute-response/RELAPSECLOCK.md)
 * [What happened to the three largest depression effects between releases?](fields/acute-response/RELEASE_SD.md)
 * [Does learning a severity cutoff improve decisions for held-out participants?](fields/acute-response/RETURNRULE.md)
 * [Whose final symptom scores were available?](fields/acute-response/RETURNSTRATA.md)

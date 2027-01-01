@@ -2805,6 +2805,23 @@
       "sha256": "f9554177445b05e96d38b6ab9acace8e1fa32008b605960625d86eadc3481035"
     },
     {
+      "path": "fields/acute-response/RELAPSECLOCK.md",
+      "title": "Can the breast cancer survival curves be reconstructed from relapse records?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12920-023-01727-0",
+        "pmc:pmc10390819",
+        "pmc:pmc10666338",
+        "pmc:pmc12027272",
+        "pmc:pmc12234831",
+        "pmc:pmc13533680",
+        "pmc:pmc7835365",
+        "pmc:pmc8679836"
+      ],
+      "sha256": "babdaaf97b909f9f151bb404717147b90a8a460097af92b6aab1b4da463ce670"
+    },
+    {
       "path": "fields/acute-response/RELEASE_SD.md",
       "title": "What happened to the three largest depression effects between releases?",
       "review": "open",
