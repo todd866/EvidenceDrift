@@ -88,6 +88,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did the patient and clinician know beyond the risk category?](fields/acute-response/JUDGE483.md)
 * [Which trial arms did the exercise review compare?](fields/acute-response/KALDO.md)
 * [Did voluntary admission mean the patient felt free to choose?](fields/acute-response/KARACHI_COERCION.md)
+* [How many patients improved, and how many were still being measured?](fields/acute-response/KHAN_CHECK.md)
 * [Where the Lebanon trial correction stopped](fields/acute-response/LEBANON.md)
 * [Did the trial count response and remission separately?](fields/acute-response/LEICESTER.md)
 * [Can the excluded participants reverse the remission result?](fields/acute-response/LEV_JOINT.md)

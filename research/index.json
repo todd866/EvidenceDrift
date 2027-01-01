@@ -997,6 +997,18 @@
       "sha256": "3d2f683637824577fc092d201819f97a0a12e5ff24f32ee690855a3a39e4ac55"
     },
     {
+      "path": "fields/acute-response/KHAN_CHECK.md",
+      "title": "How many patients improved, and how many were still being measured?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "nct:nct00108979",
+        "pmid:17563128"
+      ],
+      "sha256": "75578f56bad245d74cb640606be9142c86f32faac88193111c2fda4f66efc852"
+    },
+    {
       "path": "fields/acute-response/LEBANON.md",
       "title": "Where the Lebanon trial correction stopped",
       "review": "open",
