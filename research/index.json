@@ -155,6 +155,17 @@
       "sha256": "013d2abfac151c1f46614f948e38cf5e4f1ab9282e8da4bcb6cc6010e9a6e961"
     },
     {
+      "path": "fields/acute-response/ARBITRATE.md",
+      "title": "What survives when two screening decisions become two votes?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc13035470",
+        "pmid:41620232"
+      ],
+      "sha256": "dc2101e3b750ac5c437f0d513e9db8a68e54373e3a0fe86f1120254318c5fec4"
+    },
+    {
       "path": "fields/acute-response/ARM_GAP.md",
       "title": "How unusual was the two-response reversal?",
       "review": "open",
