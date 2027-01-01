@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted reconstruction of archived temperature summaries and checks on the seasonal interpretation of bones. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Bacho%20Kiro%20seasonality). The most helpful addition would link individual age estimates to human modifications and dated occupation surfaces.
 
+[Which teeth have seasonal strontium measurements?](BACHOSR.md)
+
 **Some cold-season use is plausible. Continuous residence through a winter remains uncertain.** The people who brought [distant flint](BACHOFLINT.md) into this Bulgarian cave around 45,000 years ago faced a demanding inland climate. Short visits, repeated seasonal movements and a longer stay could leave much the same record after deposits accumulated over many years.
 
 ## A sign changes the climate history
