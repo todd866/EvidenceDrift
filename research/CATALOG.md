@@ -347,6 +347,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could relatives on opposite sides of the bay eat differently?](fields/ecology/ESTATES.md)
 * [What changed when people brought more shellfish home?](fields/ecology/ESTUARY.md)
 * [Did raiding communities also report duels at home?](fields/ecology/FEUDS.md)
+* [When the catch is also a message](fields/ecology/FISHBREADTH.md)
 * [When the household that fishes also receives fish](fields/ecology/FISHROLES.md)
 * [How many fishing communities can we compare on similar terms?](fields/ecology/FISHSTORE.md)
 * [Could crews carrying wallabies break the journey into short crossings?](fields/ecology/FORDATA.md)

@@ -1,0 +1,27 @@
+PDF page 143 68 -> 67
+PDF page 214 73 -> 71
+PDF page 245 90 -> 89
+use requires harvest or receipt False
+measure | mean percent bounds | positive minima | compatible totals
+harvest_both 47.19 47.46 22 695 695
+use_both 78.41 78.68 22 1221 1221
+obtain_both 55.90 78.68 22 875 1221
+added_second 8.57 31.49 11 180 526
+added_without_trying_both 6.56 30.05 8 141 499
+received_untried 13.00 40.79 18 245 680
+lower bounds in survey table order 5.60 30.30 13.20 21.60 30.70 7.10 0.00 8.00 0.00 23.10 5.90 5.20 23.30 2.20 16.30 11.50 0.00 20.80 19.60 0.00 31.60 10.00
+received_untried_and_gave 0.14 40.13 2 3 664
+received_untried_and_harvested 1.03 22.95 5 31 387
+received_untried_categories 16.03 48.05 18 295 797
+use requires harvest or receipt True
+measure | mean percent bounds | positive minima | compatible totals
+harvest_both 47.19 47.46 22 695 695
+use_both 78.41 78.68 22 1221 1221
+obtain_both 78.41 78.68 22 1221 1221
+added_second 30.94 31.49 22 526 526
+added_without_trying_both 27.87 30.05 22 474 499
+received_untried 29.03 40.79 22 489 680
+lower bounds in survey table order 29.80 45.60 26.50 50.50 36.80 22.70 17.20 26.40 24.90 43.30 20.70 22.10 26.10 28.50 27.20 25.30 14.15 35.30 29.50 20.50 34.10 31.40
+received_untried_and_gave 2.19 40.13 7 41 664
+received_untried_and_harvested 10.74 22.72 22 188 379
+received_untried_categories 43.84 48.05 22 739 797
