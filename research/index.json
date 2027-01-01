@@ -1976,6 +1976,14 @@
       "sha256": "e3d32b77ead715eed697b2adc0cd0bac6111f585bd2ce3322d07a5bf32cbca78"
     },
     {
+      "path": "fields/acute-response/SEVERITYSHAPE.md",
+      "title": "How much of a depression trial fits its severity label?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "4ca2e21ec458a08311892e35424a5ca6e2f48d6a352fecd4d999b65e5a2a41f5"
+    },
+    {
       "path": "fields/acute-response/SEVERITY_BANDS.md",
       "title": "Does reducing suicidal thoughts mean reducing suicidal behaviour?",
       "review": "open",
