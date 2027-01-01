@@ -2933,6 +2933,19 @@
       "sha256": "5b819efa7623eeeb4abacdb3f9cf1890e3bbfd44e4a4edb4bd602c78c423567f"
     },
     {
+      "path": "fields/ecology/LUSTRE.md",
+      "title": "Where did people prepare silcrete as the shore retreated?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0174051",
+        "doi:10.1371/journal.pone.0174051.s001",
+        "doi:10.1371/journal.pone.0174051.s004",
+        "doi:10.1371/journal.pone.0174051.s005"
+      ],
+      "sha256": "5ffddd1fdf75b01e2fb55b90c8c4beda41a775a73ea1a8f9aa82ea232cc86c08"
+    },
+    {
       "path": "fields/ecology/MARAS.md",
       "title": "How old is the cord at Abri du Maras?",
       "review": "open",
