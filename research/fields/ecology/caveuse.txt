@@ -1,0 +1,37 @@
+layer bear leopard lion hyena canid antilopinae mamm_ind ind total
+3 1 2 0 6 77 818 1657 119 4324
+4a 0 0 0 2 29 222 400 40 1183
+4b 0 0 0 1 9 66 93 11 320
+5 0 0 0 0 1 27 17 0 75
+6 0 0 0 1 12 108 215 7 521
+7 0 0 0 0 2 10 16 1 43
+8 0 0 0 0 3 28 80 15 244
+9 0 0 0 0 0 6 7 0 60
+10 3 0 0 0 1 6 7 0 41
+11 0 0 0 0 0 7 1 0 13
+2 0 0 1 1 22 120 162 14 578
+rear2 0 0 1 1 8 77 89 1 287
+rear3 0 1 0 0 1 15 386 4 425
+reference | frame N K draw P(zero) first_draw_P<=.05
+2 3 4a | all 6085 13 304 0.5133 1252
+2 3 4a | trim 3693 13 202 0.4807 759
+2 3 4a | ant+large 1173 13 34 0.6809 241
+2 3 4a | canid+large 141 13 3 0.7465 28
+3 4a | all 5507 11 304 0.5351 1312
+3 4a | trim 3291 11 202 0.4976 784
+3 4a | ant+large 1051 11 34 0.6952 250
+3 4a | canid+large 117 11 3 0.7416 27
+2 3 4a rear2 rear3 | all 6797 16 304 0.4805 1160
+2 3 4a rear2 rear3 | trim 3925 16 202 0.4287 669
+2 3 4a rear2 rear3 | ant+large 1268 16 34 0.6456 216
+2 3 4a rear2 rear3 | canid+large 153 16 3 0.7163 25
+2 3 4a 4b 5 6 7 | all 7044 15 304 0.5156 1274
+2 3 4a 4b 5 6 7 | trim 4292 15 202 0.4846 776
+2 3 4a 4b 5 6 7 | ant+large 1386 15 34 0.6877 250
+2 3 4a 4b 5 6 7 | canid+large 167 15 3 0.7527 29
+conditional on 504 items, compatible integer counts
+40.1 [202]
+4.6 [23]
+3.2 [16]
+0.2 [1]
+2.4 [12]
