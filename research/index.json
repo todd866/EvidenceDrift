@@ -3067,6 +3067,18 @@
       "sha256": "149e5cb89e08c49033055eac458fd3d084d145cc75c60314055605a99323632c"
     },
     {
+      "path": "fields/acute-response/SSRIPOOL.md",
+      "title": "What gets left out of a leave-one-out analysis?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/noajnl/vdae181",
+        "doi:10.1093/noajnl/vdaf075",
+        "doi:10.1093/nop/npad057"
+      ],
+      "sha256": "b6afa93298c599d5a9a40f858a7fb129e53a87830fe2e20c39143c28040a5fca"
+    },
+    {
       "path": "fields/acute-response/STARBURDEN.md",
       "title": "Did illness burden improve in every STAR*D nonremitter group?",
       "review": "open",
