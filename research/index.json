@@ -2050,6 +2050,22 @@
       "sha256": "d02f06a10e4b594f0167f5c8c9537d1d795b2c4eff99f9f5207d3c568ac862b8"
     },
     {
+      "path": "fields/acute-response/RISKPAIR.md",
+      "title": "Can the same trial be low risk and high risk?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4158430",
+        "pmc:pmc4163971",
+        "pmc:pmc4164382",
+        "pmc:pmc4164845",
+        "pmc:pmc4169791",
+        "pmc:pmc4171125",
+        "pmc:pmc4204633"
+      ],
+      "sha256": "7e864bd11d472dfa750a87f68e5b96d68560015f7aa5989eb3beac4768271380"
+    },
+    {
       "path": "fields/acute-response/SALZER_REVIEWS.md",
       "title": "How much of the guideline evidence depends on the interval calculation?",
       "review": "open",
