@@ -3433,6 +3433,21 @@
       "sha256": "a47956cfda08ebd398eea4d6ba1a3078f60ae7b73ad7d7dce1a1de31e323fde8"
     },
     {
+      "path": "fields/acute-response/VISITCHOICE.md",
+      "title": "How many final-visit remitters also met the three-visit rule?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct01153347",
+        "nct:nct01157078",
+        "nct:nct01180400",
+        "nct:nct01197508",
+        "pmid:24507016",
+        "pmid:25602163"
+      ],
+      "sha256": "092a72133e68624a5958d9e60343a74909a0810042522ba4a59d9badb9495bb0"
+    },
+    {
       "path": "fields/acute-response/VIVREREMIT.md",
       "title": "How many VIVRE remitters missed the trial's symptom threshold?",
       "review": "open",
