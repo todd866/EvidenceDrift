@@ -45,3 +45,5 @@ Run `sh replay_gulflearn.sh` here with uv and elan. [Python](gulflearn.py) propa
 The model assumes complementary roles and assigns no dates, peoples or observed rates. A dispersed network could relay the same information. To argue for a particular hub one would need evidence that it provided a distinctive service, such as coordinating arrivals across routes or settling obligations when a delivery failed. Geography alone cannot identify that service.
 
 A much later comparison suggests a way to relax the same-slot assumption. At [Kanesh](https://www.metmuseum.org/art/collection/search/325842), merchants used correspondence and recorded loans and disputes across a network linked to Ashur. Credit lets one side deliver long before the other. A working institution might actually reduce the need for simultaneous presence. These Bronze Age archives illustrate the distinction and cannot date its origins.
+
+[Can more exchange mean fewer gatherings?](GULFSTORE.md) tests delayed delivery, host failure and time averaging, with a separate reanalysis of the Qesem storage experiment.
