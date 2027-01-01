@@ -2111,6 +2111,20 @@
       "sha256": "e9f84a3ac34b7583b52cb0937de71b571aa7820355373c73e7a410a1f9430bbe"
     },
     {
+      "path": "fields/diversity/SEACLOCK.md",
+      "title": "Did family ties reach the shore a century before the pots?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/rdc.2020.59",
+        "doi:10.1017/rdc.2020.68",
+        "doi:10.1038/s41559-023-02114-9",
+        "doi:10.1038/s41598-021-02888-7",
+        "doi:10.1371/journal.pone.0300684"
+      ],
+      "sha256": "e95a32e5f3e3eadf6ad7fa6e8c26cd870e81f979a585ce05d46607b4eb0c2ca9"
+    },
+    {
       "path": "fields/diversity/SHELLMOUNDS.md",
       "title": "Did the people and the pots arrive together?",
       "review": "open",
@@ -2120,7 +2134,7 @@
         "doi:10.1371/journal.pone.0300684",
         "doi:10.1371/journal.pone.0300684.t002"
       ],
-      "sha256": "1d2a890a68888a1bb542c3eaa27f2f62a9742a90431acfd16c76cc741034447c"
+      "sha256": "40e8997907ee1eefebc118b7026aa06bc8cdb7aae3066f934f58cb5cfadbe34f"
     },
     {
       "path": "fields/diversity/SOUTH.md",
