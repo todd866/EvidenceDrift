@@ -152,6 +152,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did telephone support prevent new cases or help existing symptoms resolve?](fields/acute-response/POST_PEER.md)
 * [Who was still well six weeks later?](fields/acute-response/PRIME_PATHS.md)
 * [Did recording a depression score change prescribing?](fields/acute-response/PROMDEP.md)
+* [What survives when people leave a fluoxetine trial?](fields/acute-response/PROTOCOL62.md)
 * [Does the apparent benefit depend on which studies reach print?](fields/acute-response/PUBLICATION.md)
 * [When symptom and quality-of-life scores agree, who left treatment?](fields/acute-response/QUALITY_TRADE.md)
 * [How one trial supplies five wins in an antidepressant ranking](fields/acute-response/RANK_TRIAL.md)
