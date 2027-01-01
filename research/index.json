@@ -4258,6 +4258,17 @@
       "sha256": "fa34c156ae7f9f6536e113380a02a01a76e4f3c9126ec5a28e958c0d352aae56"
     },
     {
+      "path": "fields/diversity/AASOURCE.md",
+      "title": "How much hunting can coexist with freshwater food at Buran-Kaya?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/2041-210x.13678",
+        "pmc:pmc5533724"
+      ],
+      "sha256": "9d88e5a0a0b2dc541edaaa07342ae305a0c57a6ba505c87839e9f2efd1b49ed5"
+    },
+    {
       "path": "fields/diversity/ARCHAICLINK.md",
       "title": "Which ancestral branch was closer to Neanderthals?",
       "review": "open",
@@ -5018,7 +5029,7 @@
         "pmc:pmc1871827",
         "pmc:pmc2706269"
       ],
-      "sha256": "c34a1229a2ba63b353c0b5ad2fd6058adc2b8b775272980b852036248ea19071"
+      "sha256": "3536bda8c6d45861388dd13e4a8802c541d008f26563f38aad88fdb13ae26c6c"
     },
     {
       "path": "fields/diversity/TYLOS.md",
