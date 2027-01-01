@@ -380,6 +380,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What might political life leave in a jaw?](fields/face/SOCIETY.md)
 * [Where do blows land when nobody has to report an injury?](fields/face/SPARRING.md)
 * [Which blows could a brow do little about?](fields/face/TAILS.md)
+* [When did the shore and the interior exchange people?](fields/face/TIDEORDER.md)
 * [Does brow protection carry over to a second skull?](fields/face/TRANSFER.md)
 * [Which bones would a swimmer benefit from losing?](fields/face/TRIM.md)
 * [Which sailors would survive a requirement for dates?](fields/face/WHALERS.md)
