@@ -2861,6 +2861,16 @@
       "sha256": "f5115747e45c15ee196e17a02594dc84e6ec5cbe1f46ae5045fade05d0e972be"
     },
     {
+      "path": "fields/ecology/CATCHTIMING.md",
+      "title": "When does it help to change partners?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41562-018-0394-4"
+      ],
+      "sha256": "b0a8793499e2f3c0b2dbf8e6f8e47c2d31972475528a985f685f9ba4a230f41d"
+    },
+    {
       "path": "fields/ecology/CAVEFLOOR.md",
       "title": "When the shore moved, which part of the cave did people use?",
       "review": "open",
