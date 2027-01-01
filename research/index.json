@@ -642,6 +642,19 @@
       "sha256": "c847eed9bf305f239650868871cec9472f004b2c030332e82ecd62ebeea42f1f"
     },
     {
+      "path": "fields/acute-response/GETWELL.md",
+      "title": "Can 22 controls have more total scatter than all 32?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.5281/zenodo.7254845",
+        "nct:nct02801513",
+        "pmc:pmc5709439",
+        "pmid:36435149"
+      ],
+      "sha256": "58e337727cd9e0a0219affbe18c221b6c16488b3ea14af6e7b21255306c16f6d"
+    },
+    {
       "path": "fields/acute-response/GRISELDA.md",
       "title": "How much does the extraction change the comparison?",
       "review": "open",
