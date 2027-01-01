@@ -4578,6 +4578,16 @@
       "sha256": "dc9fab3a31a2cb9c0df89bb52587f5f6c42009768e2e761488411eecfddf5a2a"
     },
     {
+      "path": "fields/acute-response/YAOOVERLAP.md",
+      "title": "Can the same liver cancer table support opposite associations?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5527481"
+      ],
+      "sha256": "ecab97c98d61c1149beebdbb02a296d99e5378d7b28cd108fb91d12746618741"
+    },
+    {
       "path": "fields/acute-response/ZHAOCUT.md",
       "title": "Can a plasma test detect 99% of gastric cancers at the stated cutoff?",
       "review": "open",
