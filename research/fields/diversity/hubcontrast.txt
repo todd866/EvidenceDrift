@@ -1,0 +1,50 @@
+grid anchor pairs, no change, changed min/median/max, pairs affecting older 72 1 0 4.0 4 0
+groups affected, counts [('DashtiKozy_BA', 67), ('Dzharkutan_BA', 71), ('Kashkarchi_BA', 71), ('SappaliTepe_BA', 71)]
+direct anchor pairs, no change, changed min/median/max, pairs affecting older 72 22 0 4.0 7 8
+groups affected, counts [('DashtiKozy_BA', 40), ('Dzharkutan_BA', 47), ('Geoksyur_C', 8), ('Gonur_BA', 9), ('Kashkarchi_BA', 50), ('Kokcha_BA', 14), ('SappaliTepe_BA', 50)]
+grid All dated groups nearer Hormuz ['Bustan_BA', 'DashtiKozy_BA', 'Dzharkutan_BA', 'Kashkarchi_BA', 'Katelai_IA', 'Loebanr_IA', 'MA1', 'SappaliTepe_BA', 'Sarazm_C', 'ShahrISokhta_BA', 'Udegram_IA']
+direct All dated groups nearer Hormuz ['Bustan_BA', 'DashtiKozy_BA', 'Dzharkutan_BA', 'Kashkarchi_BA', 'Katelai_IA', 'Loebanr_IA', 'MA1', 'SappaliTepe_BA', 'ShahrISokhta_BA', 'Udegram_IA']
+flat All dated groups nearer Hormuz ['Bustan_BA', 'DashtiKozy_BA', 'Dzharkutan_BA', 'Kashkarchi_BA', 'Katelai_IA', 'Loebanr_IA', 'MA1', 'SappaliTepe_BA', 'Sarazm_C', 'ShahrISokhta_BA', 'Udegram_IA']
+snapped All dated groups nearer Hormuz ['Bustan_BA', 'DashtiKozy_BA', 'Dzharkutan_BA', 'Kashkarchi_BA', 'Katelai_IA', 'Loebanr_IA', 'MA1', 'SappaliTepe_BA', 'ShahrISokhta_BA', 'Udegram_IA']
+group BP W grid direct flat snapped minimum elevations upland Hormuz
+DashtiKozy_BA 3467 0.79772 96.85 7.06 96.85 14.15 239.5 -79.5
+Dzharkutan_BA 3676 0.7613 131.00 27.99 131.00 31.86 268.0 -79.5
+Kashkarchi_BA 3050 0.77094 137.63 36.17 137.63 37.43 259.5 -79.5
+SappaliTepe_BA 3824 0.81402 134.25 33.12 134.25 35.75 277.5 -79.5
+older excluded MA1 24320.0 0.6642 32.26 16.14
+older excluded Sarazm_C 5488.0 0.7231 21.23 -2.44
+W > 0 n, changed grid/direct, changed BP>5000 grid/direct 66 11 10 2 1
+W > 0.7 n, changed grid/direct, changed BP>5000 grid/direct 59 7 6 1 0
+W > 0.75 n, changed grid/direct, changed BP>5000 grid/direct 54 4 4 0 0
+W > 0.775 n, changed grid/direct, changed BP>5000 grid/direct 48 2 2 0 0
+W > 0.8 n, changed grid/direct, changed BP>5000 grid/direct 43 1 1 0 0
+W > 0.825 n, changed grid/direct, changed BP>5000 grid/direct 37 0 0 0 0
+W > 0.85 n, changed grid/direct, changed BP>5000 grid/direct 18 0 0 0 0
+grid
+max saving and squared distance change 137.63 63504.25
+access cost 0 changed 4
+access cost 10 changed 4
+access cost 25 changed 4
+access cost 40 changed 4
+access cost 100 changed 3
+access cost 140 changed 0
+fit on unchanged groups 50 slope per 1000 km 0.0044596
+DashtiKozy_BA 0.5418923 0.5378684 0.5374365
+Dzharkutan_BA 0.5385994 0.5373791 0.5367949
+Kashkarchi_BA 0.5444638 0.5389435 0.5383298
+SappaliTepe_BA 0.5343756 0.5372262 0.5366275
+held-out RMSE 0.0037510 0.0040561
+direct
+max saving and squared distance change 36.17 3238.38
+access cost 0 changed 4
+access cost 10 changed 3
+access cost 25 changed 3
+access cost 40 changed 0
+access cost 100 changed 0
+access cost 140 changed 0
+fit on unchanged groups 50 slope per 1000 km 0.0049983
+DashtiKozy_BA 0.5418923 0.5379151 0.5378798
+Dzharkutan_BA 0.5385994 0.5372281 0.5370882
+Kashkarchi_BA 0.5444638 0.5391002 0.5389194
+SappaliTepe_BA 0.5343756 0.5372133 0.5370478
+held-out RMSE 0.0036919 0.0037505

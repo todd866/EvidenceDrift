@@ -2,6 +2,8 @@
 
 > **Working comparison · open for review.** AI-assisted reanalysis of published group summaries and synthetic geography. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Gulf%20gateways). Independent data near the proposed gateways would be particularly useful.
 
+[Which four groups actually change routes?](HUBCONTRAST.md)
+
 [How many coastal visits do three inland scallop fragments imply?](TORFAWAZ.md)
 
 **Adding a second gateway at Hormuz did not improve our age-adjusted predictions over a fixed Iranian upland point. Yet an expansion through both places could produce almost the same distance pattern as one through a single intermediate location.** The geography of the available samples explains much of the difficulty. Of 54 ancient groups, 50 are closer by modelled routes to the upland point. Only four change distance if travellers can start from whichever gateway is nearer.
