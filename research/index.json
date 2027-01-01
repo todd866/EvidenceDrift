@@ -4953,6 +4953,20 @@
       "sha256": "3a3862ec916bcdf7478f798ed21d0f8ff4c494cd2b99211b2cabeb4e10c202c0"
     },
     {
+      "path": "fields/diversity/HUBARCHIVE.md",
+      "title": "Which older coastal genomes could inform the inland map?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/nature17993",
+        "doi:10.1038/s41467-024-46161-7",
+        "doi:10.1038/s41586-023-05726-0",
+        "doi:10.1038/s41597-024-03031-7",
+        "doi:10.7910/dvn/ffidcw"
+      ],
+      "sha256": "cb75a7e43609563abec57969141f861478b85e78d75629eb007735f8665c0616"
+    },
+    {
       "path": "fields/diversity/HUBBASAL.md",
       "title": "Can one missing ancestral population reconcile two genetic maps?",
       "review": "open",
@@ -4980,7 +4994,7 @@
       "sources": [
         "doi:10.1038/s41467-024-46161-7"
       ],
-      "sha256": "9ed213948e9dc2fd312b8a540c2276600f7461299415e9a18387fad9b1793ef6"
+      "sha256": "f250c351becf69df74c7936912ec329372643718a777522a6ada265bc3201ffc"
     },
     {
       "path": "fields/diversity/HUBCONTRAST.md",
