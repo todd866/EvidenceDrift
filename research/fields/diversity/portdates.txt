@@ -1,0 +1,24 @@
+B-DRW* 0 one-date- 24.02(20-27)
+B-DRW* 1 one-date 30.77(26-35)
+B-KTBR* 0 uncertain 23.38(19-27)
+B-KTBR* 1 one-date- 33.29(29-37)
+B-KDR* 0 multiple- 62.84(58-66) 6.77(3-10)
+B-KDR* 1 multiple- 65.93(61-70) 5.94(3-9)
+B-DRW 0 uncertain 26.65(22-30)
+B-DRW 1 uncertain 32.47(28-38)
+B-KTBR 0 multiple- 38.6(32-43) 6.2(5-7)
+B-KTBR 1 uncertain 13.8(9-17)
+B-KDR 0 uncertain 43(39-48)
+B-KDR 1 uncertain 47(41-52)
+Bugis 0 one-date- 57.58(54-61)
+Bugis 1 one-date- 62.63(59-65)
+panel null K-D point low high years at 28 oldest Kendari lower bound minus latest Borneo upper
+* 0 -0.64 -8 7 -17.92 31
+* 1 2.52 -6 11 70.56 24
+open 0 11.95 2 21 334.60 -4
+open 1 -18.67 -29 -11 -522.76 3
+mixed rows gap 9.27 2 17
+Derawan rows 6 failed 0 distinct date/SE sets [(('26.61', '5.76'),)]
+Kotabaru rows 5 failed 3 distinct date/SE sets [(('40.48', '4.56'),)]
+Kendari rows 1 failed 0 distinct date/SE sets [(('78.64', '11.41'), ('6.12', '1.96'))]
+MALDER gap 13.87 SE bounds 1.20 10.32 lower at multiplier 1.96 and upper SE -6.3572
