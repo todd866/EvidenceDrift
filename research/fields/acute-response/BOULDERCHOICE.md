@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Facute-response%2FBOULDERCHOICE.md). Please use public evidence only.
 
+**Follow-up.** [Shuffling therapy labels](BOULDERNULL.md) produced a count at least as high as 66 in about one-third of replays.
+
 In an exploratory replay of a [randomized depression trial](https://doi.org/10.1111/bjc.12347), the model with the lowest average prediction error picked therapies with a worse estimated average depression score than the model with the highest error. **Whether either rule improved on assigning everyone to bouldering psychotherapy depended on how we evaluated it.** The data do not establish a benefit from personalizing treatment.
 
 ## Separate two questions
