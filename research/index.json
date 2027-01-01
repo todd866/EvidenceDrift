@@ -2372,6 +2372,19 @@
       "sha256": "8119c3573911e738acf9ce99b4911bd976bdf81087edb2d669a3784a8aa54b67"
     },
     {
+      "path": "fields/acute-response/NEDDPAIR.md",
+      "title": "What evidence connects NEDD4 to two cancers and to patient outcomes?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10053265",
+        "pmc:pmc5386762",
+        "pmc:pmc5588169",
+        "pmc:pmc9604169"
+      ],
+      "sha256": "fbdf581250822cb3866197ed3ff3139448ac4913b5b196d33453ae7a1b9b14c3"
+    },
+    {
       "path": "fields/acute-response/NEED_CITATION.md",
       "title": "What changed when other papers cited Gardner?",
       "review": "open",
