@@ -186,6 +186,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the admission model and its reported sample be reconstructed?](fields/acute-response/LIDZ_MODEL.md)
 * [Did anyone ask whether the patient wanted admission?](fields/acute-response/LIDZ_PRESSURE.md)
 * [Can a symptom trajectory stand in for functional response?](fields/acute-response/LINKED.md)
+* [Can two panel scores tell us which gastric cancer marker works?](fields/acute-response/LISCOPE.md)
 * [Which disagreements reached the NICE depression committee?](fields/acute-response/LOGMID.md)
 * [Did the colon trial prediction result repeat in lung cancer?](fields/acute-response/LUNGPOLICY.md)
 * [Mouse and human cell measurements share seven runs of scaled values](fields/acute-response/LUNGSCALE.md)
