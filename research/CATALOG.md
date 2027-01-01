@@ -410,6 +410,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much of the brow's support lies outside the strip?](fields/face/BROWFRAME.md)
 * [When the brow determines where the pressure goes](fields/face/BROWPADS.md)
 * [Does the part of the brow that touches first carry more load?](fields/face/BROWPAIRS.md)
+* [Does a stiffer brow spare the bone behind it?](fields/face/BROWREAR.md)
 * [When the same average load favours different brows](fields/face/BROWSPREAD.md)
 * [Does resource scarcity predict the injuries a brow might prevent?](fields/face/CALTRAUMA.md)
 * [Does a projecting brow come with a square chin?](fields/face/CANDELA.md)
