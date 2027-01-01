@@ -1,0 +1,10 @@
+N, overlap %, no overlap %, combined %, minimum combined %, implied remainder %
+1000 24.115 10.107 14.570 13.444 5.251
+2000 67.511 34.998 36.534 40.271 -17.440
+2500 83.039 49.258 46.941 51.974 -23.485
+2600 85.374 52.085 49.018 54.002 -23.257
+3000 92.287 62.629 56.843 60.860 -18.745
+4000 98.902 82.805 72.627 71.385 5.796
+interpolated medians N 1577.7 2526.2 2646.1
+graph points below floor 25 max pp, N, min common change pp 5.0325 2500 2.8182
+Table9 points below floor 20 max pp, N, min common change pp 2.5042 1900 1.4023
