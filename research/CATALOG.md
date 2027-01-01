@@ -440,6 +440,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could a single episode of Neanderthal contact look prolonged?](fields/diversity/MAPCLOCK.md)
 * [How many maternal lines would a late crossing to Sahul have to carry?](fields/diversity/MOTHERSAHUL.md)
 * [Where did the fishing families go when fewer mounds were built?](fields/diversity/MOUNDCOUNTS.md)
+* [Did the earliest modern humans in Eurasia already show a western Neanderthal lead?](fields/diversity/NEANDEARLY.md)
 * [How precisely can we date early gene flow into Neanderthals?](fields/diversity/NEANDRETURN.md)
 * [Would two encounters look like 20,000 years of contact?](fields/diversity/NEANDSPAN.md)
 * [How robust is the western Neanderthal lead in living genomes?](fields/diversity/NEANDTIES.md)

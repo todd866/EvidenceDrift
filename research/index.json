@@ -5003,6 +5003,17 @@
       "sha256": "3e055c492b6bc412bf5ff7ccdb3ca7f601faa1f03dddb5883ab58a2c0b8031e5"
     },
     {
+      "path": "fields/diversity/NEANDEARLY.md",
+      "title": "Did the earliest modern humans in Eurasia already show a western Neanderthal lead?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.5061/dryad.zw3r228gg",
+        "pmc:pmc12184710"
+      ],
+      "sha256": "a3a3c62a8f68c21737b05354face017b3969b7ed15309790700c74b411f84695"
+    },
+    {
       "path": "fields/diversity/NEANDRETURN.md",
       "title": "How precisely can we date early gene flow into Neanderthals?",
       "review": "open",
@@ -5033,7 +5044,7 @@
       "sources": [
         "doi:10.1073/pnas.2534576123"
       ],
-      "sha256": "de9e834d7fe587142d230322c22f519ae525ca3367f3230ee9ff7faf73c69950"
+      "sha256": "bfa2df888deffa8eadcef8384383648cef1da6018ddce8e4ea7a2701e6b945c4"
     },
     {
       "path": "fields/diversity/NEANDWINDOW.md",
