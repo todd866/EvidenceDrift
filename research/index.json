@@ -184,6 +184,19 @@
       "sha256": "29e50597585236a19b48c914c5c9565e8a396639eee44ea57cff443e03ecd75d"
     },
     {
+      "path": "fields/acute-response/COACHING.md",
+      "title": "How much of the depression benefit of health coaching survives a check of the trial rows?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10964774",
+        "pmc:pmc4979825",
+        "pmc:pmc5998171",
+        "pmc:pmc6704745"
+      ],
+      "sha256": "4f0f14d2e570e5e34b619766225259766bf0cd2f2d510f483317e5346515a349"
+    },
+    {
       "path": "fields/acute-response/COERCION_ODDS.md",
       "title": "Did detained patients report coercion eight times as often?",
       "review": "open",
