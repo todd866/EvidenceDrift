@@ -378,6 +378,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which hub predicts a missing region?](fields/diversity/HUBBLIND.md)
 * [Could we tell Hormuz from the Iranian uplands if we knew which was right?](fields/diversity/HUBPOWER.md)
 * [How much does one Bronze Age cemetery matter to a much older map?](fields/diversity/HUBPROXY.md)
+* [How much southern evidence moves the hub map?](fields/diversity/HUBSOUTH.md)
 * [When does the genetic map favour the Gulf?](fields/diversity/HUBTIME.md)
 * [Did different islands make contact at different times?](fields/diversity/ISLANDDATES.md)
 * [How firmly can we put people at an Arabian lake 55,000 years ago?](fields/diversity/KAMWATER.md)
