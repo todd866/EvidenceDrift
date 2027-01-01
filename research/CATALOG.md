@@ -577,6 +577,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When the same average load favours different brows](fields/face/BROWSPREAD.md)
 * [Did the bone stretch where the brow moved?](fields/face/BROWSTRAIN.md)
 * [A stiffer brow can move less in front and more behind](fields/face/BROWWAVE.md)
+* [Does the rest of the skull change what the brow does?](fields/face/BROWWIDE.md)
 * [Does resource scarcity predict the injuries a brow might prevent?](fields/face/CALTRAUMA.md)
 * [Does a projecting brow come with a square chin?](fields/face/CANDELA.md)
 * [Did coastal conflict put more pressure on the brow?](fields/face/COASTTRAUMA.md)

@@ -2,6 +2,8 @@
 
 > **Working simulation · open for review.** AI-assisted comparison of two CT-derived strips. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Brow%20supports). Measurements of how the surrounding skull moves during contact would help constrain the model.
 
+[A connected skull model](BROWWIDE.md) lets the surrounding bone move and measures where the strip result reverses.
+
 **Changing which edges held the bone reversed the apparent benefit on both scans.** With strong springs on the ends, projection reduced rear tensile strain by 7% on the UNC strip and raised it by 6% on Halle. Moving that same total support stiffness to the upper and lower edges gave a 26% increase on UNC and a 3% decrease on Halle.
 
 This is a sensitivity test for the idea that a brow ridge can [protect the face during fighting](https://doi.org/10.1111/brv.12112). The two strips differ in geometry. The springs stand in for missing structures. They do not measure how either skull would actually respond.

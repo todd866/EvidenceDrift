@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510">
+<title>Effect of brow projection on rear strain as the model includes more bone</title>
+<rect width="900" height="510" fill="#ffffff"/><g font-family="DejaVu Sans, sans-serif">
+<text x="26" y="37" text-anchor="start" font-size="26" fill="#19334b" font-weight="700">When does more projection lower rear strain?</text>
+<text x="26" y="66" text-anchor="start" font-size="16" fill="#19334b" font-weight="400">Change from the original shape in the same model, in percent</text>
+<text x="26" y="111" text-anchor="start" font-size="16" fill="#19334b" font-weight="700">Bone included</text>
+<text x="375" y="111" text-anchor="middle" font-size="16" fill="#19334b" font-weight="700">Through time 50</text>
+<path d="M246 128v300" stroke="#dce3e9"/>
+<text x="246" y="450" text-anchor="middle" font-size="14" fill="#19334b" font-weight="400">−10</text>
+<path d="M326 128v300" stroke="#8593a1"/>
+<text x="326" y="450" text-anchor="middle" font-size="14" fill="#19334b" font-weight="400">0</text>
+<path d="M406 128v300" stroke="#dce3e9"/>
+<text x="406" y="450" text-anchor="middle" font-size="14" fill="#19334b" font-weight="400">10</text>
+<path d="M486 128v300" stroke="#dce3e9"/>
+<text x="486" y="450" text-anchor="middle" font-size="14" fill="#19334b" font-weight="400">20</text>
+<text x="26" y="156" text-anchor="start" font-size="15" fill="#19334b" font-weight="700">Brow strip</text>
+<rect x="279.34" y="141" width="46.66" height="20" fill="#037364"/>
+<text x="272" y="156" text-anchor="end" font-size="14" fill="#037364" font-weight="700">−5.8</text>
+<text x="26" y="198" text-anchor="start" font-size="15" fill="#19334b" font-weight="400">Extend both ends</text>
+<rect x="279.34" y="183" width="46.66" height="20" fill="#037364"/>
+<text x="272" y="198" text-anchor="end" font-size="14" fill="#037364" font-weight="700">−5.8</text>
+<text x="26" y="240" text-anchor="start" font-size="15" fill="#19334b" font-weight="400">Add bone above</text>
+<rect x="294.03" y="225" width="31.97" height="20" fill="#037364"/>
+<text x="287" y="240" text-anchor="end" font-size="14" fill="#037364" font-weight="700">−4.0</text>
+<text x="26" y="282" text-anchor="start" font-size="15" fill="#19334b" font-weight="400">Add bone below</text>
+<rect x="283.93" y="267" width="42.07" height="20" fill="#037364"/>
+<text x="277" y="282" text-anchor="end" font-size="14" fill="#037364" font-weight="700">−5.3</text>
+<text x="26" y="324" text-anchor="start" font-size="15" fill="#19334b" font-weight="400">Add above and below</text>
+<rect x="272.48" y="309" width="53.52" height="20" fill="#037364"/>
+<text x="265" y="324" text-anchor="end" font-size="14" fill="#037364" font-weight="700">−6.7</text>
+<text x="26" y="366" text-anchor="start" font-size="15" fill="#19334b" font-weight="400">Add all four sides</text>
+<rect x="272.48" y="351" width="53.52" height="20" fill="#037364"/>
+<text x="265" y="366" text-anchor="end" font-size="14" fill="#037364" font-weight="700">−6.7</text>
+<text x="26" y="408" text-anchor="start" font-size="15" fill="#19334b" font-weight="700">Connected skull mesh</text>
+<rect x="272.99" y="393" width="53.01" height="20" fill="#037364"/>
+<text x="266" y="408" text-anchor="end" font-size="14" fill="#037364" font-weight="700">−6.6</text>
+<text x="699" y="111" text-anchor="middle" font-size="16" fill="#19334b" font-weight="700">Through time 200</text>
+<path d="M570 128v300" stroke="#dce3e9"/>
+<text x="570" y="450" text-anchor="middle" font-size="14" fill="#19334b" font-weight="400">−10</text>
+<path d="M650 128v300" stroke="#8593a1"/>
+<text x="650" y="450" text-anchor="middle" font-size="14" fill="#19334b" font-weight="400">0</text>
+<path d="M730 128v300" stroke="#dce3e9"/>
+<text x="730" y="450" text-anchor="middle" font-size="14" fill="#19334b" font-weight="400">10</text>
+<path d="M810 128v300" stroke="#dce3e9"/>
+<text x="810" y="450" text-anchor="middle" font-size="14" fill="#19334b" font-weight="400">20</text>
+<rect x="650.00" y="141" width="158.10" height="20" fill="#ae3d13"/>
+<text x="815" y="156" text-anchor="start" font-size="14" fill="#ae3d13" font-weight="700">+19.8</text>
+<rect x="650.00" y="183" width="161.67" height="20" fill="#ae3d13"/>
+<text x="819" y="198" text-anchor="start" font-size="14" fill="#ae3d13" font-weight="700">+20.2</text>
+<rect x="650.00" y="225" width="30.90" height="20" fill="#ae3d13"/>
+<text x="688" y="240" text-anchor="start" font-size="14" fill="#ae3d13" font-weight="700">+3.9</text>
+<rect x="650.00" y="267" width="53.84" height="20" fill="#ae3d13"/>
+<text x="711" y="282" text-anchor="start" font-size="14" fill="#ae3d13" font-weight="700">+6.7</text>
+<rect x="611.92" y="309" width="38.08" height="20" fill="#037364"/>
+<text x="605" y="324" text-anchor="end" font-size="14" fill="#037364" font-weight="700">−4.8</text>
+<rect x="587.48" y="351" width="62.52" height="20" fill="#037364"/>
+<text x="580" y="366" text-anchor="end" font-size="14" fill="#037364" font-weight="700">−7.8</text>
+<rect x="601.14" y="393" width="48.86" height="20" fill="#037364"/>
+<text x="594" y="408" text-anchor="end" font-size="14" fill="#037364" font-weight="700">−6.1</text>
+<text x="26" y="490" text-anchor="start" font-size="15" fill="#19334b" font-weight="400">Negative values mean less stretching. Time is in model units. All rows use one scan.</text>
+</g></svg>
