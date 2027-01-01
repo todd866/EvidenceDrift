@@ -1,0 +1,24 @@
+Ust_Ishim IUPa ~44 (42.9, 45.93) coordinate shift km 0.0
+IUP rows / locations 4 4 km 1215.4 2278.9 2279.9 2454.1 age gaps kyr 1.0 0 0 0 updated km 1215.4 nearest overlapping km 1215.4
+Tianyuan IUPa ~40 (38.07, 40.85) coordinate shift km 0.27
+IUP rows / locations 2 1 km 820.6 820.6 age gaps kyr 0 0 updated km 820.7 nearest overlapping km 820.6
+Kostenki14 UPa ~38 (36.67, 39.38) coordinate shift km 0.0
+UP rows / locations 2 1 km 24.9 24.9 age gaps kyr 0 0 updated km 24.9 nearest overlapping km 24.9
+Oase1 IUP-UPa ~38 (37.95, 41.86) coordinate shift km 0.0
+IUP rows / locations 3 3 km 371.2 608.8 610.3 age gaps kyr 7.0 0 7.0 updated km 371.2 nearest overlapping km 608.8
+UP rows / locations 3 3 km 47.0 48.9 81.7 age gaps kyr 2.0 2.0 2.0 updated km 47.0 nearest overlapping km 47.0
+GoyetQ116-1 UPa ~35 (34.72, 35.63) coordinate shift km 55.93
+UP rows / locations 2 2 km 73.0 24.3 age gaps kyr 0 0 updated km 32.4 nearest overlapping km 24.3
+ZlatyKun S-IUPa >45 None coordinate shift km 200.31
+IUP rows / locations 2 2 km 37.1 37.7 age gaps kyr 0 0 updated km 188.2 nearest overlapping km -
+S rows / locations 3 3 km 304.8 0.0 42.1 age gaps kyr 0 0 2.0 updated km 194.6 nearest overlapping km -
+Boker Tachtit scenario / departure ka / endpoint / km / km per generation at youngest, midpoint, oldest
+45 Ust_Ishim 4068 48.4 173.8 inf
+45 Tianyuan 7179 25.9 32.4 43.2
+45 Bacho_Kiro_IUP 1580 16.3 53.0 inf
+47 Ust_Ishim 4068 24.8 39.3 95.0
+47 Tianyuan 7179 20.1 23.8 29.2
+47 Bacho_Kiro_IUP 1580 8.9 14.4 36.9
+50 Ust_Ishim 4068 14.3 18.2 25.0
+50 Tianyuan 7179 15.0 17.0 19.6
+50 Bacho_Kiro_IUP 1580 5.3 6.9 9.7

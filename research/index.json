@@ -4215,7 +4215,7 @@
       "sources": [
         "doi:10.1038/s41586-021-03335-3"
       ],
-      "sha256": "f58a2f9b3030bcf885cce8271745a1f3f38ee0f220255f5b025d488bf60090d7"
+      "sha256": "ade0b808e32821eae61e562e204a4b1e00605a8fdb67937ebf28044af2718663"
     },
     {
       "path": "fields/diversity/BACHOMASK.md",
@@ -4410,6 +4410,18 @@
         "pmc:pmc10963722"
       ],
       "sha256": "effce04f7656fc909ab93ad600720bd464556f4a08349384cabdce5a4f36a311"
+    },
+    {
+      "path": "fields/diversity/HUBTOOLS.md",
+      "title": "Did the same people carry the same tools across Eurasia?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41559-021-01443-x",
+        "doi:10.1073/pnas.2014657118",
+        "pmc:pmc9021735"
+      ],
+      "sha256": "5e8a46807428e57eacb596545cc6aa96077bcc305d21028c9bf34c4c394bf327"
     },
     {
       "path": "fields/diversity/ISLANDDATES.md",
