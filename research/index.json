@@ -304,6 +304,17 @@
       "sha256": "de67949fc1274f4f14a6e7d7d3caab9eee7f54b0a61d4731f1bb54c977354181"
     },
     {
+      "path": "fields/acute-response/BOULDERFOLLOW.md",
+      "title": "When depression ratings disagree, what happens a year later?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/bjc.12347",
+        "doi:10.5281/zenodo.5645184"
+      ],
+      "sha256": "852beee720ca8200cdd2d8ad48ea74a7c24534e7f476318dd7ca0eeef8a67058"
+    },
+    {
       "path": "fields/acute-response/BOULDERFORECAST.md",
       "title": "Can individual symptoms improve a forecast while the predicted sum stays fixed?",
       "review": "open",

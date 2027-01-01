@@ -33,6 +33,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did an acute remission count enter a long-term depression estimate?](fields/acute-response/BE_TIMING.md)
 * [Whose survival did the fluoxetine study measure?](fields/acute-response/BIHOSPITAL.md)
 * [Did the better forecast pick the better therapy?](fields/acute-response/BOULDERCHOICE.md)
+* [When depression ratings disagree, what happens a year later?](fields/acute-response/BOULDERFOLLOW.md)
 * [Can individual symptoms improve a forecast while the predicted sum stays fixed?](fields/acute-response/BOULDERFORECAST.md)
 * [What disappeared when both depression scores improved?](fields/acute-response/BOULDERITEMS.md)
 * [When response rates stay steady, do the same people stay better?](fields/acute-response/BOULDERJOINT.md)
