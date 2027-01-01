@@ -364,6 +364,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many independent samples support the breast cancer comparison?](fields/acute-response/STROMAFIELDS.md)
 * [How many students had lower depression scores at both visits?](fields/acute-response/STUDENT_COURSE.md)
 * [How much of the evidence for sustained response tracked who stayed well?](fields/acute-response/SUSTAINED_FRAME.md)
+* [Can different patients explain the S1826 safety counts?](fields/acute-response/SWBRIDGE.md)
 * [What looks most closely related to coercion?](fields/acute-response/SWISS_PROJECTION.md)
 * [What did “better tolerated” mean in a switching pathway?](fields/acute-response/SWITCH_GUIDE.md)
 * [What did a better symptom score conceal in TBCRC049?](fields/acute-response/SYMPTOMDIMS.md)

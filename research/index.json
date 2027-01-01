@@ -4271,6 +4271,17 @@
       "sha256": "432c7d2230c33130f60e11c775ef3c955e5ed67ca39316c10ba6a4f647f857b4"
     },
     {
+      "path": "fields/acute-response/SWBRIDGE.md",
+      "title": "Can different patients explain the S1826 safety counts?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct03907488",
+        "pmc:pmc11488644"
+      ],
+      "sha256": "555d329404792c8060583f2f38a6b801e584639ac21fcded0f96d3069490152d"
+    },
+    {
       "path": "fields/acute-response/SWISS_PROJECTION.md",
       "title": "What looks most closely related to coercion?",
       "review": "open",
