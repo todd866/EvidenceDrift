@@ -487,6 +487,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How firmly can we put people at an Arabian lake 55,000 years ago?](fields/diversity/KAMWATER.md)
 * [Does the genome tell us where people needed water?](fields/diversity/KIDNEY.md)
 * [Did the people who brought shells inland leave descendants at the cave?](fields/diversity/KILIFI.md)
+* [What does 92% agreement tell us about a single variant or a health outcome?](fields/diversity/LABELSHIFT.md)
 * [Did the maternal lineages split before the crossing to Sahul?](fields/diversity/LANDFALL.md)
 * [How many people had to cross to Sahul together?](fields/diversity/LANDINGS.md)
 * [Who travelled with the obsidian?](fields/diversity/LAPITA.md)
