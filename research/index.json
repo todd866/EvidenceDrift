@@ -4540,6 +4540,19 @@
       "sha256": "eb2b26c988f76bdc68c2cf02352d3de64862bc37f5fb28b84dc60378c6def23d"
     },
     {
+      "path": "fields/acute-response/TAREBOUNDS.md",
+      "title": "How many events can 517 patients contribute?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/s1470-2045(17)30893-8",
+        "doi:10.3389/fnume.2026.2083326",
+        "pmc:pmc13044050",
+        "pmid:29107679"
+      ],
+      "sha256": "3b15bc3ad983541e3f3bd305b087325d7ff96abad0a499b37b50e8c658fccc32"
+    },
+    {
       "path": "fields/acute-response/TBCRC.md",
       "title": "How much better did patients feel in TBCRC049?",
       "review": "open",

@@ -387,6 +387,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did a better symptom score conceal in TBCRC049?](fields/acute-response/SYMPTOMDIMS.md)
 * [How much improvement survives removing the order of visits?](fields/acute-response/SYMPTOMWEIGHTS.md)
 * [Do cancer markers work better in plasma than in tissue?](fields/acute-response/TANCHECK.md)
+* [How many events can 517 patients contribute?](fields/acute-response/TAREBOUNDS.md)
 * [How much better did patients feel in TBCRC049?](fields/acute-response/TBCRC.md)
 * [Did the breast cancer questionnaires describe the same day?](fields/acute-response/TBDATES.md)
 * [What got worse when all three breast cancer scores improved?](fields/acute-response/TBITEMS.md)
