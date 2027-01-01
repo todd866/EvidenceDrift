@@ -1,0 +1,9 @@
+all 9 early mean, gap vs late 148.989 49.043
+omit Q9 8 early mean, gap vs late 157.213 57.266
+omit Qafzeh 7 early mean, gap vs late 156.5 56.554
+printed M 6 early mean, gap vs late 164.3 64.354
+printed M plus Q9 7 early mean, gap vs late 152.714 52.768
+one per site 16 min mean max 41.049 51.314 61.578
+Qafzeh minus Ohalo [61.4, -17.6]
+Skhul and Qafzeh vs Ohalo [23.25, 33.55, 62.75, 73.05]
+same-site differences [20.6, 79.0, 63.3, 6.0]
