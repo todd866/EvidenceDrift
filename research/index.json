@@ -4015,7 +4015,7 @@
       "sources": [
         "pmc:pmc10963722"
       ],
-      "sha256": "ac10020743733161cd606c58dae35005f8895764f33c85870446613b385a754a"
+      "sha256": "77a0da765c077b583ded06c68b9cec95182263b9e538467f4a7c3e2f64af427d"
     },
     {
       "path": "fields/diversity/HUBPOWER.md",
@@ -4037,6 +4037,16 @@
         "pmc:pmc6822619"
       ],
       "sha256": "6071298df01dc1c8cc66bbf6fe43d945510dc6f0b54aa5cdbb694512bfc98a69"
+    },
+    {
+      "path": "fields/diversity/HUBTIME.md",
+      "title": "When does the genetic map favour the Gulf?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10963722"
+      ],
+      "sha256": "841b5d1d83fb43b7fabb349640d0b9cfb456897839b2bdf6151771fb3b436d44"
     },
     {
       "path": "fields/diversity/ISLANDDATES.md",
