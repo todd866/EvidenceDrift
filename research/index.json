@@ -4731,6 +4731,14 @@
       "sha256": "54fededc278b969a43dff0723c62693d151c0faea5790392617f21f19c1a1623"
     },
     {
+      "path": "fields/diversity/HUBWEIGHT.md",
+      "title": "How can Hormuz lead when both ancient and modern groups favour the uplands?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "31b9ce9d2b8da481ce6065d4f4ed029b47db06fe8e9dd08521143619ac67f57b"
+    },
+    {
       "path": "fields/diversity/ISLANDDATES.md",
       "title": "Did different islands make contact at different times?",
       "review": "open",
@@ -4961,7 +4969,7 @@
         "doi:10.1086/657397",
         "pmc:pmc7115999"
       ],
-      "sha256": "be4763ff351bd118e1fb1ee79bc72355f263bc15bacdfc50ca36bee341b9c998"
+      "sha256": "81e344431933117a36692200a706a1b0fad2daf998c1e77f9cca857cb774943d"
     },
     {
       "path": "fields/diversity/PAIRED.md",
