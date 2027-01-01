@@ -2,6 +2,8 @@
 
 > **Working landscape audit · open for review.** AI-assisted check of the [earlier shore reconstruction](CAPEWALK.md). [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Klasies%20depth). Local depth soundings would be particularly valuable.
 
+[A comparison with earlier distance estimates](CAPEDEPTH.md) finds a kilometre-scale jump near 49 m depth that depends on six terrain cells.
+
 **At today's sea level, 55% of the ground selected as dry and near the sea by the unadjusted model overlaps water on a satellite map.** That is a serious problem for interpreting apparent inundation. Once the model follows the modern coast, a mostly submerged collecting area remains plausible around 100,000 years ago. A precise percentage depends on the shape of the shallow seabed and the local water level.
 
 ## Where the disagreement occurs
