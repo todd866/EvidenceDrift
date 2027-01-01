@@ -653,6 +653,17 @@
       "sha256": "243cf66039d59ac625b2a8dfabeddba407e07d2ccce8246014d8c7ca3a17de26"
     },
     {
+      "path": "fields/acute-response/END_RANK.md",
+      "title": "What does an antidepressant win mean?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmid:29477251"
+      ],
+      "sha256": "7fec562826a168badc95481433add6311bb83e5ee8dc2da4a4fa9760b50c96f0"
+    },
+    {
       "path": "fields/acute-response/ENRICH_CONTACTS.md",
       "title": "Can a service count identify a relationship?",
       "review": "open",
