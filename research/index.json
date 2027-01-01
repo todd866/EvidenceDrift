@@ -1602,6 +1602,18 @@
       "sha256": "ba6592649eb8b98218cecd3ca602326292715b9cd7a5a09fca50ae452cf56af4"
     },
     {
+      "path": "fields/acute-response/ICAMSPLIT.md",
+      "title": "Why a random marker can give p below 0.001 in a breast cancer survival plot",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/cas.15532",
+        "doi:10.3724/abbs.2024237",
+        "pmc:pmc6082578"
+      ],
+      "sha256": "57135a6cec19e297ca502abe2aaa841edc53e752f5c617be476f14a36b21dc0f"
+    },
+    {
       "path": "fields/acute-response/INTERVALTRAIL.md",
       "title": "Which errors reached the depression guideline from earlier reviews?",
       "review": "open",

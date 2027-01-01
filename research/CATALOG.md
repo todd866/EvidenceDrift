@@ -138,6 +138,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [One hundred missing from a denominator changed a Cochrane result](fields/acute-response/HMCR100.md)
 * [What counted as remission in the Pakistan depression trial?](fields/acute-response/HUS_VERSIONS.md)
 * [What counts as a successful return to work?](fields/acute-response/IBBIS.md)
+* [Why a random marker can give p below 0.001 in a breast cancer survival plot](fields/acute-response/ICAMSPLIT.md)
 * [Which errors reached the depression guideline from earlier reviews?](fields/acute-response/INTERVALTRAIL.md)
 * [Could both Italian tables describe the same patient scores?](fields/acute-response/ITALY_MOMENTS.md)
 * [Who recovered and kept working?](fields/acute-response/JOB_TIME.md)
