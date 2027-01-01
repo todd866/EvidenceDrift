@@ -278,6 +278,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who gets remembered when a crew comes home?](fields/ecology/SKIPPERS.md)
 * [How wet was the inland alternative around 105,000 years ago?](fields/ecology/SPRINGS.md)
 * [How long did people stay at Blombos?](fields/ecology/STAYS.md)
+* [Who inherits the house, and who takes over the fishery?](fields/ecology/SUCCESSION.md)
 * [How could a fisherman value independence and take orders at sea?](fields/ecology/TEACHERS.md)
 * [Who could afford to stay by the sea?](fields/ecology/TIDES.md)
 * [When did the shore become a separate camp?](fields/ecology/TRANSECT.md)

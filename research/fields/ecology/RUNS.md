@@ -1,5 +1,7 @@
 # Who could stop the fishing?
 
+[Who inherits the house, and who takes over the fishery?](SUCCESSION.md)
+
 > **Working comparison · open for review.** AI-assisted analysis of a historical survey. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Fishing%20and%20local%20leadership). The observations describe ethnographic records, sometimes spanning several political communities. They cannot characterise people alive today.
 
 At Celilo Falls on the Columbia River, a whistle marked the fishing day. If someone fell into the river, fishing stopped for the rest of the day. The [Columbia River Inter-Tribal Fish Commission](https://critfc.org/salmon-culture/tribal-salmon-culture/celilo-falls/) also describes a share for people without anyone able to fish for them, supplies for visitors and a family claim on what remained. A household could have a strong claim on its catch while someone else could stop every fisher on the river at that place.

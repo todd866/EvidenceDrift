@@ -2829,7 +2829,7 @@
       "sources": [
         "doi:10.5281/zenodo.17602055"
       ],
-      "sha256": "967c5988480c79ff2b2837711d03a63ea374f2611c59fd522f95c93aa67c276f"
+      "sha256": "189d51f7348f8644a93422942b8d79102a15b514c8dcba56c5c1b70b6b979f05"
     },
     {
       "path": "fields/ecology/SEASONS.md",
@@ -2902,6 +2902,16 @@
         "doi:10.1371/journal.pone.0142151.s001"
       ],
       "sha256": "b5fa219ab9be046a375622de41a3bbe311cbd74a8c6e3bc62372722be9a40aa3"
+    },
+    {
+      "path": "fields/ecology/SUCCESSION.md",
+      "title": "Who inherits the house, and who takes over the fishery?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.5281/zenodo.17602055"
+      ],
+      "sha256": "2bd8eb91c895296d8fcb154cac9cd93476d3f9df40169737d8df770ae4ef9c10"
     },
     {
       "path": "fields/ecology/TEACHERS.md",
