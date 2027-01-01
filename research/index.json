@@ -2534,6 +2534,14 @@
       "sha256": "bebe8346de88b9deaa054d3276b1e451bae3446e13069960a4430b412db30171"
     },
     {
+      "path": "fields/acute-response/RULENULL.md",
+      "title": "How often do 8,000 fits agree by chance?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "cb595f9f7a3494eada58cb33e1ba391f7c2af344ad79dad5b861bca5a7089e32"
+    },
+    {
       "path": "fields/acute-response/SALZER_REVIEWS.md",
       "title": "How much of the guideline evidence depends on the interval calculation?",
       "review": "open",
