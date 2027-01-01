@@ -182,6 +182,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/diversity
 
+* [Did fishing change when pots appeared in Babitonga Bay?](fields/diversity/BAYDIET.md)
 * [What part of the face does the ancient marker predict?](fields/diversity/CREST.md)
 * [How much of a family survives in one patch of a cemetery?](fields/diversity/GURGY.md)
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)

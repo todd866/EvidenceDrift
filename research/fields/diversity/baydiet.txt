@@ -1,0 +1,25 @@
+Counter({'ENC': 39, 'LNC': 19, 'C': 15})
+carbon
+58 15 difference -0.1567 p 0.1805714
+39 19 difference 1.6523 p 0.0002728
+19 15 difference -1.2677 p 0.0028408
+Enseada I bone 2 3 -1.9833
+Forte Marechal Luz bone 7 7 -1.1429
+Forte Marechal Luz dentine 7 5 -1.4000
+balanced delta -1.6274 assignments 27181440 tail 25984 p 0.000956
+nitrogen
+58 15 difference 1.8521 p 0.0000339
+39 19 difference 1.9215 p 0.0000116
+19 15 difference 0.5600 p 0.2113083
+Enseada I bone 2 3 -0.3833
+Forte Marechal Luz bone 7 7 1.0000
+Forte Marechal Luz dentine 7 5 0.3743
+balanced delta 0.1519 assignments 27181440 tail 22684483 p 0.834558
+Enseada I marine protein 77 68 energy 43 38
+other marine later 0%, earlier break-even 11.688%
+other marine later 10%, earlier break-even 20.519%
+other marine later 20%, earlier break-even 29.351%
+Forte Marechal Luz marine protein 69 64 energy 38 35
+other marine later 0%, earlier break-even 7.246%
+other marine later 10%, earlier break-even 16.522%
+other marine later 20%, earlier break-even 25.797%

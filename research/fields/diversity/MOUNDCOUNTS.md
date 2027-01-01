@@ -1,5 +1,7 @@
 # Where did the fishing families go when fewer mounds were built?
 
+[Did fishing change when pots appeared in Babitonga Bay?](BAYDIET.md)
+
 > **Working reconstruction · open for review.** AI-assisted recalibration of a published database. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Counting%20coastal%20places). A site concordance and records of surveys that found little or nothing would help most.
 
 Imagine families who once gathered at many places along a lagoon. As the channels move, some families could join a few large fishing settlements. Others could keep fishing in small groups and leave shallow deposits near new landing places. Both changes might occur in the same generation. Fewer monumental gathering places would then tell us something about how people organised themselves while leaving the number of people uncertain.

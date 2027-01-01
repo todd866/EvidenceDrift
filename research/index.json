@@ -1962,6 +1962,17 @@
       "sha256": "fa34c156ae7f9f6536e113380a02a01a76e4f3c9126ec5a28e958c0d352aae56"
     },
     {
+      "path": "fields/diversity/BAYDIET.md",
+      "title": "Did fishing change when pots appeared in Babitonga Bay?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-021-02888-7",
+        "pmid:39908222"
+      ],
+      "sha256": "62b549f991e94df2a8b47c471b16332c7abc9ab53b911aae60e41ad88d1bfcb4"
+    },
+    {
       "path": "fields/diversity/CREST.md",
       "title": "What part of the face does the ancient marker predict?",
       "review": "open",
@@ -2068,7 +2079,7 @@
       "sources": [
         "doi:10.1038/s41598-021-02888-7"
       ],
-      "sha256": "df1b09dd837f5c769f0171c5e89410c7b8e012fdceed0558b93eaf9b02a22c82"
+      "sha256": "3e055c492b6bc412bf5ff7ccdb3ca7f601faa1f03dddb5883ab58a2c0b8031e5"
     },
     {
       "path": "fields/diversity/OAKFLOW.md",
