@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted arithmetic from a [sanctuary experiment](https://www.nature.com/articles/s41598-024-68159-3) and [supplementary table S1](https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-024-68159-3/MediaObjects/41598_2024_68159_MOESM1_ESM.docx). [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Chimpanzee%20food%20routes). A reconciliation of trial counts would help.
 
+[Watching the apparatus](ROPEWATCH.md) reconstructs all four printed percentages from the archived plotting values and asks when a rival could use the activity to decide whether to compete.
+
 Imagine arriving in time to see food drop where only one chimpanzee can reach it. Did the animal divert the food away from a dominant competitor? In this experiment **about 22% of routes ending in exclusive access had been changed from shared access**. Most already pointed that way. A witness who saw the initial arrangement as well as the outcome could learn something quite different from a late arrival.
 
 Ten chimpanzees could operate a seesaw before releasing food. One route allowed both animals to compete. The other gave only the subject access. Sometimes the subject started near the control that changed the route. Sometimes it had to pass the release mechanism first. The authors asked when animals would change the route. Here I ask how often those changes altered the balance of access, and what the end state reveals about the preceding action.

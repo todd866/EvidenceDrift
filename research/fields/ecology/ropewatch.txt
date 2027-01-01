@@ -1,0 +1,45 @@
+mutual low matches [(45, '239/2')]
+solo low matches [(23, '120')]
+mutual high matches [(17, '239/2')]
+solo high matches zero
+mutual mean percent 25.9410
+solo mean percent 9.5830
+high mean percent 7.1130
+low mean percent 28.4110
+far changes 16 joint allocations 51
+n 120 false (0, 1) change given cue 0.9783 to 1.0000
+cost 1/4 fixed gain 10.25 to 11.25 optimal 10.25 to 11.25
+cost 1/2 fixed gain 21.50 to 22.50 optimal 21.50 to 22.50
+cost 1 fixed gain 44.00 to 45.00 optimal 44.00 to 45.00
+cost 2 fixed gain 74.00 to 75.00 optimal 74.00 to 75.00
+cost 4 fixed gain 74.00 to 75.00 optimal 74.00 to 75.00
+n 119 false (15, 32) change given cue 0.3333 to 0.5161
+cost 1/4 fixed gain -28.00 to -11.00 optimal 0.00 to 0.00
+cost 1/2 fixed gain -24.00 to -7.00 optimal 0.00 to 0.00
+cost 1 fixed gain -16.00 to 1.00 optimal 0.00 to 1.00
+cost 2 fixed gain 0.00 to 17.00 optimal 0.00 to 17.00
+cost 4 fixed gain 32.00 to 49.00 optimal 32.00 to 49.00
+pooled equal-cost fixed gain (29, 46)
+far changes 17 joint allocations 54
+n 120 false (0, 1) change given cue 0.9783 to 1.0000
+cost 1/4 fixed gain 10.25 to 11.25 optimal 10.25 to 11.25
+cost 1/2 fixed gain 21.50 to 22.50 optimal 21.50 to 22.50
+cost 1 fixed gain 44.00 to 45.00 optimal 44.00 to 45.00
+cost 2 fixed gain 74.00 to 75.00 optimal 74.00 to 75.00
+cost 4 fixed gain 74.00 to 75.00 optimal 74.00 to 75.00
+n 119 false (14, 32) change given cue 0.3469 to 0.5484
+cost 1/4 fixed gain -27.75 to -9.75 optimal 0.00 to 0.00
+cost 1/2 fixed gain -23.50 to -5.50 optimal 0.00 to 0.00
+cost 1 fixed gain -15.00 to 3.00 optimal 0.00 to 3.00
+cost 2 fixed gain 2.00 to 20.00 optimal 2.00 to 20.00
+cost 4 fixed gain 36.00 to 54.00 optimal 36.00 to 54.00
+pooled equal-cost fixed gain (30, 48)
+near equal-cost worst gain with missed true cues
+0 44
+10 34
+20 24
+30 14
+40 4
+43 1
+44 0
+45 -1
