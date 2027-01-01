@@ -52,6 +52,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can every visit favor therapy while persistent improvement favors control?](fields/acute-response/CARE_PATHS.md)
 * [Which children were actually studied?](fields/acute-response/CEBCROWS.md)
 * [Which students did the seven-year alcohol result describe?](fields/acute-response/CEBCTIME.md)
+* [Can imaging more cells make an arbitrary group difference look more convincing?](fields/acute-response/CELLDEPTH.md)
 * [Where did the sertraline effect of −2.76 come from?](fields/acute-response/CGI_SCALE.md)
 * [What did the control group actually receive?](fields/acute-response/CHOICE_AUDIT.md)
 * [How much disagreement came from the direction of the scales?](fields/acute-response/CLIMBALIGN.md)
