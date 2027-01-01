@@ -1,0 +1,14 @@
+Group  F/E  M/E  Y/E  Y:F  M:F  Y:M  erase(Y:F)
+A 0.757 1.703 1.673 2.210 2.250 0.982 24
+B 0.720 1.565 1.798 2.497 2.173 1.149 65
+C 0.893 0.614 1.562 1.749 0.687 2.545 46
+D 0.655 1.373 2.620 4.003 2.097 1.909 37
+E 0.738 1.357 1.676 2.272 1.840 1.235 83
+F 0.835 1.613 1.236 1.480 1.932 0.766 22
+* 0.776 1.412 1.657 2.134 1.819 1.173 276
+Observed and expected x10 (expectations only) ((1078, 359, 519), (13885, 2542, 3133))
+All six Y:F deletion cost 277
+34 possible Y overlap (0, 34)
+455 possible Y overlap (0, 455)
+513 possible Y overlap (0, 513)
+870 possible Y overlap (0, 519)
