@@ -3055,6 +3055,16 @@
       "sha256": "d9f99a01e8f09cf46482f80ac03fd5dcc27420475587a30b91589be9adcd65fa"
     },
     {
+      "path": "fields/acute-response/REALPAIRS.md",
+      "title": "When do pairwise summaries recover the burden of several problems at once?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s43018-026-01120-7"
+      ],
+      "sha256": "1e77efd3171018ffdb5c6d32bbb272bec67ea98d7532e1bf1b74f7cf0c61dbed"
+    },
+    {
       "path": "fields/acute-response/RECINICE.md",
       "title": "An impossible standard deviation in four NICE plots",
       "review": "open",
