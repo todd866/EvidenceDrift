@@ -5306,6 +5306,20 @@
       "sha256": "088750d88f0da4a0fadb36b6a7de0f2d63f348d53d4662720728ceabcdb5e916"
     },
     {
+      "path": "fields/diversity/EARLYDIV.md",
+      "title": "How early do we see low diversity in Eurasia?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/nature13810",
+        "pmc:pmc11839475",
+        "pmc:pmc4170574",
+        "pmc:pmc7093155",
+        "pmc:pmc7115999"
+      ],
+      "sha256": "cc63d04f860427dd65c81d6dcdf4b72561457de3bf737da840d01e6714f17c6b"
+    },
+    {
       "path": "fields/diversity/GOYET.md",
       "title": "How secure is the genetic link between Goyet and Tianyuan?",
       "review": "open",
@@ -5326,7 +5340,7 @@
         "doi:10.1371/journal.pgen.0010070",
         "pmc:pmc11291859"
       ],
-      "sha256": "e3db65b858a55a967d9f25405644ad0bf7f9cf2ac7066f02d6c9980ba1eec754"
+      "sha256": "379ffd186b46a7de281ab5268d5e3debaa395e87a1847dd1687b94afe8446776"
     },
     {
       "path": "fields/diversity/GULFMARGIN.md",
