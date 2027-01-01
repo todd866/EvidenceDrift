@@ -1853,6 +1853,14 @@
       "sha256": "2b223e97023a8bfe9868c3f56965c12b18d2aa58681f4c7e4b8484a1fdc28f0e"
     },
     {
+      "path": "fields/acute-response/SCALEB1.md",
+      "title": "One exercise trial changes three NICE comparisons",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "35a72a2fa664033f38fd0a5920fa1f35e2b62b30b081ab95c7fbaff080c8dcff"
+    },
+    {
       "path": "fields/acute-response/SCORE_PRICE.md",
       "title": "What would a more elaborate depression score buy?",
       "review": "open",
