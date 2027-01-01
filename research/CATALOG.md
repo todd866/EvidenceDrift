@@ -279,6 +279,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who could still get fishing advice when the crew sailed?](fields/ecology/ADVICE.md)
 * [Who belonged together at a Baltic fishing settlement?](fields/ecology/AJVIDE.md)
 * [Who gets taught when the boats move?](fields/ecology/APPRENTICES.md)
+* [When does losing one landing change a voyage?](fields/ecology/BANKCHECK.md)
 * [Who could eat at the next landing?](fields/ecology/BAY.md)
 * [Did a shared style travel farther than the people who made it?](fields/ecology/BEADS.md)
 * [What disappeared when shell deposits thinned at Blombos?](fields/ecology/BLOMBOS.md)

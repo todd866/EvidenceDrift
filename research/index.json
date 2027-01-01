@@ -2967,6 +2967,19 @@
       "sha256": "870467760683debc1f558ac1cc3bdf2677e648a5d609fe916ca0902791c848fa"
     },
     {
+      "path": "fields/ecology/BANKCHECK.md",
+      "title": "When does losing one landing change a voyage?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1126/science.aeh5214",
+        "doi:10.25921/fd45-gt74",
+        "doi:10.5285/37c52e96-24ea-67ce-e063-7086abc05f29",
+        "doi:10.5285/e0f0bb80-ab44-2739-e053-6c86abc0289c"
+      ],
+      "sha256": "84e112c083b59f1a91f08c4837fca3525ef273c210b5bde01804e8be53d606b3"
+    },
+    {
       "path": "fields/ecology/BAY.md",
       "title": "Who could eat at the next landing?",
       "review": "open",
