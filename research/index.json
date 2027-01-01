@@ -2353,6 +2353,16 @@
       "sha256": "6d2ce7eb792f394d50fa927d1feb431f833a76b8ca5cee9c97105b2a37b4eca7"
     },
     {
+      "path": "fields/acute-response/OPTIMAVOTE.md",
+      "title": "What survives when every pair of breast cancer tests agrees just as often?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5939629"
+      ],
+      "sha256": "b7ff0aab2630eb5ce3fb80c7f6bbb475a98a7cc51237dda4f7a63bb3c45df678"
+    },
+    {
       "path": "fields/acute-response/OTHER_MBI.md",
       "title": "What does the average of ten different mindfulness programmes tell us?",
       "review": "open",
