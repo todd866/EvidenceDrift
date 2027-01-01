@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted audit of published simulation summaries. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Early%20gene%20flow). Per-replicate model choices and rejection counts would resolve the remaining ranges.
 
+[Would two encounters look like 20,000 years of contact?](NEANDSPAN.md)
+
 **People could have left a genetic record in Neanderthals even if few of their descendants joined the later expansion across Eurasia.** This makes early contact an important part of the Out of Africa reconstruction. The evidence for another episode of contact is stronger than the evidence for its exact date and size.
 
 [Li and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC12885488/) compared histories with one or two episodes of gene flow from modern humans into Neanderthals. Their simulation comparison starts with 5% at 200,000 years ago. A later contribution of 0.5% fits best at 100,000 years ago for Vindija and 120,000 for Chagyrskaya. These are times assigned to ancestral lineages. The fossil findspots in Croatia and Siberia do not locate the encounters.
