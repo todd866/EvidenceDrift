@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted reanalysis of published allele-sharing statistics. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Bacho%20Kiro%20affinities). A repeat with recent Neanderthal segments masked and the same markers across contrasts would help distinguish histories.
 
+[How close were the tools used to classify these genomes?](HUBTOOLS.md)
+
 [What happened when the long Oase Neanderthal regions were removed?](BACHOMASK.md)
 
 **Three early people from a Bulgarian cave each share more alleles with Tianyuan in China than with Kostenki in Russia. A later person from the same cave shows the reverse.** The clearest change in direct comparisons is on the Kostenki side. A simple account in which a connection with the east disappeared misses that asymmetry.
