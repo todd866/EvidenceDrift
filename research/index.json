@@ -2889,6 +2889,17 @@
       "sha256": "e3d32b77ead715eed697b2adc0cd0bac6111f585bd2ce3322d07a5bf32cbca78"
     },
     {
+      "path": "fields/acute-response/SEROTIME.md",
+      "title": "Did low serotonin precede the prescription?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s11060-026-05694-1",
+        "doi:10.1038/s41598-025-25464-9"
+      ],
+      "sha256": "bfd93257594244e8e0e7efaf022e238aa844e9633532e094164752196afda048"
+    },
+    {
       "path": "fields/acute-response/SEVERITYCLAIM.md",
       "title": "Did the review find greater antidepressant benefit in more severe postpartum depression?",
       "review": "open",
