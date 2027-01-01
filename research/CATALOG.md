@@ -73,6 +73,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does the same depression questionnaire mean the same thing in both trial arms?](fields/acute-response/EP_TRANSFER.md)
 * [When do identical counts warrant an audit?](fields/acute-response/EQUAL_ARMS.md)
 * [The abstract gives a larger escitalopram advantage than the trial counts support](fields/acute-response/ESC4111.md)
+* [Two odds ratios reappear as risk ratios across three antidepressant reviews](fields/acute-response/ESCCHAIN.md)
 * [How often does better retention coexist with more side-effect withdrawals?](fields/acute-response/EXIT_MIX.md)
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
 * [Can the wrong severity label fit most people in a trial?](fields/acute-response/FINITEB1.md)
