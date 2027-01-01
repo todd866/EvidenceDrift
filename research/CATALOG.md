@@ -200,6 +200,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did students with higher anxiety return at the same rate?](fields/acute-response/OFBOUNDS.md)
 * [Which cancer patients were behind the advice on perioperative anxiety?](fields/acute-response/ONCOLOGY.md)
 * [How many breast tumours actually received conflicting risk calls in OPTIMA prelim?](fields/acute-response/OPTIMACOUNT.md)
+* [How often did the three breast cancer tests of interest to Ireland disagree?](fields/acute-response/OPTIMATHREE.md)
 * [What does the average of ten different mindfulness programmes tell us?](fields/acute-response/OTHER_MBI.md)
 * [Did the same people improve twice?](fields/acute-response/PAIRED.md)
 * [How much does changing the survival endpoint change a breast cancer risk estimate?](fields/acute-response/PAIREDCLOCK.md)
