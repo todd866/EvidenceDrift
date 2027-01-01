@@ -48,7 +48,7 @@ def build(mask,amount):
     return nodes,points,mass,K,elements,slopes,y==front[x,z]
 
 
-def run(mask,system,site,mode,h,m=250.,k=8.,normal=(0.,1.,0.),return_peaks=False,trace=None):
+def run(mask,system,site,mode,h,m=250.,k=8.,normal=(0.,1.,0.),return_peaks=False,trace=None,extra_ids=()):
     normal = np.asarray(normal, dtype=float)
     if normal.shape != (3,) or not np.isclose(normal@normal,1.,rtol=0,atol=1e-12):
         raise ValueError("contact normal must be a unit vector")
@@ -64,12 +64,16 @@ def run(mask,system,site,mode,h,m=250.,k=8.,normal=(0.,1.,0.),return_peaks=False
     ids = np.r_[np.where(patch&(y==mask.argmax(1)[x,z]))[0],
                 np.where(patch&(y==mask.shape[1]-1-mask[:,::-1,:].argmax(1)[x,z]))[0]]
     assert len(ids)==64
+    if len(extra_ids):
+        if not return_peaks or trace is None:
+            raise ValueError("extra elements require a trace and peak output")
+        ids = np.concatenate((ids,np.asarray(extra_ids,dtype=int)))
     B = np.array([operator(np.zeros(3),slopes[i]) for i in x[ids]])
     active = elements[ids]
     old = np.zeros_like(points)
     u = old.copy()
     pos,prev = 0.,-h/np.sqrt(m)
-    peak = np.zeros((64,2))
+    peak = np.zeros((len(ids),2))
     peakforce = 0.
     count = 0
     assert h*h*(max(np.asarray(abs(K).sum(axis=1)).ravel()/np.repeat(mass,3))+
