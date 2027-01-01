@@ -443,6 +443,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many settlers do the skulls add?](fields/diversity/TEOUMA.md)
 * [How much of the Red Sea shore near Wadi Surdud can we survey on land?](fields/diversity/TIHAMA.md)
 * [How much contact disappears below a DNA length cutoff?](fields/diversity/TRACTMASS.md)
+* [How strong is the freshwater evidence at Tianyuan?](fields/diversity/TYFISH.md)
 * [Did Bahrain's population change with its rulers?](fields/diversity/TYLOS.md)
 * [What could a later crossing bring to Sahul?](fields/diversity/VOYAGES.md)
 * [How much of the first voyage can present-day DNA recover?](fields/diversity/WALLACEA.md)
