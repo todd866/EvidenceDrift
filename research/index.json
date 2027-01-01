@@ -1202,6 +1202,17 @@
       "sha256": "e7f795506653e7b55ce1fc617949396e9c68dc9f5c228d0fe5e9b54480d0ed87"
     },
     {
+      "path": "fields/acute-response/PATHWAYS.md",
+      "title": "What happened to six-month benefit in Pathways to Wellness?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1200/jco.21.00279",
+        "nct:nct03025139"
+      ],
+      "sha256": "03e7ca1ac29d0f04cd088fca2d751819a84360fc5b3e5f6d410339df5772a40f"
+    },
+    {
       "path": "fields/acute-response/PEER_CHOICE.md",
       "title": "Who decides when the relationship ends?",
       "review": "open",
