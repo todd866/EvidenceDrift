@@ -217,6 +217,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did recording a depression score change prescribing?](fields/acute-response/PROMDEP.md)
 * [What survives when people leave a fluoxetine trial?](fields/acute-response/PROTOCOL62.md)
 * [Could missing assessments erase the psilocybin response difference?](fields/acute-response/PSIBOUNDS.md)
+* [Which scales show the bigger treatment gap? It depends on how much improvement counts](fields/acute-response/PSICONT.md)
 * [Can a depression scale explain a difference between four trials?](fields/acute-response/PSIDESIGN.md)
 * [Did the same people respond on four depression scales?](fields/acute-response/PSIPAIR.md)
 * [How did 24 people supply 96 places in a psilocybin safety analysis?](fields/acute-response/PSISAFETY.md)
