@@ -245,6 +245,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What was added when patients were offered peer support?](fields/acute-response/PEER_VERSIONS.md)
 * [Did the peer programme prevent hospital admissions?](fields/acute-response/PEER_WARD.md)
 * [Did antidepressant decision support prevent stopping or switching?](fields/acute-response/PETRUSHKA.md)
+* [How did one prostate cohort become a three-study survival benefit?](fields/acute-response/PFSMIX.md)
 * [Can a depression trial tell us which half did better?](fields/acute-response/PHQ_HALF.md)
 * [How a non-significant depression contrast became the largest effect in a review](fields/acute-response/PHQ_SOURCE.md)
 * [Could unmet need fall while depression rises?](fields/acute-response/PICNEED.md)

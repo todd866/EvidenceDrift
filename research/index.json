@@ -2865,6 +2865,19 @@
       "sha256": "a36c4673f76e2b5c1c39331722c512bbca74e6aa2656948ea4c268cda3e07f37"
     },
     {
+      "path": "fields/acute-response/PFSMIX.md",
+      "title": "How did one prostate cohort become a three-study survival benefit?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.urology.2008.02.055",
+        "pmc:pmc12570484",
+        "pmc:pmc7838650",
+        "pmid:18722651"
+      ],
+      "sha256": "5c0e37adde413c28dd941edc5ec44b9220a86e7a94bd1add787d22b9271be36d"
+    },
+    {
       "path": "fields/acute-response/PHQ_HALF.md",
       "title": "Can a depression trial tell us which half did better?",
       "review": "open",
