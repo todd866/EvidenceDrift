@@ -2,6 +2,8 @@
 
 > **Working model · open for review.** AI-assisted simulation with invented crews and published season totals. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Crew%20calendar). No individual records are used.
 
+[Claims that survived absence](ABSENTSHARE.md) distinguish corporate and craft entitlements from later help between crew members.
+
 A family sends fish to a neighbour who stayed ashore. Weeks later the two households send people out in the same boat. Perhaps the gift helped someone decide whom to trust at sea. Reverse the order and another history comes into focus. People who already know how to work together may keep a place open for someone recovering from illness.
 
 **Two constructed seasons preserve every person's daily attendance, the sizes of all crews each day and every pair's total trips together. For 384 pairs, every day when only one person sails comes before their first shared trip in one season and after their last in the other.** Even a detailed attendance register can leave the direction of a relationship unresolved.
