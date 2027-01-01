@@ -346,6 +346,20 @@
       "sha256": "6337e89584e3f1160170fde88e6ed4b43c7c4ad98c492d04c4c2581143c8a9ce"
     },
     {
+      "path": "fields/acute-response/CAPDRINK.md",
+      "title": "Does the binge-drinking result survive missing follow-up?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.invent.2023.100648",
+        "doi:10.2196/26951",
+        "doi:10.3390/bs16091498",
+        "pmc:pmc8789601",
+        "pmid:33334564"
+      ],
+      "sha256": "a5f0ce195166ad3f5d4749241e0fe088f9c83b3f40a3f60a9deb2bb737fd8a28"
+    },
+    {
       "path": "fields/acute-response/CAPMIX.md",
       "title": "How much of the tobacco result measured smoking?",
       "review": "open",
