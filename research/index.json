@@ -3765,6 +3765,17 @@
       "sha256": "dbbce72efb57d68ccd6791920022df30685832e6fd9cf15150d5ea9b93d175cb"
     },
     {
+      "path": "fields/acute-response/SAEPAIRS.md",
+      "title": "Would every pair of serious adverse events tell us who accumulated more?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1056/nejmoa2408154",
+        "nct:nct03732677"
+      ],
+      "sha256": "852f8def27b80d02bae320b974cf6b80fcc7508cae6613351bd54aeab16cedcc"
+    },
+    {
       "path": "fields/acute-response/SAETERMS.md",
       "title": "Which group had more people with multiple serious adverse-event terms?",
       "review": "open",

@@ -321,6 +321,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How often do 8,000 fits agree by chance?](fields/acute-response/RULENULL.md)
 * [Why do two safety tables point in opposite directions in S1826?](fields/acute-response/S1826.md)
 * [Were serious events in different categories concentrated in the same people?](fields/acute-response/SAECATEGORIES.md)
+* [Would every pair of serious adverse events tell us who accumulated more?](fields/acute-response/SAEPAIRS.md)
 * [Which group had more people with multiple serious adverse-event terms?](fields/acute-response/SAETERMS.md)
 * [Who actually received sham stimulation?](fields/acute-response/SAFETYARMS.md)
 * [How much of the guideline evidence depends on the interval calculation?](fields/acute-response/SALZER_REVIEWS.md)
