@@ -4809,6 +4809,18 @@
       "sha256": "4145d2ab6f451ac53dac93698c77238fe1c6efcaf4acb7e9a96034f528321b2a"
     },
     {
+      "path": "fields/ecology/SHORECUTS.md",
+      "title": "Could a connected coast leave all its meeting places underwater?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0261282",
+        "doi:10.25921/fd45-gt74",
+        "doi:10.25921/rd66-5820"
+      ],
+      "sha256": "b7771c95fafd37bf1f9176f087a06cef8fac645514053c89bbcfefc9d1ad8269"
+    },
+    {
       "path": "fields/ecology/SHOREHOSTS.md",
       "title": "Who gains most from a promise of shelter?",
       "review": "open",
@@ -4879,7 +4891,7 @@
         "doi:10.25921/fd45-gt74",
         "doi:10.25921/rd66-5820"
       ],
-      "sha256": "a5ccdeaacbad21023265fb1ceded12c195e6a6ef3839b125eb68714fc0525015"
+      "sha256": "eb4083c34d8b714cce8c54dd4e1ee2646891626b459e0ff7475173853d3f75f7"
     },
     {
       "path": "fields/ecology/TEMARASHORE.md",
