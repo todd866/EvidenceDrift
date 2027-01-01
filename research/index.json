@@ -822,6 +822,18 @@
       "sha256": "99abaa6b554c5f4959041f936d12801a5b09a32807a927edf4c5818ef67b14c8"
     },
     {
+      "path": "fields/acute-response/ESCSEVEN.md",
+      "title": "Who scored exactly seven?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12888-023-05382-8",
+        "pmc:pmc10675869",
+        "pmid:27054610"
+      ],
+      "sha256": "51388c0b84e781097675b4c2f1853aa9b38c96b11efa4ebaf66a1cb723be1ae0"
+    },
+    {
       "path": "fields/acute-response/ESCTEA.md",
       "title": "How a safety analysis can miss 174 people and keep its headline result",
       "review": "open",
