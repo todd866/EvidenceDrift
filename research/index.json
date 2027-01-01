@@ -1504,8 +1504,21 @@
       "title": "Which question did the four FAST-Forward P values answer?",
       "review": "open",
       "relation": "mentions",
-      "sources": [],
-      "sha256": "f31f3e8064996f9282f18791248b43a40a2b847621b6576067885a7f9f09229e"
+      "sources": [
+        "pmid:42134381"
+      ],
+      "sha256": "c1e3ec3d801ccad3753c072cd5a18dd8909f4ce387801d38c81890809a84b6dc"
+    },
+    {
+      "path": "fields/acute-response/FASTVERSION.md",
+      "title": "Did more people report multiple symptoms after breast radiotherapy?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/s1470-2045(26)00403-1",
+        "pmid:42134381"
+      ],
+      "sha256": "c77b42231783e7a88d37f6e27648d0994e1394ffe779eaa91d2c87be40bd2dc8"
     },
     {
       "path": "fields/acute-response/FIELDJACK.md",
@@ -3050,7 +3063,7 @@
       "relation": "mentions",
       "sources": [
         "doi:10.1007/s11414-013-9343-1",
-        "doi:10.1016/s0140-6736(18",
+        "doi:10.1016/s0140-6736(18)31470-3",
         "doi:10.1176/appi.ps.201600544",
         "doi:10.1186/s12888-020-02923-3",
         "pmid:25803949",
@@ -4977,7 +4990,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [
-        "doi:10.1016/0012-821x(96",
+        "doi:10.1016/0012-821x(96)00069-6",
         "doi:10.25921/rd66-5820"
       ],
       "sha256": "fa15fbbadadbe8158b17361104aa06df551efe3f0b454ef7b5155dae6bc75220"
@@ -10961,7 +10974,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [
-        "doi:10.1016/s2214-109x(21",
+        "doi:10.1016/s2214-109x(21)00039-5",
         "doi:10.1371/journal.pmed.1003959",
         "doi:10.1371/journal.pmed.1003959.g008",
         "pmc:pmc7172979"

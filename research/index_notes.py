@@ -11,7 +11,7 @@ for p in sorted(base.rglob('*')):
     title=s.splitlines()[0].lstrip('# ').strip()
     assert title and 'open for review' in s[:1000],p
     ids=set()
-    for url in re.findall(r'\]\((https?://[^)\s]+)',s):
+    for url in re.findall(r'\]\((https?://(?:[^()\s]|\([^()\s]*\))+)',s):
         for prefix,pat in [('doi',r'https?://(?:dx\.)?doi\.org/(10\.\d{4,9}/[^?#]+)'),
                            ('pmid',r'https?://pubmed\.ncbi\.nlm\.nih\.gov/(\d+)'),
                            ('pmc',r'https?://(?:pmc|www)\.ncbi\.nlm\.nih\.gov/(?:pmc/)?articles/(PMC\d+)'),

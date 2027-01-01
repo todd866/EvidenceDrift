@@ -134,6 +134,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
 * [Who was seen but missing from the five-year swelling comparison?](fields/acute-response/FASTMISSING.md)
 * [Which question did the four FAST-Forward P values answer?](fields/acute-response/FASTPOOL.md)
+* [Did more people report multiple symptoms after breast radiotherapy?](fields/acute-response/FASTVERSION.md)
 * [How often can arbitrary specimen labels produce a significant cancer comparison?](fields/acute-response/FIELDJACK.md)
 * [Does cancer stand out after counting the papers searched?](fields/acute-response/FIELDRATE.md)
 * [Can the wrong severity label fit most people in a trial?](fields/acute-response/FINITEB1.md)
