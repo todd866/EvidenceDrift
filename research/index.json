@@ -326,6 +326,16 @@
       "sha256": "3b828a0990c7f20f583fcc1dacda8681aaf4d222ceef0534660fb8da5fbbe292"
     },
     {
+      "path": "fields/acute-response/BOULDERGAP.md",
+      "title": "Does knowing that depression scales disagree improve a forecast?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/bjc.12347"
+      ],
+      "sha256": "4d87ef700817fead42c0bf788cf43a3924f3660c89b216191a6ab74e9c42de88"
+    },
+    {
       "path": "fields/acute-response/BOULDERITEMS.md",
       "title": "What disappeared when both depression scores improved?",
       "review": "open",

@@ -35,6 +35,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the better forecast pick the better therapy?](fields/acute-response/BOULDERCHOICE.md)
 * [When depression ratings disagree, what happens a year later?](fields/acute-response/BOULDERFOLLOW.md)
 * [Can individual symptoms improve a forecast while the predicted sum stays fixed?](fields/acute-response/BOULDERFORECAST.md)
+* [Does knowing that depression scales disagree improve a forecast?](fields/acute-response/BOULDERGAP.md)
 * [What disappeared when both depression scores improved?](fields/acute-response/BOULDERITEMS.md)
 * [When response rates stay steady, do the same people stay better?](fields/acute-response/BOULDERJOINT.md)
 * [How much worse could bouldering therapy be at one year?](fields/acute-response/BOULDERMARGIN.md)
