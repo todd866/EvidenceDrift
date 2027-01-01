@@ -3368,6 +3368,16 @@
       "sha256": "ec340befef92af35f5f5850eb706047324ee203bd8cdf1141babd7af7018c4bd"
     },
     {
+      "path": "fields/ecology/HUNTWIDTH.md",
+      "title": "Who makes a community a generalist?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/oik.11986"
+      ],
+      "sha256": "395211b31e177cd725a9350523193595ee02f624aa8df3ac9e20e6eb84317fff"
+    },
+    {
       "path": "fields/ecology/INLAND.md",
       "title": "What could a coastal camp do that an inland camp could not?",
       "review": "open",
