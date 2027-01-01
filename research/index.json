@@ -2977,6 +2977,26 @@
       "sha256": "d234d061651fede2cc2e95b411b56298f44142c5048d8ef57829f40146060790"
     },
     {
+      "path": "fields/acute-response/OSSENSITIVITY.md",
+      "title": "When two trial registries agree, what have we checked?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00110214",
+        "nct:nct00553358",
+        "nct:nct01244191",
+        "nct:nct01641939",
+        "nct:nct01874353",
+        "nct:nct02054338",
+        "nct:nct02178956",
+        "nct:nct03367702",
+        "pmc:pmc9433958",
+        "pmid:22454414",
+        "pmid:28343975"
+      ],
+      "sha256": "3ab57979bc82a2adca940e1caab3529e9c9a44dd9f2d34bf46c4b3c17100dd69"
+    },
+    {
       "path": "fields/acute-response/OTHER_MBI.md",
       "title": "What does the average of ten different mindfulness programmes tell us?",
       "review": "open",
