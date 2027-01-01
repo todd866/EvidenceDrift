@@ -5672,6 +5672,16 @@
       "sha256": "1331919839c06c4a5b033068feca314a7bd601e2b4d1456788cf6133ef64851a"
     },
     {
+      "path": "fields/face/JEJUPOOL.md",
+      "title": "How far beyond the divers did the Jeju allele spread?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12129667"
+      ],
+      "sha256": "a3d1402f14ce06bb5f14d010148e212463f3ba77705b5686760dd50580be9b35"
+    },
+    {
       "path": "fields/face/JOINT.md",
       "title": "Where does extra bone projection help the eye most?",
       "review": "open",

@@ -532,6 +532,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which bone did we measure?](fields/face/HALLEFIXED.md)
 * [Does distributed brow support help on a second skull?](fields/face/HALLEFRONT.md)
 * [Could a small diving workforce change an island's gene frequencies?](fields/face/ISLANDWORK.md)
+* [How far beyond the divers did the Jeju allele spread?](fields/face/JEJUPOOL.md)
 * [Where does extra bone projection help the eye most?](fields/face/JOINT.md)
 * [Can time on land change the skeleton of a swimmer?](fields/face/JUMPS.md)
 * [Does a robust jaw take a bigger load?](fields/face/KLASIES.md)
