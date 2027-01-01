@@ -5212,12 +5212,20 @@
       "sha256": "dce3a8469f6ba8e0aba368697dcb1d071630216321e5bd0c3f0dee0a1cb6e6bb"
     },
     {
+      "path": "fields/diversity/USTPOWER.md",
+      "title": "Do the Ust’-Ishim checks recognise repeated contact?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "72061315b3b85718ae7cabf09bf014a3718a2ae47f2418433242eda7ffca5ded"
+    },
+    {
       "path": "fields/diversity/USTSHAPE.md",
       "title": "Does a simulated match survive a change of scale?",
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "2da92aa1c6be2a6d8bc5c751f01d610554c6364d7eab1b591170e483f9a7d4ef"
+      "sha256": "8f332eb00b130f509274c4b72a42273be9cd547d661361a82ff9fac58ed2937c"
     },
     {
       "path": "fields/diversity/USTSITES.md",

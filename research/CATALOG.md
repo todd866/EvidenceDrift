@@ -462,6 +462,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can one episode of contact look like two at the published marker positions?](fields/diversity/USTJOINT.md)
 * [Can the same ancestry stretches give both Ust’-Ishim dates?](fields/diversity/USTPAIR.md)
 * [How many episodes of contact can one Siberian genome resolve?](fields/diversity/USTPLOT.md)
+* [Do the Ust’-Ishim checks recognise repeated contact?](fields/diversity/USTPOWER.md)
 * [Does a simulated match survive a change of scale?](fields/diversity/USTSHAPE.md)
 * [Does the spacing of genetic markers change the Ust’-Ishim clock?](fields/diversity/USTSITES.md)
 * [Can repeated contact explain both Ust’-Ishim measurements?](fields/diversity/USTSPAN.md)

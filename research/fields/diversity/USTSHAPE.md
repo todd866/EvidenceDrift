@@ -2,6 +2,8 @@
 
 > **Working reanalysis and simulation · open for review.** AI-assisted comparison using published marker positions, coordinates from a published graph and synthetic genomes. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Ust-Ishim%20distance%20windows).
 
+**Follow-up.** [The same checks also miss repeated contact](USTPOWER.md). Across six simulated histories, the all-or-nothing comparison gives little basis for choosing among them.
+
 Our [previous example](USTJOINT.md) made one episode of Neanderthal contact look like two on several measures. **That example fits the long-distance estimates remarkably closely and fails at short distances.** This limits how much historical weight we can put on the match.
 
 ![The published curve and simulation 1652 give rates of 91 at 10 cM and diverge to 249 and 1 at 1 cM.](ustshape.svg)
