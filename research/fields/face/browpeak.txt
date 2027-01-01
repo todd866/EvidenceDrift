@@ -1,0 +1,13 @@
+tests, paired, peak range 46 22 521 7613
+all paired, onset range 22 891 3490
+median onset, peak, within-row ratio 1858.0 4033.5 2.241
+strictly higher, at least double 21 14
+pairs, reversals at 0/5/10/20 percent 231 91 56 32 9
+omit, subsets, pairs left, min/max reversals 1 22 210 77 89
+omit, subsets, pairs left, min/max reversals 3 1540 171 53 84
+47 J paired, onset range 15 1055 3424
+median onset, peak, within-row ratio 1734 4042 2.2445
+strictly higher, at least double 15 11
+pairs, reversals at 0/5/10/20 percent 105 45 23 16 6
+omit, subsets, pairs left, min/max reversals 1 15 91 35 44
+omit, subsets, pairs left, min/max reversals 3 455 66 19 40
