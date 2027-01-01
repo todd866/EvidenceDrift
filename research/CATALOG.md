@@ -192,6 +192,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What continued after group therapy ended in Uganda?](fields/acute-response/UGANDA_COURSE.md)
 * [Can a clinic drop two sessions of group therapy?](fields/acute-response/UGANDA_POLICY.md)
 * [Which patients did the depression screen detect?](fields/acute-response/VASIUK.md)
+* [Two sample sizes appear as response counts in NICE’s depression review](fields/acute-response/VERSIANI.md)
 * [How can a subgroup contain more cases than the whole trial pool?](fields/acute-response/VIL_SHIFT.md)
 * [Did younger adults have the same risk?](fields/acute-response/VIL_TRACE.md)
 * [How two unknown outcomes can change the highest ranked antidepressant](fields/acute-response/VORT_DEN.md)
