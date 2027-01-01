@@ -1,6 +1,8 @@
 # How far beyond the divers did the Jeju allele spread?
 
 > **Working analysis · open for review.** AI-assisted comparison of aggregate reference frequencies and conditional sample compositions. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Jeju%20pooled%20frequency). The most useful check would be the allele counts and called chromosome totals by occupation for the exact sample behind the reported frequency.
+[A comparison of two nearby markers](JEJUTAGS.md) checks whether similar allele frequencies also imply similar local genetic backgrounds.
+
 
 A community can depend on divers even when few people dive. If families marry across occupations, descendants who never enter the water can inherit variants that helped earlier divers. But recruiting roughly as many divers as other residents can also make an allele concentrated among divers look common across an island.
 

@@ -5693,7 +5693,17 @@
       "sources": [
         "pmc:pmc12129667"
       ],
-      "sha256": "a3d1402f14ce06bb5f14d010148e212463f3ba77705b5686760dd50580be9b35"
+      "sha256": "6733a71e68d71534bb805bfca89b89e634f87f470abb4f07417ea3c0edfb0f81"
+    },
+    {
+      "path": "fields/face/JEJUTAGS.md",
+      "title": "What travels with the Jeju diving marker?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12129667"
+      ],
+      "sha256": "0f97a18ce31889a8a2016a3ede1564dc51a73245b259faa45d03ca7e4ad252f9"
     },
     {
       "path": "fields/face/JOINT.md",
