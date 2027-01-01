@@ -5470,7 +5470,19 @@
       "sources": [
         "doi:10.25921/fd45-gt74"
       ],
-      "sha256": "947c049972ca82532c8b90fb82fc6870c5498a2074738742c3b4881cb49ac984"
+      "sha256": "7f054a3c902f56a99ad1aaddb67e3ab20ddce98ad579802c166cadb516169c2a"
+    },
+    {
+      "path": "fields/diversity/PAGLICCI.md",
+      "title": "Did families at Paglicci change how they moved?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41559-019-0900-8",
+        "doi:10.25921/fd45-gt74",
+        "pmc:pmc164492"
+      ],
+      "sha256": "6b4b393f2bf584651247e677d635f3ce80f03f7d212dcb402bce370c6f6850e4"
     },
     {
       "path": "fields/diversity/PAIRED.md",

@@ -1,0 +1,34 @@
+spots, means, approximate ANOVA F from rounded summaries (sample SD) 61 [8.273, 46.594, 89.75, 126.5] 20.275
+units, means, F, p 14 [6.5, 44.0, 79.5, 126.33] 20.656 0.0001318
+from period 0 exact upper count, total (1, 364)
+from period 1 exact upper count, total (1, 220)
+from period 2 exact upper count, total (1, 10)
+units, means, F, p 11 [6.5, 41.38, 79.5, 126.33] 33.832 0.0001548
+from period 0 exact upper count, total (1, 165)
+from period 1 exact upper count, total (1, 84)
+from period 2 exact upper count, total (1, 10)
+cut after n layers, difference, residual SS
+2 71.67 13811.5
+3 67.56 12256.72
+4 72.3 8908.9
+5 74.87 6929.63
+6 77.85 5687.07
+7 69.71 9844.93
+8 84.15 6767.64
+9 78.06 12246.22
+layer LOO RMSE, MAE, full coefficients 49.43 43.69 [65.14]
+layer LOO RMSE, MAE, full coefficients 28.41 20.62 [42.19, 84.15]
+layer LOO RMSE, MAE, full coefficients 18.14 15.68 [-1.73, 13.37]
+layer LOO RMSE, MAE, full coefficients 19.06 14.17 [5.5, 10.48, 26.49]
+baseline 0 80 inside by period [[130, 129], [40, 111, 112, 95, 92, 93, 94], [90], []]
+baseline 26 57 inside by period [[], [40, 111, 95, 92, 93], [], []]
+baseline 13 98 inside by period [[130], [40, 111, 95, 92, 93, 94], [90], []]
+baseline 13 81 inside by period [[130], [40, 111, 95, 92, 93, 94], [90], []]
+above .70920 [87, 83, 82]
+level, tile km, lat lon, routes 20% 10% 0 24.42 41.606 15.898 25.87 25.87
+level, tile km, lat lon, routes 20% 10% -80 45.004 42.052 15.548 46.98 49.33
+level, tile km, lat lon, routes 20% 10% -100 55.086 42.135 15.477 58.39 59.07
+level, tile km, lat lon, routes 20% 10% -110 60.975 42.194 15.515 64.08 65.09
+level, tile km, lat lon, routes 20% 10% -120 67.956 42.256 15.506 70.13 72.04
+level, tile km, lat lon, routes 20% 10% -130 72.955 42.294 15.44 76.59 77.48
+level, tile km, lat lon, routes 20% 10% -140 76.594 42.331 15.473 80.07 80.84

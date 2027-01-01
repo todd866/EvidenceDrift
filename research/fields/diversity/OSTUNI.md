@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted analysis of published archaeological observations, dates and terrain. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Ostuni%20ornaments). A specimen concordance for the right arm would help.
 
+[How far did people at Paglicci travel?](PAGLICCI.md)
+
 **People placed marine shells with the dead at this southern Italian cave on at least two occasions centuries apart.** The younger burial, Ostuni1, combines hundreds of shells with [genetic affinities to people buried far inland](HUBARCHIVE.md). Calling the group either coastal or inland loses information. Relatives, objects and skills can travel on different schedules. A family might spend a season at the shore, acquire shells from visitors, or inherit finished ornaments while maintaining marriage ties across a much wider area.
 
 This is a late example of how a genetic map can miss activities. The burials are far too recent to locate a proposed population centre 70,000–45,000 years ago. A regional hub could concentrate exchanges even if most ancestry came from elsewhere. These finds cannot assign any fraction of the Out of Africa genetic signal to such a hub.
