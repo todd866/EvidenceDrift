@@ -27,7 +27,7 @@ These methods reuse observations. Their intervals include both confidence and po
 
 First suppose P diversified outside Sahul and descendants crossed during one founding movement. This gives an upper age limit from P. Then suppose the Australian branches P5, P6, P7, P8, P11 and P12 each diversified inside Sahul. The oldest required minimum among them is P11 at 56.09. The implied entry window is **56.09–63.44**.
 
-For a stronger scenario, require the same arrival for the founders of S, O, M14, M15′16, M42a and M42c, with each listed split after entry and the M and N roots before entry. The window becomes **59.91–63.44**. This is my single-arrival construction. The study considers multiple routes. The two edges now come from different lineages, and the younger edge comes entirely from the maximum-likelihood lower limit for M15′16. [Table S5](https://pmc-oa-opendata.s3.amazonaws.com/PMC12662211.1/sciadv.ady9493_sm.pdf#page=35) groups M14, M15 and M16 together in just five of 359 Australian sequences after its exclusions. Their rarity today cannot locate the ancestral split.
+For a stronger scenario, require the same arrival for the founders of S, O, M15′16, M42a and M42c, with each listed split after entry and the M and N roots before entry. The window becomes **59.91–63.44**. This is my single-arrival construction. The study considers multiple routes. The two edges now come from different lineages, and the younger edge comes entirely from the maximum-likelihood lower limit for M15′16. [Table S5](https://pmc-oa-opendata.s3.amazonaws.com/PMC12662211.1/sciadv.ady9493_sm.pdf#page=35) groups M14, M15 and M16 together in just five of 359 Australian sequences after its exclusions. Their rarity today cannot locate the ancestral split.
 
 | Interval choice, same strong assumptions | Permitted arrival ages |
 |---|---:|
@@ -37,6 +37,8 @@ For a stronger scenario, require the same arrival for the founders of S, O, M14,
 | Leave skyline out | 59.91–63.44 |
 | Skyline with the alternative mutation rate alone | 37.47–58.44 |
 | Constant-size model alone | 48.23–80.14 |
+
+**Correction on M14.** I removed M14 from the requirement for local branching. The study describes one Australian sequence and one from Saudi Arabia. Their shared ancestor does not date a split within Sahul. The printed windows are unchanged on replay. The connection between M15 and M16 is also weak. Dropping that joint date under the three-method rule moves the lower limit to P11 at 56.09. [What does a younger crossing require of the founding group?](MOTHERSAHUL.md)
 
 These are feasibility limits using marginal intervals. They omit joint uncertainty, correlated age estimates and constraints elsewhere on the tree. The alternative rate has calibration and selection issues discussed in the paper. Giving all models equal credibility would require further justification.
 
