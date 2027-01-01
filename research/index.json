@@ -3764,6 +3764,22 @@
       "sha256": "995d958b45040c5fcd30ad77749ab828d55959e5ee17ebaa7c00a65d85c4f44f"
     },
     {
+      "path": "fields/acute-response/STATCONTROL.md",
+      "title": "How did one ambiguous control become evidence for two cell types?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s10637-020-01046-6",
+        "doi:10.1186/1471-2407-12-409",
+        "pmc:pmc10473877",
+        "pmc:pmc3522038",
+        "pmc:pmc3584570",
+        "pmc:pmc3779518",
+        "pmc:pmc9922479"
+      ],
+      "sha256": "fd4a4d4a4ca75cf3138baf7dc0c4ae30597f40725fb94d5869002fc01b41b024"
+    },
+    {
       "path": "fields/acute-response/STATGEL.md",
       "title": "How did a rat-cell gel become evidence for simvastatin in human cancer cells?",
       "review": "open",
