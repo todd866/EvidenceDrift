@@ -1087,6 +1087,19 @@
       "sha256": "38aeac63891bb9996335e475184401495eb7233c66ddadae2c863575ff9721c3"
     },
     {
+      "path": "fields/acute-response/DMCLOCK.md",
+      "title": "Did the prostate cancer survival advantage last beyond five years?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.ijrobp.2009.12.006",
+        "pmc:pmc12570484",
+        "pmid:20452139",
+        "pmid:25500364"
+      ],
+      "sha256": "0103d8b56b15d2be3c3dfe44885b750a5243a795afbff83c361ad1591f6d0ba1"
+    },
+    {
       "path": "fields/acute-response/DOSE_PATH.md",
       "title": "Would the patient have improved on the same dose?",
       "review": "open",
