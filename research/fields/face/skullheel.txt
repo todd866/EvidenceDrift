@@ -1,0 +1,41 @@
+table threshold n opposite null loci opposite_loci joint_opposite 2 78 15 0 59 12 17
+table threshold n opposite null loci opposite_loci joint_opposite 0.0006410256410256410256410256410 66 10 0 50 8 12
+table threshold n opposite null loci opposite_loci joint_opposite 5E-8 59 8 0 45 6 10
+marginal both hip 0.0006410256410256410256410256410 20 0
+marginal both hip 5E-8 11 0
+marginal both spine 0.0006410256410256410256410256410 22 0
+marginal both spine 5E-8 10 0
+marginal both heel 0.0006410256410256410256410256410 62 9
+marginal both heel 5E-8 55 7
+shape lead rs296418 A -0.0356192 0.00192451 1.8E-81 426824
+matched 76 of 78 including two excluded proxies in denominator
+rs A1 EA NEA skull_freq heel_aligned_freq skull joint printed_heel aligned_heel printed_p original_p strict
+rs10456165 A C A 0.22 0.213451 0.057 0.057 -0.008 -0.00841496 0.0000900 0.000090 True
+rs1101560 A C A 0.26 0.249288 0.063 0.068 -0.019 -0.0193405 6.00E-23 6.0E-23 True
+rs75191738 T C T 0.14 0.152833 -0.059 -0.061 0.022 0.0224859 2.50E-19 2.5E-19 True
+site check rs13204469 2.02E-46 -0.023 0.006 -0.020 0.037
+rs13204469 A A C 0.68 0.676741 0.109 0.087 -0.038 -0.0376172 4.50E-85 4.5E-85 True
+site check rs11759873 5.85E-33 0.005 0.492 -0.009 0.324
+rs11759873 A A G 0.65 0.652215 0.089 0.056 -0.036 -0.0359183 4.00E-83 4.0E-83 True
+rs56335989 T T C 0.56 0.550977 -0.059 -0.051 0.052 0.0516196 1.10E-178 1.1E-178 True
+rs6965195 A G A 0.37 0.380146 -0.095 -0.099 0.067 0.0673215 9.70E-291 9.7E-291 True
+proxy rs61863293
+rs56257551 T C T 0.11 0.107294 0.078 0.078 -0.001 -0.000859324 0.650 0.65 True
+rs1351176 T C T 0.23 0.222206 -0.035 0.059 -0.018 -0.0182572 3.80E-16 3.8E-16 True
+rs10843202 T T C 0.24 0.238196 -0.064 -0.064 0.022 0.0219085 9.60E-26 9.6E-26 True
+rs143348825 A G A 0.02 0.017421 -0.037 0.392 -0.047 -0.0472124 8.00E-13 8.0E-13 True
+rs77105837 A A G 0.94 0.941317 0.048 0.089 -0.011 -0.0105182 0.003 0.0029 True
+rs7302653 C G C 0.51 0.506468 0.048 0.048 -0.012 -0.0116329 1.50E-10 1.5E-10 False
+rs71378928 C C G 0.23 0.218737 -0.050 -0.051 0.003 0.00319253 0.240 0.24 False
+rs72856781 A A T 0.66 0.651459 -0.049 -0.049 0.008 0.00770337 0.000180 0.00018 False
+rs236529 A A T 0.41 0.405444 0.049 0.049 -0.002 -0.00194765 0.210 0.21 False
+proxy rs6029124
+strict both n opposite 48 6
+heel sign discrepancies 0
+subset n printed_opposite aligned_opposite joint_opposite aligned_zero loci
+all 76 14 14 16 0 57
+all_strict 66 10 10 12 0 52
+bonf 65 10 10 12 0 49
+bonf_strict 57 8 8 10 0 45
+gws 59 8 8 10 0 45
+gws_strict 52 7 7 9 0 41

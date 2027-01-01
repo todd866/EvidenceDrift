@@ -4232,6 +4232,17 @@
       "sha256": "0baf539d50ec7484ca2d855e675bf269cfd7081b943b3b86fa2b8c69ed303c52"
     },
     {
+      "path": "fields/face/SKULLHEEL.md",
+      "title": "Can an allele track higher skull density and a lower heel estimate?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41588-018-0302-x",
+        "pmc:pmc10319806"
+      ],
+      "sha256": "776354cd00d64d073813e1922a8c8bbe438bd8c74e9eaece3f12561ade1efe43"
+    },
+    {
       "path": "fields/face/SKULLSHARE.md",
       "title": "How much can limb bone tell us about the skull?",
       "review": "open",
