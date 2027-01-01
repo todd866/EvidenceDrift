@@ -2825,6 +2825,16 @@
       "sha256": "25c17cc7eb7260b8e11c3a8a83473ce3f62cf8c902c3c1a9b177542735def5b7"
     },
     {
+      "path": "fields/ecology/CROSSSTAGE.md",
+      "title": "Where did hundreds of rounds go before the breakthrough?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc7048420"
+      ],
+      "sha256": "0889fdceb0d155c193be5e478196f24678464492611fd104bdbbf34107552e5b"
+    },
+    {
       "path": "fields/ecology/CROSSWAIT.md",
       "title": "When does a network of camps speed up discovery?",
       "review": "open",

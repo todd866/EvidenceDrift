@@ -1,0 +1,46 @@
+didful 2 below3_min_max at3_min_max done 895 1000 0 105 0
+didful 5 below3_min_max at3_min_max done 558 566 434 442 0
+didful 10 below3_min_max at3_min_max done 232 232 768 768 0
+didful 20 below3_min_max at3_min_max done 63 63 933 933 4
+didful 40 below3_min_max at3_min_max done 8 8 971 971 21
+didful 100 below3_min_max at3_min_max done 0 0 914 914 86
+didful 500 below3_min_max at3_min_max done 0 0 400 400 600
+didful incompatible_inclusive ambiguous_rows last_ambiguous 680 5 6
+didful mean rounds below1 below2 below3 at3 total
+didful 1.0 1.852 7.417 502.098 509.515
+didful 1.193 1.466 7.61 501.905 509.515
+didkin 2 below3_min_max at3_min_max done 930 1000 0 70 0
+didkin 5 below3_min_max at3_min_max done 760 794 206 240 0
+didkin 10 below3_min_max at3_min_max done 250 250 743 743 7
+didkin 20 below3_min_max at3_min_max done 22 22 869 869 109
+didkin 40 below3_min_max at3_min_max done 0 0 501 501 499
+didkin 100 below3_min_max at3_min_max done 0 0 107 107 893
+didkin 500 below3_min_max at3_min_max done 0 0 5 5 995
+didkin incompatible_inclusive ambiguous_rows last_ambiguous 164 7 8
+didkin mean rounds below1 below2 below3 at3 total
+didkin 1.022 2.762 7.614 53.05 60.664
+didkin 1.223 2.36 7.815 52.849 60.664
+djaful 2 below3_min_max at3_min_max done 868 1000 0 132 0
+djaful 5 below3_min_max at3_min_max done 714 737 263 286 0
+djaful 10 below3_min_max at3_min_max done 396 398 602 604 0
+djaful 20 below3_min_max at3_min_max done 156 156 842 842 2
+djaful 40 below3_min_max at3_min_max done 31 31 958 958 11
+djaful 100 below3_min_max at3_min_max done 1 1 945 945 54
+djaful 500 below3_min_max at3_min_max done 0 0 544 544 456
+djaful incompatible_inclusive ambiguous_rows last_ambiguous 714 9 10
+djaful mean rounds below1 below2 below3 at3 total
+djaful 1.039 2.49 11.185 687.549 698.734
+djaful 1.366 1.836 11.512 687.222 698.734
+djakin 2 below3_min_max at3_min_max done 938 1000 0 62 0
+djakin 5 below3_min_max at3_min_max done 756 808 191 243 1
+djakin 10 below3_min_max at3_min_max done 290 291 682 683 27
+djakin 20 below3_min_max at3_min_max done 46 46 734 734 220
+djakin 40 below3_min_max at3_min_max done 1 1 424 424 575
+djakin 100 below3_min_max at3_min_max done 0 0 178 178 822
+djakin 500 below3_min_max at3_min_max done 0 0 42 42 958
+djakin incompatible_inclusive ambiguous_rows last_ambiguous 230 10 11
+djakin mean rounds below1 below2 below3 at3 total
+djakin 1.063 3.134 8.197 90.804 99.001
+djakin 1.385 2.49 8.519 90.482 99.001
+did full minus kin, below3 interval, at3 interval, total -0.398 -0.004 448.855 449.249 448.851
+dja full minus kin, below3 interval, at3 interval, total 2.666 3.315 596.418 597.067 599.733
