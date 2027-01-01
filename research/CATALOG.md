@@ -69,6 +69,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [One variable was enough to reverse the colon cancer result](fields/acute-response/COLONCLOCK.md)
 * [How much can every two-factor subgroup table miss?](fields/acute-response/COLONCUBE.md)
 * [A colon cancer result that reverses only when the model can recognise the history](fields/acute-response/COLONTIME.md)
+* [Can more patient detail recover a missing treatment comparison?](fields/acute-response/COLONWIDE.md)
 * [Does a better cognitive test score mean better performance at work?](fields/acute-response/CONNECTWLQ.md)
 * [Can the listed trials identify a single treatment ranking?](fields/acute-response/CONTRASTCUT.md)
 * [How many older participants would fix the sign of the depression result?](fields/acute-response/COUNT_BOUND.md)

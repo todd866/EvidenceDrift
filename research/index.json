@@ -754,6 +754,16 @@
       "sha256": "b2278d398c36c44ce3f42009dd66aeed6739fe2c5e3144bc4c17ba64822e4cec"
     },
     {
+      "path": "fields/acute-response/COLONWIDE.md",
+      "title": "Can more patient detail recover a missing treatment comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:7847642"
+      ],
+      "sha256": "c31e3f4789c56c44e7657ed27194039f53553a0c99147a394ca7873e69553401"
+    },
+    {
       "path": "fields/acute-response/CONNECTWLQ.md",
       "title": "Does a better cognitive test score mean better performance at work?",
       "review": "open",
