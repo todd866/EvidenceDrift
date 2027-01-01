@@ -293,6 +293,19 @@
       "sha256": "c178d3e1c8e2c6bd688a303ff0a22e6e2a9fcfb0c24b65aea2040c3be67c0d66"
     },
     {
+      "path": "fields/acute-response/BOULDERREVIEW.md",
+      "title": "Four long-term bouldering trials or two sets of patients?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.heliyon.2019.e02929",
+        "doi:10.1111/bjc.12347",
+        "doi:10.1186/s12888-020-02518-y",
+        "doi:10.1186/s12888-025-07292-3"
+      ],
+      "sha256": "7d88882277b9a0eb95856219b090b61117bcf51e05a8eb6da5b037ef344ef09c"
+    },
+    {
       "path": "fields/acute-response/BREX_COST.md",
       "title": "Whose costs fell?",
       "review": "open",
