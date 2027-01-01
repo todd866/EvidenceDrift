@@ -507,6 +507,20 @@
       "sha256": "a8d355fb77b399a539187a734db5f01e83a53543915a4af0acd7be68cee20163"
     },
     {
+      "path": "fields/acute-response/DURATION_RR.md",
+      "title": "What persists after psychotherapy for depression?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/wps.70065",
+        "doi:10.5281/zenodo.17762196",
+        "pmid:25331992",
+        "pmid:31017076",
+        "pmid:38723682"
+      ],
+      "sha256": "274d03fa2ec9009fb69d9bf71cde0259cd89ffc048704c410b46078d17fe2226"
+    },
+    {
       "path": "fields/acute-response/DUTCH_COURSE.md",
       "title": "Did the depression guideline compare the treatment sequence it describes?",
       "review": "open",
