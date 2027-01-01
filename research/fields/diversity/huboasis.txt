@@ -1,0 +1,48 @@
+DashtiKozy_BA selected/source intermediate 3/3
+Dzharkutan_BA selected/source BMAC 6/8 BMAC_o2 2/2
+Kashkarchi_BA selected/source Central_Steppe 2/2
+SappaliTepe_BA selected/source BMAC 7/11 BMAC_o2 0/1 BMAC2 2/2
+graph log extra SSE x1e6 9.52755
+degrees, training CV RMSE, upland wins on four, refits 5 0.004508 23 23
+degrees, training CV RMSE, upland wins on four, refits 10 0.0046271 13 13
+degrees, training CV RMSE, upland wins on four, refits 15 0.0048152 10 10
+all, without Kashkarchi, oasis sites, other two, n-weighted mean gap x1e6 2.38189 0.7915 -0.64393 5.40771 0.54252
+group predicted drop, residual, extra SSE x1e6, KB shift to tie whole comparison
+DashtiKozy_BA 0.00043190 0.00402390 3.66238 -0.01102984
+Dzharkutan_BA 0.00058421 0.00122025 1.76707 -0.00815422
+Kashkarchi_BA 0.00061377 0.00552024 7.15305 -0.00776148
+SappaliTepe_BA 0.00059870 -0.00285066 -3.05494 -0.00795688
+joint shifts to tie: all, Steppe and intermediate, oasis
+-0.00213758 -0.00455572 -0.00402717
+graph linear extra SSE x1e6 6.48048
+degrees, training CV RMSE, upland wins on four, refits 5 0.0041904 23 23
+degrees, training CV RMSE, upland wins on four, refits 10 0.0041485 13 13
+degrees, training CV RMSE, upland wins on four, refits 15 0.0041983 10 10
+all, without Kashkarchi, oasis sites, other two, n-weighted mean gap x1e6 1.62012 0.34206 -0.8534 4.09364 0.12062
+graph none extra SSE x1e6 -1.2683
+degrees, training CV RMSE, upland wins on four, refits 5 0.0048842 1 23
+degrees, training CV RMSE, upland wins on four, refits 10 0.005012 3 13
+degrees, training CV RMSE, upland wins on four, refits 15 0.0050383 2 10
+all, without Kashkarchi, oasis sites, other two, n-weighted mean gap x1e6 -0.31708 -1.79008 -3.87415 3.24 -2.4502
+direct log extra SSE x1e6 1.74511
+degrees, training CV RMSE, upland wins on four, refits 5 0.0044683 23 23
+degrees, training CV RMSE, upland wins on four, refits 10 0.0045779 13 13
+degrees, training CV RMSE, upland wins on four, refits 15 0.004773 10 10
+all, without Kashkarchi, oasis sites, other two, n-weighted mean gap x1e6 0.43628 -0.07557 -0.25438 1.12694 -0.00874
+group predicted drop, residual, extra SSE x1e6, KB shift to tie whole comparison
+DashtiKozy_BA 0.00003530 0.00397724 0.28204 -0.02471865
+Dzharkutan_BA 0.00013993 0.00137127 0.40333 -0.00623585
+Kashkarchi_BA 0.00018077 0.00536357 1.97184 -0.00482685
+SappaliTepe_BA 0.00016554 -0.00283775 -0.91209 -0.00527112
+joint shifts to tie: all, Steppe and intermediate, oasis
+-0.00167306 -0.00403829 -0.00285652
+direct linear extra SSE x1e6 1.1602
+degrees, training CV RMSE, upland wins on four, refits 5 0.0041675 23 23
+degrees, training CV RMSE, upland wins on four, refits 10 0.0041178 13 13
+degrees, training CV RMSE, upland wins on four, refits 15 0.0041687 10 10
+all, without Kashkarchi, oasis sites, other two, n-weighted mean gap x1e6 0.29005 -0.11953 -0.28529 0.86539 -0.07773
+direct none extra SSE x1e6 -1.16644
+degrees, training CV RMSE, upland wins on four, refits 5 0.0048482 0 23
+degrees, training CV RMSE, upland wins on four, refits 10 0.0049663 0 13
+degrees, training CV RMSE, upland wins on four, refits 15 0.0049944 0 10
+all, without Kashkarchi, oasis sites, other two, n-weighted mean gap x1e6 -0.29161 -0.70311 -1.13455 0.55133 -0.81413

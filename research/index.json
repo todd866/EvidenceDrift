@@ -4917,7 +4917,7 @@
       "sources": [
         "doi:10.1038/s41467-024-46161-7"
       ],
-      "sha256": "0765c6a9ebaeee41ba3bfcb4052ba892f893442b2a97c822a04543617111fd8a"
+      "sha256": "dc995ecd29c3a1917608f6993b8dedb9aceda15ce0a3bc511eab35b9919b6e4f"
     },
     {
       "path": "fields/diversity/HUBNETWORK.md",
@@ -4928,6 +4928,16 @@
         "doi:10.1038/s41467-024-46161-7"
       ],
       "sha256": "0db9f88c07dfe1f46ba5fbf794c448877650c115610bfe9aedf32fe808fbe0ee"
+    },
+    {
+      "path": "fields/diversity/HUBOASIS.md",
+      "title": "How much does one family influence the Gulf gateway comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-024-46161-7"
+      ],
+      "sha256": "c577d1b70c90133689526bc3aff1f73c003a75db3b637ad66dab8362a3038f4e"
     },
     {
       "path": "fields/diversity/HUBPOWER.md",
