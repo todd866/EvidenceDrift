@@ -4,6 +4,8 @@
 
 **Under the published amino acid model, all three human samples can accommodate 20% of protein from land herbivores alongside 12–16% from aquatic herbivores.** Each also admits a diet with no aquatic foods. Hunting evidence alone cannot distinguish those histories.
 
+**Follow-up.** [Adding bulk carbon and nitrogen](AASPLIT.md) exposes a mismatch for both types of diet under shared protein weights and local herbivore baselines.
+
 [Buran-Kaya III in Crimea](https://pmc.ncbi.nlm.nih.gov/articles/PMC5533724/) preserves a riverbank occupation about 38,000–33,000 years ago. Human collagen nitrogen values of 15.4–16.8‰ exceed even the 11.1‰ at [Tianyuan in northern China](TYFISH.md). Local food webs differ. At Buran-Kaya, a piece of worked mammoth ivory yielded 12.6‰, close to the wolf at 13.0‰. A land herbivore could supply unusually high nitrogen. A piece of ivory cannot measure how much meat people ate.
 
 ## Reconstructing the argument
