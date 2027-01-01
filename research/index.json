@@ -195,6 +195,18 @@
       "sha256": "9fcedd95a96b2434940af9ce9a213ce033320fdfb3fdb7338efa9a6609f5f345"
     },
     {
+      "path": "fields/acute-response/C1763.md",
+      "title": "One trial under two names in the antidepressant network",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmid:16415711",
+        "pmid:29477251"
+      ],
+      "sha256": "6337e89584e3f1160170fde88e6ed4b43c7c4ad98c492d04c4c2581143c8a9ce"
+    },
+    {
       "path": "fields/acute-response/CARE_PATHS.md",
       "title": "Can every visit favor therapy while persistent improvement favors control?",
       "review": "open",
