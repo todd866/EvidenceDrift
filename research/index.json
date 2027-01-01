@@ -4691,6 +4691,14 @@
       "sha256": "784d56172b4c44c4a3ec4077f69a9c5ee88dd6d2e1116e5c17d4e57d3cc4cf39"
     },
     {
+      "path": "fields/face/DIVERCOAST.md",
+      "title": "Who worked as a diver beyond Jeju?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "3bce8104fdc7127382b4c0b6118c30a777d98f08d3268d63d4d4ec5e29eb8b1e"
+    },
+    {
       "path": "fields/face/DIVERHIP.md",
       "title": "Did Jeju divers have lighter bones at the hip?",
       "review": "open",

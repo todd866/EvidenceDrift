@@ -445,6 +445,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [When does a fighter still have to prove himself?](fields/face/CONTESTS.md)
 * [Does an inherited feature of the visible brow point to where bone could protect the eye?](fields/face/CURVATURE.md)
 * [Who uses force when other people settle a dispute?](fields/face/DISPUTES.md)
+* [Who worked as a diver beyond Jeju?](fields/face/DIVERCOAST.md)
 * [Did Jeju divers have lighter bones at the hip?](fields/face/DIVERHIP.md)
 * [When did the reef open to other families?](fields/face/DIVERKIN.md)
 * [Can a nearby genetic marker trace the spread of a diving variant?](fields/face/DIVERPHASE.md)
