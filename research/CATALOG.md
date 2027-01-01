@@ -464,6 +464,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did Gulf islanders and mainland potters live within a generation of each other?](fields/diversity/DALMA.md)
 * [Which survey points support the 45,700-year-old shoreline at Dibab?](fields/diversity/DIBAB.md)
 * [Can satellite radar independently locate a former Omani shoreline?](fields/diversity/DIBABRADAR.md)
+* [How early do we see low diversity in Eurasia?](fields/diversity/EARLYDIV.md)
 * [How secure is the genetic link between Goyet and Tianyuan?](fields/diversity/GOYET.md)
 * [Which inference survives when population boundaries are fuzzy?](fields/diversity/GRADIENTS.md)
 * [Could the same place have stayed near the sea throughout the Eurasian expansion?](fields/diversity/GULFMARGIN.md)

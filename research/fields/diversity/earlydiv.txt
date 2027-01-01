@@ -1,0 +1,8 @@
+African panel 8 mean range 9.5979–10.2327 weighted 9.4341–9.9872
+Other panel 13 mean range 5.1394–7.5549 weighted 5.1882–7.4817
+Zlatý kůň mean 7.4296 below all A 22 within other 13
+min gap dropping same chromosome 2.0898
+Ranis13 mean 7.3228 below all A 22 within other 17
+min gap dropping same chromosome 2.1848
+Loschbour and LBK means [5.742  7.2525]
+LBK above Loschbour 22 min leave-one gap 1.4739
