@@ -4297,7 +4297,7 @@
         "doi:10.6084/m9.figshare.7128524.v1",
         "pmc:pmc6191705"
       ],
-      "sha256": "bf8e958a9c80d4b3a1bf5b6c10879757f4cce35c6dfe2550ccfa7074b500a592"
+      "sha256": "25f9be58b28810d623a73cf942beafa9d47852ffab1628589414dd02e6add75b"
     },
     {
       "path": "fields/ecology/CROSSSEARCH.md",
@@ -5383,6 +5383,14 @@
         "doi:10.5281/zenodo.17602055"
       ],
       "sha256": "2bd8eb91c895296d8fcb154cac9cd93476d3f9df40169737d8df770ae4ef9c10"
+    },
+    {
+      "path": "fields/ecology/TAISHARE.md",
+      "title": "What could a chimpanzee learn by watching who comes away empty-handed?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "2429d552accc01a28aa2805c43c39546a95266a4f25ff3364a1e0334370afffb"
     },
     {
       "path": "fields/ecology/TEACHERS.md",

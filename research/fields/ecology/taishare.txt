@@ -1,0 +1,42 @@
+n=303 band=±0.5 pp tables=26
+  shares: 241.00000 to 243.00000
+  hunter fraction before: 0.34323 to 0.39274
+  hunter fraction given share: 0.41909 to 0.47325
+  hunter fraction given miss: 0.04839 to 0.06667
+  share likelihood ratio H/B: 1.37470 to 1.40126
+  miss likelihood ratio B/H: 8.56383 to 11.78610
+  cost ratio lower: 1.11304 to 1.38614
+  cost ratio upper: 14.00000 to 19.66667
+  weighted loss saved at 2:1 per observation: 0.15842 to 0.17492
+n=331 band=±0.5 pp tables=28
+  shares: 264.00000 to 266.00000
+  hunter fraction before: 0.34743 to 0.39577
+  hunter fraction given share: 0.42424 to 0.47744
+  hunter fraction given miss: 0.04478 to 0.06154
+  share likelihood ratio H/B: 1.37186 to 1.39632
+  miss likelihood ratio B/H: 8.72535 to 11.97484
+  cost ratio lower: 1.09449 to 1.35714
+  cost ratio upper: 15.25000 to 21.33333
+  weighted loss saved at 2:1 per observation: 0.16012 to 0.17523
+n=303 band=±1.0 pp tables=174
+  shares: 240.00000 to 245.00000
+  hunter fraction before: 0.30693 to 0.43564
+  hunter fraction given share: 0.37917 to 0.51837
+  hunter fraction given miss: 0.03175 to 0.08621
+  share likelihood ratio H/B: 1.35333 to 1.41242
+  miss likelihood ratio B/H: 7.26601 to 14.80147
+  cost ratio lower: 0.92913 to 1.63736
+  cost ratio upper: 10.60000 to 30.50000
+  weighted loss saved at 2:1 per observation: 0.10891 to 0.17822
+n=331 band=±1.0 pp tables=254
+  shares: 262.00000 to 268.00000
+  hunter fraction before: 0.31420 to 0.43202
+  hunter fraction given share: 0.38550 to 0.51493
+  hunter fraction given miss: 0.04348 to 0.07937
+  share likelihood ratio H/B: 1.35452 to 1.41610
+  miss likelihood ratio B/H: 7.28155 to 14.12371
+  cost ratio lower: 0.94203 to 1.59406
+  cost ratio upper: 11.60000 to 22.00000
+  weighted loss saved at 2:1 per observation: 0.12387 to 0.18127
+Illustrative alignment of separate descriptive counts
+246/(246+3+54) = 0.81188
