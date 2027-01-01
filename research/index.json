@@ -4843,7 +4843,19 @@
         "pmc:pmc7252617",
         "pmc:pmc9555678"
       ],
-      "sha256": "c6afa66fb82371a1bd027fa913adf880631abc350fe69ffd63899781578e8a3b"
+      "sha256": "e851b7e8f1e201ba9c7f2a6d35395bb6c664390479f0e71c99fb55c033d51066"
+    },
+    {
+      "path": "fields/diversity/SDGONE.md",
+      "title": "What did the Shuidonggou blade makers select?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0234576.t005",
+        "doi:10.1371/journal.pone.0234576.t006",
+        "pmc:pmc1871827"
+      ],
+      "sha256": "1570540d4f0e6ec800712281c46786fa25c196a3fca100202ce9aef364eacf45"
     },
     {
       "path": "fields/diversity/SEACLOCK.md",

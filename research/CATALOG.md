@@ -430,6 +430,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the same boat make both crossings?](fields/diversity/SAHULJOIN.md)
 * [Where does the next boat leave from?](fields/diversity/SAHULTRANSFER.md)
 * [Which tools were in use when the Tianyuan person lived?](fields/diversity/SDG.md)
+* [What did the Shuidonggou blade makers select?](fields/diversity/SDGONE.md)
 * [Did family ties reach the shore a century before the pots?](fields/diversity/SEACLOCK.md)
 * [Did the people and the pots arrive together?](fields/diversity/SHELLMOUNDS.md)
 * [Who connects a millennium of Soqotri history?](fields/diversity/SOQOTRA.md)

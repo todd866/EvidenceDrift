@@ -1,0 +1,28 @@
+('Specimen ID', 'Excavation_year', 'Layer') 3696 3687 3687 Counter({(1963, 8): 3681, (1960, 8): 14, (1929, 8): 1})
+Convergent scraper 14 [11, 2, 0]
+Total 418 [276, 81, 60]
+retouch % blade, flake
+20.99 14.32
+14.04 16.04
+mm mean difference, 95% limits, two-sided Welch p
+length flake 1.7 -0.841057 4.24106 0.188797
+length blade 12.8 7.51781 18.0822 8.2915e-06
+length interaction 11.1 5.2603 16.9397 0.000276422
+width flake -1.6 -3.71281 0.512811 0.137031
+width blade 3 0.912367 5.08763 0.00546006
+width interaction 4.6 1.64632 7.55368 0.00241181
+thickness flake 0.7 -0.0229321 1.42293 0.0576639
+thickness blade 1.1 0.104024 2.09598 0.0308719
+thickness interaction 0.4 -0.824753 1.62475 0.519913
+asymmetric L2363 33000 3000 35000 30000
+asymmetric L2364 33000 2000 35000 30000
+Accepted north [43000, 43000, 42000, 46000] median 43000.0
+Accepted west [35000, 35000, 33000, 33000, 39000, 34800, 35700] median 35000.0
+all north [43000, 43000, 28700, 42000, 46000, 29300, 32800] median 42000.0
+all west [35000, 35000, 33000, 33000, 39000, 15800, 17700, 34800, 35700] median 34800.0
+UGAMS-9682 and Tianyuan equal-tail 95.4%, median in middle
+40973 41230 41554
+37815 39559 40637
+500 1.718
+1000 12.804
+2000 70.663

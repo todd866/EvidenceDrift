@@ -2,6 +2,8 @@
 
 > **Working analysis · open for review.** AI-assisted comparison of published dates. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Tianyuan%20and%20Shuidonggou). A directly dated workshop near the cave would carry much more weight than the regional comparisons here.
 
+[What did the blade makers at Locality 1 select?](SDGONE.md)
+
 **The closest match in time at Shuidonggou Locality 2 comes from the intervening layer where excavators reported ordinary flake production.** Two cores showing large-blade technology come from layers on either side. An earlier introduction followed by local persistence remains possible. So does intermittent contact between groups with different skills.
 
 [Shang and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC1871827/) dated a Tianyuan femur to 34,430 ± 510 radiocarbon years BP and reported no stone artefacts at the cave. [Vallini and colleagues](https://pmc-oa-opendata.s3.amazonaws.com/PMC9021735.1/evac045_supplementary_data.pdf#page=3) used two Shuidonggou localities [821 km away](HUBTOOLS.md) to suggest an Initial Upper Palaeolithic tool tradition. Their table gives both ages as younger than 41,000 years. We examine Locality 2 alone. [Locality 1](https://www.sciencedirect.com/science/article/abs/pii/S004724841300002X) has its own substantial blade evidence.
