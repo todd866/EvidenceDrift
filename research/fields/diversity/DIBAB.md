@@ -38,7 +38,9 @@ All four published centres lie within 20 years of the midpoints of the wider lab
 
 ## What changes in the coastal reconstruction?
 
-Both DCalc shells have the same reported height. If both mark sea level in place, the implied rise since the younger shell exceeds that since the older one by the difference in past sea levels. A history of uninterrupted uplift would require the opposite ordering or equality.
+Under the coordinate pairing in Table 1, both DCalc shells have the same reported height. If both mark sea level in place, the implied rise since the younger shell exceeds that since the older one by the difference in past sea levels. A history of uninterrupted uplift would require the opposite ordering or equality.
+
+Section 4.4 groups the two older shells instead. The interval calculation below applies only to the table pairing. [Compare both readings and the independent information in the radar map](DIBABRADAR.md).
 
 Across all pairs of ages in the two wider laboratory intervals, linear interpolation of [Spratt and Lisiecki’s global series](https://www.ncei.noaa.gov/pub/data/paleo/contributions_by_author/spratt2016/spratt2016.txt) gives an excess of **31.1–39.0 m** for the short series and **33.1–39.6 m** for the long series. Taking opposing sea-level uncertainty limits instead allows the excess to fall to −6.4 and −17.0 m respectively. These extrema carry no joint probability. Local sea level can also depart from the global curve. The authors discuss reworking and subtidal deposition, either of which complicates the use of shell ages as shoreline markers.
 

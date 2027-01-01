@@ -4461,7 +4461,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "bfcd362908e611a14e7195be2be0c95d4783712b42e6b541d0c14f5598c916a4"
+      "sha256": "b6efed432a06b7b50ad76e559eeeb6c2d0e9bb9ffde7e23ecadf4ea0991e4844"
     },
     {
       "path": "fields/diversity/ARCHAICLINK.md",
@@ -4603,7 +4603,17 @@
       "sources": [
         "doi:10.17632/8w93mxns6x.1"
       ],
-      "sha256": "6a6093f09f0f25deb10bc9f613e7cbe3bce3973fd9891b3249eba4f762592f84"
+      "sha256": "49b2fc2f00fa3820029b22b6f94ce00424e19e2992a9beb08b9de14ce32def04"
+    },
+    {
+      "path": "fields/diversity/DIBABRADAR.md",
+      "title": "Can satellite radar independently locate a former Omani shoreline?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/8w93mxns6x.1"
+      ],
+      "sha256": "088750d88f0da4a0fadb36b6a7de0f2d63f348d53d4662720728ceabcdb5e916"
     },
     {
       "path": "fields/diversity/GULFMARGIN.md",

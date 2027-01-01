@@ -43,7 +43,9 @@ Using the printed heights and sea levels, subtract the latter from the former to
 | DCalc-1 shell | 40.64 | 4.13 m | −79.80 m | 83.93 m |
 | DCALC1_OSL sediment | 45.72 | 4.94 m | −76.00 m | 80.94 m |
 
-The two DCalc shells have identical printed coordinates. **The younger shell implies 37.80 m more cumulative rise than the older one.** Even allowing different uplift rates through time, a history with no subsidence cannot satisfy both central values. At least one inferred displacement would have to move by 18.90 m or more. Interpolating the two central global series at the shell ages leaves gaps of 35.35 and 36.62 m. Combining opposite sea-level envelope extremes over the reported ages ± one standard deviation can reverse the order. That deliberately permissive check carries no joint confidence level.
+Under Table 1’s grouping, the two DCalc shells have identical printed coordinates. **The younger shell implies 37.80 m more cumulative rise than the older one.** Even allowing different uplift rates through time, a history with no subsidence cannot satisfy both central values. At least one inferred displacement would have to move by 18.90 m or more. Interpolating the two central global series at the shell ages leaves gaps of 35.35 and 36.62 m. Combining opposite sea-level envelope extremes over the reported ages ± one standard deviation can reverse the order. That deliberately permissive check carries no joint confidence level.
+
+Section 4.4 instead places the youngest shell apart from the two older ones. Their central gap would be 24.51 m using the printed heights. [The radar follow-up](DIBABRADAR.md) examines both groupings and the reference used for modern motion.
 
 The authors themselves discuss reworking, possible chemical alteration and transport of shells between terraces. The calculation illustrates why the choice of samples matters. It gives no reason to average the shell rates.
 
