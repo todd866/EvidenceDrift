@@ -3793,6 +3793,20 @@
       "sha256": "4fad670bb951800215f2fbf5c486decaee5850f1b1d9be25843d7da600619c9e"
     },
     {
+      "path": "fields/acute-response/STATPOOL.md",
+      "title": "Did adding a statin improve survival in advanced cancer?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10473877",
+        "pmc:pmc5929432",
+        "pmc:pmc6301687",
+        "pmc:pmc7436279",
+        "pmid:28753882"
+      ],
+      "sha256": "b18aea67759b68f4717f080d7e9012298459164193ec595a5dc3bed749ed4505"
+    },
+    {
       "path": "fields/acute-response/STAY_RESPONSE.md",
       "title": "How many responders stayed on treatment?",
       "review": "open",
