@@ -488,6 +488,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who can return a favour?](fields/ecology/SHAREDCREDIT.md)
 * [Which part of a coastal community would we find?](fields/ecology/SHELFAREA.md)
 * [A shell sample can miss a food and still make a harvest look more varied](fields/ecology/SHELLCARRY.md)
+* [How secure is the winter signal on the Cape coast?](fields/ecology/SHELLCLOCK.md)
 * [Did people choose larger shells at El Mnasra?](fields/ecology/SHELLSIZE.md)
 * [When everyone needs the same shore](fields/ecology/SHOALS.md)
 * [Did the water's edge make coordination especially valuable?](fields/ecology/SHOREBANDS.md)

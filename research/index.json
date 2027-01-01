@@ -5268,7 +5268,7 @@
       "sources": [
         "doi:10.1016/j.jhevol.2018.12.009"
       ],
-      "sha256": "2eaaa27496f888a04b101250fcd961144be0f931ea1a179fd536c4ca94e93047"
+      "sha256": "7a13965d2e0b7367afceb0a49e6a419b36734098946f61eea2f3fb8e497addd8"
     },
     {
       "path": "fields/ecology/SELECTION.md",
@@ -5309,6 +5309,17 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "04b02349747166284d188fe3d05a6d67e2743c06656dc2cf5760d29709eda0b1"
+    },
+    {
+      "path": "fields/ecology/SHELLCLOCK.md",
+      "title": "How secure is the winter signal on the Cape coast?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2018.12.009",
+        "doi:10.17632/b9mr2chsgs.1"
+      ],
+      "sha256": "ca67a52d38f787b275c5633fb133f64e8c1cb1ed27953a17f1873631048e7ec3"
     },
     {
       "path": "fields/ecology/SHELLSIZE.md",
@@ -5420,7 +5431,7 @@
         "doi:10.1016/j.jhevol.2018.12.009",
         "doi:10.17632/b9mr2chsgs.1"
       ],
-      "sha256": "f5682c782d7062e2fb3117e8dd86062fa8084deb12af9b21fe7beddf16facc85"
+      "sha256": "bca4616cf02e017506f067a12a73bc359b8f0128611ccbd88d0cc5af250c2bcb"
     },
     {
       "path": "fields/ecology/SHORESTOCK.md",

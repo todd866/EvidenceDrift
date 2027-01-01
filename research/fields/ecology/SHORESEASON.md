@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted enumeration from [Loftus and colleagues](https://doi.org/10.1016/j.jhevol.2018.12.009). [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Cape%20harvest%20trips). The key missing information is which specimens came from the same collection event.
 
+[A calibration check](SHELLCLOCK.md) shows how the modern autumn specimens classified as winter affect the interpretation of four-season coverage.
+
 A crew could bring back a large basket once. A household collecting a few snails each time it passed the rocks might leave an equally large deposit. **At Klasies River, eight of twelve sampled snails in one context were assigned to spring. Spring could account for as little as one fifth of the trips represented by those specimens.**
 
 That lower limit needs all eight spring specimens to come from one trip and the other four from separate trips. If no trip supplied more than three sampled snails, the minimum rises to three sevenths. The limit concerns the number surviving and sampled from a trip. It tells us nothing directly about basket size.
