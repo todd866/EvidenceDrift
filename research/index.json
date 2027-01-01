@@ -3997,6 +3997,14 @@
       "sha256": "6d368dee6c6c8405ec933dfd67c0147af107c60667cb7976feaeaf1153c19d79"
     },
     {
+      "path": "fields/face/BROWPAIRS.md",
+      "title": "Does the part of the brow that touches first carry more load?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "e371db2ac98b056d89f18c0bbbfd5c1ac6cb9cea697340b7c85de9ffebe2a1ca"
+    },
+    {
       "path": "fields/face/CALTRAUMA.md",
       "title": "Does resource scarcity predict the injuries a brow might prevent?",
       "review": "open",

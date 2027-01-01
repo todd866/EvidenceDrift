@@ -380,6 +380,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who gets to fight again in a maritime polity?](fields/face/BOUTS.md)
 * [Can the rest of the face predict the fossil brow?](fields/face/BRIDGE.md)
 * [Does a deeper brow contain more bone?](fields/face/BROWDEPTH.md)
+* [Does the part of the brow that touches first carry more load?](fields/face/BROWPAIRS.md)
 * [Does resource scarcity predict the injuries a brow might prevent?](fields/face/CALTRAUMA.md)
 * [Does a projecting brow come with a square chin?](fields/face/CANDELA.md)
 * [Did coastal conflict put more pressure on the brow?](fields/face/COASTTRAUMA.md)
