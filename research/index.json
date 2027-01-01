@@ -224,6 +224,18 @@
       "sha256": "274c04a5ce347caf16c7c9c0747c3656f08c8e5401d07482055627073c1dc54c"
     },
     {
+      "path": "fields/acute-response/BOULDERITEMS.md",
+      "title": "What disappeared when both depression scores improved?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/bjc.12347",
+        "doi:10.5281/zenodo.5645184",
+        "pmc:pmc1495268"
+      ],
+      "sha256": "b8adebb2da0108102604c5536c455350f8d7531b030aa221227d573602069cbc"
+    },
+    {
       "path": "fields/acute-response/BOULDERJOINT.md",
       "title": "When response rates stay steady, do the same people stay better?",
       "review": "open",
