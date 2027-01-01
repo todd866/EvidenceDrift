@@ -765,6 +765,14 @@
       "sha256": "660bde52e76731a4ad69f01fe1cd90d64e156289ae8d79a2d4298a1c7c132bc4"
     },
     {
+      "path": "fields/acute-response/FINITEB1.md",
+      "title": "Can the wrong severity label fit most people in a trial?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "85f5922e622e9ce6d0790b9640b56522ff571ff63077317b38d4ff09426e331b"
+    },
+    {
       "path": "fields/acute-response/FIXED.md",
       "title": "Can a six-point difference hide disagreement about a quarter of patients?",
       "review": "open",
