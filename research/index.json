@@ -1984,6 +1984,16 @@
       "sha256": "0d358f30714b6516198facd8ab5e41f11965e66a060da350c0c5accdb68c413a"
     },
     {
+      "path": "fields/acute-response/SCREENBRIDGE.md",
+      "title": "Who went unscreened in the trials behind US depression guidance?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s13643-022-02022-2"
+      ],
+      "sha256": "5de69748463193d3ff46d45e68db201d8260a0149f8b1e4a699eddf78c9b5eac"
+    },
+    {
       "path": "fields/acute-response/SDS_CLAIM.md",
       "title": "How often did a symptom result carry over to disability?",
       "review": "open",

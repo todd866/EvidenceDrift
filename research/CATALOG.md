@@ -176,6 +176,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [One exercise trial changes three NICE comparisons](fields/acute-response/SCALEB1.md)
 * [What would a more elaborate depression score buy?](fields/acute-response/SCORE_PRICE.md)
 * [Can these depression scores have the reported spread?](fields/acute-response/SCORE_RANGE.md)
+* [Who went unscreened in the trials behind US depression guidance?](fields/acute-response/SCREENBRIDGE.md)
 * [How often did a symptom result carry over to disability?](fields/acute-response/SDS_CLAIM.md)
 * [Which treatment did the registry actually compare?](fields/acute-response/SDS_PAIRS.md)
 * [Whose functioning is available to compare with symptoms?](fields/acute-response/SDS_REGISTRY.md)
