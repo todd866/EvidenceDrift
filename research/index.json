@@ -394,6 +394,17 @@
       "sha256": "167f3513d5d3423e3948af653335f59f3aca8edca49d629e18ccece06ff6a97e"
     },
     {
+      "path": "fields/acute-response/CLIMBPRECISION.md",
+      "title": "Can 143 people yield that much precision?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/pmrj.12891",
+        "doi:10.1016/j.heliyon.2019.e02929"
+      ],
+      "sha256": "76d17df7d2b66abc1905f5ad3f9c6fd8d6a6739cfbdc45b2eb163fb604b1bc98"
+    },
+    {
       "path": "fields/acute-response/COACHING.md",
       "title": "How much of the depression benefit of health coaching survives a check of the trial rows?",
       "review": "open",
