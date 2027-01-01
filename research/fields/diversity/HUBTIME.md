@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted study of age, geography and later movements. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Hub%20timing).
 
+[What did Gulf communities make locally during this interval?](BAHRA.md)
+
 **The clearest Gulf advantage comes from groups dating to 5,000–10,000 years ago.** Among the eleven older groups the Levant reference leads, weakly. Neither observation dates the origin of the gradient. Even the oldest group mean falls nearly ten millennia short of the proposed 70,000–45,000-year hub.
 
 [Vallini and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC10963722/) recognise that later expansions could carry a genetic component far from its source. We ask how the dates of the available samples affect our earlier [Hormuz and Levant comparison](HUBBASAL.md). We use their corrected allele sharing with Kostenki14 (KB). Under their model a higher positive correlation of KB with route distance fits a proposed source better.

@@ -3918,6 +3918,17 @@
       "sha256": "ccb20563bd0f23fc2d91d423a523a21e0faf732ce90ec91ac42fb69b40fd7a6f"
     },
     {
+      "path": "fields/diversity/BAHRA.md",
+      "title": "What did Gulf communities make for themselves?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1017/s0003598x0009325x",
+        "doi:10.15184/aqy.2025.13"
+      ],
+      "sha256": "b9669d815faca4ee2b8a458d35326c70749f69cbcc942f9b0b180f97e9075bf8"
+    },
+    {
       "path": "fields/diversity/BAJOLINKS.md",
       "title": "Which communities were connected by sea?",
       "review": "open",
@@ -4046,7 +4057,7 @@
       "sources": [
         "pmc:pmc10963722"
       ],
-      "sha256": "841b5d1d83fb43b7fabb349640d0b9cfb456897839b2bdf6151771fb3b436d44"
+      "sha256": "48b72254023459e081f6fcee0051db653e4db1ed1b20a7ed85d66b6d34a43eb6"
     },
     {
       "path": "fields/diversity/ISLANDDATES.md",
