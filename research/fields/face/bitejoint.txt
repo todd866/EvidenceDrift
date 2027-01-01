@@ -1,0 +1,26 @@
+human MALP joint mismatch N -0.99 1.0
+chimpanzee MALP cut mismatch 30 25
+chimpanzee MALP printed and force-implied cut 25 30.007
+paired rows, equal muscle/bite forces, compatible joints 26 66 39
+intermediate reactions checked, max residual N 9 0.0100
+max intermediate bite residual N 0.6667
+human zero cut %, bite retained %, bite per initial input %
+2016 modern 0.00..12.92 93.58..100.00 52.58..63.30
+2016 MALP 10.52 94.71 60.40
+2025 modern 0.00..12.95 93.56..100.00 52.58..63.30
+2025 MALP 9.52 95.21 60.72
+2025 fossil 15.90 92.13 66.08
+reported last bite per initial input modern max, fossil 0.6306 0.6462
+MALP force-implied zero cut 9.50
+Homo habilis force-implied zero cut 16.07
+fossil symmetric then adjusted bite/input 0.7172 0.7189
+chimpanzee zero cut %, bite retained %, bite per initial input %
+2016 modern 8.24..26.88 86.52..95.78 54.34..62.28
+2016 MALP 25.25 87.24 61.88
+2025 modern 8.23..26.88 86.52..95.78 54.34..62.28
+2025 MALP 21.04 87.25 61.89
+2025 fossil 42.73 78.57 64.77
+reported last bite per initial input modern max, fossil 0.6085 0.6384
+MALP force-implied zero cut 25.25
+Homo habilis force-implied zero cut 42.76
+fossil symmetric then adjusted bite/input 0.8244 0.8238

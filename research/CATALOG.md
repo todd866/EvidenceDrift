@@ -414,6 +414,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who fought whom between the beach and the springs?](fields/face/AZAPA.md)
 * [How much support does a projecting brow need to shield the eye?](fields/face/BACKING.md)
 * [Do the diving study’s four genetic markers predict spleen volume elsewhere?](fields/face/BAJAU.md)
+* [How much bite force survives a jaw joint constraint?](fields/face/BITEJOINT.md)
 * [Who gets to fight again in a maritime polity?](fields/face/BOUTS.md)
 * [Can the rest of the face predict the fossil brow?](fields/face/BRIDGE.md)
 * [How hard does a bite load the brow?](fields/face/BROWBITE.md)
