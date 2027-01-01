@@ -76,6 +76,17 @@
       "sha256": "c93c7aacef9c2383243d6d1d70e2ca51d2719be3aa81470130ff1a4b95aaa4da"
     },
     {
+      "path": "fields/acute-response/AGO_PAIR.md",
+      "title": "Did both reports of the same agomelatine trial count?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmid:29477251"
+      ],
+      "sha256": "4cf26d35f303a541d23ba1ca2229afb92decbc3b889f200f115d03e71a7d2ec3"
+    },
+    {
       "path": "fields/acute-response/ALERT_CUT.md",
       "title": "What would a suicide screening service gain from a better ranking?",
       "review": "open",
