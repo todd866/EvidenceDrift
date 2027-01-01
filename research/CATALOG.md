@@ -315,6 +315,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who could join a coastal community?](fields/ecology/JOMON.md)
 * [Did carnivores have access to a shell midden at Klasies River?](fields/ecology/KRMPREY.md)
 * [Whose childhood survives at Skateholm?](fields/ecology/LAGOON.md)
+* [What keeps a landing peaceful?](fields/ecology/LANDINGPACT.md)
 * [Did the chiefs bring more ships to Tonga?](fields/ecology/LAPAHA.md)
 * [Who did the work after the tide turned?](fields/ecology/LIDS.md)
 * [Where did people prepare silcrete as the shore retreated?](fields/ecology/LUSTRE.md)

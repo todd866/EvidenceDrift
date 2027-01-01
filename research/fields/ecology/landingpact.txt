@@ -1,0 +1,84 @@
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 0 1/2 6 True 6/5 6/5 2 False
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 0 1/2 2 True 18/5 18/5 2 True
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 0 1/2 -1 False 6/5 6/5 2 False
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 0 4/5 6 True 84/25 -24/25 2 False
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 0 4/5 2 True 108/25 72/25 2 True
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 0 4/5 -1 False -24/25 84/25 2 False
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 1 1/2 6 True 9/5 9/5 2 False
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 1 1/2 2 True 21/5 21/5 1 True
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 1 1/2 -1 False 9/5 9/5 1 True
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 1 4/5 6 True 108/25 -18/25 2 False
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 1 4/5 2 True 132/25 78/25 1 True
+credit, shore ownership, raid payoff, fallback attack, future gains, required, sustainable 1 4/5 -1 False 0 18/5 1 False
+grid counts for (weak, intermediate, strong) sustainability
+0 3 [((0, 0, 0), 762), ((0, 1, 0), 204), ((0, 1, 1), 34)]
+0 6 [((0, 0, 0), 556), ((0, 1, 0), 410), ((1, 1, 1), 34)]
+0 9 [((0, 0, 0), 459), ((0, 1, 0), 396), ((1, 1, 0), 111), ((1, 1, 1), 34)]
+1 3 [((0, 0, 0), 390), ((0, 1, 0), 424), ((0, 1, 1), 186)]
+1 6 [((0, 0, 0), 267), ((0, 1, 0), 547), ((0, 1, 1), 113), ((1, 1, 1), 73)]
+1 9 [((0, 0, 0), 204), ((0, 1, 0), 610), ((1, 1, 1), 186)]
+raid payoff, exchange %, portable, contest, pact, raid rate, shore, inland, equal, 1:20
+6 0 0 0.05 1 0 0.23148 0.71095 0.47121 0.68812
+6 0 0 0.35 1 0 0.64566 0.71095 0.67830 0.70784
+6 0 1 0.05 1 0 0.23148 0.71095 0.47121 0.68812
+6 0 1 0.35 1 0 0.64566 0.71095 0.67830 0.70784
+6 1 0 0.05 1 0 0.42208 0.50657 0.46432 0.50254
+6 1 0 0.35 1 0 0.67369 0.68435 0.67902 0.68384
+6 1 1 0.05 1 0 0.42208 0.50657 0.46432 0.50254
+6 1 1 0.35 1 0 0.67369 0.68435 0.67902 0.68384
+6 5 0 0.05 1 0 0.45507 0.47073 0.46290 0.46999
+6 5 0 0.35 1 0 0.67817 0.68013 0.67915 0.68004
+6 5 1 0.05 1 0 0.45507 0.47073 0.46290 0.46999
+6 5 1 0.35 1 0 0.67817 0.68013 0.67915 0.68004
+6 30 0 0.05 0 0.4 0.90427 0.90468 0.90447 0.90466
+6 30 0 0.35 0 0.4 0.95889 0.95892 0.95891 0.95892
+6 30 1 0.05 1 0 0.46203 0.46319 0.46261 0.46314
+6 30 1 0.35 1 0 0.67910 0.67925 0.67918 0.67924
+6 31 0 0.05 0 0.4 0.90430 0.90467 0.90448 0.90465
+6 31 0 0.35 0 0.4 0.95889 0.95892 0.95891 0.95892
+6 31 1 0.05 1 0 0.46208 0.46314 0.46261 0.46309
+6 31 1 0.35 1 0 0.67911 0.67924 0.67918 0.67924
+2 0 0 0.05 1 0 0.23148 0.71095 0.47121 0.68812
+2 0 0 0.35 1 0 0.64566 0.71095 0.67830 0.70784
+2 0 1 0.05 1 0 0.23148 0.71095 0.47121 0.68812
+2 0 1 0.35 1 0 0.64566 0.71095 0.67830 0.70784
+2 1 0 0.05 1 0 0.42208 0.50657 0.46432 0.50254
+2 1 0 0.35 1 0 0.67369 0.68435 0.67902 0.68384
+2 1 1 0.05 1 0 0.42208 0.50657 0.46432 0.50254
+2 1 1 0.35 1 0 0.67369 0.68435 0.67902 0.68384
+2 5 0 0.05 1 0 0.45507 0.47073 0.46290 0.46999
+2 5 0 0.35 1 0 0.67817 0.68013 0.67915 0.68004
+2 5 1 0.05 1 0 0.45507 0.47073 0.46290 0.46999
+2 5 1 0.35 1 0 0.67817 0.68013 0.67915 0.68004
+2 30 0 0.05 1 0 0.46203 0.46319 0.46261 0.46314
+2 30 0 0.35 1 0 0.67910 0.67925 0.67918 0.67924
+2 30 1 0.05 1 0 0.46203 0.46319 0.46261 0.46314
+2 30 1 0.35 1 0 0.67910 0.67925 0.67918 0.67924
+2 31 0 0.05 0 0.4 0.90430 0.90467 0.90448 0.90465
+2 31 0 0.35 0 0.4 0.95889 0.95892 0.95891 0.95892
+2 31 1 0.05 1 0 0.46208 0.46314 0.46261 0.46309
+2 31 1 0.35 1 0 0.67911 0.67924 0.67918 0.67924
+-1 0 0 0.05 1 0 0.23148 0.71095 0.47121 0.68812
+-1 0 0 0.35 1 0 0.64566 0.71095 0.67830 0.70784
+-1 0 1 0.05 1 0 0.23148 0.71095 0.47121 0.68812
+-1 0 1 0.35 1 0 0.64566 0.71095 0.67830 0.70784
+-1 1 0 0.05 1 0 0.42208 0.50657 0.46432 0.50254
+-1 1 0 0.35 1 0 0.67369 0.68435 0.67902 0.68384
+-1 1 1 0.05 1 0 0.42208 0.50657 0.46432 0.50254
+-1 1 1 0.35 1 0 0.67369 0.68435 0.67902 0.68384
+-1 5 0 0.05 1 0 0.45507 0.47073 0.46290 0.46999
+-1 5 0 0.35 1 0 0.67817 0.68013 0.67915 0.68004
+-1 5 1 0.05 1 0 0.45507 0.47073 0.46290 0.46999
+-1 5 1 0.35 1 0 0.67817 0.68013 0.67915 0.68004
+-1 30 0 0.05 0 0 0.46203 0.46319 0.46261 0.46314
+-1 30 0 0.35 0 0 0.67910 0.67925 0.67918 0.67924
+-1 30 1 0.05 1 0 0.46203 0.46319 0.46261 0.46314
+-1 30 1 0.35 1 0 0.67910 0.67925 0.67918 0.67924
+-1 31 0 0.05 0 0 0.46208 0.46314 0.46261 0.46309
+-1 31 0 0.35 0 0 0.67911 0.67924 0.67918 0.67924
+-1 31 1 0.05 1 0 0.46208 0.46314 0.46261 0.46309
+-1 31 1 0.35 1 0 0.67911 0.67924 0.67918 0.67924
+wet, contest, histories, equal below half, recovered above half despite equal below 0 0.05 240 0 0
+wet, contest, histories, equal below half, recovered above half despite equal below 0 0.35 240 0 0
+wet, contest, histories, equal below half, recovered above half despite equal below 0.001 0.05 240 197 6
+wet, contest, histories, equal below half, recovered above half despite equal below 0.001 0.35 240 0 0
