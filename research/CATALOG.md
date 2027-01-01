@@ -481,6 +481,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What could a meeting place transmit across different political economies?](fields/diversity/GULFPHASE.md)
 * [Would inland demand draw a maritime network toward Mesopotamia?](fields/diversity/GULFRELAY.md)
 * [When could ocean water reach the central Gulf?](fields/diversity/GULFSILL.md)
+* [Can more exchange mean fewer gatherings?](fields/diversity/GULFSTORE.md)
 * [How much exchange could a sparse coastal record conceal?](fields/diversity/GULFTRACE.md)
 * [How much of a family survives in one patch of a cemetery?](fields/diversity/GURGY.md)
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)

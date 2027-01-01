@@ -5464,7 +5464,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "9df63b04b0c9a17cb4771379404ba6efcb97cb3f7a24eac3cd0764ab33a811d0"
+      "sha256": "9f14c72795bb590242fa6fca733a17631e984e51d5d18ebacc0f7650ff9ba1da"
     },
     {
       "path": "fields/diversity/GULFMARGIN.md",
@@ -5515,6 +5515,17 @@
         "doi:10.1594/pangaea.548411"
       ],
       "sha256": "19dcc2a247ce0d645ae9a470af7ca16859392e9e58f7ef8ce603adc6171897fe"
+    },
+    {
+      "path": "fields/diversity/GULFSTORE.md",
+      "title": "Can more exchange mean fewer gatherings?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1126/sciadv.aav9822",
+        "pmc:pmc6785254"
+      ],
+      "sha256": "e0c049ce5806c166ba14d36041cd532672f5587d4d4ca0bcf1fbf2469b76d090"
     },
     {
       "path": "fields/diversity/GULFTRACE.md",

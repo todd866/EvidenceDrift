@@ -1,0 +1,12 @@
+Table S2 n, range kcal, implied factor 45 2.82 135.36 9.4
+autumn w2 mean kcal 123.14
+spring w6 mean kcal 23.03
+counts and kcal range weeks 5+
+1 10 3.76 109.04
+2 4 2.82 53.58
+separate scenario slope intercept residual SD 1 -0.308 8.96438 3.28903
+separate scenario slope intercept residual SD 2 -0.87689 7.44936 1.98152
+separate scenario slope intercept residual SD 3 -1.20066 7.40122 1.39883
+all 45 intercept autumn spring indoor [ 8.0946 -0.1707 -1.0258 -1.4318] OLS SE [0.7515 0.1584 0.254  0.3639]
+skin retained 41 intercept autumn spring indoor [ 8.0534 -0.1642 -1.0163 -1.5295] OLS SE [0.8085 0.1681 0.2688 0.4316]
+through week 4 31 intercept autumn spring indoor [ 7.6629  0.2226 -0.861  -1.2879] OLS SE [0.8215 0.4015 0.4015 0.364 ]
