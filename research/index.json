@@ -2502,6 +2502,18 @@
       "sha256": "8579ab925e7a7cf99ced13c9f65bc8b0fa82807f5dfc34c09085670cd472b88d"
     },
     {
+      "path": "fields/acute-response/PSIPAIR.md",
+      "title": "Did the same people respond on four depression scales?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1056/nejmoa2032994",
+        "doi:10.1177/02698811231167848",
+        "pmc:pmc10278160"
+      ],
+      "sha256": "7aeed817a3012eefea22b4488ab23ffb0a22717fb7e183cfe751861288ac20f1"
+    },
+    {
       "path": "fields/acute-response/PSISAFETY.md",
       "title": "How did 24 people supply 96 places in a psilocybin safety analysis?",
       "review": "open",

@@ -218,6 +218,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What survives when people leave a fluoxetine trial?](fields/acute-response/PROTOCOL62.md)
 * [Could missing assessments erase the psilocybin response difference?](fields/acute-response/PSIBOUNDS.md)
 * [Can a depression scale explain a difference between four trials?](fields/acute-response/PSIDESIGN.md)
+* [Did the same people respond on four depression scales?](fields/acute-response/PSIPAIR.md)
 * [How did 24 people supply 96 places in a psilocybin safety analysis?](fields/acute-response/PSISAFETY.md)
 * [Does the apparent benefit depend on which studies reach print?](fields/acute-response/PUBLICATION.md)
 * [What did paying practices to look for depression change?](fields/acute-response/QOFLEEDS.md)
