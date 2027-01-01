@@ -3807,6 +3807,21 @@
       "sha256": "b18aea67759b68f4717f080d7e9012298459164193ec595a5dc3bed749ed4505"
     },
     {
+      "path": "fields/acute-response/STATTRIALS.md",
+      "title": "Whose survival did the statin trials measure?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1371/journal.pone.0209486.g002",
+        "pmc:pmc10473877",
+        "pmc:pmc3168480",
+        "pmc:pmc5654166",
+        "pmc:pmc6301687",
+        "pmid:28240967"
+      ],
+      "sha256": "3e871e03fffc9f21597c4c66fddba31bfa0ef3f095c7220ece189adab10d8dcd"
+    },
+    {
       "path": "fields/acute-response/STAY_RESPONSE.md",
       "title": "How many responders stayed on treatment?",
       "review": "open",

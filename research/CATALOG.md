@@ -326,6 +326,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How did one ambiguous control become evidence for two cell types?](fields/acute-response/STATCONTROL.md)
 * [How did a rat-cell gel become evidence for simvastatin in human cancer cells?](fields/acute-response/STATGEL.md)
 * [Did adding a statin improve survival in advanced cancer?](fields/acute-response/STATPOOL.md)
+* [Whose survival did the statin trials measure?](fields/acute-response/STATTRIALS.md)
 * [How many responders stayed on treatment?](fields/acute-response/STAY_RESPONSE.md)
 * [What disappeared when two trials became one row?](fields/acute-response/STRATA.md)
 * [Does the subgroup test support choosing CBT over mindfulness?](fields/acute-response/STRATIFIED.md)
