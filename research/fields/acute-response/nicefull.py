@@ -54,7 +54,7 @@ def subsets(use):
 print('max Q/df', [max(q(subsets(u)[j]) for u in sets) for j in range(6)])
 
 from math import exp
-from urllib.request import urlopen
+from subprocess import check_output
 from hashlib import sha256
 from sys import argv
 from pathlib import Path
@@ -69,7 +69,7 @@ assert len(links)==17 and len(diff)==7 and len(sets)==128
 assert all(min(y)>.05 for x,y in runs)
 assert rows[413][9]==rows[414][9]=='Much or very much improved on CGI'
 def source(idx,url,digest):
-    buf=Path(argv[idx]).read_bytes() if len(argv)>idx else urlopen(url,timeout=60).read()
+    buf=Path(argv[idx]).read_bytes() if len(argv)>idx else check_output(["curl","-fsSL","--max-time","60",url])
     assert sha256(buf).hexdigest()==digest
     return [' '.join(p.get_text().split()) for p in pymupdf.open(stream=buf,filetype='pdf')]
 app=source(3,'https://rcastoragev2.blob.core.windows.net/8ad9d9b084fd047cabeced50bc3d49f9/mmc1.pdf','82558eda4410aabb1547556278e321a80866955497a22a1a887b3ec3a12b127b')
