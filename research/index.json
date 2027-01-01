@@ -709,6 +709,16 @@
       "sha256": "93366caaa14376c3fe2d38edce06c64e3aecddcd058a311e07b0c932ce34be76"
     },
     {
+      "path": "fields/acute-response/EPDS11.md",
+      "title": "Does an Edinburgh score of 11 count?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:8598756"
+      ],
+      "sha256": "9e924b7ad73cec9e0c1982563f3bd91cb19989d5ba67c01beeb0543fe4f1ee75"
+    },
+    {
       "path": "fields/acute-response/EP_SCALE.md",
       "title": "Did the questionnaire and interview show different treatment effects?",
       "review": "open",
