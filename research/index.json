@@ -822,6 +822,20 @@
       "sha256": "99abaa6b554c5f4959041f936d12801a5b09a32807a927edf4c5818ef67b14c8"
     },
     {
+      "path": "fields/acute-response/ESCORIGIN.md",
+      "title": "The remission rule changed. Did the patients counted as remitted change?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s12888-023-05382-8",
+        "nct:nct00406640",
+        "pmc:pmc10675869",
+        "pmc:pmc4164382",
+        "pmid:20539246"
+      ],
+      "sha256": "d270cbafd0131e7af0bd51e356c6d37417543b4e7d055c16a1b543d51335f3a5"
+    },
+    {
       "path": "fields/acute-response/ESCSEVEN.md",
       "title": "Who scored exactly seven?",
       "review": "open",
