@@ -226,6 +226,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does the evidence support improved functioning in serious mental illness?](fields/acute-response/SMIT.md)
 * [Did the review's own subgroup analysis support functional recovery?](fields/acute-response/SMIT_APPENDIX.md)
 * [Did the trials measure a return to ordinary activities?](fields/acute-response/SMIT_DOMAINS.md)
+* [How did three depression scale points become a large effect?](fields/acute-response/SOFTRACE.md)
 * [How much of a treatment success is a mood response?](fields/acute-response/SOLUTIONJOINT.md)
 * [How hard is it to reverse the SOLUTION comparison?](fields/acute-response/SOLUTIONLINK.md)
 * [Did illness burden improve in every STAR*D nonremitter group?](fields/acute-response/STARBURDEN.md)

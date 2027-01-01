@@ -2600,6 +2600,16 @@
       "sha256": "9dd24c9666da66bfab384d8b8f96c0257ba935064d0356528a4ca756af114170"
     },
     {
+      "path": "fields/acute-response/SOFTRACE.md",
+      "title": "How did three depression scale points become a large effect?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10594594"
+      ],
+      "sha256": "4814ecc212c63bb2076e95f51376261945fe8a33dbe8da14951999725af624d4"
+    },
+    {
       "path": "fields/acute-response/SOLUTIONJOINT.md",
       "title": "How much of a treatment success is a mood response?",
       "review": "open",
