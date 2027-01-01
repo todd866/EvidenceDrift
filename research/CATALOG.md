@@ -494,6 +494,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [The people who could come back](fields/ecology/RETURN.md)
 * [When the same partners meet across several activities](fields/ecology/ROLECYCLES.md)
 * [What did the hearth add to a coastal camp?](fields/ecology/ROOTS.md)
+* [When does it pay to watch a rival's hands?](fields/ecology/ROPEWATCH.md)
 * [When does comparing routes help?](fields/ecology/ROUTEPRACTICE.md)
 * [How far did inland connections reach?](fields/ecology/ROUTES.md)
 * [Who could stop the fishing?](fields/ecology/RUNS.md)
