@@ -5161,12 +5161,28 @@
       "sha256": "b2ebae9c4c481bb0cc806392d9e05106d5db53af2d0e686cc4d708998e356b41"
     },
     {
+      "path": "fields/diversity/CLINES.md",
+      "title": "Can ancestry be easy to detect without sharp population boundaries?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/ng1946",
+        "doi:10.1086/504302",
+        "doi:10.1371/journal.pgen.0010070",
+        "doi:10.1534/genetics.106.067355",
+        "pmc:pmc11291859",
+        "pmc:pmc3769933",
+        "pmc:pmc4289685"
+      ],
+      "sha256": "7f71e9a033d4aa7c46cbc71d9863241f418a497d09242efe5d236d0a9495947e"
+    },
+    {
       "path": "fields/diversity/COBRAAFIT.md",
       "title": "How much of the 80/20 ancestry result survives a change of model?",
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "19f16886e5a476a2ed74fdd156fb0d6f9cd87070afdf7aa06be19d1571f18dcf"
+      "sha256": "be1ca925292d8d1533d53febc8a18ff8677bc615f80e040c622a1361fce9b059"
     },
     {
       "path": "fields/diversity/CONTACTLAND.md",
