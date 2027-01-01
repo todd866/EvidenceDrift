@@ -934,6 +934,17 @@
       "sha256": "20da55919c5d7ea26f59f9e449af72de21a29a75a1b4c7de7df3c1ea5d941c95"
     },
     {
+      "path": "fields/acute-response/ECTUNITS.md",
+      "title": "What does 43% mean in the pregnancy ECT evidence?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12550661",
+        "pmc:pmc4305619"
+      ],
+      "sha256": "847a3d167e8ae2a6b3bd92ff18a005c1d680d9335e71f2e74e3e90488580105a"
+    },
+    {
       "path": "fields/acute-response/ECT_POOL.md",
       "title": "Does the ECT discontinuation result survive competing counts?",
       "review": "open",
