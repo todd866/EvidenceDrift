@@ -21,6 +21,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What would a suicide screening service gain from a better ranking?](fields/acute-response/ALERT_CUT.md)
 * [Does a psychiatric alert change care?](fields/acute-response/ALERT_PATH.md)
 * [How much precision can 17 low Apgar scores support?](fields/acute-response/APGARINFO.md)
+* [What survives when two screening decisions become two votes?](fields/acute-response/ARBITRATE.md)
 * [How unusual was the two-response reversal?](fields/acute-response/ARM_GAP.md)
 * [What reached the WHO Essential Medicines application?](fields/acute-response/ARM_LINKS.md)
 * [Which trial supplied the effect?](fields/acute-response/ARM_TRACE.md)
