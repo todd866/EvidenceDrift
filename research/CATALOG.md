@@ -214,6 +214,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 ## fields/diversity
 
+* [How old is an adaptation shared along a coast?](fields/diversity/ARCTICAGES.md)
 * [Which communities were connected by sea?](fields/diversity/BAJOLINKS.md)
 * [Did fishing change when pots appeared in Babitonga Bay?](fields/diversity/BAYDIET.md)
 * [What part of the face does the ancient marker predict?](fields/diversity/CREST.md)
