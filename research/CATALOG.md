@@ -250,6 +250,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many breast tumours actually received conflicting risk calls in OPTIMA prelim?](fields/acute-response/OPTIMACOUNT.md)
 * [How often did the three breast cancer tests of interest to Ireland disagree?](fields/acute-response/OPTIMATHREE.md)
 * [What survives when every pair of breast cancer tests agrees just as often?](fields/acute-response/OPTIMAVOTE.md)
+* [Can a registry give a cancer trial nearly four times its statistical weight?](fields/acute-response/OSPRECISION.md)
 * [What does the average of ten different mindfulness programmes tell us?](fields/acute-response/OTHER_MBI.md)
 * [Can a correct AUC tell us which eight patients the model flagged?](fields/acute-response/OVBINDING.md)
 * [What did 242 ovarian tumours become in later papers?](fields/acute-response/OVCITATIONS.md)

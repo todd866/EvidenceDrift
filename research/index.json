@@ -2952,6 +2952,19 @@
       "sha256": "b7ff0aab2630eb5ce3fb80c7f6bbb475a98a7cc51237dda4f7a63bb3c45df678"
     },
     {
+      "path": "fields/acute-response/OSPRECISION.md",
+      "title": "Can a registry give a cancer trial nearly four times its statistical weight?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct02178956",
+        "nct:nct02654587",
+        "nct:nct02743494",
+        "pmc:pmc9433958"
+      ],
+      "sha256": "d234d061651fede2cc2e95b411b56298f44142c5048d8ef57829f40146060790"
+    },
+    {
       "path": "fields/acute-response/OTHER_MBI.md",
       "title": "What does the average of ten different mindfulness programmes tell us?",
       "review": "open",
