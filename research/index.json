@@ -1192,6 +1192,18 @@
       "sha256": "b32a6d44793a692f320dd4867d67262b7ae7b01b62eab745a0e469fcbb308c1b"
     },
     {
+      "path": "fields/acute-response/ELFTISSUE.md",
+      "title": "How much platinum response can we predict without looking at the slide?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.7937/6rda-p940",
+        "pmc:pmc10414761",
+        "pmc:pmc13564370"
+      ],
+      "sha256": "df3d88082c5d50e0f264ce62a90ec757acd409b7a26532c0d709ca7e1f90bb47"
+    },
+    {
       "path": "fields/acute-response/EMPLOYED.md",
       "title": "A trial about functioning had more power to detect symptom change",
       "review": "open",
