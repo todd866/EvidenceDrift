@@ -37,6 +37,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Four long-term bouldering trials or two sets of patients?](fields/acute-response/BOULDERREVIEW.md)
 * [Whose costs fell?](fields/acute-response/BREX_COST.md)
 * [Did patients function better at work?](fields/acute-response/BREX_DOMAINS.md)
+* [What connects ECT to sham in the depression response network?](fields/acute-response/BRIDGEAUDIT.md)
 * [One trial under two names in the antidepressant network](fields/acute-response/C1763.md)
 * [What does the long-term odds ratio measure?](fields/acute-response/CAPCLOCK.md)
 * [Does the binge-drinking result survive missing follow-up?](fields/acute-response/CAPDRINK.md)
