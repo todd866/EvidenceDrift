@@ -2,6 +2,8 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Facute-response%2FCLIMBPRECISION.md). Please use public evidence only.
 
+**Follow-up.** [The full row replay](CLIMBROWS.md) reproduces the estimates and identifies opposite scoring directions. Figure 3 reports p = .30.
+
 [Gassner et al.](https://doi.org/10.1002/pmrj.12891) report random-effects meta-analyses of standardized change scores using RevMan 5.4. Two of the three intervals in the Results text are too narrow for one conventional independent two-arm standardized mean difference per study at the reported sample sizes. The mental health paragraph also pairs a confidence interval crossing zero with p = .03 while calling the result nonsignificant.
 
 ## Did the same pilot patients enter twice?

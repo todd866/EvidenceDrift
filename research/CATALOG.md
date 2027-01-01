@@ -41,6 +41,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Where did the sertraline effect of −2.76 come from?](fields/acute-response/CGI_SCALE.md)
 * [What did the control group actually receive?](fields/acute-response/CHOICE_AUDIT.md)
 * [Can 143 people yield that much precision?](fields/acute-response/CLIMBPRECISION.md)
+* [When improvement counts against treatment](fields/acute-response/CLIMBROWS.md)
 * [How much of the depression benefit of health coaching survives a check of the trial rows?](fields/acute-response/COACHING.md)
 * [How much of the twelve-month depression result was measured at nine months?](fields/acute-response/COACHING_TIME.md)
 * [What did adding depression treatment to cardiac screening buy?](fields/acute-response/CODIACS.md)
