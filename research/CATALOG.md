@@ -367,6 +367,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can different patients explain the S1826 safety counts?](fields/acute-response/SWBRIDGE.md)
 * [What looks most closely related to coercion?](fields/acute-response/SWISS_PROJECTION.md)
 * [What did “better tolerated” mean in a switching pathway?](fields/acute-response/SWITCH_GUIDE.md)
+* [Could the same cancer trial table conceal opposite patterns of accumulated side effects?](fields/acute-response/SWSHAPE.md)
 * [What did a better symptom score conceal in TBCRC049?](fields/acute-response/SYMPTOMDIMS.md)
 * [How much improvement survives removing the order of visits?](fields/acute-response/SYMPTOMWEIGHTS.md)
 * [Do cancer markers work better in plasma than in tissue?](fields/acute-response/TANCHECK.md)
