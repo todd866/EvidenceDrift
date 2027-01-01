@@ -313,6 +313,16 @@
       "sha256": "e8797ef7db232d1cbf420069198086aa5a1206ad5753033f63b5d2292ec42e10"
     },
     {
+      "path": "fields/acute-response/BERLINSPLIT.md",
+      "title": "Does the Berlin result survive a different age mix?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/wrhr5862cb.4"
+      ],
+      "sha256": "b583b47530b63bd2e5e05e92da2f457982c5f88a894938329b93ae262c4553d2"
+    },
+    {
       "path": "fields/acute-response/BERLINTRIPLES.md",
       "title": "Which extra count prevents the Berlin comparison from reversing?",
       "review": "open",
