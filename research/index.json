@@ -4434,6 +4434,17 @@
       "sha256": "1dcf604847c003b2b6dbc4d88e8912ec8f1fd21f61e8e5b87f8952125e2acb7a"
     },
     {
+      "path": "fields/face/ORBITVAULT.md",
+      "title": "How specifically do genetic results point to the brow?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10319806",
+        "pmc:pmc12776260"
+      ],
+      "sha256": "147a3a74003d3298b61a544093520c832567a6226601c8c3d9fe5109efcb2cb8"
+    },
+    {
       "path": "fields/face/PAIRED.md",
       "title": "Was the area around the eye especially exposed in assaults?",
       "review": "open",

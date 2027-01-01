@@ -1,0 +1,37 @@
+tested, nominal, BH 2519 973 652
+tested, nominal, BH 2425 728 425
+tested, nominal, BH 2527 408 122
+direct only, column, usable False 4 2374
+tested markers, loci, eye, vault, both, both loci, all labels 2374 1102 686 834 471 228 42
+passed markers, loci, eye, vault, both, both loci, all labels 135 85 111 117 105 64 26
+passed by primary label [('Anterior cranial vault', 6), ('Cranial vault', 6), ('Face', 4), ('Lower face and midface', 1), ('Midface', 2), ('Nose', 6), ('Orbital region', 5), ('Posterior cranial vault', 1), ('Superomedial orbital region', 3), ('Upper face', 2), ('Whole craniofacial region', 99)]
+primary eye and vault tested 59 54
+expected both matching label count 92.78
+direct only, column, usable False 5 2374
+tested markers, loci, eye, vault, both, both loci, all labels 2374 1102 686 834 471 228 42
+passed markers, loci, eye, vault, both, both loci, all labels 45 29 43 44 42 26 20
+passed by primary label [('Anterior cranial vault', 2), ('Cranial vault', 2), ('Nose', 3), ('Superomedial orbital region', 1), ('Upper face', 1), ('Whole craniofacial region', 36)]
+primary eye and vault tested 59 54
+expected both matching label count 37.503
+primary rs10923781 Anterior cranial vault 10 1.13853e-06 0.0408129 1.70289e-06
+primary rs9557284 Anterior cranial vault 7 0.00782446 0.00120364 0.000804862
+primary rs2247822 Superomedial orbital region 12 0.0015544 0.0169715 0.0018661
+direct only, column, usable True 5 1697
+tested markers, loci, eye, vault, both, both loci, all labels 1697 871 501 599 344 190 33
+passed markers, loci, eye, vault, both, both loci, all labels 39 26 38 38 37 24 16
+passed by primary label [('Anterior cranial vault', 1), ('Cranial vault', 2), ('Nose', 2), ('Superomedial orbital region', 1), ('Upper face', 1), ('Whole craniofacial region', 32)]
+primary eye and vault tested 38 34
+expected both matching label count 32.004
+pair rs11757185 rs11759873 4571 True True
+panels, min median max, >=.9 26 0.21124 0.62298 1.0 4
+pair rs11760378 rs4383904 4732 False False
+panels, min median max, >=.9 24 0.00352 0.03869 0.15818 0
+pair rs776700095 rs56335989 1225 False True
+not found 7 120789334 rs776700095
+unresolved by exact ID and coordinate
+pair rs10086196 rs10108399 49583 True True
+panels, min median max, >=.9 26 0.39971 0.91411 1.0 14
+pair rs3781586 rs11228240 18897 True False
+panels, min median max, >=.9 25 0.00206 0.48153 0.71249 0
+pair rs12602679 rs72856781 3957 True True
+panels, min median max, >=.9 26 0.54348 1.0 1.0 20
