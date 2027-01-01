@@ -2965,6 +2965,16 @@
       "sha256": "c2279480ce8cc2321be3bda5c10d9f2d8f8f3baeaaedb72ed50b13891e677dc2"
     },
     {
+      "path": "fields/acute-response/RASOLUTE.md",
+      "title": "Did people live longer, feel better, or both?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1056/nejmoa2605555"
+      ],
+      "sha256": "5d14c5447cacd5e90d9995729ebdd2df73f12c811135a4bfce8826c87a46377a"
+    },
+    {
       "path": "fields/acute-response/RATERS.md",
       "title": "Would the same depression trial look positive on a different scale?",
       "review": "open",

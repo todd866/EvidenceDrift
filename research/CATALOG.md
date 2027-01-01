@@ -254,6 +254,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who was the school programme tested on?](fields/acute-response/RAPCHAIN.md)
 * [What lasted a year after the school depression programme?](fields/acute-response/RAPDURABLE.md)
 * [What lasted after the school programme?](fields/acute-response/RAPFOLLOW.md)
+* [Did people live longer, feel better, or both?](fields/acute-response/RASOLUTE.md)
 * [Would the same depression trial look positive on a different scale?](fields/acute-response/RATERS.md)
 * [Can the depression scales that disagree survive a source check?](fields/acute-response/RATER_CHECK.md)
 * [A recovery questionnaire can agree with a clinician today and tell us little about six months from now](fields/acute-response/RDQ_LINK.md)
