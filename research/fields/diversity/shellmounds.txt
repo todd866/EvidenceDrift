@@ -1,0 +1,28 @@
+direct.xlsx pair, f4 x million, Z, SNPs, approximate 95% limits x million
+EM 1936 2.945 167147 648 3224
+EL 3965 4.845 114268 2361 5569
+ML 1433 1.349 94410 -649 3515
+EG 1464 1.726 73512 -198 3126
+GM 351 0.301 62862 -1935 2637
+GL 3704 2.682 46360 997 6411
+EM + ML - EL -596
+stats.xlsx pair, f4 x million, Z, SNPs, approximate 95% limits x million
+EM 2145 3.251 147423 852 3438
+EL 3802 4.655 93339 2201 5403
+ML 650 0.6 69527 -1473 2773
+EG 478 0.505 45652 -1377 2333
+GM 1289 0.932 36450 -1422 4000
+GL 2836 1.827 25785 -206 5878
+EM + ML - EL -1007
+other reference comparisons, positive relative to Kaingang (Kaingang last)
+E 8
+M 9
+L 9
+G 9
+second larger than first across nine alternative references
+EM 9
+EL 9
+ML 9
+EG 9
+GM 9
+GL 9

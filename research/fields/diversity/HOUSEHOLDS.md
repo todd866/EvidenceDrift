@@ -1,5 +1,7 @@
 # Which way did the families go?
 
+[Did the people and the pots arrive together?](SHELLMOUNDS.md)
+
 [How much of a family survives in one patch of a cemetery?](GURGY.md)
 
 > **Working model · open for review.** AI-assisted, entirely synthetic. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Family%20movement%20and%20sampling). The calculations concern one generation. No ancient rates are estimated.

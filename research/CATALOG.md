@@ -195,6 +195,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Could a network of landings survive the loss of a settlement?](fields/diversity/PERSISTENCE.md)
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
 * [How much ancestral habitat separation could recent gene flow hide?](fields/diversity/ROUTES.md)
+* [Did the people and the pots arrive together?](fields/diversity/SHELLMOUNDS.md)
 * [Could the same ancestry persist as coastal communities changed?](fields/diversity/SOUTH.md)
 * [What did people take with them when Sundaland drowned?](fields/diversity/SUNDA.md)
 * [How many settlers do the skulls add?](fields/diversity/TEOUMA.md)

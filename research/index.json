@@ -1961,7 +1961,7 @@
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "9ca2d3d107108614e72ae2cd697954cc1058053eade2018551f5cf88ef4b7a41"
+      "sha256": "3a3862ec916bcdf7478f798ed21d0f8ff4c494cd2b99211b2cabeb4e10c202c0"
     },
     {
       "path": "fields/diversity/KIDNEY.md",
@@ -2095,6 +2095,18 @@
         "doi:10.1038/s41586-023-06055-y"
       ],
       "sha256": "e9f84a3ac34b7583b52cb0937de71b571aa7820355373c73e7a410a1f9430bbe"
+    },
+    {
+      "path": "fields/diversity/SHELLMOUNDS.md",
+      "title": "Did the people and the pots arrive together?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41559-023-02114-9",
+        "doi:10.1371/journal.pone.0300684",
+        "doi:10.1371/journal.pone.0300684.t002"
+      ],
+      "sha256": "1d2a890a68888a1bb542c3eaa27f2f62a9742a90431acfd16c76cc741034447c"
     },
     {
       "path": "fields/diversity/SOUTH.md",
