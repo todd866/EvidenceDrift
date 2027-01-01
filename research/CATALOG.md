@@ -520,6 +520,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did the Shuidonggou blade makers select?](fields/diversity/SDGONE.md)
 * [Did family ties reach the shore a century before the pots?](fields/diversity/SEACLOCK.md)
 * [Did the people and the pots arrive together?](fields/diversity/SHELLMOUNDS.md)
+* [Was Skhul on the way to the sea from Qafzeh?](fields/diversity/SKHUL.md)
 * [Who connects a millennium of Soqotri history?](fields/diversity/SOQOTRA.md)
 * [How much trade can a small ancestry estimate hide?](fields/diversity/SOQTRADE.md)
 * [Could the same ancestry persist as coastal communities changed?](fields/diversity/SOUTH.md)

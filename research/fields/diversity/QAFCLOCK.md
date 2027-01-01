@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted digitisation and terrain modelling. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Qafzeh%20dating). A sample register linking the two tooth series and the dose calculations would help most.
 
+[Was Skhul on the way to the sea?](SKHUL.md)
+
 **People carried Mediterranean shells inland and probably wore them on fibre. We can place that practice in the Levant much more securely than we can date a particular journey.** At around 94,000 or 109,000 years ago the model coast lies about 37–38 km away. At 121,000 years ago it lies about 25 km away. Those ages have different kinds of support.
 
 The difference matters for reconstructing how people lived. A trip from the cave and back, even to the nearest patch of shore, could involve roughly 50–76 km of walking before searching for shells. Someone moving between seasonal camps might have carried them with little extra travel. A visitor might have passed on a finished ornament. Both histories put coastal knowledge or goods within reach of an inland household. Neither requires that the people buried here spent their lives on the coast.
