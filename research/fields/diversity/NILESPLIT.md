@@ -2,6 +2,8 @@
 
 > **Working figure audit and model comparison · open for review.** AI-assisted measurements of published summary points, with an illustrative contact model. The direct masked comparison and underlying rate curves would improve this analysis.
 
+[What does ancient DNA show about continuity in the Nile valley?](NILETIME.md)
+
 **The reported dates cannot all be literal branch dates on one population tree.** A second problem runs in the opposite direction. A recent genetic midpoint can coexist with much older separation if people later moved between populations. Both issues matter when using present-day geography to reconstruct an exit from Africa.
 
 [Pagani and colleagues](https://doi.org/10.1016/j.ajhg.2015.04.019) found a more recent midpoint with a European reference for a masked Egyptian genome than for a masked Wolayta genome. They favoured a northern exit. A [published critique](https://doi.org/10.3389/fgene.2016.00098) asked when the ancestors represented by those African components separated from each other. If they belonged to one undifferentiated population at the exit, a comparison between descendants alone would have little power to locate it.
