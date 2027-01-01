@@ -4333,6 +4333,16 @@
       "sha256": "ff9995134b73c9db1fcfefee7f78d6166b072d9e18dca2df28b7d02bda576876"
     },
     {
+      "path": "fields/face/VAULTHEEL.md",
+      "title": "How often does a head shape marker also predict the heel measurement?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41588-018-0302-x"
+      ],
+      "sha256": "e04004a5b69d86958c81b376699e0242016e290803e4779b7529ac4c5d49cd97"
+    },
+    {
       "path": "fields/face/VAULTJOIN.md",
       "title": "Where do skull density and head shape point to the same part of the genome?",
       "review": "open",
