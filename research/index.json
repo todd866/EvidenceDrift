@@ -5584,6 +5584,17 @@
       "sha256": "7beb715623c8d5e7dfe6d778d9a9366d127e1122b1bea82dff0cdf1994d36629"
     },
     {
+      "path": "fields/face/DIVEVAULT.md",
+      "title": "Do the diving markers also predict forehead shape or heel density?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-023-43237-8",
+        "doi:10.1038/s41588-018-0302-x"
+      ],
+      "sha256": "7aaa9fc236bbdd12fd706d484adb07c85b1e764740b290182707dde3dcc01ec4"
+    },
+    {
       "path": "fields/face/ESTEEM.md",
       "title": "Who has to fight when a community gets more powerful?",
       "review": "open",
@@ -5717,7 +5728,7 @@
       "sources": [
         "pmc:pmc12129667"
       ],
-      "sha256": "0f97a18ce31889a8a2016a3ede1564dc51a73245b259faa45d03ca7e4ad252f9"
+      "sha256": "aba6819e076977b74642bbb3fa41400f2f56129efcdad8028b1facaea32b1656"
     },
     {
       "path": "fields/face/JOINT.md",
