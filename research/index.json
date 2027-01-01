@@ -667,6 +667,17 @@
       "sha256": "4ae9cad56d7ca35f9ddc87f7a19b72bed7029f9daf2273987241bbd13facbb28"
     },
     {
+      "path": "fields/acute-response/EXIT_MIX.md",
+      "title": "How often does better retention coexist with more side-effect withdrawals?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "pmid:29477251"
+      ],
+      "sha256": "acddfbc17936acfbecc00252d1ebb34927f727b1c4d443a6c519d8bdb773d8b2"
+    },
+    {
       "path": "fields/acute-response/FASTER.md",
       "title": "How much extra self-harm would make a shorter therapy unacceptable?",
       "review": "open",
