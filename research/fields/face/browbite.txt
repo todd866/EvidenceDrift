@@ -1,0 +1,28 @@
+metric bite maxBrow/minBar [min median max], maxBrow/medianOther [median max], sitesAboveMax [min max]
+tension P3 0.1842 0.2500 0.2785 0.5513 0.8082 8 10
+tension M2 0.2403 0.4554 0.9091 0.5607 0.6071 7 9
+compression P3 0.2437 0.3661 0.5182 0.3474 0.5182 6 10
+compression M2 0.1835 0.2727 0.4366 0.2727 0.4366 9 10
+vonMises P3 0.1603 0.2378 0.3527 0.2466 0.3527 7 11
+sites exceeding all three brow values in all seven 4 5 6 7 8 10 12
+brow all below all other sites 1
+vonMises M2 0.1869 0.3663 0.5288 0.3700 0.4400 9 11
+sites exceeding all three brow values in all seven 4 5 6 7 8 9 10 12 13
+brow all below all other sites 1
+site 1 M2/P3 vonMises 0.6471 0.8167 0.8667
+site 2 M2/P3 vonMises 0.5972 0.7237 1.0444
+site 3 M2/P3 vonMises 0.8511 1.0000 1.1091
+site 4 M2/P3 vonMises 0.4315 0.6189 0.8075
+site 5 M2/P3 vonMises 0.9176 0.9864 1.0145
+all site 2 relative to 4 M2/P3 0.8766 0.9904 2.4203 up 3
+all site 3 relative to 5 M2/P3 0.8628 1.0314 1.1218 up 4
+all P3 smallest bar minus brow gap 156
+all M2 smallest bar minus brow gap 49
+noDistraction site 2 relative to 4 M2/P3 0.8766 0.9775 1.0784 up 1
+noDistraction site 3 relative to 5 M2/P3 0.9865 1.0399 1.0932 up 1
+noDistraction P3 smallest bar minus brow gap 168
+noDistraction M2 smallest bar minus brow gap 98
+bench tension 1.0000 0.4891 8 working/balancing pairs 0.4239 0.2220
+matchedModel tension 0.7368 0.4828 9 working/balancing pairs 0.3448 0.3158
+bench compression 0.7955 0.5226 8 working/balancing pairs 0.3242 0.3408
+matchedModel compression 1.2500 0.8824 7 working/balancing pairs 0.2941 0.5833
