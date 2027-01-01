@@ -2828,6 +2828,21 @@
       "sha256": "e3d32b77ead715eed697b2adc0cd0bac6111f585bd2ce3322d07a5bf32cbca78"
     },
     {
+      "path": "fields/acute-response/SEVERITYCLAIM.md",
+      "title": "Did the review find greater antidepressant benefit in more severe postpartum depression?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1192/bjp.2025.43",
+        "pmc:pmc11985483",
+        "pmc:pmc12179039",
+        "pmc:pmc12550661",
+        "pmc:pmc13197248",
+        "pmc:pmc13630195"
+      ],
+      "sha256": "5f8dfb5f9c5258e2ec9870cb2671bc9a666be66ee792f4ce4cbd1e4df67912bb"
+    },
+    {
       "path": "fields/acute-response/SEVERITYSHAPE.md",
       "title": "How much of a depression trial fits its severity label?",
       "review": "open",
