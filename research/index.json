@@ -4302,6 +4302,17 @@
       "sha256": "fad0b1ae87087a4489b371b55b8b3761adfdd0b6b8ee8da386d492f8983fd050"
     },
     {
+      "path": "fields/acute-response/SWSHAPE.md",
+      "title": "Could the same cancer trial table conceal opposite patterns of accumulated side effects?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct03907488",
+        "pmc:pmc11488644"
+      ],
+      "sha256": "ce864abcffebcda65fc01aa3d17c899fbdaed42d296006ec1602b52680f56c55"
+    },
+    {
       "path": "fields/acute-response/SYMPTOMDIMS.md",
       "title": "What did a better symptom score conceal in TBCRC049?",
       "review": "open",
