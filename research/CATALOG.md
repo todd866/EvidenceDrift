@@ -304,6 +304,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much of the guideline evidence depends on the interval calculation?](fields/acute-response/SALZER_REVIEWS.md)
 * [One exercise trial changes three NICE comparisons](fields/acute-response/SCALEB1.md)
 * [Did the postpartum SSRI result survive removal of the high-risk trial?](fields/acute-response/SCALESWITCH.md)
+* [Can 17 unclassified patients account for 23 people with cardiovascular events?](fields/acute-response/SCOREGAP.md)
 * [What would a more elaborate depression score buy?](fields/acute-response/SCORE_PRICE.md)
 * [Can these depression scores have the reported spread?](fields/acute-response/SCORE_RANGE.md)
 * [Who went unscreened in the trials behind US depression guidance?](fields/acute-response/SCREENBRIDGE.md)
