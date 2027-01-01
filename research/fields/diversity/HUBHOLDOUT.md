@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison using published group summaries. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Hub%20transfer). Ancient groups on both sides of the proposed hub would greatly improve the comparison.
 
+[Which ancestry adjustment changes the oldest slope?](HUBADJUST.md)
+
 **The map predicts differences within three younger periods. It gets the direction wrong in the oldest six groups.** This limits how far we can project a later pattern back through time. All six come from Europe, with mean dates from 29,800 to 35,208 years ago. Even the earliest falls roughly ten millennia short of the proposed hub interval of 70,000–45,000 years ago.
 
 One plausible history combines a Southwest Asian staging population with later regional differentiation in Europe. An alternative is that later movements around Southwest Asia created much of the observed gradient. The oldest European scores cannot tell us which history supplied most migrants, where knowledge accumulated, or how often coastal groups exchanged people with the interior.
