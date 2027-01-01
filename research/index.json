@@ -2546,6 +2546,18 @@
       "sha256": "26222c38fa9c1b98c97c6123adc390ecedab015a013147578d5889c98517ab0b"
     },
     {
+      "path": "fields/acute-response/MRGRID.md",
+      "title": "Which of the 66 baseline summaries can contain the released scores?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/vvnswtgdz8.1",
+        "pmc:pmc13036590",
+        "pmc:pmc9900470"
+      ],
+      "sha256": "dc4216ca03cdd21c6879a7604c810ae1c15fcebd223a32239f79a7d4dbd51f1d"
+    },
+    {
       "path": "fields/acute-response/MRLN.md",
       "title": "Who survived without recurrence and could swallow after radiotherapy?",
       "review": "open",
