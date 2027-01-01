@@ -1,0 +1,56 @@
+group W,B,E percent | distance to nearest eligible recipe in percentage points | inside hull
+DashtiKozy_BA 79.772 1.394 18.834 7.921 False
+Dzharkutan_BA 76.13 3.789 20.082 6.31 True
+Kashkarchi_BA 77.094 2.603 20.303 5.764 True
+SappaliTepe_BA 81.402 3.22 15.378 7.905 False
+panel minimum mean 75/81 81/75 smallest if both >75 (per mille)
+A 986 997.625 988 1000 1000
+B 928 985.375 934 998 996
+C 754 935.125 778 988 954
+D 950 991.5 950 1000 998
+E 898 975.75 898 998 986
+F 790 929.25 790 984 932
+G 754 935.375 782 988 954
+max published ratio deviation 0.0076
+mix deltaK deltaT trueW fittedW recoveredK error vs Sunghir
+a -0.000100 0.000300 0.407700 0.398520 0.559868 0.000768
+b -0.000600 0.000200 0.288171 0.281573 0.557949 -0.001151
+c -0.000700 0.001900 0.307300 0.248466 0.566409 0.007309
+d -0.002400 -0.003700 0.692700 0.692700 0.555644 -0.003456
+e 0.000300 -0.000100 0.000000 0.002247 0.646113 0.087013
+f -0.000600 0.000900 0.590200 0.561173 0.560198 0.001098
+c rounding bounds 0.2453988 0.2515337
+direct fixed 50 training groups, log age, initial SSE gap x1e6 1.74511
+sign 1 mix n_kept fixed4 reselected shared-fixed-panel all_refitted_n all_refitted_gap (x1e6)
+a 4 1.92881 1.92881 1.80146 4 1.90286
+b 4 1.15067 1.15067 1.73468 4 1.71608
+c 0 2.89783 0.0 2.17296 0 0.0
+d 4 -4.36848 -4.36848 0.68053 10 -19.92681
+e 4 2.03855 2.03855 1.75 4 1.75
+f 2 1.89533 -0.59001 1.90314 2 -0.53036
+all assignments, negative gap, retain four, negative and retain four 1296 326 400 165
+sign -1 mix n_kept fixed4 reselected shared-fixed-panel all_refitted_n all_refitted_gap (x1e6)
+a 4 1.56603 1.56603 1.69147 4 1.69147
+b 4 2.3295 2.3295 1.75457 4 1.75457
+c 4 0.76423 0.76423 1.43143 6 -4.21378
+d 0 10.14411 0.0 3.23098 0 0.0
+e 4 1.44917 1.44917 1.74004 4 1.7219
+f 4 1.60579 1.60579 1.61431 4 1.54262
+all assignments, negative gap, retain four, negative and retain four 1296 0 625 0
+grid fixed 50 training groups, log age, initial SSE gap x1e6 9.52755
+sign 1 mix n_kept fixed4 reselected shared-fixed-panel all_refitted_n all_refitted_gap (x1e6)
+a 4 10.30744 10.30744 9.78499 4 10.44605
+b 4 6.98972 6.98972 9.5038 4 9.40424
+c 0 14.41579 0.0 11.50004 0 0.0
+d 4 -16.54956 -16.54956 4.68164 11 -17.41888
+e 4 10.78047 10.78047 9.53711 4 9.53711
+f 2 10.15697 0.8527 10.27186 2 1.48149
+all assignments, negative gap, retain four, negative and retain four 1296 169 400 89
+sign -1 mix n_kept fixed4 reselected shared-fixed-panel all_refitted_n all_refitted_gap (x1e6)
+a 4 8.76707 8.76707 9.27767 4 9.27767
+b 4 12.0229 12.0229 9.54562 4 9.54562
+c 4 5.3613 5.3613 8.05083 7 4.58065
+d 0 45.23305 0.0 15.97545 0 0.0
+e 4 8.26402 8.26402 9.51627 4 9.41936
+f 4 8.94341 8.94341 8.90291 5 8.9193
+all assignments, negative gap, retain four, negative and retain four 1296 0 625 0

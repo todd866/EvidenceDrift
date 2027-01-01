@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of two published datasets. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Oasis%20groups). The key missing measurement is an allele-sharing estimate for each source subgroup with its sampling uncertainty.
 
+[How reliable are the rankings near the ancestry cutoff?](HUBERROR.md)
+
 **The two people representing Kashkarchi were relatives. Their group alone contributes more than the entire net advantage of the upland model when we use direct distances.** Removing that one group reverses the result. With [eight-direction travel on a grid](HUBCONTRAST.md) the inland advantage survives its removal. Both comparisons depend on how we handle age.
 
 This matters because we are using a much later distribution of ancestry to investigate a possible population hub around 70,000–45,000 years ago. A burial place can record where family members ended up after many generations of movement. Even a reliable ancestry measurement there leaves the location of their distant ancestors uncertain.

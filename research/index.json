@@ -4930,6 +4930,16 @@
       "sha256": "dc995ecd29c3a1917608f6993b8dedb9aceda15ce0a3bc511eab35b9919b6e4f"
     },
     {
+      "path": "fields/diversity/HUBERROR.md",
+      "title": "Does a 75% ancestry cutoff give comparable accuracy across groups?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-024-46161-7"
+      ],
+      "sha256": "d306d521bc3798dd800b253b4223ccd335faf7bbc193deeee5bd47a0c2f34fc7"
+    },
+    {
       "path": "fields/diversity/HUBNETWORK.md",
       "title": "Could two Gulf gateways leave the genetic signature of one inland source?",
       "review": "open",
@@ -4947,7 +4957,7 @@
       "sources": [
         "doi:10.1038/s41467-024-46161-7"
       ],
-      "sha256": "c577d1b70c90133689526bc3aff1f73c003a75db3b637ad66dab8362a3038f4e"
+      "sha256": "ff93141d0de92dbb475bfb51329d174f5cd5c762684666fee474417d99d92eaf"
     },
     {
       "path": "fields/diversity/HUBPOWER.md",

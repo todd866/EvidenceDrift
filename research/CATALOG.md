@@ -431,6 +431,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can one missing ancestral population reconcile two genetic maps?](fields/diversity/HUBBASAL.md)
 * [Which hub predicts a missing region?](fields/diversity/HUBBLIND.md)
 * [Which ancient groups distinguish a second gateway at Hormuz?](fields/diversity/HUBCONTRAST.md)
+* [Does a 75% ancestry cutoff give comparable accuracy across groups?](fields/diversity/HUBERROR.md)
 * [Could two Gulf gateways leave the genetic signature of one inland source?](fields/diversity/HUBNETWORK.md)
 * [How much does one family influence the Gulf gateway comparison?](fields/diversity/HUBOASIS.md)
 * [Could we tell Hormuz from the Iranian uplands if we knew which was right?](fields/diversity/HUBPOWER.md)
