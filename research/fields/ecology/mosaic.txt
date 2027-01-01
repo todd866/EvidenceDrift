@@ -1,0 +1,38 @@
+3 4324 8 0.5578
+4a 1183 2 0.5519
+4b 320 1 0.05
+6 521 1 0.4165
+cell metres 96486.27222222222 96514.95774647887
+taxa screened in 213
+Current
+Alternative
+hunter 1 1 Hyaena_hyaena | extra -
+plant-rich 1 1 Sus_scrofa | extra -
+Bizmoune
+hunter 1 1 Hyaena_hyaena | extra -
+plant-rich 1 1 Sus_scrofa | extra -
+Contrebandiers, Dar es-Soltan 1, Dar es-Soltan 2, El Harhoura 2, El Mnasra
+hunter 1 1 Hyaena_hyaena | extra -
+plant-rich 1 1 Sus_scrofa | extra -
+Rhafas
+hunter 1 1 Hyaena_hyaena | extra -
+plant-rich 1 1 Sus_scrofa | extra -
+Taforalt
+hunter 1 1 Hyaena_hyaena | extra -
+plant-rich 1 1 Sus_scrofa | extra -
+Present_natural
+Alternative
+hunter 4 5 Crocuta_crocuta Hyaena_hyaena Panthera_leo Panthera_pardus | extra Acinonyx_jubatus
+plant-rich 8 11 Alcelaphus_buselaphus Cervus_elaphus Elephas_iolensis Equus_africanus Equus_ferus Loxodonta_africana Stephanorhinus_hemitoechus Sus_scrofa | extra Bos_primigenius Megaceroides_algericus Oryx_dammah
+Bizmoune
+hunter 4 5 Crocuta_crocuta Hyaena_hyaena Panthera_leo Panthera_pardus | extra Acinonyx_jubatus
+plant-rich 9 12 Alcelaphus_buselaphus Cervus_elaphus Elephas_iolensis Equus_africanus Equus_ferus Loxodonta_africana Megaceroides_algericus Stephanorhinus_hemitoechus Sus_scrofa | extra Bos_primigenius Camelus_dromedarius Oryx_dammah
+Contrebandiers, Dar es-Soltan 1, Dar es-Soltan 2, El Harhoura 2, El Mnasra
+hunter 4 5 Crocuta_crocuta Hyaena_hyaena Panthera_leo Panthera_pardus | extra Acinonyx_jubatus
+plant-rich 10 10 Alcelaphus_buselaphus Bos_primigenius Cervus_elaphus Elephas_iolensis Equus_africanus Equus_ferus Loxodonta_africana Megaceroides_algericus Stephanorhinus_hemitoechus Sus_scrofa | extra -
+Rhafas
+hunter 5 5 Acinonyx_jubatus Crocuta_crocuta Hyaena_hyaena Panthera_leo Panthera_pardus | extra -
+plant-rich 11 12 Alcelaphus_buselaphus Bos_primigenius Cervus_elaphus Elephas_iolensis Equus_africanus Equus_ferus Loxodonta_africana Megaceroides_algericus Pelorovis_antiquus Stephanorhinus_hemitoechus Sus_scrofa | extra Oryx_dammah
+Taforalt
+hunter 4 5 Crocuta_crocuta Hyaena_hyaena Panthera_leo Panthera_pardus | extra Acinonyx_jubatus
+plant-rich 11 11 Alcelaphus_buselaphus Bos_primigenius Cervus_elaphus Elephas_iolensis Equus_africanus Equus_ferus Loxodonta_africana Megaceroides_algericus Pelorovis_antiquus Stephanorhinus_hemitoechus Sus_scrofa | extra -

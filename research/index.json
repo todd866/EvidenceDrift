@@ -2611,6 +2611,17 @@
       "sha256": "d596ef0884b54eb7ffe46b2cb3cb7911daaac37b67b541670f886fa4b240a3bd"
     },
     {
+      "path": "fields/ecology/MOSAIC.md",
+      "title": "Did the Atlantic shore offer a way out of predator country?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1002/ecy.2443",
+        "doi:10.1038/s41598-025-95573-y"
+      ],
+      "sha256": "4fb331024ed1576740e63abf670d7f5fdee437e760827a7700654decef830245"
+    },
+    {
       "path": "fields/ecology/NEIGHBOURS.md",
       "title": "Could people keep the same inland neighbours as the shore moved?",
       "review": "open",
@@ -2707,7 +2718,7 @@
         "doi:10.25921/fd45-gt74",
         "pmc:pmc8457661"
       ],
-      "sha256": "a51770deb98b58954956a720fea12127e6560f2302afc0245bfd362bd358d959"
+      "sha256": "1cb30c159a4b5bfc0ed481d4a52c3fadb27be3f591f37b4ac31618d26341ecd6"
     },
     {
       "path": "fields/ecology/REACHES.md",

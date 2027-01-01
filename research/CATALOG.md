@@ -251,6 +251,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did food traditions follow maternal lines at Matjes River?](fields/ecology/MATERNAL.md)
 * [Who reached the bones at Blombos?](fields/ecology/MIDSHAFTS.md)
 * [What did people bring to a shellfish camp?](fields/ecology/MNASRA.md)
+* [Did the Atlantic shore offer a way out of predator country?](fields/ecology/MOSAIC.md)
 * [Could people keep the same inland neighbours as the shore moved?](fields/ecology/NEIGHBOURS.md)
 * [What did a boat change for the crew?](fields/ecology/OARS.md)
 * [Did voyages become more frequent when imported stone became common?](fields/ecology/OBSIDIAN.md)
