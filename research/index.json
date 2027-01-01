@@ -2356,6 +2356,18 @@
       "sha256": "9dd24c9666da66bfab384d8b8f96c0257ba935064d0356528a4ca756af114170"
     },
     {
+      "path": "fields/acute-response/STARBURDEN.md",
+      "title": "Did illness burden improve in every STAR*D nonremitter group?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.31887/dcns.2014.16.2/rcohen",
+        "pmc:pmc13276756",
+        "pmid:16554525"
+      ],
+      "sha256": "def1e34b211ce27c13c63c5a40791490e89334732fe9068dbd65830880aa4ca0"
+    },
+    {
       "path": "fields/acute-response/STARCOUNT.md",
       "title": "What does symptom remission miss in STAR*D?",
       "review": "open",
