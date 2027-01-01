@@ -1490,6 +1490,16 @@
       "sha256": "660bde52e76731a4ad69f01fe1cd90d64e156289ae8d79a2d4298a1c7c132bc4"
     },
     {
+      "path": "fields/acute-response/FASTMISSING.md",
+      "title": "Who was seen but missing from the five-year swelling comparison?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmid:40379410"
+      ],
+      "sha256": "abdfdf11c148703a82645bef3cf5736d5e5acd9f9b776ad725cd2907f4d5cd60"
+    },
+    {
       "path": "fields/acute-response/FIELDJACK.md",
       "title": "How often can arbitrary specimen labels produce a significant cancer comparison?",
       "review": "open",
