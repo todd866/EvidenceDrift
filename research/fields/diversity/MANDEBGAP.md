@@ -2,6 +2,8 @@
 
 > **Working reconstruction · open for review.** AI-assisted comparison of southern crossings and island availability. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Southern%20crossing). Local soundings around the two most consequential banks would improve this comparison.
 
+[What changes when the same travellers must come back?](MANDEBFLOW.md)
+
 **Six legs of at most 3.6 km are possible in one reconstruction at 55,000 years ago. Together they span nearly 15 km.** Two of the five intermediate islands make the difference between staying under 4 km per leg and exceeding it. Both lie underwater today in the elevation grid.
 
 [Lambeck and colleagues](https://doi.org/10.1016/j.quascirev.2011.08.008) describe short crossings near the Haycock Islands north of Bab el-Mandeb. On p. 3567 and in figure 24 they identify a brief opportunity near 55 ka and a longer one around 61–68 ka. Their study considers regional sea level, channel surveys and visibility. We ask how far a simpler global reconstruction gets us and which landings it relies on.
