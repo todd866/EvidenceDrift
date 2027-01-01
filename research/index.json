@@ -1669,6 +1669,27 @@
       "sha256": "5a82fc814a8a920f7d65550aa4a461497059c4d431e1a2290cd1ee84fb0d5287"
     },
     {
+      "path": "fields/acute-response/HCCSTAGE.md",
+      "title": "How many staging conflicts disappear when two groups are pooled?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc12376455",
+        "pmc:pmc4062385",
+        "pmc:pmc6243833",
+        "pmc:pmc6603277",
+        "pmc:pmc7064789",
+        "pmc:pmc7218457",
+        "pmc:pmc7601345",
+        "pmc:pmc8974013",
+        "pmc:pmc9207376",
+        "pmid:31897222",
+        "pmid:39526366",
+        "pmid:43068323"
+      ],
+      "sha256": "19c7e2774ad5f7b71fd57a7283c52dc1397d53d5417eb18226c3c1a1bb059757"
+    },
+    {
       "path": "fields/acute-response/HEARTMIX.md",
       "title": "What happened to cardiac risk when two reviews reused the same lung cancer cohort?",
       "review": "open",
