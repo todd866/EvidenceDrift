@@ -286,6 +286,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who gets taught when the boats move?](fields/ecology/APPRENTICES.md)
 * [When does losing one landing change a voyage?](fields/ecology/BANKCHECK.md)
 * [Who could eat at the next landing?](fields/ecology/BAY.md)
+* [Can we recognise a repeated way of threading shells?](fields/ecology/BEADJOINS.md)
 * [Did a shared style travel farther than the people who made it?](fields/ecology/BEADS.md)
 * [What disappeared when shell deposits thinned at Blombos?](fields/ecology/BLOMBOS.md)
 * [Did Neanderthals rely more on seafood as the shore moved?](fields/ecology/BRAVA.md)
