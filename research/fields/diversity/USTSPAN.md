@@ -2,6 +2,8 @@
 
 > **Working reanalysis and simulation · open for review.** AI-assisted reconstruction. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Ust-Ishim%20joint%20check). The most informative comparison would run both published pipelines on the same simulated genotypes.
 
+**Update.** [At the published marker positions](USTJOINT.md), some single-event genomes pass both checks. The zero matches here depend on how the measurement is modelled.
+
 People moving through Southwest Asia could have met Neanderthals over thousands of years. Two concentrations of contact might reflect different branches of a network eventually meeting in one person's ancestry. A single prolonged period could also leave a curved genetic signal. How well can either history explain what we see in the Siberian Ust’-Ishim genome?
 
 **Matching the average length of Neanderthal DNA segments is surprisingly easy. Matching the distribution of lengths at the same time as the correlations between sites is much harder.** None of twelve simulated histories produced both features together in 2,000 draws each under a simple model for how the measurements relate. The model assumes perfect segment detection and uniformly informative sites. [Real marker spacing](USTSITES.md) gives us reason to doubt that assumption.

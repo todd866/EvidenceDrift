@@ -1,0 +1,38 @@
+observed curvature 0.0363382 full rate 91
+single 2000 weak 1793 weak+rate 977 also n in 111-140 803
+method q95 max curved also rate 80-105 also n 111-140
+span -0.01759 -0.00914 0 0 0
+uniform -0.00715 0.03009 0 0 0
+map 0.01844 0.06987 11 4 3
+calls 0.01880 0.07341 11 5 4
+random 0.01746 0.05373 7 3 3
+spread 0.00740 0.05644 4 1 1
+calls replicate, segments, segment rate, gain, full rate, curvature, min and max after deletion, worst chromosome, deletions passing
+121 125 115.24 0.060 100 0.04317 0.00195 0.05127 10 19
+298 120 114.92 0.000 170 0.05778 0.00923 0.06833 6 20
+904 114 107.90 0.000 129 0.04389 0.00854 0.06024 4 19
+934 151 108.05 1.042 94 0.05219 0.02851 0.06246 7 21
+1073 134 109.74 0.226 122 0.07341 0.04637 0.08176 12 22
+1082 115 115.97 0.000 145 0.04196 0.01991 0.06451 1 18
+1087 125 114.88 0.000 84 0.03856 0.00000 0.04260 7 16
+1652 123 104.53 0.543 91 0.05164 0.00722 0.05434 5 21
+1727 112 114.15 0.000 104 0.06185 0.03318 0.06665 18 20
+1751 136 108.90 0.029 126 0.03994 0.00667 0.04785 3 20
+1857 113 106.21 0.000 169 0.04404 0.01454 0.05930 11 19
+only 2 1 11 0
+only 3 2 1 1
+only 4 5 6 3
+near 2000 weak 84 weak+rate 0 also n in 111-140 0
+older 2000 weak 73 weak+rate 13 also n in 111-140 11
+method q95 max curved also rate 80-105 also n 111-140
+span -0.02033 -0.01749 0 0 0
+uniform -0.01820 -0.01770 0 0 0
+map 0.01424 0.02059 0 0 0
+calls 0.01369 0.02485 0 0 0
+random 0.01743 0.02194 0 0 0
+spread 0.00648 0.00825 0 0 0
+calls replicate, segments, segment rate, gain, full rate, curvature, min and max after deletion, worst chromosome, deletions passing
+only 2 1 0 0
+only 3 2 0 0
+only 4 5 0 0
+published 2000 weak 43 weak+rate 0 also n in 111-140 0
