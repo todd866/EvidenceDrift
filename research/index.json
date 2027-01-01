@@ -3119,6 +3119,17 @@
       "sha256": "51980e4e91e169fe2493a242f491030ae3c4f83fd6e385d8565155294a3654ed"
     },
     {
+      "path": "fields/acute-response/REVELCLOCK.md",
+      "title": "How can symptom deterioration take 22 months when median survival is 10 months?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct01168973",
+        "pmid:26898621"
+      ],
+      "sha256": "2f64e20a4123eee0ca887eb9ef11ccd2a6bbdea142416e1bdb9e9b8b0a546d5a"
+    },
+    {
       "path": "fields/acute-response/REVIEW_SCAN.md",
       "title": "How did a diet intervention reach nearly five standard deviations?",
       "review": "open",

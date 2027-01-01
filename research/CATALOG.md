@@ -267,6 +267,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What happened to the three largest depression effects between releases?](fields/acute-response/RELEASE_SD.md)
 * [Does learning a severity cutoff improve decisions for held-out participants?](fields/acute-response/RETURNRULE.md)
 * [Whose final symptom scores were available?](fields/acute-response/RETURNSTRATA.md)
+* [How can symptom deterioration take 22 months when median survival is 10 months?](fields/acute-response/REVELCLOCK.md)
 * [How did a diet intervention reach nearly five standard deviations?](fields/acute-response/REVIEW_SCAN.md)
 * [Do people later agree that hospitalisation was necessary?](fields/acute-response/REVISION_PAIRS.md)
 * [A quality filter can select the trial where staying in treatment matters most](fields/acute-response/RISKGATE.md)
