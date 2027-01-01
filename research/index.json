@@ -4257,6 +4257,16 @@
       "sha256": "77a0da765c077b583ded06c68b9cec95182263b9e538467f4a7c3e2f64af427d"
     },
     {
+      "path": "fields/diversity/HUBBLIND.md",
+      "title": "Which hub predicts a missing region?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41467-024-46161-7"
+      ],
+      "sha256": "ca2c2d5eb00d2359e73628553afcdaa345bc880936a454a3d9659aebb09a7ce8"
+    },
+    {
       "path": "fields/diversity/HUBPOWER.md",
       "title": "Could we tell Hormuz from the Iranian uplands if we knew which was right?",
       "review": "open",
@@ -4285,7 +4295,7 @@
       "sources": [
         "pmc:pmc10963722"
       ],
-      "sha256": "48b72254023459e081f6fcee0051db653e4db1ed1b20a7ed85d66b6d34a43eb6"
+      "sha256": "effce04f7656fc909ab93ad600720bd464556f4a08349384cabdce5a4f36a311"
     },
     {
       "path": "fields/diversity/ISLANDDATES.md",
