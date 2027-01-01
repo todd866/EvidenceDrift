@@ -4137,7 +4137,7 @@
       "sources": [
         "pmid:22766480"
       ],
-      "sha256": "9ed16d3df095f342648eca20add7ac33ec5c593805e4071ec712e87d15b9ddae"
+      "sha256": "bd2c0b5eaeb51ad64468603665ed462bfd1223fd8270a76d92d2203d7eecaa51"
     },
     {
       "path": "fields/diversity/KIDNEY.md",
@@ -4443,6 +4443,16 @@
         "pmc:pmc9899273"
       ],
       "sha256": "48e6244ebe6894f571efe71306d22a25b311631681280eda7875cd4a0dd20fc9"
+    },
+    {
+      "path": "fields/diversity/SURDUD.md",
+      "title": "Were people working stone in the Yemeni foothills around 55,000 years ago?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2012.03.008"
+      ],
+      "sha256": "5fc918ef706895b3561616a384df3beca9665631cff18cdb7a7d167f6bc7b010"
     },
     {
       "path": "fields/diversity/TEOUMA.md",
