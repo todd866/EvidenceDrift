@@ -1,0 +1,33 @@
+below 29 JE5642 30985 5930 6160 C. fasciatus
+below 39 JE0087 28618 6295 6506 C. fasciatus
+below 47 JE0078 30866 5900 6150 C. fasciatus
+below 51 JE0086 30867 5330 5570 C. fasciatus
+below 55 JW2298 30740 5860 6110 C. fasciatus
+below 66 JW1807 31174 7650 7870 Nerita sp.
+below 72 JW1727 31169 4990 5290 C. fasciatus
+workbook, table, model entries, distinct model IDs 62 55 115 55
+uncertainty 28008 JW1807 29 [30]
+uncertainty 28071 JW1807 31 [29]
+uncertainty 28384 JW1807 30 [31]
+uncertainty 28385 JW1807 31 [30]
+uncertainty 31455 JE5656 37 [30, 37]
+table set back, shore, age lead (7030, 7360) (5900, 6010) (1020, 1460)
+single omissions changing bounds [('JE0087', (1020, 1500)), ('JE5656', (1060, 1460)), ('JW1705', (280, 690))]
+hearth set back, shore, age lead (7030, 7360) (6295, 6506) (524, 1065)
+single omissions changing bounds [('JE0087', (1020, 1500)), ('JW1705', (-216, 295))]
+all context stress test set back, shore, age lead (7030, 7360) (7650, 7870) (-840, -290)
+single omissions changing bounds [('JW1705', (-1580, -1060)), ('JW1807', (524, 1065))]
+JW1705 two oldest [(7030, 7360), (4710, 5050)] difference (1980, 2650)
+JW3120 two oldest [(6290, 6590), (5900, 6200)] difference (90, 690)
+JE0087 two oldest [(5900, 5970), (5900, 5970)] difference (-70, 70)
+JE5656 two oldest [(5860, 6010), (5850, 5990)] difference (-130, 160)
+date minus buried shell 31167 (524, 1065)
+date minus buried shell 28616 (-216, 295)
+date minus buried shell 28413 (-606, -325)
+date minus buried shell 31454 (-646, -285)
+older than 6000 sites wholly, possibly 4 6
+older than 6200 sites wholly, possibly 3 4
+older than 6400 sites wholly, possibly 1 3
+older than 6600 sites wholly, possibly 1 1
+older than 6800 sites wholly, possibly 1 1
+older than 7000 sites wholly, possibly 1 1

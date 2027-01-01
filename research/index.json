@@ -2866,6 +2866,16 @@
       "sha256": "f52dc65ecd5ae33ef1cfe701dbb5281e4fac8edf42c0583514e2813580a4e848"
     },
     {
+      "path": "fields/ecology/BURIEDSHORE.md",
+      "title": "A shell beneath a later shore",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6561681"
+      ],
+      "sha256": "bad45a561c4385485faae16a00a896f18b2f11f924a53a87a12a3b12061b78db"
+    },
+    {
       "path": "fields/ecology/BYPASS.md",
       "title": "Could a crew walk away from a powerful host?",
       "review": "open",
