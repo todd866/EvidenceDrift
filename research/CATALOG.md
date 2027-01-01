@@ -412,6 +412,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)
 * [Can one missing ancestral population reconcile two genetic maps?](fields/diversity/HUBBASAL.md)
 * [Which hub predicts a missing region?](fields/diversity/HUBBLIND.md)
+* [Could two Gulf gateways leave the genetic signature of one inland source?](fields/diversity/HUBNETWORK.md)
 * [Could we tell Hormuz from the Iranian uplands if we knew which was right?](fields/diversity/HUBPOWER.md)
 * [How much does one Bronze Age cemetery matter to a much older map?](fields/diversity/HUBPROXY.md)
 * [How much southern evidence moves the hub map?](fields/diversity/HUBSOUTH.md)
