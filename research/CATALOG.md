@@ -449,6 +449,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who worked as a diver beyond Jeju?](fields/face/DIVERCOAST.md)
 * [Did Jeju divers have lighter bones at the hip?](fields/face/DIVERHIP.md)
 * [When did the reef open to other families?](fields/face/DIVERKIN.md)
+* [A diver and her two mothers](fields/face/DIVERLINKS.md)
 * [Can a nearby genetic marker trace the spread of a diving variant?](fields/face/DIVERPHASE.md)
 * [Could a tenth of a community leave the same genetic signal as everyone?](fields/face/DIVERREACH.md)
 * [Who has to fight when a community gets more powerful?](fields/face/ESTEEM.md)
