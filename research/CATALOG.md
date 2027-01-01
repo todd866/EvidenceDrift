@@ -140,6 +140,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Do replicated gene signatures agree about the same patient?](fields/acute-response/GENEVOTES.md)
 * [Can 22 controls have more total scatter than all 32?](fields/acute-response/GETWELL.md)
 * [What happened to the negative tests in a colorectal cancer meta-analysis?](fields/acute-response/GIROWS.md)
+* [Did three biomarkers from one cohort enter the colorectal forest plot three times?](fields/acute-response/GITRACE.md)
 * [Do eight antidepressant comparisons support a protective effect against glioma?](fields/acute-response/GLIOMA.md)
 * [Whose global judgment enters depression trial results?](fields/acute-response/GLOBAL_RATINGS.md)
 * [How much does the extraction change the comparison?](fields/acute-response/GRISELDA.md)
