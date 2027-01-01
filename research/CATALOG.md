@@ -132,6 +132,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How often does better retention coexist with more side-effect withdrawals?](fields/acute-response/EXIT_MIX.md)
 * [How often can scoring reverse a radiotherapy comparison?](fields/acute-response/FASTARMS.md)
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
+* [Who was seen but missing from the five-year swelling comparison?](fields/acute-response/FASTMISSING.md)
 * [How often can arbitrary specimen labels produce a significant cancer comparison?](fields/acute-response/FIELDJACK.md)
 * [Does cancer stand out after counting the papers searched?](fields/acute-response/FIELDRATE.md)
 * [Can the wrong severity label fit most people in a trial?](fields/acute-response/FINITEB1.md)
