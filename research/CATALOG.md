@@ -496,6 +496,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How wet was the inland alternative around 105,000 years ago?](fields/ecology/SPRINGS.md)
 * [How long did people stay at Blombos?](fields/ecology/STAYS.md)
 * [Who inherits the house, and who takes over the fishery?](fields/ecology/SUCCESSION.md)
+* [What could a chimpanzee learn by watching who comes away empty-handed?](fields/ecology/TAISHARE.md)
 * [How could a fisherman value independence and take orders at sea?](fields/ecology/TEACHERS.md)
 * [Did everyone need to meet on the same beach?](fields/ecology/TEMARAFAMILIES.md)
 * [Three surviving caves and a missing meeting ground](fields/ecology/TEMARASHORE.md)
