@@ -2197,6 +2197,19 @@
       "sha256": "f29dea693ba26386658abbe27bf71ed4619553d2362c20fabae5d84aebe65d40"
     },
     {
+      "path": "fields/acute-response/RAPCHAIN.md",
+      "title": "Who was the school programme tested on?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/j.1475-3588.2010.00584.x",
+        "doi:10.3310/hta17470",
+        "pmc:pmc10594594",
+        "pmid:15100560"
+      ],
+      "sha256": "ad473e476f462098efd2f3889a998e375637f4749634866251bfe516c57f1d85"
+    },
+    {
       "path": "fields/acute-response/RAPFOLLOW.md",
       "title": "What lasted after the school programme?",
       "review": "open",
