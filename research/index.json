@@ -3641,6 +3641,16 @@
       "sha256": "fad0b1ae87087a4489b371b55b8b3761adfdd0b6b8ee8da386d492f8983fd050"
     },
     {
+      "path": "fields/acute-response/SYMPTOMDIMS.md",
+      "title": "What did a better symptom score conceal in TBCRC049?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s43018-026-01120-7"
+      ],
+      "sha256": "5f2d136c196049d4cf15ff47b5eddd8c43a07a2afa68121401c54f04aa9d6c34"
+    },
+    {
       "path": "fields/acute-response/TBCRC.md",
       "title": "How much better did patients feel in TBCRC049?",
       "review": "open",
