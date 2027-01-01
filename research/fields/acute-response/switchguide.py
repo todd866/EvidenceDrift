@@ -1,10 +1,10 @@
-"""Check exact PDF versions and locate the passages. Python 3.12+, pypdf 7.4.2."""
+"""Check exact PDF versions and locate the passages. curl, Python 3.12+, pypdf 7.4.2."""
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
 from sys import argv
 from unicodedata import normalize
-from urllib.request import urlopen
+from subprocess import check_output
 from pypdf import PdfReader
 
 sources = [
@@ -30,8 +30,7 @@ for name, url, digest, targets in sources:
     if len(argv) == 2:
         data = (Path(argv[1]) / name).read_bytes()
     else:
-        with urlopen(url, timeout=60) as response:
-            data = response.read()
+        data = check_output(['curl','-fsSL','--max-time','60',url])
     if sha256(data).hexdigest() != digest:
         raise ValueError(f'{name} changed, review before comparing')
     pages = [compact(p.extract_text()) for p in PdfReader(BytesIO(data)).pages]
@@ -45,8 +44,7 @@ for name, url, digest, targets in sources:
 if len(argv) == 2:
     html = (Path(argv[1]) / 'ni.html').read_bytes()
 else:
-    with urlopen('https://evidence.nihr.ac.uk/alert/the-most-effective-antidepressants-for-adults-revealed-in-major-review/', timeout=60) as response:
-        html = response.read()
+    html = check_output(['curl','-fsSL','--max-time','60','https://evidence.nihr.ac.uk/alert/the-most-effective-antidepressants-for-adults-revealed-in-major-review/'])
 for target in ('assessed as drop-out rate', 'the trials were all placebo controlled'):
     if compact(target) not in compact(html.decode('utf-8')):
         raise ValueError('Recheck NIHR HTML')
