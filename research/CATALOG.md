@@ -474,6 +474,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which inference survives when population boundaries are fuzzy?](fields/diversity/GRADIENTS.md)
 * [Could the same place have stayed near the sea throughout the Eurasian expansion?](fields/diversity/GULFMARGIN.md)
 * [Where would maritime exchange networks meet?](fields/diversity/GULFMARKET.md)
+* [Would inland demand draw a maritime network toward Mesopotamia?](fields/diversity/GULFRELAY.md)
 * [When could ocean water reach the central Gulf?](fields/diversity/GULFSILL.md)
 * [How much of a family survives in one patch of a cemetery?](fields/diversity/GURGY.md)
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)

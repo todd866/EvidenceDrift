@@ -27,7 +27,7 @@ def grid(root):
     return z[270:570, 1170:1590]
 
 
-def network(z, h, price, handling, radius, ports=PORTS, rivers=None):
+def travel_costs(z, h, price, handling, radius, ports=PORTS, rivers=None, inland=()):
     r, c = np.indices(z.shape)
     lat, lon = 45-(r+.5)/6, 15+(c+.5)/6
     label, _ = ndimage.label(z <= h)
@@ -42,6 +42,7 @@ def network(z, h, price, handling, radius, ports=PORTS, rivers=None):
         return distances(*point, lat, lon)
     ids = np.array([np.where(shore, near(p), np.inf).argmin() for p in ports.values()])
     assert len(set(ids)) == 6
+    ids = np.r_[ids, np.array([np.where(z > h, near(p), np.inf).argmin() for p in inland], int)]
     edges = []
     for dr, dc in ((1, 0), (0, 1), (1, 1), (1, -1)):
         i, j = np.where(available & (r+dr<len(r)) & (c+dc>=0) & (c+dc<z.shape[1]))
@@ -60,6 +61,11 @@ def network(z, h, price, handling, radius, ports=PORTS, rivers=None):
     vals, rows, cols = [np.concatenate(t) for t in zip(*edges)]
     graph = csr_matrix((vals,(rows,cols)), shape=(z.size,z.size))
     costs = dijkstra(graph, directed=False, indices=ids)
+    return costs, lat, lon, sea, ids
+
+
+def network(z, h, price, handling, radius, ports=PORTS, rivers=None):
+    costs, lat, lon, sea, ids = travel_costs(z, h, price, handling, radius, ports, rivers)
     a, b = np.where(np.triu(np.arange(6)[:,None]//2 != np.arange(6)//2, 1))
     base = costs[a,ids[b]]
     assert np.isfinite(base).all()
@@ -76,8 +82,7 @@ def best(excess, mask, weights):
     return idx, v[idx]
 
 
-def main(root, chart):
-    z = grid(root)
+def river_mask(root, z):
     import shapefile
     from rasterio.features import rasterize
     assert hashlib.sha256((root/'ne92.zip').read_bytes()).hexdigest() == 'ded71b01870855ccfe19b51f2ec14c9bb48fae23c0e9f3c11974d426433b5c38'
@@ -87,6 +92,21 @@ def main(root, chart):
                     'Euphrates','Al Furat','Shatt al-Arab','Indus'}]
     river = rasterize(features, out_shape=z.shape, transform=rasterio.transform.from_origin(15,45,1/6,1/6),
                       all_touched=True).astype(bool)
+    return river
+
+
+def extend(river):
+    from rasterio.features import rasterize
+    mask = river.copy()
+    line = dict(type="LineString", coordinates=[(48.53,29.96),(50,28.5),(52,27.5),(54,26.5),(56.4,26.4)])
+    mask |= rasterize([line], out_shape=mask.shape, transform=rasterio.transform.from_origin(15,45,1/6,1/6),
+                      all_touched=True).astype(bool)
+    return mask
+
+
+def main(root, chart):
+    z = grid(root)
+    river = river_mask(root,z)
     fig, axes = plt.subplots(1, 3, figsize=(12, 4.7), layout='constrained')
     for h in [-31, -65, -85]:
         for price, fee, radius in [(.25, 30, 3), (.5, 30, 3), (1, 30, 3), (.5, 0, 3), (.5, 30, 30)]:
@@ -115,14 +135,7 @@ def main(root, chart):
                     ax.scatter(lon.flat[idx],lat.flat[idx],marker='*',c='white',edgecolors='black',s=130)
                     ax.contour(lon,lat,sea,levels=[.5],colors='#475464',linewidths=.35)
                     ax.set(xlim=(22,63),ylim=(9,40),title=f'Sea level {h} m',xlabel='Longitude (°E)')
-        for tag, mask in [('modern',river), ('extended',river.copy())]:
-            if tag == 'extended':
-                # Favour a continuous cheap valley to the Strait of Hormuz.
-                def line_string(points):
-                    return dict(type="LineString", coordinates=points)
-                mask |= rasterize([line_string([(48.53,29.96),(50,28.5),(52,27.5),(54,26.5),(56.4,26.4)])],
-                                 out_shape=z.shape, transform=rasterio.transform.from_origin(15,45,1/6,1/6),
-                                 all_touched=True).astype(bool)
+        for tag, mask in [('modern',river), ('extended',extend(river))]:
             ex, lat, lon, sea, ids, a, b = network(z,h,.5,30,3,rivers=mask)
             for factor in [1,4,16]:
                 weights = np.where((a<2)&(b>=4), factor, 1)
