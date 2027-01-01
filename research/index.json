@@ -4985,6 +4985,17 @@
       "sha256": "088750d88f0da4a0fadb36b6a7de0f2d63f348d53d4662720728ceabcdb5e916"
     },
     {
+      "path": "fields/diversity/GOYET.md",
+      "title": "How secure is the genetic link between Goyet and Tianyuan?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-023-05726-0",
+        "pmc:pmc6592271"
+      ],
+      "sha256": "abb86ef412a5ac1af0439a745d03f24f586bf7c2f34c53f31301428a2b880d59"
+    },
+    {
       "path": "fields/diversity/GULFMARGIN.md",
       "title": "Could the same place have stayed near the sea throughout the Eurasian expansion?",
       "review": "open",
@@ -5022,7 +5033,7 @@
       "sources": [
         "doi:10.1038/s41467-024-46161-7"
       ],
-      "sha256": "587f010f3c437480cad9f21060555ca5f8cb766d5af5bea5c02501df5b0944c8"
+      "sha256": "19d72665c1161fd089b0091c11c5367cfbb0f0127e48a09603572be7e0182622"
     },
     {
       "path": "fields/diversity/HUBARCHIVE.md",
