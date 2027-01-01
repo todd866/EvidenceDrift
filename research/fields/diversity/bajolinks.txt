@@ -1,0 +1,33 @@
+Bajo_Derawan nearest outside Bugis 10 closest inside 14 outside closer 6 by >1 5
+Bajo_Kotabaru nearest outside Malay 20 closest inside 22 outside closer 3 by >1 1
+Bajo_Kendari nearest outside Bugis 7 closest inside 14 outside closer 9 by >1 8
+DC KC DK 14 22 25
+reference K-D K-C gainKC gainDK
+Southern_Han 11 12 3 1
+Dai_Chinese 10 10 2 -1
+Burmese 9 12 1 1
+Vietnamese 10 11 2 0
+Temuan 7 10 -1 -1
+Malay 9 11 1 0
+Maanyan 9 9 1 -2
+Banjar 9 10 1 -1
+Ngaju 9 10 1 -1
+SK-Dayak 9 10 1 -1
+Samihim 10 10 2 -1
+Lebbo 10 12 2 1
+Dusun 11 11 3 0
+Murut 11 11 3 0
+Mandar 11 14 3 3
+Bugis 11 14 3 3
+NMaluku 13 23 5 12
+Sumba 11 20 3 9
+Koinambe 11 39 3 28
+Kosipe 12 38 4 27
+PNG_Highland 12 39 4 28
+Batak 12 15 4 4
+Filipino 12 13 4 2
+Igorot 13 12 5 1
+KC positive tied negative >2 <-2 23 0 1 13 0
+DK positive tied negative >2 <-2 13 4 7 8 0
+both gains above 0 ['Southern_Han', 'Burmese', 'Lebbo', 'Mandar', 'Bugis', 'NMaluku', 'Sumba', 'Koinambe', 'Kosipe', 'PNG_Highland', 'Batak', 'Filipino', 'Igorot']
+both gains above 2 ['Mandar', 'Bugis', 'NMaluku', 'Sumba', 'Koinambe', 'Kosipe', 'PNG_Highland', 'Batak']
