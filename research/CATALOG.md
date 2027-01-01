@@ -75,6 +75,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [The abstract gives a larger escitalopram advantage than the trial counts support](fields/acute-response/ESC4111.md)
 * [Two odds ratios reappear as risk ratios across three antidepressant reviews](fields/acute-response/ESCCHAIN.md)
 * [The dropout rule does not reproduce the published robustness checks](fields/acute-response/ESCDROP.md)
+* [How a safety analysis can miss 174 people and keep its headline result](fields/acute-response/ESCTEA.md)
 * [How often does better retention coexist with more side-effect withdrawals?](fields/acute-response/EXIT_MIX.md)
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
 * [Can the wrong severity label fit most people in a trial?](fields/acute-response/FINITEB1.md)
