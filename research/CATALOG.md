@@ -294,6 +294,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How long did people stay at Blombos?](fields/ecology/STAYS.md)
 * [Who inherits the house, and who takes over the fishery?](fields/ecology/SUCCESSION.md)
 * [How could a fisherman value independence and take orders at sea?](fields/ecology/TEACHERS.md)
+* [Did the people who brought shells inland bury their dead with them?](fields/ecology/TERRACE.md)
 * [Who could afford to stay by the sea?](fields/ecology/TIDES.md)
 * [Who could wait out the tide?](fields/ecology/TIDEWALK.md)
 * [When did the shore become a separate camp?](fields/ecology/TRANSECT.md)
