@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of ancient population summaries. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Predicting%20missing%20regions). An independently assembled southern sample would be especially useful.
 
+[Which missing southern groups could change the map?](HUBSOUTH.md)
+
 **The Iranian uplands predict a typical sampled group better. The Levant predicts a typical occupied region better.** In twelve ways of dividing the map, the uplands lead eleven times under the first rule and the Levant leads eleven times under the second. Both rules score exactly the same predictions. Giving regions equal influence during fitting as well puts the Levant first on all twelve grids.
 
 This changes how much weight I would put on the [apparent Gulf advantage](HUBTIME.md). [Vallini and colleagues](https://doi.org/10.1038/s41467-024-46161-7) propose a Persian Plateau hub between roughly 70,000 and 45,000 years ago. Their evidence also includes environmental modelling. Here we test one geographic interpretation of their genetic summaries. The oldest group mean in this analysis is only 35,208 years. A later dispersal can produce a real geographic pattern at a different location.
