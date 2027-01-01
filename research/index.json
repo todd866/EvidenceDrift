@@ -2327,6 +2327,17 @@
       "sha256": "fa34c156ae7f9f6536e113380a02a01a76e4f3c9126ec5a28e958c0d352aae56"
     },
     {
+      "path": "fields/diversity/ARCTICAGES.md",
+      "title": "How old is an adaptation shared along a coast?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-024-08516-4",
+        "doi:10.1093/molbev/msaa064"
+      ],
+      "sha256": "ccb20563bd0f23fc2d91d423a523a21e0faf732ce90ec91ac42fb69b40fd7a6f"
+    },
+    {
       "path": "fields/diversity/BAJOLINKS.md",
       "title": "Which communities were connected by sea?",
       "review": "open",
