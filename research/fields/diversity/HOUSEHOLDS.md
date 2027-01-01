@@ -1,5 +1,7 @@
 # Which way did the families go?
 
+[How much of a family survives in one patch of a cemetery?](GURGY.md)
+
 > **Working model · open for review.** AI-assisted, entirely synthetic. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Family%20movement%20and%20sampling). The calculations concern one generation. No ancient rates are estimated.
 
 A family loses its claim to a fishing place and moves upriver. Another inherits a house on the shore and returns. A third has children in both places. If we could identify the coastal ancestors of every child in the next generation, would we know which way more families moved?
