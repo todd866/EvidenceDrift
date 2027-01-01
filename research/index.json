@@ -6110,6 +6110,17 @@
       "sha256": "75eddd2cfa4dc5ee894e2e2e65e816344d86f7457c6a25564909a4480bdf0f03"
     },
     {
+      "path": "fields/face/BROWREST.md",
+      "title": "Does a projecting brow still help when the surrounding bone resists motion?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/brv.12112",
+        "doi:10.3389/fbioe.2022.831595"
+      ],
+      "sha256": "62c8141ef2ebdf3ed5dc652d23f5facd513e4ced9f058b7dd11c34c4888f356f"
+    },
+    {
       "path": "fields/face/BROWSECOND.md",
       "title": "Does the same projecting brow help on a second skull?",
       "review": "open",
@@ -6117,7 +6128,7 @@
       "sources": [
         "doi:10.1111/brv.12112"
       ],
-      "sha256": "e5e17cae850219c5f3044fa5148d01893ca768bea05766326b056fabc50a9512"
+      "sha256": "75020b588765314f320deabfa1f4203e36e6b2307ede5b9098709ade04c301b4"
     },
     {
       "path": "fields/face/BROWSINUS.md",
