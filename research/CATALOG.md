@@ -416,6 +416,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much southern evidence moves the hub map?](fields/diversity/HUBSOUTH.md)
 * [When does the genetic map favour the Gulf?](fields/diversity/HUBTIME.md)
 * [Did the same people carry the same tools across Eurasia?](fields/diversity/HUBTOOLS.md)
+* [How can Hormuz lead when both ancient and modern groups favour the uplands?](fields/diversity/HUBWEIGHT.md)
 * [Did different islands make contact at different times?](fields/diversity/ISLANDDATES.md)
 * [How firmly can we put people at an Arabian lake 55,000 years ago?](fields/diversity/KAMWATER.md)
 * [Does the genome tell us where people needed water?](fields/diversity/KIDNEY.md)
