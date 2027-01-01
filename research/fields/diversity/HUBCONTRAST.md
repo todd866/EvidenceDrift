@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted check of our own route model. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Hormuz%20route%20contrast). Independent evidence from the early expansion along the northern Indian Ocean would be especially useful.
 
+[How much does one family influence this comparison?](HUBOASIS.md)
+
 **All four groups that gain a shorter route via Hormuz in our [two-gateway comparison](HUBNETWORK.md) come from Bronze Age Central Asia.** The model asks about an expansion tens of thousands of years earlier. The other 50 ancient groups receive exactly the same distance whether the Hormuz gateway is available or closed.
 
 That makes the small prediction advantage of a single upland point easy to misread. The four later groups can carry inherited information about earlier movements. They also lived through much more recent population changes. [Vallini and colleagues](https://doi.org/10.1038/s41467-024-46161-7) explicitly discuss later expansions. Our test concerns a rule we introduced for access to a second gateway. It cannot settle the geography of early human origins or the importance of coastal technology.
