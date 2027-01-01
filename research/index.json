@@ -1570,6 +1570,16 @@
       "sha256": "e3d32b77ead715eed697b2adc0cd0bac6111f585bd2ce3322d07a5bf32cbca78"
     },
     {
+      "path": "fields/acute-response/SEVERITY_BANDS.md",
+      "title": "Does reducing suicidal thoughts mean reducing suicidal behaviour?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc2725270"
+      ],
+      "sha256": "c0dda8c26ecf8fa2eec15d1e1e88e7b0cc1dc26002e407d40c367f8d47c35c57"
+    },
+    {
       "path": "fields/acute-response/SHIFT460.md",
       "title": "What disappears when a hospital visit stands in for a year of self-harm?",
       "review": "open",
