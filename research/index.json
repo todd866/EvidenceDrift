@@ -5591,6 +5591,16 @@
       "sha256": "a47accd6b3df01efc9e54c647fe34c23a2a405f8f6c31cc3e663e459b55dc556"
     },
     {
+      "path": "fields/face/VAULTPEAKS.md",
+      "title": "Does the same stretch of DNA predict forehead shape and heel density?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41588-018-0302-x"
+      ],
+      "sha256": "af0d6d7d4a6b639d5882f64766e3086bcb6604460ccc786b42de563d0cb99f73"
+    },
+    {
       "path": "fields/face/VAULTPHASE.md",
       "title": "How often do the forehead shape and skull density markers come apart?",
       "review": "open",
