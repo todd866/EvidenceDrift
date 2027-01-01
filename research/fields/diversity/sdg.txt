@@ -1,0 +1,42 @@
+18 Table 1 inputs match S3 Appendix model
+OZV660 Gravel 36980 280 42030 41051 95.4 43499 41009 95.4
+OZV658 CL7 38080 310 42734 41854 95.4 42564 39843 95.4
+OZV653 CL6 35100 340 40460 38834 95.4 40497 38788 95.4
+OZW267 CL5 30180 220 34641 33839 95.4 34752 34046 95.4
+OZV659 CL5 30960 400 35743 34146 95.4 35261 34187 95.4
+OZV661 CL5 31230 310 35834 34564 95.4 35385 34288 95.4
+OZV655 CL5 30350 150 34680 34022 95.4 34741 34128 95.4
+OZW026 CL5 30550 180 34858 34127 95.4 34836 34197 95.4
+Boundary 8/7 43168 40112 95.4
+Boundary 7/6 42182 39209 95.4
+Boundary Start 5 35977 34350 95.4
+IntCal13 percent gravel >= CL7 >= CL6 1.0032
+sample / median BP / % older than Tianyuan / % within 500,1000,2000 years
+Tianyuan 38950 -
+OZW267 34215 0.0 0.0 0.0 0.0108
+OZV659 34888 0.0 0.0006 0.0131 0.7346
+OZV661 35131 0.0 0.0008 0.0226 1.2312
+OZV655 34347 0.0 0.0 0.0 0.0186
+OZW026 34504 0.0 0.0 0.0 0.0566
+OZV653 39638 83.4354 35.4886 66.8436 95.4588
+OZV658 42279 100.0 0.0001 0.0078 1.4541
+OZV660 41549 99.9976 0.0521 0.5784 17.3497
+CL7_ordered 41849 100.0 0.003 0.0842 6.6023
+offset prior / % order, CL7 offset given order, within 1k given order 0.01 1.592 11.99 2.992
+offset prior / % order, CL7 offset given order, within 1k given order 0.05 3.858 25.058 6.199
+offset prior / % order, CL7 offset given order, within 1k given order 0.2 11.144 36.32 9.121
+IntCal20 percent gravel >= CL7 >= CL6 0.8341
+sample / median BP / % older than Tianyuan / % within 500,1000,2000 years
+Tianyuan 39559 -
+OZW267 34596 0.0 0.0 0.0 0.0131
+OZV659 35330 0.0 0.0005 0.01 0.905
+OZV661 35623 0.0 0.0007 0.0178 1.6539
+OZV655 34729 0.0 0.0 0.0 0.0214
+OZW026 34931 0.0 0.0 0.0 0.0536
+OZV653 40245 84.5483 35.496 65.9841 92.938
+OZV658 42294 100.0 0.0004 0.0281 10.7289
+OZV660 41789 99.9987 0.1001 1.9584 36.4386
+CL7_ordered 42049 100.0 0.0037 0.2498 20.6025
+offset prior / % order, CL7 offset given order, within 1k given order 0.01 1.41 10.88 3.329
+offset prior / % order, CL7 offset given order, within 1k given order 0.05 3.622 21.729 6.373
+offset prior / % order, CL7 offset given order, within 1k given order 0.2 10.672 32.192 9.184
