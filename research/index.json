@@ -313,6 +313,16 @@
       "sha256": "e8797ef7db232d1cbf420069198086aa5a1206ad5753033f63b5d2292ec42e10"
     },
     {
+      "path": "fields/acute-response/BERLINTRIPLES.md",
+      "title": "Which extra count prevents the Berlin comparison from reversing?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/wrhr5862cb.4"
+      ],
+      "sha256": "9000791de41f9b98ecaff3daee4a0b00d537f1436282395535ef4d669c4e03bf"
+    },
+    {
       "path": "fields/acute-response/BE_TIMING.md",
       "title": "Did an acute remission count enter a long-term depression estimate?",
       "review": "open",

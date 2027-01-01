@@ -34,6 +34,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does the postpartum depression review agree with itself about diphenhydramine?](fields/acute-response/BAYESFLAGS.md)
 * [When does applying a clinical cutoff erase a group difference?](fields/acute-response/BERLINCLINICAL.md)
 * [Can 105 correct pair tables tell us how many people had difficulty in several areas?](fields/acute-response/BERLINPAIRS.md)
+* [Which extra count prevents the Berlin comparison from reversing?](fields/acute-response/BERLINTRIPLES.md)
 * [Did an acute remission count enter a long-term depression estimate?](fields/acute-response/BE_TIMING.md)
 * [Whose survival did the fluoxetine study measure?](fields/acute-response/BIHOSPITAL.md)
 * [Did the better forecast pick the better therapy?](fields/acute-response/BOULDERCHOICE.md)
