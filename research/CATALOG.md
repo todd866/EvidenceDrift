@@ -423,6 +423,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who did the work of chewing?](fields/face/MILLING.md)
 * [Can the brow intercept a horizontal blow?](fields/face/OFFSET.md)
 * [What can orbital fractures tell us about fighting and eye protection?](fields/face/ORBITAL.md)
+* [How specifically do genetic results point to the brow?](fields/face/ORBITVAULT.md)
 * [Was the area around the eye especially exposed in assaults?](fields/face/PAIRED.md)
 * [Can the rules of a contest change what a brow does?](fields/face/PITCH.md)
 * [Does a projecting brow help more against a rounded strike than flat ground?](fields/face/PLANE.md)
