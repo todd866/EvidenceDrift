@@ -2496,6 +2496,21 @@
       "sha256": "42c84b84de3361ebf82bece4e93345e9b360dfeaf537c2dab30231f19ab8e6a0"
     },
     {
+      "path": "fields/acute-response/TRIALPHASE.md",
+      "title": "How did 388 people get analysed in a phase that enrolled 129?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "nct:nct00406640",
+        "nct:nct00669110",
+        "nct:nct01372150",
+        "nct:nct04476030",
+        "pmid:20539246",
+        "pmid:21323394"
+      ],
+      "sha256": "77a0fc97b307f6a1e21f6830dce850213ef5f019d83022c45ad2a4415ff608f8"
+    },
+    {
       "path": "fields/acute-response/TRIPPD.md",
       "title": "Which postpartum depression result reached the evidence review?",
       "review": "open",
