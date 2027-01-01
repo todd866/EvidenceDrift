@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted check of published validation tables and manual transcription of selected simulation results. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Hub%20validation). Joint estimates of uncertainty across populations and reference genomes would help most.
 
+[What did the archived simulation scripts implement?](HUBSIM.md)
+
 **In one simulation, the authors recovered the correct order of two ancestral sources 389 times in 500 attempts. Swapping the mixtures assigned to those sources gave 494 correct rankings.** Both mixtures passed the mapping cutoff. That difference matters when a historical argument depends on the order of small genetic differences among [four Bronze Age groups](HUBOASIS.md).
 
 [Vallini and colleagues](https://doi.org/10.1038/s41467-024-46161-7) use allele sharing with the ancient genomes Kostenki14 and Tianyuan to help infer where people lived after the main dispersal from Africa. Their method estimates the affinity of a western source after allowing for eastern and basal ancestry. The authors explain that small differences between sources and mixtures lacking basal ancestry can be particularly difficult. We checked how much variation remains at their mapping threshold.

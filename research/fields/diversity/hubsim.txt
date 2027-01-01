@@ -1,0 +1,23 @@
+model 1 use size-setting rate False
+WEA_BEA_EEA_b table [0.72 0.18 0.1 ] code [0.72 0.08 0.2 ]
+WEA_BEA_EEA_c table [0.72 0.08 0.2 ] code [0.72 0.18 0.1 ]
+BEA generations, size rate, actual rate, entry size, split size, coalescence 863 1982 0.00232 0.00232 6705.531746 500.0 0.328938
+KOS early analytic probabilities per unit western ancestry [0.0644359 0.0454167]
+replicates 8192 BEA pair count 2754 KOS early counts by source [407 412 403 432 286 287 281 317]
+KOS marginal per unit western ancestry [[0.06228 0.06606 0.06381 0.06478]
+ [0.04376 0.04602 0.04449 0.04754]]
+model 2 use size-setting rate False
+WEA_BEA_EEA_b table [0.72 0.18 0.1 ] code [0.72 0.08 0.2 ]
+WEA_BEA_EEA_c table [0.72 0.08 0.2 ] code [0.72 0.18 0.1 ]
+BEA generations, size rate, actual rate, entry size, split size, coalescence 1163 2751 0.0016 0.0026 1983.083228 31.931983 0.997329
+KOS early analytic probabilities per unit western ancestry [0.1102734 0.0833687]
+replicates 8192 BEA pair count 8170 KOS early counts by source [687 684 683 750 580 569 547 584]
+KOS marginal per unit western ancestry [[0.10513 0.10968 0.10815 0.11247]
+ [0.08875 0.09124 0.08661 0.08758]]
+model 2 use size-setting rate True
+BEA generations, size rate, actual rate, entry size, split size, coalescence 1163 2751 0.0016 0.0016 6344.909383 500.0 0.437716
+KOS early analytic probabilities per unit western ancestry [0.1102734 0.0833687]
+change in pair probability for two independent paths, min/max [0.0001087 0.0008032]
+replicates 8192 BEA pair count 3589 KOS early counts by source [688 652 690 756 540 543 529 551]
+KOS marginal per unit western ancestry [[0.10528 0.10455 0.10925 0.11337]
+ [0.08263 0.08707 0.08376 0.08263]]
