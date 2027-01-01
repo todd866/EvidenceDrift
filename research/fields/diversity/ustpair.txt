@@ -1,0 +1,33 @@
+observed range (counts and single rates) 111 140 103.69 118.34
+target pair rate / y / o 86.8 22.8 203.3
+main recent length %, retained count %, implied segment rate 32.662 7.24 129.231
+no constant recent length %, retained count %, implied segment rate 20.062 3.882 155.513
+aligned cutoff recent length %, retained count %, implied segment rate 26.244 5.415 142.295
+match segment 103.69 length %, pair rate 46.187 57.771
+match segment 118.34 length %, pair rate 38.264 72.589
+target pair rate / y / o 91.7 21.8 206.0
+main recent length %, retained count %, implied segment rate 31.023 6.437 133.431
+no constant recent length %, retained count %, implied segment rate 18.658 3.39 160.134
+aligned cutoff recent length %, retained count %, implied segment rate 24.682 4.773 146.794
+match segment 103.69 length %, pair rate 46.362 56.62
+match segment 118.34 length %, pair rate 38.583 71.328
+scenario / added breaks / pair q10 median q90 / segment q10 median q90 / median count / pair in range / both rates / both and count / also pair improves / also fixed segment gain <=1.65 / wide
+pair matched 0 56.0 95.0 152.0 105.9 136.2 173.9 125.0 268 39 39 38 0 0
+pair matched 10 56.0 95.0 152.0 115.7 146.1 184.7 132.0 268 10 10 10 0 7
+pair matched 40 56.0 95.0 152.0 143.9 176.3 215.7 150.0 268 0 0 0 0 0
+segment matched 0 42.0 65.0 106.0 87.9 112.2 144.0 125.0 206 32 31 30 0 3
+segment matched 10 42.0 65.0 106.0 97.6 122.4 154.4 134.0 206 6 6 6 0 8
+segment matched 40 42.0 65.0 106.0 126.7 152.2 185.8 157.0 206 0 0 0 0 0
+single 92 0 80.0 93.0 108.0 82.6 92.2 104.1 125.0 906 5 5 0 0 0
+single 92 10 80.0 93.0 108.0 91.8 102.3 114.8 136.0 906 243 171 0 0 0
+single 92 40 80.0 93.0 108.0 120.0 132.4 147.1 165.0 906 43 1 0 0 0
+single 110 0 96.0 111.0 128.0 98.7 110.3 124.5 125.0 152 24 24 0 0 2
+single 110 10 96.0 111.0 128.0 108.0 120.2 135.2 134.0 152 112 90 0 0 2
+single 110 40 96.0 111.0 128.0 135.9 150.4 166.8 157.0 152 1 0 0 0 0
+match 110 after added breaks / length % / expected pair rate / pair median / both rates / both and count / also pair improves / also fixed gain <=1.65 / wide
+0 42.96 62.37 65.0 22 20 20 0 1
+10 48.39 53.62 55.0 4 3 3 0 6
+20 54.06 46.62 48.0 0 0 0 0 7
+40 66.13 36.27 37.0 0 0 0 0 0
+60 79.28 29.02 29.0 0 0 0 0 0
+80 93.69 23.63 24.0 0 0 0 0 0

@@ -5091,7 +5091,15 @@
         "doi:10.1186/2050-7445-1-24",
         "pmc:pmc11839475"
       ],
-      "sha256": "8423aaf19168585ce1484486c3c28e8284bf5dc614d5e9e01d74574185cb4d9c"
+      "sha256": "b78fb3360bcf5d1bfd7def387ce42eb2d05d0d7b8d998d6c43c30ccafb69ad89"
+    },
+    {
+      "path": "fields/diversity/USTPAIR.md",
+      "title": "Can the same ancestry stretches give both Ust’-Ishim dates?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "6e5e554615edbcb29b129dbb2690a59b00166239b327c2266b7570337324e61f"
     },
     {
       "path": "fields/diversity/VOYAGES.md",
