@@ -2483,6 +2483,17 @@
       "sha256": "59bfae4c71421c2a1e6c5c756c9d35fb7388a7bc58edd2166b10c4075d9aba7e"
     },
     {
+      "path": "fields/acute-response/NODESTAGE.md",
+      "title": "Can 52 node-positive liver cancers fit into 34 advanced stages?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4062385",
+        "pmc:pmc5588169"
+      ],
+      "sha256": "3bc806567ca3d09752f96ff407e53b289c15245799daf3211e8524c5367ac9e5"
+    },
+    {
       "path": "fields/acute-response/NODE_AUDIT.md",
       "title": "Did grouping different kinds of support change the depression comparison?",
       "review": "open",
