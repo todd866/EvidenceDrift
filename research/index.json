@@ -5328,7 +5328,7 @@
         "pmc:pmc7093155",
         "pmc:pmc7115999"
       ],
-      "sha256": "cc63d04f860427dd65c81d6dcdf4b72561457de3bf737da840d01e6714f17c6b"
+      "sha256": "12347c2067140b4df903bd5518d0b1fd31336fc5e729f890770b511e69e8c1ba"
     },
     {
       "path": "fields/diversity/GOYET.md",
@@ -6250,6 +6250,17 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "4c4f9f358264a1b6eb629e4d56ba1ea73d933f3f6f35c9b4a82c994557ec4ec4"
+    },
+    {
+      "path": "fields/diversity/TRACTGAP.md",
+      "title": "Could recent shared ancestry account for the early diversity contrast?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-024-08420-x",
+        "pmc:pmc11839475"
+      ],
+      "sha256": "30a7c2026aeedbb55e4466b73b285d19bcd566b3d19a4c9add2dd4cab6021fd0"
     },
     {
       "path": "fields/diversity/TRACTMASS.md",
