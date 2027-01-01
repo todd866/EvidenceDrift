@@ -2490,6 +2490,19 @@
       "sha256": "9d3fcbbae4bbc4a99e4d8c04eb09ffcdfed275d2ebd5ea3b9d54211471f2469d"
     },
     {
+      "path": "fields/acute-response/PSISAFETY.md",
+      "title": "How did 24 people supply 96 places in a psilocybin safety analysis?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1056/nejmoa2206443",
+        "doi:10.1177/02698811211073759",
+        "doi:10.3390/psychiatryint7030137",
+        "pmid:33146667"
+      ],
+      "sha256": "4b500687214b6cd5c1c435e9c7ef3f8b128878d26cebf2390e84ff6a99e44a1c"
+    },
+    {
       "path": "fields/acute-response/PUBLICATION.md",
       "title": "Does the apparent benefit depend on which studies reach print?",
       "review": "open",
