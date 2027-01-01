@@ -1,0 +1,33 @@
+targets, fitted, multiple, accepted rows, drawn bars 100 78 63 241 75
+range when included: highest p, all rows, Figure 4b (%)
+NUE001 [32.06 74.69] [32.06 74.69] [32.06 74.69]
+Morocco_MN [28.9  72.69] [28.9  95.76] [28.9  72.69]
+Levant_BA [11.57 57.13] [11.57 57.13] [11.57 57.14]
+Caucasus_BA [10.97 33.79] [ 0.14 47.56] [10.97 33.79]
+Greece_Minoan [26.71 51.32] [ 3.68 51.32] [26.71 51.32]
+Iran_BA [32.34 32.34] [ 4.11 33.54] [32.34 32.34]
+Ethiopia_4500BP.SG [ 7.4  16.61] [ 6.26 26.83] [ 7.4  16.61]
+Congo_Kindoki_Protohistoric [ 4.86 26.5 ] [ 4.86 26.5 ] [ 4.85 26.5 ]
+models, matches within .01 pp, max discrepancy pp 78 74 0.9984
+models, matches within .01 pp, max discrepancy pp 241 74 0.9984
+all, highest p, any model counts and equal-target mean share extremes (%)
+[0] [37 50 68] [25.2  35.14 51.26]
+[1] [10 28 41] [ 6.9  18.03 28.77]
+[2] [24 50 60] [12.05 25.42 31.75]
+[3] [16 26 53] [ 4.72  7.65 15.71]
+[6] [ 6 30 61] [0.78 4.49 9.89]
+[7] [14 46 70] [ 2.27  7.37 11.26]
+[0, 1] [78 78 78] [49.24 53.17 60.28]
+[2, 3] [75 76 77] [26.47 33.07 37.31]
+[6, 7] [74 76 76] [11.16 11.85 12.35]
+matched substitution counts and absolute shift quartiles pp
+0 1 30 [3.15 5.11 7.31]
+2 3 32 [12.5  14.9  16.64]
+6 7 53 [0.11 0.27 0.42]
+stricter p cut, targets and counts for Nuwayrat
+0.05 78 [37 50 68]
+0.1 50 [25 32 39]
+0.2 15 [ 8  9 10]
+Morocco, Mesopotamia, Levant: substituted, direct, SE [0.34532 0.09968 0.555  ] [0.358 0.182 0.46 ] [0.058 0.26  0.28 ]
+correlation Mesopotamia-Levant -0.9796
+correlation Morocco-Mesopotamia 0.2466

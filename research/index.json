@@ -4446,7 +4446,17 @@
         "doi:10.1038/ng.3015",
         "doi:10.3389/fgene.2016.00098"
       ],
-      "sha256": "43095255c0d5ad09d821a3af80b33c51ecbba817c69fc53abddce4c1acc93382"
+      "sha256": "0c81170e549929bfb057eada96304d8ab4d543a24d8f6a3bc682719c7853dddb"
+    },
+    {
+      "path": "fields/diversity/NILETIME.md",
+      "title": "How much continuity can we trace along the Nile?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.ajhg.2015.04.019"
+      ],
+      "sha256": "f2df731ae278b38911575a991cff5fb9e4a88ddef97fd563ff59f72ec236b31b"
     },
     {
       "path": "fields/diversity/OAKFLOW.md",
