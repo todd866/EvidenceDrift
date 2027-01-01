@@ -1,0 +1,64 @@
+B 1 listed NISP,MNE [432 140] printed [462 169] gap [30 29]
+published minus reconstructed [ 0.     -0.0043 -0.0033  0.0033  0.0033  0.0017  0.    ]
+B 2 listed NISP,MNE [338 108] printed [377 134] gap [39 26]
+published minus reconstructed [0.     0.1071 0.     0.     0.     0.005  0.    ]
+B 3 listed NISP,MNE [381 107] printed [411 127] gap [30 20]
+published minus reconstructed [0. 0. 0. 0. 0. 0. 0.]
+S4 within rounding 20 of 21
+normalise head
+1.0 0.214 0.333 0.417 0.667 0.708 0.479 upper limb 0.417
+1.0 0.036 0.5 0.75 1.0 0.625 0.531 upper limb 0.75
+1.0 0.05 0.118 0.235 0.294 0.382 0.25 upper limb 0.235
+normalise largest nonhead
+1.412 0.303 0.471 0.588 0.941 1.0 0.676 upper limb 0.588
+1.0 0.036 0.5 0.75 1.0 0.625 0.531 upper limb 0.75
+2.615 0.132 0.308 0.615 0.769 1.0 0.654 upper limb 0.615
+normalise feet
+1.412 0.303 0.471 0.588 0.941 1.0 0.676 upper limb 0.588
+1.6 0.057 0.8 1.2 1.6 1.0 0.85 upper limb 1.2
+2.615 0.132 0.308 0.615 0.769 1.0 0.654 upper limb 0.615
+cut 0/546 0/505 1/528 total 1/1579
+gnaw 12/546 40/505 37/528 total 89/1579
+percussion 1/137 2/93 4/151 total 7/381
+weather 201/545 161/505 122/528 total 484/1578
+B3 single cut % for MU excluding teeth, both excluding teeth, both including teeth [0.2519 0.1894 0.1558]
+remaining assessed if only heavily weathered or unassessed removed 1094
+n=1579 independent upper rate 0.3001%
+Qafzeh p=0.02 P(<=1)=4.65e-13 retained fraction at boundary 0.1500
+Tabun p=0.09 P(<=1)=3.33e-63 retained fraction at boundary 0.0333
+Kebara p=0.13 P(<=1)=7.51e-94 retained fraction at boundary 0.0231
+n=1302 independent upper rate 0.3638%
+Qafzeh p=0.02 P(<=1)=1.04e-10 retained fraction at boundary 0.1819
+Tabun p=0.09 P(<=1)=6.1e-52 retained fraction at boundary 0.0404
+Kebara p=0.13 P(<=1)=3.51e-77 retained fraction at boundary 0.0280
+n=1094 independent upper rate 0.4329%
+Qafzeh p=0.02 P(<=1)=5.88e-09 retained fraction at boundary 0.2164
+Tabun p=0.09 P(<=1)=1.7e-43 retained fraction at boundary 0.0481
+Kebara p=0.13 P(<=1)=1.12e-64 retained fraction at boundary 0.0333
+n=528 independent upper rate 0.8953%
+Qafzeh p=0.02 P(<=1)=0.000274 retained fraction at boundary 0.4476
+Tabun p=0.09 P(<=1)=1.26e-20 retained fraction at boundary 0.0995
+Kebara p=0.13 P(<=1)=9.3e-31 retained fraction at boundary 0.0689
+all rows if mean 2% with shared beta mixing
+0 4.64977e-13
+0.001 6.96038e-08
+0.005 0.000712559
+0.01 0.0102644
+0.02 0.0617942
+0.05 0.251831
+0.1 0.459134
+rho crossing 5% 0.01811
+single rho 0.02 and 0.1, then 5% crossing 0.0617942 0.459134 0.0181
+layer rho 0.02 and 0.1, then 5% crossing 0.00251042 0.162826 0.0529
+row rho 0.02 and 0.1, then 5% crossing 0.00028591 0.0636282 0.0896
+39 blocks rho 0.02 and 0.1, then 5% crossing 1.63347e-09 3.37774e-05 0.4661
+independent cut and burn benchmark, marginal tails only; burn as log10
+Amud B1 0 0.01 0.54 2.17e-06 -532.505
+Amud B2 0 0.03 0.22 6.46e-20 -170.383
+Kebara MP 0.08 0.13 0.05 7.51e-94 -35.174
+Rantis None 0 0 0 1 0.000
+Tabun B 0 0.01 0.02 2.17e-06 -13.854
+Qafzeh MP 0.01 0.02 0.04 4.65e-13 -27.994
+Tabun C 0.02 0.09 0.21 3.33e-63 -161.647
+Misliya AVG 0.01 0.07 0.28 2.06e-48 -225.272
+Tabun D 0 0.04 0.03 6.78e-27 -20.887
