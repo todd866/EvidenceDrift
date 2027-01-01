@@ -1954,6 +1954,20 @@
       "sha256": "83dce43f3c4d61db4c3a8d3a2d4d501e89c1b5a54679482c31cc98744965f002"
     },
     {
+      "path": "fields/acute-response/KMROUTE.md",
+      "title": "Where did the survival curve come from?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4815882",
+        "pmc:pmc5455702",
+        "pmc:pmc5654166",
+        "pmc:pmc6301687",
+        "pmc:pmc7838650"
+      ],
+      "sha256": "562993bc01c18e97845dd9f10c2c4587a52147e78571312c755a4b6c52d47036"
+    },
+    {
       "path": "fields/acute-response/KRANZLER.md",
       "title": "Which patients count as responders in the sertraline comparison?",
       "review": "open",
