@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted reconstruction of [Wheeler (2009)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2817219/). [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Capuchin%20platforms). The joint counts of platform number, food quantity and outcome would be particularly valuable.
 
+[Listener responses](CAPSTAY.md) were most frequent just off the platform. This separate analysis follows one listener per observation.
+
 **Apparent false alarms were 5.3 times as frequent per observation with one or two platforms as with five or six.** We can put a number on how much the unequal food supply could matter. We cannot tell which arrangement gave callers the better chance of getting food after calling.
 
 Wild tufted capuchins were given pieces of banana on suspended platforms. A listener that leaves food in response to an alarm may lose its place. Staying put risks ignoring a real predator. For the caller, even a genuine escape by a neighbour may leave another animal in control. This makes the distribution of food and the decisions of third parties part of the same communication problem.
