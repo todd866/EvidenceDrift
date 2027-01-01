@@ -419,6 +419,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Where does the next boat leave from?](fields/diversity/SAHULTRANSFER.md)
 * [Did family ties reach the shore a century before the pots?](fields/diversity/SEACLOCK.md)
 * [Did the people and the pots arrive together?](fields/diversity/SHELLMOUNDS.md)
+* [Who connects a millennium of Soqotri history?](fields/diversity/SOQOTRA.md)
 * [Could the same ancestry persist as coastal communities changed?](fields/diversity/SOUTH.md)
 * [Can long-running exchanges between populations produce an 80/20 ancestry pattern?](fields/diversity/STEMDECODE.md)
 * [What did people take with them when Sundaland drowned?](fields/diversity/SUNDA.md)

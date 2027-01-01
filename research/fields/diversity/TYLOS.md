@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** AI-assisted reanalysis of published summaries. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Tylos%20sampling). Genomes spanning periods within a cemetery or linking contemporary cemeteries would help separate place from time.
 
+[How many independent observations connect a millennium on Soqotra?](SOQOTRA.md)
+
 **All three late genomes come from one site. The single earlier genome comes from another.** We can estimate a difference between the two sets. We cannot apportion that difference between a political transition and pre-existing differences between communities. [Martiniano and colleagues](https://doi.org/10.1016/j.xgen.2024.100507) explicitly consider both possibilities. Their tables let us measure the problem.
 
 This is real ancient evidence from an island in the [southern gap in the hub map](HUBSOUTH.md). The Tylos burials are tens of thousands of years too recent to locate the first Eurasian dispersal. They offer a separate way to ask what political control of a Gulf port might leave in the genetic record.
