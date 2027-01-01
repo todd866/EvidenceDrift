@@ -2,6 +2,8 @@
 
 > **Working reanalysis · open for review.** AI-assisted comparison of published population summaries and environmental estimates. [Suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Southwest%20Asian%20hub). The most useful additions would be alternative ancient West Eurasian ancestry estimates and independent palaeodrainage routes through the Gulf basin.
 
+[How close to the sea were the people who wore shells at Qafzeh?](QAFCLOCK.md)
+
 [Where does ancient coastal coverage disappear?](HUBCOAST.md)
 
 [How precisely can we date early gene flow into Neanderthals?](NEANDRETURN.md)

@@ -5632,7 +5632,7 @@
         "doi:10.1086/657397",
         "pmc:pmc7115999"
       ],
-      "sha256": "e781772bec62ebca6d70700af0dbc84237463c31ab5665f80eaf350941a86386"
+      "sha256": "3f825e9d7905401ee93844b3b20224a7b9f2214c6d830410ba87df141e1e2e04"
     },
     {
       "path": "fields/diversity/OSTUNI.md",
@@ -5715,6 +5715,20 @@
         "doi:10.1371/journal.pgen.1010281"
       ],
       "sha256": "98f5ea3c3ac63ce261657e813f07ed38a4805e858213f1fe2faa0b85b19f1b63"
+    },
+    {
+      "path": "fields/diversity/QAFCLOCK.md",
+      "title": "How far from the sea were the people who wore shells at Qafzeh?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.jhevol.2008.10.005",
+        "doi:10.1016/j.quascirev.2023.108379",
+        "doi:10.1111/1467-9655.70216",
+        "doi:10.1371/journal.pone.0234924",
+        "doi:10.25921/fd45-gt74"
+      ],
+      "sha256": "2e0462d183a18872bae568a80c505b27c3cc6e68cef28eaf9d9ff9167a6180e1"
     },
     {
       "path": "fields/diversity/RANISCLOCK.md",

@@ -1,0 +1,59 @@
+maximum digitisation change, kyr 0.712
+TL mean of plotted points 92.84 by layer
+17=97.54 18=90.26 19=90.37 21=93.67 22=87.74 23=95.06
+layer, equal mean, monotone fit 17:97.5/91.9 18:90.3/91.9 19:90.4/91.9 21:93.7/91.9 22:87.7/91.9 23:95.1/95.1
+minimum uniform adjustment 4.90, without shallowest 2.96
+EU mean of plotted points 100.87 by sample prefix
+370=98.63 373=98.22 372=104.63 374=99.34 368=105.40 371=102.66 369=97.78
+equal prefixes 100.95; delete one 100.21 to 101.48
+layer, equal mean, monotone fit 15:98.4/98.4 17:104.6/102.1 19:104.0/102.1 21:97.8/102.1
+minimum uniform adjustment 3.43, without shallowest 3.43
+LU mean of plotted points 119.58 by sample prefix
+370=119.03 373=118.03 372=110.98 374=120.01 368=118.99 371=123.65 369=119.60
+equal prefixes 118.61; delete one 117.77 to 119.88
+layer, equal mean, monotone fit 15:118.5/114.8 17:111.0/114.8 19:121.3/120.5 21:119.6/120.5
+minimum uniform adjustment 3.77, without shallowest 0.86
+CS mean of plotted points 120.81 by sample prefix
+370=161.54 373=171.00 372=109.02 371=121.34 369=109.20 374=99.66
+equal prefixes 128.63; delete one 120.15 to 134.42
+layer, equal mean, monotone fit 15:166.3/126.5 17:109.0/126.5 19:121.3/126.5 21:109.2/126.5
+minimum uniform adjustment 28.62, without shallowest 6.07
+omit 370: 30.99
+omit 373: 26.26
+omit 372: 28.53
+omit 371: 28.62
+omit 369: 28.62
+omit 374: 28.62
+1988 means [ 96.35625 114.88125] sample SD [13.3300647  15.27652747]
+paired rows 16 difference >2 kyr [15 13] max absolute [22.72757389 28.9253329 ]
+369 A-E early and linear values, original then plotted
+95.9 118.0 108.0 133.0
+118.0 143.0 107.0 129.0
+73.7 94.0 78.0 98.0
+74.2 89.1 96.9 118.0
+95.3 116.0 99.0 120.0
+369 mean by sequence
+mean 91.42, omit one 84.78 to 95.85
+mean 112.02, omit one 104.28 to 117.75
+mean 97.78, omit one 95.22 to 102.74
+mean 119.60, omit one 116.25 to 124.99
+mean 109.20, omit one 106.01 to 112.50
+scenario kyr | central, lower, upper metres | distances km | central second location km
+92 -42 -57 -26 37.4 38.9 33.9 39.1
+94 -41 -52 -27 37.3 38.3 33.9 39.0
+95 -34 -51 -22 36.1 38.2 32.8 37.8
+98 -21 -38 -10 31.9 36.5 29.0 32.8
+100 -19 -36 -9 31.3 36.2 29.0 32.3
+109 -46 -60 -37 37.8 39.6 36.3 39.5
+115 -26 -48 -11 33.9 38.0 29.0 34.7
+120 3 -20 14 24.9 31.6 19.4 25.9
+121 3 -17 15 24.9 30.4 19.2 25.9
+sea metres | nearest water km | minimum land km | penalty 5 and 10 equivalent km
+-80 42.3 42.7 49.9 53.2
+-46 37.8 38.1 45.1 49.1
+-42 37.4 37.5 44.5 48.1
+-40 37.2 36.9 44.1 48.0
+0 29.0 30.6 33.1 35.6
+3 24.9 26.5 28.8 31.2
+15 19.2 20.3 23.0 25.7
+80-130 kyr across three curves km 19.2 43.3
