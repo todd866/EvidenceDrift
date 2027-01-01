@@ -2490,6 +2490,18 @@
       "sha256": "9d3fcbbae4bbc4a99e4d8c04eb09ffcdfed275d2ebd5ea3b9d54211471f2469d"
     },
     {
+      "path": "fields/acute-response/PSIDESIGN.md",
+      "title": "Can a depression scale explain a difference between four trials?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1177/02698811211073759",
+        "doi:10.3389/fpsyt.2024.1359088",
+        "doi:10.3390/psychiatryint7030137"
+      ],
+      "sha256": "8579ab925e7a7cf99ced13c9f65bc8b0fa82807f5dfc34c09085670cd472b88d"
+    },
+    {
       "path": "fields/acute-response/PSISAFETY.md",
       "title": "How did 24 people supply 96 places in a psilocybin safety analysis?",
       "review": "open",
