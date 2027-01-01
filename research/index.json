@@ -2129,6 +2129,18 @@
       "sha256": "a47956cfda08ebd398eea4d6ba1a3078f60ae7b73ad7d7dce1a1de31e323fde8"
     },
     {
+      "path": "fields/acute-response/VORT_DEN.md",
+      "title": "How two unknown outcomes can change the highest ranked antidepressant",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.17632/83rthbp8ys.2",
+        "nct:nct01571453",
+        "pmc:pmc4947714"
+      ],
+      "sha256": "caa251b8f0b94f20389e84ebd363e426c50a6d93d0e140dcd916c9be10bc338f"
+    },
+    {
       "path": "fields/acute-response/VORT_MIX.md",
       "title": "Can the same trial results point in opposite directions in two clinics?",
       "review": "open",
