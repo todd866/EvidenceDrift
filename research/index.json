@@ -6084,6 +6084,17 @@
       "sha256": "0f3293b54c9f2d9d0319cef7ab4eded438d5f333731ec9f206cd941f44e4d8d8"
     },
     {
+      "path": "fields/face/BROWFIELD.md",
+      "title": "Does a projecting brow shift the load elsewhere?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/brv.12112",
+        "pmid:12941236"
+      ],
+      "sha256": "6dcc6be7dd6433d8931cd1cb56401638b55c445c7de3bec994ff0e372c361c26"
+    },
+    {
       "path": "fields/face/BROWFRAME.md",
       "title": "How much of the brow's support lies outside the strip?",
       "review": "open",
@@ -6238,7 +6249,7 @@
       "sources": [
         "doi:10.1111/brv.12112"
       ],
-      "sha256": "3e4fe796ed16bc8444863205eac68c1e5496350327864d3ac3546b3e79ac86d1"
+      "sha256": "e34a3f761a36b5c17498343abcdea6a2e16afeb8bdceffd4e449b8627c5c9b54"
     },
     {
       "path": "fields/face/CALTRAUMA.md",
