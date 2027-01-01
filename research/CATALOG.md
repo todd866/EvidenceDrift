@@ -234,6 +234,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Do people later agree that hospitalisation was necessary?](fields/acute-response/REVISION_PAIRS.md)
 * [A quality filter can select the trial where staying in treatment matters most](fields/acute-response/RISKGATE.md)
 * [How much of a postpartum depression comparison table depends on two trials?](fields/acute-response/RISKMATCH.md)
+* [Which survival comparison favours fluoxetine or sertraline?](fields/acute-response/RISKNORTH.md)
 * [Can the same trial be low risk and high risk?](fields/acute-response/RISKPAIR.md)
 * [When does a quality filter make all the evidence disappear?](fields/acute-response/RISKWIDE.md)
 * [How often do 8,000 fits agree by chance?](fields/acute-response/RULENULL.md)

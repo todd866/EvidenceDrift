@@ -2705,6 +2705,17 @@
       "sha256": "cd23e892f1ddbdc4151bb0909a3bb375abfdc33d72aa9ac829502077cc4aea1b"
     },
     {
+      "path": "fields/acute-response/RISKNORTH.md",
+      "title": "Which survival comparison favours fluoxetine or sertraline?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s11060-026-05694-1",
+        "doi:10.1093/nop/npad057"
+      ],
+      "sha256": "39c76b47e3637635532e56b1bea6a9e519cb64846418c909d3c9c64cc0133eb0"
+    },
+    {
       "path": "fields/acute-response/RISKPAIR.md",
       "title": "Can the same trial be low risk and high risk?",
       "review": "open",
