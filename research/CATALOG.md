@@ -65,6 +65,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can two measures of coercion agree across countries and classify different patients?](fields/acute-response/COERCION_PAIRS.md)
 * [What did the coercion review carry forward?](fields/acute-response/COERCION_REUSE.md)
 * [How many independent cohorts support the review of involuntary care?](fields/acute-response/COERCION_REVIEW.md)
+* [One variable was enough to reverse the colon cancer result](fields/acute-response/COLONCLOCK.md)
 * [A colon cancer result that reverses only when the model can recognise the history](fields/acute-response/COLONTIME.md)
 * [Does a better cognitive test score mean better performance at work?](fields/acute-response/CONNECTWLQ.md)
 * [Can the listed trials identify a single treatment ranking?](fields/acute-response/CONTRASTCUT.md)
