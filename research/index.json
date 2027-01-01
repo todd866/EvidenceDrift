@@ -3218,6 +3218,19 @@
       "sha256": "fad0b1ae87087a4489b371b55b8b3761adfdd0b6b8ee8da386d492f8983fd050"
     },
     {
+      "path": "fields/acute-response/TBCRC.md",
+      "title": "How much better did patients feel in TBCRC049?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s43018-026-01120-7",
+        "doi:10.2147/bctt.s657423",
+        "nct:nct03501979",
+        "pmc:pmc13035468"
+      ],
+      "sha256": "cbe5d99d1015b3df9225f5c980b1f9bfb934d92a8a8730dabe79f0923d0ccb06"
+    },
+    {
       "path": "fields/acute-response/TEACHING.md",
       "title": "One antidepressant trial, four R packages",
       "review": "open",
