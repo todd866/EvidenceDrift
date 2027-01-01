@@ -48,12 +48,16 @@ def build(mask,amount):
     return nodes,points,mass,K,elements,slopes,y==front[x,z]
 
 
-def run(mask,system,site,mode,h,m=250.,k=8.):
+def run(mask,system,site,mode,h,m=250.,k=8.,normal=(0.,1.,0.)):
+    normal = np.asarray(normal, dtype=float)
+    if normal.shape != (3,) or not np.isclose(normal@normal,1.,rtol=0,atol=1e-12):
+        raise ValueError("contact normal must be a unit vector")
     nodes,points,mass,K,elements,slopes,front = system
     x,y,z = nodes.T
     face = front&(abs(x-site)<=4)&(abs(z-4)<=2)
     assert face.sum()==45
-    depth = points[face,1]
+    face = np.flatnonzero(face)
+    depth = points[face]@normal
     gaps = depth-depth.min() if mode=='flat' else np.zeros_like(depth)
     x,y,z = np.where(mask)
     patch = (abs(x+.5-site)<=4)&(abs(z+.5-4)<=2)
@@ -71,7 +75,7 @@ def run(mask,system,site,mode,h,m=250.,k=8.):
     assert h*h*(max(np.asarray(abs(K).sum(axis=1)).ravel()/np.repeat(mass,3))+
                 2*k/min(m,mass.min()*45))<4
     for i in range(round(200/h)+1):
-        loads = (k/45)*np.maximum(0.,pos-gaps-u[face,1])
+        loads = (k/45)*np.maximum(0.,pos-gaps-u[face]@normal)
         force = loads.sum()
         count = max(count,int((loads>0).sum()))
         peakforce = max(peakforce,force)
@@ -81,15 +85,15 @@ def run(mask,system,site,mode,h,m=250.,k=8.):
             break
         prev,pos = pos,2*pos-prev-h*h*force/m
         rhs = -(K@u.ravel()).reshape(-1,3)
-        rhs[face,1] += loads
+        rhs[face] += loads[:,None]*normal
         old,u = u,2*u-old+h*h*rhs/mass[:,None]
     v = (u-old)/h
     speed = (pos-prev)/h
     p = (mass[:,None]*v).sum(0)
-    np.testing.assert_allclose(p,[0,np.sqrt(m)-m*speed,0],atol=1e-8)
-    spring = np.sum(loads*np.maximum(0.,prev-gaps-old[face,1]))
+    np.testing.assert_allclose(p,normal*(np.sqrt(m)-m*speed),atol=1e-8)
+    spring = np.sum(loads*np.maximum(0.,prev-gaps-old[face]@normal))
     energy = m*speed**2+np.sum(mass[:,None]*v**2)+old.ravel()@(K@u.ravel())+spring
-    return [count,peakforce,p[1],force,abs(energy-1),
+    return [count,peakforce,p@normal,force,abs(energy-1),
             *np.quantile(peak.reshape(2,32,2),.95,axis=1).ravel(),
             *peak.reshape(2,32,2).max(1).ravel()]
 
