@@ -4261,6 +4261,16 @@
       "sha256": "cbe5d99d1015b3df9225f5c980b1f9bfb934d92a8a8730dabe79f0923d0ccb06"
     },
     {
+      "path": "fields/acute-response/TBDATES.md",
+      "title": "Did the breast cancer questionnaires describe the same day?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s43018-026-01120-7"
+      ],
+      "sha256": "4157c1309ddc076f207dc27a28f5b0d3597b82b43198b3175580b9e12094a89f"
+    },
+    {
       "path": "fields/acute-response/TBSTATE.md",
       "title": "Did the best outcomes occur together in TBCRC049?",
       "review": "open",
