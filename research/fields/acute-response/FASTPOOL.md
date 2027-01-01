@@ -2,7 +2,7 @@
 
 > **Working note · open for review.** AI-assisted analysis. [Check the sources or suggest a correction](https://github.com/todd866/LeanScience/issues/new?title=Review%20fields%2Facute-response%2FFASTPOOL.md). Please use public evidence only.
 
-The [2026 Lancet Oncology appendix, Figure D9](https://repository.icr.ac.uk/bitstreams/7abf3c6b-87fc-416b-874f-4a672f3c1070/download#page=37) labels its P values as tests of the overall effect. **None of the four fits the usual two-sided test of the displayed pooled hazard ratio, even allowing for rounding.** All four fit a test of disagreement between the main breast radiotherapy trial and its separate axillary substudy. A caption error is the simplest explanation we found.
+The [2026 Lancet Oncology paper](https://pubmed.ncbi.nlm.nih.gov/42134381/) in [appendix Figure D9](https://repository.icr.ac.uk/bitstreams/7abf3c6b-87fc-416b-874f-4a672f3c1070/download#page=37) labels its P values as tests of the overall effect. **None of the four fits the usual two-sided test of the displayed pooled hazard ratio, even allowing for rounding.** All four fit a test of disagreement between the main breast radiotherapy trial and its separate axillary substudy. A caption error is the simplest explanation we found.
 
 These tests answer different questions. One asks whether the combined estimate differs from a hazard ratio of one. The other asks whether the two trial estimates differ from each other. Neither directly tests whether five fractions are non-inferior for patients requiring axillary treatment.
 
