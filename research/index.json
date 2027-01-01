@@ -1265,6 +1265,19 @@
       "sha256": "c847eed9bf305f239650868871cec9472f004b2c030332e82ecd62ebeea42f1f"
     },
     {
+      "path": "fields/acute-response/FLIRT.md",
+      "title": "What did the seven randomised patients tell us about fluoxetine?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/neuonc/noad179.0998",
+        "doi:10.1093/neuonc/noag189.373",
+        "doi:10.1093/neuonc/noag245.040",
+        "nct:nct05634707"
+      ],
+      "sha256": "c612684a245d82ff1cb6df734a666e4173a00b17ee4e984130da46ad6733e366"
+    },
+    {
       "path": "fields/acute-response/FLUOTRACE.md",
       "title": "A retracted trial in four NICE depression plots",
       "review": "open",

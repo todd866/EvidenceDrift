@@ -111,6 +111,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How much extra self-harm would make a shorter therapy unacceptable?](fields/acute-response/FASTER.md)
 * [Can the wrong severity label fit most people in a trial?](fields/acute-response/FINITEB1.md)
 * [Can a six-point difference hide disagreement about a quarter of patients?](fields/acute-response/FIXED.md)
+* [What did the seven randomised patients tell us about fluoxetine?](fields/acute-response/FLIRT.md)
 * [A retracted trial in four NICE depression plots](fields/acute-response/FLUOTRACE.md)
 * [Can 22 controls have more total scatter than all 32?](fields/acute-response/GETWELL.md)
 * [Do eight antidepressant comparisons support a protective effect against glioma?](fields/acute-response/GLIOMA.md)
