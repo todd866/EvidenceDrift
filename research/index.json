@@ -1381,6 +1381,14 @@
       "sha256": "3af856b75f99fef5eee70b0cb8796d9899a5f3c0e68ade1ce53a0b78f0f00e36"
     },
     {
+      "path": "fields/acute-response/GENETAIL.md",
+      "title": "How surprising are 47 reversed breast cancer signatures?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "5e8d75ea2354cddeaafa283f69318f97807215bb75ef75416693e6a7f9fb2ee4"
+    },
+    {
       "path": "fields/acute-response/GENEVOTES.md",
       "title": "Do replicated gene signatures agree about the same patient?",
       "review": "open",
