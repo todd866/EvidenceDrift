@@ -1,0 +1,23 @@
+taken, on request, unprompted | active
+earlier (14, 95, 13) 108
+correction (10, 98, 22) 120 chi2 2.776414 p 0.249522
+text (22, 98, 10) 108 chi2 1.963725 p 0.374613
+SD in percentage points, M and O columns 16.8 9.6
+pair changes in total, on request, active using correction
+1 2 -10 3
+2 2 2 0
+3 4 11 9
+last 4 per donor, any (14, 24) on request (1, 24) active (table) (8, 24)
+last 8 per donor, any (34, 48) on request (9, 48) active (table) (24, 48)
+last 12 per donor, any (58, 72) on request (29, 69) active (table) (48, 72)
+late half active floor from narrative totals alone 36
+Pratt False continuity False fits 30
+61 late transfers, prompted range 31 59
+62 late transfers, prompted range 32 60
+63 late transfers, prompted range 33 61
+67 late transfers, prompted range 37 65
+68 late transfers, prompted range 38 66
+69 late transfers, prompted range 39 67
+Pratt False continuity True fits 0
+Pratt True continuity False fits 0
+Pratt True continuity True fits 0

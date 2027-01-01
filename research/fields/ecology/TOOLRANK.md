@@ -41,6 +41,8 @@ The animal holding the tool had little immediate use for it. Even so, access var
 
 For a coastal camp, imagine several households obtaining crossings through one boat owner. A dense record of successful requests could reflect a widely enforced obligation or a single dependable household. To reconstruct that history, count how many people could independently grant access, who could refuse, and what happened when a supplier was away. A missing supplier can erase several relationships from the record together. This analogy gives no date or place of origin for communication.
 
+[The fixed-role follow-up](TOOLFIXED.md) asks how long responses persisted when the recipient could not immediately return a tool.
+
 ## Reproduce
 
 Run `sh replay_toolrank.sh` here with Python 3.11+, curl and Lean 4.36.0. The [script](replay_toolrank.sh) fetches the [publisher XML](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0007416&type=manuscript). [Code](toolrank.py) verifies the file hash, extracts Table 1 and uses manually transcribed request summaries from Results. [Output](toolrank.txt) lists compatible assignments in table order. [Tests](test_toolrank.py) independently enumerate ordered triples and check relationship means. [Lean](ToolRank.lean) checks only the deletion arithmetic and count gap given the inputs.

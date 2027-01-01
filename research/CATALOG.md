@@ -466,6 +466,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the people who brought shells inland bury their dead with them?](fields/ecology/TERRACE.md)
 * [Who could afford to stay by the sea?](fields/ecology/TIDES.md)
 * [Who could wait out the tide?](fields/ecology/TIDEWALK.md)
+* [When the other chimpanzee cannot give a tool back today](fields/ecology/TOOLFIXED.md)
 * [Who can ask for a tool, and who supplies it?](fields/ecology/TOOLRANK.md)
 * [When did the shore become a separate camp?](fields/ecology/TRANSECT.md)
 * [How far out did the fishers of eastern Timor have to go?](fields/ecology/TUNA.md)
