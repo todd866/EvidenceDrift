@@ -1,0 +1,90 @@
+level price handling radius -31 0.25 30 3
+east-west weight, best lat lon %, named % 1 12.58 43.92 4.32 [38.1 34.  22.1 49.4 30.8  4.3 41.4 26.5]
+level price handling radius -31 0.5 30 3
+ports [[36.92, 27.08], [32.75, 21.92], [11.08, 51.08], [1.08, 43.92], [22.08, 69.08], [11.08, 75.75]]
+east-west weight, best lat lon %, named % 1 12.58 43.92 10.23 [26.4 22.5 18.3 28.9 23.9 10.2 28.2 25.3]
+drop 0 12.58 43.92 7.34
+drop 1 12.58 43.92 9.35
+drop 2 12.58 43.92 13.75
+drop 3 12.58 43.92 14.03
+drop 4 12.75 43.58 7.59
+drop 5 12.75 43.58 9.03
+within 10% at named optima [6, 8, 6, 4, 8, 8, 4, 8]
+east-west weight, best lat lon %, named % 4 30.25 35.58 11.41 [16.9 12.3 13.8 14.5 12.9 17.5 15.  16.2]
+east-west weight, best lat lon %, named % 16 30.58 40.58 4.43 [10.4  5.1  9.9  5.   5.5 22.4  6.3 10. ]
+level price handling radius -31 1 30 3
+east-west weight, best lat lon %, named % 1 25.25 43.58 10.04 [24.5 21.9 18.1 14.8 15.3 13.5 13.8 18.7]
+level price handling radius -31 0.5 0 3
+east-west weight, best lat lon %, named % 1 12.58 43.92 8.72 [25.2 22.4 16.9 29.2 23.1  8.7 27.3 24.4]
+level price handling radius -31 0.5 30 30
+east-west weight, best lat lon %, named % 1 11.08 51.08 5.69 [71.2 67.3 55.9 51.7 29.2 16.9 38.2 22.6]
+modern 1 25.75 57.42 17.46 [20.9 20.7 26.8 23.8 17.5 20.7 21.7 19.4]
+modern 4 25.75 57.42 9.93 [17.9 12.6 30.4 11.9  9.9 38.4 12.1 14.2]
+modern 16 35.92 36.58 3.7 [15.5  7.  32.8  4.   4.9 50.1  5.6 10.6]
+extended 1 25.75 57.42 16.82 [20.4 20.2 26.4 23.2 16.8 21.7 21.1 18.8]
+extended 4 25.75 57.42 9.64 [17.8 12.4 30.6 11.6  9.6 40.4 11.8 14. ]
+extended 16 35.92 36.58 3.61 [15.7  6.9 33.3  3.9  4.2 52.9  5.2 10.7]
+northAfrica best lat lon %, named % 29.58 34.92 7.08 [15.8 11.4  9.  44.6 68.9 39.2 58.4 75.1]
+nearIndia best lat lon %, named % 12.58 43.92 12.19 [32.5 27.7 22.5 31.9 24.3 12.2 29.7 26. ]
+easternMed best lat lon %, named % 12.75 43.58 11.99 [27.7 24.2 19.2 32.7 29.3 12.  33.5 30.9]
+allNear best lat lon %, named % 29.58 34.92 9.65 [ 22.3  17.8  12.6  70.8 111.5  62.6  94.7 121.8]
+level price handling radius -65 0.25 30 3
+east-west weight, best lat lon %, named % 1 12.92 43.08 2.54 [40.7 38.  25.  79.5 29.6  3.5 59.6 25.5]
+level price handling radius -65 0.5 30 3
+ports [[36.92, 27.08], [32.75, 21.92], [11.08, 51.08], [1.08, 43.92], [21.92, 68.75], [10.75, 75.58]]
+east-west weight, best lat lon %, named % 1 12.58 43.75 6.31 [31.1 27.1 21.4 33.3 26.3  6.3 30.3 27.9]
+drop 0 12.58 43.75 4.59
+drop 1 12.58 43.75 6.39
+drop 2 12.92 43.08 8.19
+drop 3 12.92 43.08 8.44
+drop 4 12.92 43.08 4.36
+drop 5 12.92 43.08 5.31
+within 10% at named optima [6, 8, 6, 4, 8, 8, 4, 8]
+east-west weight, best lat lon %, named % 4 12.92 43.08 10.18 [19.2 14.8 14.6 16.9 13.2 10.5 16.1 17.3]
+east-west weight, best lat lon %, named % 16 26.75 56.08 4.42 [11.   6.   9.5  6.   4.4 13.3  5.7 10. ]
+level price handling radius -65 1 30 3
+east-west weight, best lat lon %, named % 1 25.42 43.75 9.75 [24.8 22.  17.9 14.9 15.  13.2 13.4 18.3]
+level price handling radius -65 0.5 0 3
+east-west weight, best lat lon %, named % 1 12.58 43.75 5.02 [29.7 26.4 19.4 33.4 27.   5.  32.  28.5]
+level price handling radius -65 0.5 30 30
+east-west weight, best lat lon %, named % 1 11.08 51.08 3.91 [74.1 75.7 58.4 69.4 33.5 15.7 46.1 27.1]
+modern 1 12.58 43.75 14.35 [25.3 25.  30.3 28.1 20.2 14.3 24.5 22.4]
+modern 4 26.75 56.08 10.2 [18.9 14.6 30.5 14.1 10.2 26.5 13.1 15.3]
+modern 16 26.75 56.08 3.4 [14.6  7.2 29.9  4.7  3.4 34.6  4.5 10.4]
+extended 1 26.42 55.92 14.14 [20.5 20.1 27.1 20.7 14.1 24.  15.5 16.6]
+extended 4 26.42 55.92 7.07 [17.9 12.3 31.9 10.4  7.1 45.8  7.7 13.2]
+extended 16 26.42 55.92 2.36 [16.1  7.  34.7  3.5  2.4 60.3  2.6 10.8]
+northAfrica best lat lon %, named % 23.92 35.58 10.53 [18.7 14.  10.9 46.2 77.5 34.9 60.4 83.3]
+nearIndia best lat lon %, named % 12.58 43.75 7.46 [38.2 33.5 26.3 37.6 26.7  7.5 32.2 28.5]
+easternMed best lat lon %, named % 12.58 43.75 7.21 [32.  28.4 22.  36.8 31.8  7.2 35.4 33.7]
+allNear best lat lon %, named % 29.58 34.75 13.62 [ 24.7  20.2  14.8  71.1 122.9  55.   95.7 132.7]
+level price handling radius -85 0.25 30 3
+east-west weight, best lat lon %, named % 1 12.58 43.25 2.12 [45.2 42.7 29.7 79.5 27.7  2.4 57.2 23.9]
+level price handling radius -85 0.5 30 3
+ports [[37.08, 26.92], [32.75, 22.25], [11.08, 51.08], [1.08, 43.92], [21.75, 68.58], [10.75, 75.58]]
+east-west weight, best lat lon %, named % 1 12.58 43.75 6.19 [32.2 28.4 21.9 34.1 24.1  6.2 28.8 26.5]
+drop 0 12.58 43.92 4.58
+drop 1 12.58 43.92 6.22
+drop 2 12.75 43.58 8.31
+drop 3 12.58 43.75 8.48
+drop 4 12.75 43.42 4.27
+drop 5 12.75 43.58 5.2
+within 10% at named optima [6, 8, 7, 4, 8, 8, 4, 8]
+east-west weight, best lat lon %, named % 4 12.75 43.42 10.53 [19.7 15.2 14.2 17.3 12.2 10.6 14.8 16.2]
+east-west weight, best lat lon %, named % 16 26.08 56.42 4.08 [11.   6.   9.1  6.1  4.1 13.5  5.4  9.1]
+level price handling radius -85 1 30 3
+east-west weight, best lat lon %, named % 1 25.42 43.75 9.69 [24.9 22.1 17.6 15.1 14.8 12.9 13.3 18.1]
+level price handling radius -85 0.5 0 3
+east-west weight, best lat lon %, named % 1 12.58 43.75 5.25 [30.6 27.8 19.9 34.2 25.6  5.3 30.3 26.9]
+level price handling radius -85 0.5 30 30
+east-west weight, best lat lon %, named % 1 11.08 51.08 3.86 [77.4 79.1 61.7 68.9 32.  15.2 44.9 25.5]
+modern 1 12.58 43.75 14.13 [26.7 26.6 30.5 29.5 18.2 14.1 22.7 21.2]
+modern 4 25.92 56.42 9.26 [19.5 15.1 30.3 14.8  9.3 26.5 11.6 14. ]
+modern 16 26.08 56.42 3.1 [14.8  7.3 29.6  5.   3.1 34.6  4.2  9.2]
+extended 1 26.25 56.58 11.05 [20.8 20.1 27.6 16.6 11.  26.5 13.1 14.5]
+extended 4 26.25 56.58 5.52 [18.4 12.2 32.5  8.3  5.5 51.2  6.6 12.3]
+extended 16 26.25 56.58 1.84 [16.8  6.9 35.6  2.8  1.8 67.6  2.2 10.6]
+northAfrica best lat lon %, named % 27.92 34.25 9.5 [17.7 13.3  9.5 45.  76.  35.9 59.3 86.4]
+nearIndia best lat lon %, named % 12.58 43.75 7.33 [39.3 34.9 26.7 38.6 24.4  7.3 30.6 27.1]
+easternMed best lat lon %, named % 12.58 43.75 7.13 [33.2 29.7 22.5 37.4 28.9  7.1 33.3 31.6]
+allNear best lat lon %, named % 29.25 34.75 12.37 [ 23.4  19.2  13.   69.1 120.3  56.4  93.6 136.3]
