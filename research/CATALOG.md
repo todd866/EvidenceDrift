@@ -407,6 +407,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did people bring to a shellfish camp?](fields/ecology/MNASRA.md)
 * [Did the Atlantic shore offer a way out of predator country?](fields/ecology/MOSAIC.md)
 * [Could people keep the same inland neighbours as the shore moved?](fields/ecology/NEIGHBOURS.md)
+* [When the food and the tool belong to different bonobos](fields/ecology/NUTCLAIMS.md)
 * [What did a boat change for the crew?](fields/ecology/OARS.md)
 * [Did voyages become more frequent when imported stone became common?](fields/ecology/OBSIDIAN.md)
 * [What did people carry to the springs before the sea came in?](fields/ecology/OFFSHORE.md)

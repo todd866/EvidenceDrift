@@ -4390,6 +4390,18 @@
       "sha256": "0c79980c8a1680304e54018e2b5e72fb057b3128176121946b7c14207cd8c652"
     },
     {
+      "path": "fields/ecology/NUTCLAIMS.md",
+      "title": "When the food and the tool belong to different bonobos",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1098/rspb.2018.1536",
+        "doi:10.6084/m9.figshare.7068164.v1",
+        "pmc:pmc4174343"
+      ],
+      "sha256": "0615911a49648c652a446b4a1da45c99bfd5007d9ff32009d01da3d107677b4e"
+    },
+    {
       "path": "fields/ecology/OARS.md",
       "title": "What did a boat change for the crew?",
       "review": "open",
