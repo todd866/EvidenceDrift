@@ -81,6 +81,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can the admission model and its reported sample be reconstructed?](fields/acute-response/LIDZ_MODEL.md)
 * [Did anyone ask whether the patient wanted admission?](fields/acute-response/LIDZ_PRESSURE.md)
 * [Can a symptom trajectory stand in for functional response?](fields/acute-response/LINKED.md)
+* [Can the same depression results favour either treatment in older people?](fields/acute-response/LUNG_SEVEN.md)
 * [Who recovered when the work question did not apply?](fields/acute-response/LUR_JOINT.md)
 * [How much of the Mayuge treatment gap changed with the interview?](fields/acute-response/MAYUGE.md)
 * [What did the combination arm actually add?](fields/acute-response/MED_CONTRAST.md)
