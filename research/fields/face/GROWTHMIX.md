@@ -53,3 +53,5 @@ To connect this to political organisation, collect independent histories of viol
 ## Reproduce
 
 Run `sh replay_growthmix.sh` here with curl, sha256sum, uv and elan. [Replay](replay_growthmix.sh) verifies the source hash, [report](growthmix.txt), [five tests](test_growthmix.py) and [Lean](GrowthMix.lean). [Python](growthmix.py) extracts the school summaries and generates the synthetic comparisons. Lean checks integer versions of the coefficient substitution, sign contrast, calibration and equal-record decision count. It does not validate biological assumptions.
+
+[Do children respond to better care on one timetable?](CARETIMING.md) compares three growth outcomes after random assignment.
