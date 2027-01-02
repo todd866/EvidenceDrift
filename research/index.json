@@ -1737,6 +1737,17 @@
       "sha256": "619a07a38579cf99151e9dc3bc3110deef178f1602b78d30b5f2ba9fc3b8893e"
     },
     {
+      "path": "fields/acute-response/GASTRIC.md",
+      "title": "Different accession numbers, same gastric cancer profiles",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/15476286.2025.2577433",
+        "doi:10.6084/m9.figshare.30496781.v1"
+      ],
+      "sha256": "c5f8a583d247e4fc62a69e25c546e2b105e9947fc1736775998ab5bce47798c1"
+    },
+    {
       "path": "fields/acute-response/GBAGREE.md",
       "title": "Can random recommendations look successful in a breast cancer AI benchmark?",
       "review": "open",

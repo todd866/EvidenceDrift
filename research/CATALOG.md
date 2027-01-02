@@ -154,6 +154,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [A retracted trial in four NICE depression plots](fields/acute-response/FLUOTRACE.md)
 * [Two positive cancer tests and one lost distinction](fields/acute-response/FOURCODES.md)
 * [How did a combined gastric cancer test become two top-ranked biomarkers?](fields/acute-response/GASREPEAT.md)
+* [Different accession numbers, same gastric cancer profiles](fields/acute-response/GASTRIC.md)
 * [Can random recommendations look successful in a breast cancer AI benchmark?](fields/acute-response/GBAGREE.md)
 * [How many different breast cancer signals do 199 replicated gene sets represent?](fields/acute-response/GENEGEOMETRY.md)
 * [How surprising are 47 reversed breast cancer signatures?](fields/acute-response/GENETAIL.md)
