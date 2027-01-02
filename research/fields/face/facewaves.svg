@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510">
+<rect width="900" height="510" fill="#fafaf8"/>
+<g font-family="sans-serif" fill="#173249">
+<text x="32" y="34" font-size="24" fill="#173249">Rzeszów  ·  Same-age changes in six measurements</text>
+<text x="32" y="61" font-size="14" fill="#173249">2013/14 mean relative to 1978/79, by age</text>
+<text x="670" y="61" font-size="16" fill="#006878">boys</text>
+<text x="765" y="61" font-size="16" fill="#b44717">girls</text>
+<text x="67" y="93" font-size="17" fill="#173249">Head length</text>
+<text x="30" y="113.0" font-size="11" fill="#173249">10%</text>
+<path d="M67 109.0h224" stroke="#d6dfe1"/>
+<text x="30" y="135.0" font-size="11" fill="#173249">5%</text>
+<path d="M67 131.0h224" stroke="#d6dfe1"/>
+<text x="30" y="157.0" font-size="11" fill="#173249">0%</text>
+<path d="M67 153.0h224" stroke="#81929c"/>
+<text x="30" y="179.0" font-size="11" fill="#173249">-5%</text>
+<path d="M67 175.0h224" stroke="#d6dfe1"/>
+<text x="30" y="201.0" font-size="11" fill="#173249">-10%</text>
+<path d="M67 197.0h224" stroke="#d6dfe1"/>
+<text x="30" y="223.0" font-size="11" fill="#173249">-15%</text>
+<path d="M67 219.0h224" stroke="#d6dfe1"/>
+<text x="30" y="245.0" font-size="11" fill="#173249">-20%</text>
+<path d="M67 241.0h224" stroke="#d6dfe1"/>
+<text x="62" y="258" font-size="12" fill="#173249">4</text>
+<text x="126" y="258" font-size="12" fill="#173249">8</text>
+<text x="190" y="258" font-size="12" fill="#173249">12</text>
+<text x="254" y="258" font-size="12" fill="#173249">16</text>
+<text x="286" y="258" font-size="12" fill="#173249">18</text>
+<polyline points="67,162.20 83,157.91 99,152.23 115,150.45 131,150.98 147,153.50 163,153.50 179,151.76 195,148.81 211,149.07 227,143.47 243,145.04 259,144.65 275,147.33 291,149.95" stroke="#006878" stroke-width="2.4" fill="none"/>
+<polyline points="67,150.86 83,152.47 99,156.69 115,153.52 131,152.48 147,153.00 163,155.29 179,156.54 195,157.03 211,158.74 227,159.93 243,154.97 259,155.46 275,147.34 291,145.63" stroke="#b44717" stroke-width="2.4" fill="none"/>
+<text x="67" y="283" font-size="17" fill="#173249">Head width</text>
+<text x="30" y="303.0" font-size="11" fill="#173249">10%</text>
+<path d="M67 299.0h224" stroke="#d6dfe1"/>
+<text x="30" y="325.0" font-size="11" fill="#173249">5%</text>
+<path d="M67 321.0h224" stroke="#d6dfe1"/>
+<text x="30" y="347.0" font-size="11" fill="#173249">0%</text>
+<path d="M67 343.0h224" stroke="#81929c"/>
+<text x="30" y="369.0" font-size="11" fill="#173249">-5%</text>
+<path d="M67 365.0h224" stroke="#d6dfe1"/>
+<text x="30" y="391.0" font-size="11" fill="#173249">-10%</text>
+<path d="M67 387.0h224" stroke="#d6dfe1"/>
+<text x="30" y="413.0" font-size="11" fill="#173249">-15%</text>
+<path d="M67 409.0h224" stroke="#d6dfe1"/>
+<text x="30" y="435.0" font-size="11" fill="#173249">-20%</text>
+<path d="M67 431.0h224" stroke="#d6dfe1"/>
+<text x="62" y="448" font-size="12" fill="#173249">4</text>
+<text x="126" y="448" font-size="12" fill="#173249">8</text>
+<text x="190" y="448" font-size="12" fill="#173249">12</text>
+<text x="254" y="448" font-size="12" fill="#173249">16</text>
+<text x="286" y="448" font-size="12" fill="#173249">18</text>
+<polyline points="67,358.39 83,360.34 99,353.11 115,356.56 131,359.95 147,361.88 163,362.96 179,362.88 195,360.50 211,359.28 227,355.72 243,360.58 259,360.70 275,355.97 291,355.41" stroke="#006878" stroke-width="2.4" fill="none"/>
+<polyline points="67,360.45 83,365.17 99,365.85 115,366.01 131,361.38 147,360.41 163,359.76 179,364.28 195,366.68 211,362.24 227,362.48 243,359.50 259,359.69 275,360.80 291,362.16" stroke="#b44717" stroke-width="2.4" fill="none"/>
+<text x="353" y="93" font-size="17" fill="#173249">Face height</text>
+<text x="316" y="113.0" font-size="11" fill="#173249">10%</text>
+<path d="M353 109.0h224" stroke="#d6dfe1"/>
+<text x="316" y="135.0" font-size="11" fill="#173249">5%</text>
+<path d="M353 131.0h224" stroke="#d6dfe1"/>
+<text x="316" y="157.0" font-size="11" fill="#173249">0%</text>
+<path d="M353 153.0h224" stroke="#81929c"/>
+<text x="316" y="179.0" font-size="11" fill="#173249">-5%</text>
+<path d="M353 175.0h224" stroke="#d6dfe1"/>
+<text x="316" y="201.0" font-size="11" fill="#173249">-10%</text>
+<path d="M353 197.0h224" stroke="#d6dfe1"/>
+<text x="316" y="223.0" font-size="11" fill="#173249">-15%</text>
+<path d="M353 219.0h224" stroke="#d6dfe1"/>
+<text x="316" y="245.0" font-size="11" fill="#173249">-20%</text>
+<path d="M353 241.0h224" stroke="#d6dfe1"/>
+<text x="348" y="258" font-size="12" fill="#173249">4</text>
+<text x="412" y="258" font-size="12" fill="#173249">8</text>
+<text x="476" y="258" font-size="12" fill="#173249">12</text>
+<text x="540" y="258" font-size="12" fill="#173249">16</text>
+<text x="572" y="258" font-size="12" fill="#173249">18</text>
+<polyline points="353,158.78 369,160.95 385,158.92 401,164.02 417,163.71 433,157.63 449,160.03 465,159.54 481,157.42 497,163.19 513,166.76 529,163.41 545,166.38 561,163.38 577,161.58" stroke="#006878" stroke-width="2.4" fill="none"/>
+<polyline points="353,156.46 369,157.80 385,163.68 401,164.28 417,166.19 433,170.70 449,175.06 465,178.76 481,178.71 497,171.92 513,177.91 529,183.65 545,184.57 561,182.59 577,177.96" stroke="#b44717" stroke-width="2.4" fill="none"/>
+<text x="353" y="283" font-size="17" fill="#173249">Face width</text>
+<text x="316" y="303.0" font-size="11" fill="#173249">10%</text>
+<path d="M353 299.0h224" stroke="#d6dfe1"/>
+<text x="316" y="325.0" font-size="11" fill="#173249">5%</text>
+<path d="M353 321.0h224" stroke="#d6dfe1"/>
+<text x="316" y="347.0" font-size="11" fill="#173249">0%</text>
+<path d="M353 343.0h224" stroke="#81929c"/>
+<text x="316" y="369.0" font-size="11" fill="#173249">-5%</text>
+<path d="M353 365.0h224" stroke="#d6dfe1"/>
+<text x="316" y="391.0" font-size="11" fill="#173249">-10%</text>
+<path d="M353 387.0h224" stroke="#d6dfe1"/>
+<text x="316" y="413.0" font-size="11" fill="#173249">-15%</text>
+<path d="M353 409.0h224" stroke="#d6dfe1"/>
+<text x="316" y="435.0" font-size="11" fill="#173249">-20%</text>
+<path d="M353 431.0h224" stroke="#d6dfe1"/>
+<text x="348" y="448" font-size="12" fill="#173249">4</text>
+<text x="412" y="448" font-size="12" fill="#173249">8</text>
+<text x="476" y="448" font-size="12" fill="#173249">12</text>
+<text x="540" y="448" font-size="12" fill="#173249">16</text>
+<text x="572" y="448" font-size="12" fill="#173249">18</text>
+<polyline points="353,362.62 369,357.12 385,349.99 401,350.96 417,352.29 433,351.49 449,349.68 465,344.75 481,346.10 497,350.41 513,346.64 529,349.49 545,347.48 561,345.87 577,344.58" stroke="#006878" stroke-width="2.4" fill="none"/>
+<polyline points="353,352.33 369,351.40 385,353.49 401,351.14 417,350.35 433,351.72 449,350.56 465,351.16 481,355.17 497,352.91 513,349.43 529,347.04 545,345.67 561,344.33 577,343.99" stroke="#b44717" stroke-width="2.4" fill="none"/>
+<text x="639" y="93" font-size="17" fill="#173249">Nose height</text>
+<text x="602" y="113.0" font-size="11" fill="#173249">10%</text>
+<path d="M639 109.0h224" stroke="#d6dfe1"/>
+<text x="602" y="135.0" font-size="11" fill="#173249">5%</text>
+<path d="M639 131.0h224" stroke="#d6dfe1"/>
+<text x="602" y="157.0" font-size="11" fill="#173249">0%</text>
+<path d="M639 153.0h224" stroke="#81929c"/>
+<text x="602" y="179.0" font-size="11" fill="#173249">-5%</text>
+<path d="M639 175.0h224" stroke="#d6dfe1"/>
+<text x="602" y="201.0" font-size="11" fill="#173249">-10%</text>
+<path d="M639 197.0h224" stroke="#d6dfe1"/>
+<text x="602" y="223.0" font-size="11" fill="#173249">-15%</text>
+<path d="M639 219.0h224" stroke="#d6dfe1"/>
+<text x="602" y="245.0" font-size="11" fill="#173249">-20%</text>
+<path d="M639 241.0h224" stroke="#d6dfe1"/>
+<text x="634" y="258" font-size="12" fill="#173249">4</text>
+<text x="698" y="258" font-size="12" fill="#173249">8</text>
+<text x="762" y="258" font-size="12" fill="#173249">12</text>
+<text x="826" y="258" font-size="12" fill="#173249">16</text>
+<text x="858" y="258" font-size="12" fill="#173249">18</text>
+<polyline points="639,193.00 655,185.40 671,209.38 687,211.99 703,220.62 719,228.25 735,231.20 751,223.10 767,215.62 783,218.04 799,224.37 815,230.47 831,229.49 847,216.89 863,215.86" stroke="#006878" stroke-width="2.4" fill="none"/>
+<polyline points="639,202.87 655,205.59 671,207.61 687,200.14 703,206.59 719,218.15 735,224.75 751,218.53 767,217.63 783,220.06 799,219.20 815,222.52 831,226.85 847,215.08 863,212.08" stroke="#b44717" stroke-width="2.4" fill="none"/>
+<text x="639" y="283" font-size="17" fill="#173249">Nose width</text>
+<text x="602" y="303.0" font-size="11" fill="#173249">10%</text>
+<path d="M639 299.0h224" stroke="#d6dfe1"/>
+<text x="602" y="325.0" font-size="11" fill="#173249">5%</text>
+<path d="M639 321.0h224" stroke="#d6dfe1"/>
+<text x="602" y="347.0" font-size="11" fill="#173249">0%</text>
+<path d="M639 343.0h224" stroke="#81929c"/>
+<text x="602" y="369.0" font-size="11" fill="#173249">-5%</text>
+<path d="M639 365.0h224" stroke="#d6dfe1"/>
+<text x="602" y="391.0" font-size="11" fill="#173249">-10%</text>
+<path d="M639 387.0h224" stroke="#d6dfe1"/>
+<text x="602" y="413.0" font-size="11" fill="#173249">-15%</text>
+<path d="M639 409.0h224" stroke="#d6dfe1"/>
+<text x="602" y="435.0" font-size="11" fill="#173249">-20%</text>
+<path d="M639 431.0h224" stroke="#d6dfe1"/>
+<text x="634" y="448" font-size="12" fill="#173249">4</text>
+<text x="698" y="448" font-size="12" fill="#173249">8</text>
+<text x="762" y="448" font-size="12" fill="#173249">12</text>
+<text x="826" y="448" font-size="12" fill="#173249">16</text>
+<text x="858" y="448" font-size="12" fill="#173249">18</text>
+<polyline points="639,346.44 655,346.40 671,349.64 687,351.12 703,330.11 719,320.44 735,320.44 751,304.74 767,318.30 783,337.07 799,348.73 815,359.76 831,344.38 847,341.63 863,341.65" stroke="#006878" stroke-width="2.4" fill="none"/>
+<polyline points="639,346.55 655,346.46 671,344.69 687,343.00 703,312.89 719,313.11 735,316.73 751,313.67 767,314.41 783,329.20 799,337.01 815,335.59 831,332.63 847,326.70 863,325.28" stroke="#b44717" stroke-width="2.4" fill="none"/>
+<text x="32" y="476" font-size="14" fill="#173249">Horizontal axis gives age in years. Lines join separate age groups in each survey.</text>
+<text x="32" y="496" font-size="13" fill="#173249">Perenc et al. (2017), Tables 1–12. Differences in means, without adjustment for overall size.</text>
+</g></svg>
