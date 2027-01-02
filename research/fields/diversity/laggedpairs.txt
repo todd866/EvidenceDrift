@@ -1,0 +1,21 @@
+perfect oriented pairs with lag (slots)
+2 5 [2, 6, 10, 14]
+5 2 [2, 6, 10, 14]
+simultaneous distinguishing triples
+(2, 3, 5)
+decoder successes in 16 phases by lag
+[8, 12, 16, 12, 8, 4, 0, 4, 8]
+independent pairs one slot off, correct majority
+1 0.75
+3 0.84375
+5 0.896484
+9 0.951073
+11 0.965672
+n and optimal equal-prior accuracy using three aligned column totals
+1 1.0
+2 0.625
+3 1.0
+4 0.601562
+8 0.580231
+16 0.559996
+32 0.543637

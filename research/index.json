@@ -5477,6 +5477,19 @@
       "sha256": "e0196b7ab27adb2c958c75f93f2f6ae9adf5d36cd7b98b43ea4911d14cf0ac92"
     },
     {
+      "path": "fields/diversity/BITECOUNTS.md",
+      "title": "Can a familiar dog still pose a serious risk?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6790757",
+        "pmc:pmc8597704",
+        "pmc:pmc9675396",
+        "pmid:30579079"
+      ],
+      "sha256": "e40b43a0525874adec39b05470b317315e1ac6033b7290f7ac9d40e7d393348b"
+    },
+    {
       "path": "fields/diversity/BUHAIS.md",
       "title": "When would a short Gulf crossing have been worth organising?",
       "review": "open",
@@ -6007,7 +6020,7 @@
         "pmc:pmc11291859",
         "pmc:pmc5386196"
       ],
-      "sha256": "b093b417a6bc982a1509f6dba4b2804768e1506b169f2c285991012b59b78807"
+      "sha256": "2b069a28189a89daa10420342674808cfc987ccbf96ea6e40003443e8beeb749"
     },
     {
       "path": "fields/diversity/LABELSHIFT.md",
@@ -6019,6 +6032,14 @@
         "pmc:pmc11291859"
       ],
       "sha256": "0874dcbd2bf503e7386e089b5e21eb53c2a5cc21fc10cb4e01183fc6221ea551"
+    },
+    {
+      "path": "fields/diversity/LAGGEDPAIRS.md",
+      "title": "Two observations can beat every simultaneous pair",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "15a91e46c6868f9abd5774a602f28703bf3d07105fe383483941e21c5ecee845"
     },
     {
       "path": "fields/diversity/LANDFALL.md",
@@ -6419,6 +6440,16 @@
         "pmc:pmc6785254"
       ],
       "sha256": "959f5d8df35902630e36ac12538282b59e38d80f28c22574b0085dc94dce81af"
+    },
+    {
+      "path": "fields/diversity/QUARTILEMIX.md",
+      "title": "Can three communities be compared on the same ancestry distribution?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5386196"
+      ],
+      "sha256": "1bc70dd028ecd280c2fde1357e7bc1f733e722db41e94a9c9f2ced4284507bd1"
     },
     {
       "path": "fields/diversity/RANISCLOCK.md",
