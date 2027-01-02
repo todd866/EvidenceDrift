@@ -2480,6 +2480,22 @@
       "sha256": "fe0d5e7a9b5a84fc4ef58a2369c566ddf3d3bc52c9ada3da8df4fb3968172581"
     },
     {
+      "path": "fields/acute-response/MIRPOOL.md",
+      "title": "Who was on the other side of the ovarian cancer test?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1186/s43042-022-00342-5",
+        "pmc:pmc12781454",
+        "pmc:pmc4941360",
+        "pmc:pmc5844633",
+        "pmc:pmc6548168",
+        "pmc:pmc8975693",
+        "pmc:pmc9059364"
+      ],
+      "sha256": "5874aaac3d0c586b8de58318e7ab57b5630a39d779f1bd04fb73e96c66a90196"
+    },
+    {
       "path": "fields/acute-response/MIRROROR.md",
       "title": "Does it matter which antidepressant gets the review?",
       "review": "open",
