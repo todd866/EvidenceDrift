@@ -5612,12 +5612,20 @@
       "sha256": "3d6ccb43432e6fa1c1b71e105d4d4e5c6918835fdfe580fa873063442798ef5a"
     },
     {
+      "path": "fields/diversity/HAUAMAP.md",
+      "title": "Which end of a limpet scan records the last harvest?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "5696dbebae307764e432b661dd62927722dd769592802f9663483b80559b622c"
+    },
+    {
       "path": "fields/diversity/HAUASCAN.md",
       "title": "How much of a limpet’s chemical history survives a second scan?",
       "review": "open",
       "relation": "mentions",
       "sources": [],
-      "sha256": "94b07a3f4d5c8935189df720b191ed2491cce96c12437e9394a26b8329ac4a88"
+      "sha256": "797a68cd0ecb0890f748102ff5b5cf795a96e3a3beeea8874a103f88d56b928d"
     },
     {
       "path": "fields/diversity/HAUASEASON.md",

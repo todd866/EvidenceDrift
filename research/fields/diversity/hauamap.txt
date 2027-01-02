@@ -1,0 +1,25 @@
+lines, wide files 179 179
+has candidate 179
+radius, lines, shells, median correlations direct and shifted, ends, median absolute gap, >=.25 0.075 159 122 0.15 -0.0449 195 0.1394 69
+radius, lines, shells, median correlations direct and shifted, ends, median absolute gap, >=.25 0.1 160 123 0.1475 -0.0492 213 0.1434 75
+HF_UT-2_7_O_post_30_linescan2_analyzed_data.csv HF_UT-2_7_O_post_50_analyzed_data.csv [ 0.1778 -0.0628] [[   nan    nan]
+ [0.9824 0.9868]]
+HF_UT-2_7_O_post_30_linescan_analyzed_data.csv HF_UT-2_7_O_post_50_linescan_0.50000_analyzed_data.csv [ 0.4321 -0.0361] [[0.2911 0.0405]
+ [0.2415 0.2213]]
+radius, lines, shells, median correlations direct and shifted, ends, median absolute gap, >=.25 0.15 164 126 0.1494 -0.041 229 0.1695 84
+radius, lines, shells, median correlations direct and shifted, ends, median absolute gap, >=.25 0.2 165 126 0.1467 -0.0404 238 0.185 90
+XY only lines, first, last, median correlations 166 71 154 [ 0.1484 -0.0494]
+median shell means, direct higher [ 0.1419 -0.0498] 111
+end 0 63
+end 1 150
+both ends 54
+order corridor 85 rho >.9 / <-.9 0 7
+order other 75 rho >.9 / <-.9 56 19
+end gap 0 0.1627 21 of 63
+end gap 1 0.1428 54 of 150
+end raw ratios [0.07929 0.18086]
+HF_UT-2_7_O_post_30_linescan2_analyzed_data.csv 375 coverage [0.904  0.9067 0.912  0.9173] first last [0.9508 0.0485]
+end raw ratios [0.0358  0.02668]
+end raw ratios [0.03432 0.03697]
+HF_UT-2_7_O_post_30_linescan_analyzed_data.csv 383 coverage [1. 1. 1. 1.] first last [0.0548 0.0532]
+20 block medians, rank correlations [ 0.3609 -0.1278]
