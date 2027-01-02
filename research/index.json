@@ -436,6 +436,17 @@
       "sha256": "19911cb4832f07b0bda5edaf98e2f4b372ce375ca78349af6809ba604713c469"
     },
     {
+      "path": "fields/acute-response/BIOPSYGATE.md",
+      "title": "How can a biopsy pathway detect 94% of cancers while its decision rule detects 25%?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1001/jamanetworkopen.2024.4258",
+        "doi:10.1259/bjr.20210886"
+      ],
+      "sha256": "8970245f23b94cb46a8d2a874334f18efe26b17ac05d3f37ab3dace685f5c4ea"
+    },
+    {
       "path": "fields/acute-response/BIOPSYGRID.md",
       "title": "Which prostate cancers would a second biopsy find?",
       "review": "open",

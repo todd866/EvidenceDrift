@@ -44,6 +44,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which extra count prevents the Berlin comparison from reversing?](fields/acute-response/BERLINTRIPLES.md)
 * [Did an acute remission count enter a long-term depression estimate?](fields/acute-response/BE_TIMING.md)
 * [Whose survival did the fluoxetine study measure?](fields/acute-response/BIHOSPITAL.md)
+* [How can a biopsy pathway detect 94% of cancers while its decision rule detects 25%?](fields/acute-response/BIOPSYGATE.md)
 * [Which prostate cancers would a second biopsy find?](fields/acute-response/BIOPSYGRID.md)
 * [Where did the same 1.94-month disadvantage for 88 patients come from?](fields/acute-response/BITMEDIAN.md)
 * [Can the other patients in a batch change a breast cancer recommendation?](fields/acute-response/BITREPLAY.md)
