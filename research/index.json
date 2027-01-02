@@ -8795,7 +8795,7 @@
         "pmid:30172435",
         "pmid:32744840"
       ],
-      "sha256": "3d1d7fc195204f4299d5e78bb4865139f3307394eea3238aa37cb4b21eda214e"
+      "sha256": "c8ee680c717b279da3526df882183ccdccfbc125186bb350eb6322671bf02197"
     },
     {
       "path": "fields/face/ADVANCE.md",
@@ -9764,6 +9764,18 @@
       "relation": "mentions",
       "sources": [],
       "sha256": "48d2e31595ff28282562dcbddca4bf2ea85b6519cd51d255ce75e44fc31698d6"
+    },
+    {
+      "path": "fields/face/SAFETYTIME.md",
+      "title": "Did safety change development, or did development change the safety report?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4889152",
+        "pmc:pmc7484378",
+        "pmid:27836531"
+      ],
+      "sha256": "eb79d27d7bae344bc7f99cb9f1715ad3b7f26e170e14fdf12ef0b309f0a56a87"
     },
     {
       "path": "fields/face/SAHABA.md",
