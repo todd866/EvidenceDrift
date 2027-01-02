@@ -1135,6 +1135,16 @@
       "sha256": "9680387b5dfa155a0f109814a8557566d073efb516d3f72c77e815cea96d6b27"
     },
     {
+      "path": "fields/acute-response/CURVEFIG.md",
+      "title": "Do the plotted biopsy curves support the reported cutoffs?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/bjr/tqad027"
+      ],
+      "sha256": "aa87e02926fa91a22320a5b386b6aafc34fe02f6453b6319e9621ca23c88fa21"
+    },
+    {
       "path": "fields/acute-response/CUTMIX.md",
       "title": "When raising a depression screening threshold appears to find more cases",
       "review": "open",
@@ -1201,7 +1211,7 @@
       "sources": [
         "doi:10.1093/bjr/tqad027"
       ],
-      "sha256": "68bbd0e1a9b777f67bb69dedb6c322f499addd8451facdf5d9d1d89981a32dc3"
+      "sha256": "1575bbb9664ddcb9df4df41bc8386b51c49d93ab5109a60b05fb2ab0366b968f"
     },
     {
       "path": "fields/acute-response/DEMO.md",

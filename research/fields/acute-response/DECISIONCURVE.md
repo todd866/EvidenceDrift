@@ -26,7 +26,7 @@ Going from higher to lower adds three cells from Table 4. The highest PSA densit
 
 The other crossover is 33/1,119 = 2.95% between all and lower. Lower also selects one more recorded significant cancer than MRI while requiring six fewer biopsies. With fixed rules and the recorded outcomes, lower therefore wins against all, MRI, higher and none between **2.95% and 16.18%**. The paper reports 3.6% to 13.9%. No unpublished model, smoothing or alternative input set was assumed.
 
-A possible source of confusion is the negative biopsy column in Table 5. For biopsy-all, 1,236 excludes both significant and insignificant cancers. For the other three policies the printed counts equal referrals minus significant cancers alone, including insignificant cancers. Substituting 1,236 for 1,432 gives 33/(33 + 1,236 − 346) = 3.58%, close to the first reported boundary. This does not explain the second boundary or establish how the curve was calculated.
+A possible source of confusion is the negative biopsy column in Table 5. For biopsy-all, 1,236 excludes both significant and insignificant cancers. For the other three policies the printed counts equal referrals minus significant cancers alone, including insignificant cancers. Substituting 1,236 for 1,432 gives 33/(33 + 1,236 − 346) = 3.58%, close to the first reported boundary. Our [subsequent figure check](CURVEFIG.md) strongly favours 1,432 for the plotted biopsy-all line. The numerical coincidence with 3.6% does not explain the graph.
 
 ## The pooled winner changes with the study period
 
