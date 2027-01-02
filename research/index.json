@@ -5425,6 +5425,16 @@
       "sha256": "bfa44dcfda1a5666a930430285a3e703cebecda64323d72dcdbc0452a4a42e45"
     },
     {
+      "path": "fields/diversity/DHRASTORE.md",
+      "title": "Did several families use the same granary at Dhra’?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc2700141"
+      ],
+      "sha256": "3c702a5f83141158bb105525d2ddff58b8240922c82abf79db5702258d110ee5"
+    },
+    {
       "path": "fields/diversity/DIBAB.md",
       "title": "Which survey points support the 45,700-year-old shoreline at Dibab?",
       "review": "open",
@@ -5548,7 +5558,7 @@
         "doi:10.1126/sciadv.aav9822",
         "pmc:pmc6785254"
       ],
-      "sha256": "e0c049ce5806c166ba14d36041cd532672f5587d4d4ca0bcf1fbf2469b76d090"
+      "sha256": "ba88f054d3222b1841b28edd885b2b4ed463b3a384b2ee3b347de3fdc6c34298"
     },
     {
       "path": "fields/diversity/GULFTRACE.md",
@@ -6192,6 +6202,16 @@
         "doi:10.25921/fd45-gt74"
       ],
       "sha256": "e9bd28a0b1361e26d39c01f728d51b2ce3aded8efd1e4ac33c806493b375af1a"
+    },
+    {
+      "path": "fields/diversity/QESEMMARKS.md",
+      "title": "How well can a cut mark date a meal at Qesem Cave?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6785254"
+      ],
+      "sha256": "959f5d8df35902630e36ac12538282b59e38d80f28c22574b0085dc94dce81af"
     },
     {
       "path": "fields/diversity/RANISCLOCK.md",
