@@ -37,3 +37,5 @@ The logistic regression row in Table 8 without SMOTE reports 98.34% tumour recal
 The independence claim fails under this reconstruction, while the performance numbers still allow strong discrimination on the remaining records. The needed check is a comparison on new, diagnosis-confirmed specimens with assay groups separated across fitting and testing. The overlap alone does not establish intent or quantify inflation.
 
 [Replay](braincheck.py) takes the four evaluation series matrices in table order, the GSE211692 series matrix, its [separate processed matrix](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE211nnn/GSE211692/suppl/GSE211692_processed_data_matrix.txt.gz), then the [GPL21263 annotation](FOURCODES.md). All inputs are hash checked. The script prints aggregates only.
+
+**Follow-up.** [Reconstructing the tumour types](HISTOLOGY.md) shows that 59 of the 60 unmatched records map to lymphomas or metastases. The 56/60 lower bound concerns the broad tumour group.

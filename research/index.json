@@ -553,7 +553,7 @@
       "sources": [
         "doi:10.3389/fsysb.2026.1771910"
       ],
-      "sha256": "d8f703b516b896f96a4f371410abf208a54fa91459ec7470d75fd084237c2d77"
+      "sha256": "b0b2bc0aad48b90fe1e27cd21e4604fdfb7f54f92115a1431248aabf7241e87e"
     },
     {
       "path": "fields/acute-response/BRAINVISIT.md",
@@ -1943,6 +1943,16 @@
         "pmid:22563790"
       ],
       "sha256": "b84b404f4c3ad2347ab865320a102443bc716638664e79ca4d17bacd833bbe9e"
+    },
+    {
+      "path": "fields/acute-response/HISTOLOGY.md",
+      "title": "How many new gliomas were in the validation set?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fsysb.2026.1771910"
+      ],
+      "sha256": "82acacb13b7c4c6d5a94e308e38450dd0438c35c9e4fdafc5410f83ed1da7762"
     },
     {
       "path": "fields/acute-response/HK_POST.md",
