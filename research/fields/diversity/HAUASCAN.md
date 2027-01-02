@@ -42,3 +42,5 @@ The historical consequence is narrower. A long chemical sequence can carry infor
 ## Reproduction
 
 Run `sh replay_hauascan.sh` here with curl, uv and elan. It downloads the pinned archive, verifies its SHA-256 and reads CSVs in memory. [Code](hauascan.py) and [report](hauascan.txt) include four end widths and the seeded reassignment check. [Tests](test_hauascan.py) check tied ranks, both end orders and a known pairing. [Lean](HauaScan.lean) checks ordered endpoint matching on a common integer scale, specimen arithmetic and the separation implied by conservative bounds for specimen O. The instrument interpretation and selection assumptions remain empirical.
+
+[Spatial matching](HAUAMAP.md) checks whether nearby map readings support the conflicting profiles from specimen O and how often the two ends are covered.
