@@ -59,6 +59,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Both scales found 19 responders. Only 12 were the same people.](fields/acute-response/BOULDERSCALE.md)
 * [How independent were the 241 validation tumours?](fields/acute-response/BRAINLINK.md)
 * [How many patients lived long enough to show a response?](fields/acute-response/BRAINVISIT.md)
+* [One breast cancer cohort accounts for 74 of 79 misses](fields/acute-response/BREASTCOLD.md)
 * [Whose costs fell?](fields/acute-response/BREX_COST.md)
 * [Did patients function better at work?](fields/acute-response/BREX_DOMAINS.md)
 * [What connects ECT to sham in the depression response network?](fields/acute-response/BRIDGEAUDIT.md)

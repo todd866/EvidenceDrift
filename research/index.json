@@ -601,6 +601,17 @@
       "sha256": "ec1d7fc4542914e03782bf7ad3b1bd52f0549a7ecbe20eb148468adcd0245529"
     },
     {
+      "path": "fields/acute-response/BREASTCOLD.md",
+      "title": "One breast cancer cohort accounts for 74 of 79 misses",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/bib/bbag189",
+        "doi:10.1111/cas.12880"
+      ],
+      "sha256": "30dabc311ccf22e3ad39ef9754f2714a5aaccb11df0c0fd8616c7d19548764cd"
+    },
+    {
       "path": "fields/acute-response/BREX_COST.md",
       "title": "Whose costs fell?",
       "review": "open",
@@ -2619,7 +2630,7 @@
       "sources": [
         "doi:10.1093/bib/bbag189"
       ],
-      "sha256": "6e6c1e28eb32bfb11b1bd1e50066033994db16f8829d93bd983b1a89263941d2"
+      "sha256": "c70de54f2c5fdb222187f8e9a37e354fe61b53d5b2f6b2e2916e0b15697c4479"
     },
     {
       "path": "fields/acute-response/MIRPOOL.md",
