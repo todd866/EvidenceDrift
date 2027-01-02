@@ -992,6 +992,16 @@
       "sha256": "9c1f936c0e45bb7f8e38d5671a9aeab25a74356821cdd914472c02443895725d"
     },
     {
+      "path": "fields/acute-response/CROSSCANCER.md",
+      "title": "What do nine cancer scores have in common?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6192980"
+      ],
+      "sha256": "863344d9919e3a88c20dd96985278a23c40f81531999f245b3115216ad9784c2"
+    },
+    {
       "path": "fields/acute-response/CTI_MEDIATION.md",
       "title": "Did family relationships prevent later admissions?",
       "review": "open",
@@ -1639,6 +1649,17 @@
         "doi:10.17632/83rthbp8ys.2"
       ],
       "sha256": "d61d2a7d9b44792af0833d5e2e69dd32ee4c2a0f3a922915fa468cd0270dafdb"
+    },
+    {
+      "path": "fields/acute-response/FOURCODES.md",
+      "title": "Two positive cancer tests and one lost distinction",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6192980",
+        "pmc:pmc6996324"
+      ],
+      "sha256": "d79b9a3f445960bfc67665140f85ba3b2137318efc966f1433d82bf819191e2e"
     },
     {
       "path": "fields/acute-response/GASREPEAT.md",
