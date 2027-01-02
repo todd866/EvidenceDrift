@@ -1,0 +1,7 @@
+age NT ratio implied_national difference national_rounding_range
+20s 7.5 26 0.288 7.212 0.281-0.296
+30s 15.1 12 1.258 13.842 1.204-1.317
+40s 15.6 5 3.120 12.480 2.827-3.478
+NT 40s/20s 2.080 absolute change 8.100
+implied national 40s/20s 10.816 absolute change 2.832
+Table 1 1216 (35) 375 (27) 641 (40) residual 200 Top End 30.6%

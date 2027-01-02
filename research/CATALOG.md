@@ -521,6 +521,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the maternal lineages split before the crossing to Sahul?](fields/diversity/LANDFALL.md)
 * [How many people had to cross to Sahul together?](fields/diversity/LANDINGS.md)
 * [Who travelled with the obsidian?](fields/diversity/LAPITA.md)
+* [Does diabetes at younger ages imply faster ageing?](fields/diversity/LIFETEMPO.md)
 * [Which way did families move when the shore moved?](fields/diversity/LINEAGES.md)
 * [Could people make the return journey across the southern Red Sea?](fields/diversity/MANDEBFLOW.md)
 * [How far apart were the islands on the southern Red Sea route?](fields/diversity/MANDEBGAP.md)
