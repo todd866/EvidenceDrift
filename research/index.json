@@ -3278,6 +3278,16 @@
       "sha256": "127a8819274853fe5a55acdb339fe986bd5612d89a40b223b355a88d3dd1bb65"
     },
     {
+      "path": "fields/acute-response/PANLINK.md",
+      "title": "Eight cancer studies inside a later validation archive",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3390/ijms27125629"
+      ],
+      "sha256": "dd5435e489e0c859ee929e004fe4404a75afbbae8644b307dc894f509da8525a"
+    },
+    {
       "path": "fields/acute-response/PARTCHECK.md",
       "title": "What did the error bars in these cancer tables measure?",
       "review": "open",
