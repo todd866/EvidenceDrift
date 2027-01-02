@@ -209,6 +209,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did the combination arm actually add?](fields/acute-response/MED_CONTRAST.md)
 * [Which patients determine the drug ranking?](fields/acute-response/METHODS.md)
 * [Who counted as treated in MIND-IT?](fields/acute-response/MIND_CARE.md)
+* [Who was on the other side of the ovarian cancer test?](fields/acute-response/MIRPOOL.md)
 * [Does it matter which antidepressant gets the review?](fields/acute-response/MIRROROR.md)
 * [How many remitters meet the quality-of-life benchmark?](fields/acute-response/MIRTGRID.md)
 * [Can one treatment effect explain all 17 symptom contrasts?](fields/acute-response/MIRTRANK.md)
