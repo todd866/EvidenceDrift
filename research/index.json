@@ -4583,6 +4583,18 @@
       "sha256": "e3d32b77ead715eed697b2adc0cd0bac6111f585bd2ce3322d07a5bf32cbca78"
     },
     {
+      "path": "fields/acute-response/SELECTAUDIT.md",
+      "title": "Four missed cancers or six?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.euros.2025.03.006",
+        "doi:10.1038/s41391-021-00367-8",
+        "doi:10.3390/cancers13092047"
+      ],
+      "sha256": "913a36512b93804c520bb13bd3c25193a2935cf5f3f5a2ad83483bbf5005593a"
+    },
+    {
       "path": "fields/acute-response/SEROTIME.md",
       "title": "Did low serotonin precede the prescription?",
       "review": "open",

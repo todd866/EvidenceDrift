@@ -389,6 +389,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Whose functioning is available to compare with symptoms?](fields/acute-response/SDS_REGISTRY.md)
 * [What did the seven inconclusive disability results rule out?](fields/acute-response/SDS_WIDTH.md)
 * [Why do four depression effects shrink by roughly the square root of group size?](fields/acute-response/SD_PATH.md)
+* [Four missed cancers or six?](fields/acute-response/SELECTAUDIT.md)
 * [Did low serotonin precede the prescription?](fields/acute-response/SEROTIME.md)
 * [How many independent ovarian cancer samples were in the validation sets?](fields/acute-response/SERUMLINKS.md)
 * [An ovarian cancer score trained without ovarian samples](fields/acute-response/SERUMSPLIT.md)
