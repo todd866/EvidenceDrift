@@ -4255,6 +4255,19 @@
       "sha256": "bfd93257594244e8e0e7efaf022e238aa844e9633532e094164752196afda048"
     },
     {
+      "path": "fields/acute-response/SERUMLINKS.md",
+      "title": "How many independent ovarian cancer samples were in the validation sets?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10445490",
+        "pmc:pmc10959809",
+        "pmc:pmc8656459",
+        "pmc:pmc9378834"
+      ],
+      "sha256": "ad4649a0e0509269c43cf33e91a23159321f8a2222dce9840e6fb9d3273f6344"
+    },
+    {
       "path": "fields/acute-response/SERUMSPLIT.md",
       "title": "An ovarian cancer score trained without ovarian samples",
       "review": "open",

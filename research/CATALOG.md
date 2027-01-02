@@ -360,6 +360,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did the seven inconclusive disability results rule out?](fields/acute-response/SDS_WIDTH.md)
 * [Why do four depression effects shrink by roughly the square root of group size?](fields/acute-response/SD_PATH.md)
 * [Did low serotonin precede the prescription?](fields/acute-response/SEROTIME.md)
+* [How many independent ovarian cancer samples were in the validation sets?](fields/acute-response/SERUMLINKS.md)
 * [An ovarian cancer score trained without ovarian samples](fields/acute-response/SERUMSPLIT.md)
 * [Did the review find greater antidepressant benefit in more severe postpartum depression?](fields/acute-response/SEVERITYCLAIM.md)
 * [How much of a depression trial fits its severity label?](fields/acute-response/SEVERITYSHAPE.md)
