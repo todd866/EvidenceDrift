@@ -800,6 +800,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 ## fields/face
 
 * [Would the younger hunting party leave heavier brows?](fields/face/ADULTS.md)
+* [Do later adults resemble younger adults in the same service?](fields/face/ADULTSHAPE.md)
 * [Does a projecting brow still help if the eye moves forward too?](fields/face/ADVANCE.md)
 * [What else changed when the brow projected farther?](fields/face/APERTURE.md)
 * [One bridge or two arches?](fields/face/ARCHES.md)
