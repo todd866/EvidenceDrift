@@ -456,6 +456,17 @@
       "sha256": "b10444c3efec60ea9d973982e08f790ce5d9ed86551f21a529e775596625d8b1"
     },
     {
+      "path": "fields/acute-response/BIVARIATE.md",
+      "title": "Can percentages alone reproduce the breast cancer review’s headline results?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fonc.2024.1374674",
+        "pmc:pmc8069787"
+      ],
+      "sha256": "c8518345dc5a1ee2fae6fb8d6db44ac575d9a1f21db2aa4897752498b1b9eeb4"
+    },
+    {
       "path": "fields/acute-response/BLANKS.md",
       "title": "Can blank spots rank cancer samples?",
       "review": "open",
@@ -2146,7 +2157,7 @@
         "doi:10.3389/fonc.2024.1374674",
         "pmc:pmc8069787"
       ],
-      "sha256": "a2ac048a19071242871ffa2b837a427182a1eda4d3c5451511be5a712a2466e9"
+      "sha256": "abddf4ecd98465daf436493131797a00735ee155bdc27b8ca868b06e5a1fd822"
     },
     {
       "path": "fields/acute-response/HUSCURVE.md",
