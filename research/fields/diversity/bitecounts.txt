@@ -1,0 +1,12 @@
+Table 4 pit bull body-site sum, intervention sum, OR count 104 94 26
+Table 5 event sum 973
+category | events | dog share | crude share ratio using 967 | printed RR
+Pit bull | 75 | 2.90% | 2.674 | 8.53
+German shepherd | 32 | 1.20% | 2.758 | 2.02
+Chihuahua mix | 68 | 4.50% | 1.563 | 3.35
+Mixed breed | 18 | 10.00% | 0.186 | 0.20
+Cocker spaniel | 7 | 1.20% | 0.603 | 0.53
+Other breed | 180 | 68.90% | 0.270 | 0.27
+Unknown breed | 593 | 11.20% | 5.475 | 3.28
+pit bull events implied at printed RR 239.21; dog share implied at 75 events 0.909%
+conditional scenario: fraction of 593 unknown events needed 27.691%

@@ -49,3 +49,5 @@ Both reproduce every Table 2 count. They are mathematical examples constrained b
 Run `sh replay_labelmap.sh` here with Python 3, curl, sha256sum and elan. [Replay](replay_labelmap.sh) pins the XML hash and checks the [report](labelmap.txt), [tests](test_labelmap.py) and [Lean](LabelMap.lean). [Python](labelmap.py) reconstructs the counts. Tests verify entropy against the direct formula and both finer-coordinate examples. Lean checks the coordinate arithmetic and a lower bound of 55 percentage points on the Pelotas–Bambuí contrast in Q4. It makes no claim about natural human kinds.
 
 [Can three communities be compared on the same ancestry distribution?](QUARTILEMIX.md) examines equal weighting and missing observations.
+
+[Group averages, individual behaviour and severe injury](BITECOUNTS.md) compares questions often conflated in the dog breed analogy.
