@@ -170,6 +170,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many staging conflicts disappear when two groups are pooled?](fields/acute-response/HCCSTAGE.md)
 * [What happened to cardiac risk when two reviews reused the same lung cancer cohort?](fields/acute-response/HEARTMIX.md)
 * [Which Helsinki patients support the return-to-work review?](fields/acute-response/HELSINKI.md)
+* [How many new gliomas were in the validation set?](fields/acute-response/HISTOLOGY.md)
 * [How did one fewer positive questionnaire per 11 become one depression case per 25?](fields/acute-response/HK_POST.md)
 * [Who reached psychiatric care after a positive depression screen?](fields/acute-response/HK_ROUTE.md)
 * [Forty withdrawals, two different allocations](fields/acute-response/HMAT_EXITS.md)
