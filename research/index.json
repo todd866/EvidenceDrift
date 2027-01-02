@@ -9464,6 +9464,16 @@
       "sha256": "aadbbc7c2f8cc5165ac60f4aa016da5eb4f051c85ee7d9a12cf6c723c7aeac1b"
     },
     {
+      "path": "fields/face/GROWTHMIX.md",
+      "title": "When more observations cannot distinguish two developmental histories",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5770324"
+      ],
+      "sha256": "d8a69f060cf55710e3bfe21336e90a3125a0f2d8c8db3fcf8cf39798b3c5473b"
+    },
+    {
       "path": "fields/face/HALLEFIXED.md",
       "title": "Which bone did we measure?",
       "review": "open",
@@ -9786,7 +9796,7 @@
         "pmc:pmc7484378",
         "pmid:27836531"
       ],
-      "sha256": "eb79d27d7bae344bc7f99cb9f1715ad3b7f26e170e14fdf12ef0b309f0a56a87"
+      "sha256": "6636ac91755f0935c913834dbdc050a7ed39429b9d69d0ab3a3eac12e8e71636"
     },
     {
       "path": "fields/face/SAHABA.md",

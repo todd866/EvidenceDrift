@@ -1,0 +1,16 @@
+schools, listed N 27 6560
+shape R2 {'Age': '0.031', 'Facial Size': '0.025', 'Height (cm)': '0.006', 'Growth PC1': '0.014', 'Sex': '0.008', 'Age × Growth PC1': '0.001', 'Sex × Growth PC1': '0.000', 'Total': ''}
+N-weighted False height+weight R2, partial r, added R2
+all 0.97152 +0.50820 0.00736
+delete-one partial r [+0.37731,+0.58720]
+N-weighted True height+weight R2, partial r, added R2
+all 0.95705 +0.49732 0.01062
+delete-one partial r [+0.39169,+0.62305]
+synthetic source | score given H | score given H,W | W given H | C given H | full
+head 0.01400 0.04802 0.00000 0.03967 0.08400
+first coordinate sign given H, then H and W -1 -1
+weight 0.01400 0.00835 0.03967 0.00000 0.08400
+first coordinate sign given H, then H and W -1 1
+paired worlds 128 identical reduced data True after weight signs -1 1
+paired worlds 4096 identical reduced data True after weight signs -1 1
+paired worlds 65536 identical reduced data True after weight signs -1 1
