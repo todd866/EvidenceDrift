@@ -1304,6 +1304,18 @@
       "sha256": "b32a6d44793a692f320dd4867d67262b7ae7b01b62eab745a0e469fcbb308c1b"
     },
     {
+      "path": "fields/acute-response/EIGHT.md",
+      "title": "What comparisons survive pooling eight serum studies?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s10120-021-01161-0",
+        "doi:10.1038/s41598-024-73783-0",
+        "pmc:pmc6192980"
+      ],
+      "sha256": "acb739b95cec756ee7eefa0cf934380dbd83629c608e55aad8ae89c09e99b0a2"
+    },
+    {
       "path": "fields/acute-response/ELFPAIRS.md",
       "title": "Can identical ROC curves hide opposite results within a hospital?",
       "review": "open",

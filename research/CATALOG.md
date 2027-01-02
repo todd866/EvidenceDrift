@@ -116,6 +116,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can admission scores tell clinicians which measure to choose?](fields/acute-response/ECT_RANKING.md)
 * [Would people who responded to ECT choose another course?](fields/acute-response/ECT_RETURN.md)
 * [Did emergency care prevent crises or change which ones appeared in the record?](fields/acute-response/EDSAFE2.md)
+* [What comparisons survive pooling eight serum studies?](fields/acute-response/EIGHT.md)
 * [Can identical ROC curves hide opposite results within a hospital?](fields/acute-response/ELFPAIRS.md)
 * [How much platinum response can we predict without looking at the slide?](fields/acute-response/ELFTISSUE.md)
 * [How did an interim breast cancer result become significant in a review?](fields/acute-response/EMERALDOS.md)
