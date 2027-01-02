@@ -557,6 +557,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How far from the sea were the people who wore shells at Qafzeh?](fields/diversity/QAFCLOCK.md)
 * [How well can a cut mark date a meal at Qesem Cave?](fields/diversity/QESEMMARKS.md)
 * [Could most Neanderthal contact have happened before a Gulf departure?](fields/diversity/RANISCLOCK.md)
+* [How precise is the reported peak in diabetes incidence?](fields/diversity/RATEWIDTH.md)
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
 * [Which parts of the ancient Red Sea coast can a land survey still reach?](fields/diversity/REDBANDS.md)
 * [How much ancestral habitat separation could recent gene flow hide?](fields/diversity/ROUTES.md)

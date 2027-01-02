@@ -33,3 +33,5 @@ A useful comparison would follow growth, puberty, caregiving, reproduction and r
 [Table 1](https://doi.org/10.1136/bmjopen-2021-059716) gives 1,216 below 7% HbA1c overall, but 375 + 641 = 1,016 regionally. The printed Top End cell gives 40%, whereas 641 / 2,095 is 30.6%. Holding the other counts fixed would imply 841. That is a possible reconciliation only. This row plays no role in the incidence calculations.
 
 Run `sh replay_lifetempo.sh` here with curl, sha256sum, Python 3 and elan. The [script](replay_lifetempo.sh) pins the XML by hash. [Python](lifetempo.py) checks the caption, extracts ratios and table cells and reproduces the [report](lifetempo.txt). The three figure labels require manual verification against [PDF page 7](https://ris.cdu.edu.au/ws/portalfiles/portal/59143416/e059716.full.pdf#page=7). [Tests](test_lifetempo.py) check rounding and gaps. [Lean](LifeTempo.lean) checks fixed integer inequalities for the central comparisons and extreme bounds. It establishes no biological cause.
+
+[How precise is the reported peak?](RATEWIDTH.md) checks the age 50–59 interval against the study-wide event count.

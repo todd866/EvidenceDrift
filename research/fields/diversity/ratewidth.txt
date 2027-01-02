@@ -1,0 +1,12 @@
+Wald all (7.9, 7.3, 8.7) matches 0 in 1..6000: -
+Wald adult (12.6, 11.5, 13.8) matches 57 in 1..6000: (427, 508)
+Wald 50-59 (16.4, 15.9, 16.9) matches 0 in 1..6000: (3416, 5102)
+minimum width 50-59 with <=483 cases: 2.916
+log all (7.9, 7.3, 8.7) matches 1 in 1..6000: (453, 539)
+log adult (12.6, 11.5, 13.8) matches 59 in 1..6000: (425, 505)
+log 50-59 (16.4, 15.9, 16.9) matches 0 in 1..6000: (3414, 5099)
+minimum width 50-59 with <=483 cases: 2.920
+Garwood all (7.9, 7.3, 8.7) matches 1 in 1..6000: (474, 539)
+Garwood adult (12.6, 11.5, 13.8) matches 49 in 1..6000: (435, 516)
+Garwood 50-59 (16.4, 15.9, 16.9) matches 0 in 1..6000: (3443, 5136)
+minimum width 50-59 with <=483 cases: 2.951

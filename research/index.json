@@ -5951,7 +5951,7 @@
         "doi:10.1136/bmjopen-2021-059716",
         "pmc:pmc9125760"
       ],
-      "sha256": "5722a33b43513bed81f4c7d88c0f68938910b70ef1ee35a4fbcb2cea07ab7eac"
+      "sha256": "77df19ef711a9e074b8a5033b1ea08d04011b1f17d5a215fb44abd38d097a239"
     },
     {
       "path": "fields/diversity/LINEAGES.md",
@@ -6314,6 +6314,14 @@
         "pmc:pmc8557420"
       ],
       "sha256": "05231caa6814e184e0ce1d6832b402b44056bc6f763c4c540f846bf06fee3cbf"
+    },
+    {
+      "path": "fields/diversity/RATEWIDTH.md",
+      "title": "How precise is the reported peak in diabetes incidence?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "ed43273793048eddaf92ff7f499edd7584d955e6ced6f6c3bba5470abded8904"
     },
     {
       "path": "fields/diversity/README.md",
