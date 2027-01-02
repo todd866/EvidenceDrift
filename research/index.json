@@ -9300,6 +9300,16 @@
       "sha256": "8c833ca261f1d5a8f76e96e0265fe2ae1c2b4446dec19225273a1686692332e3"
     },
     {
+      "path": "fields/face/CARETIMING.md",
+      "title": "Do children respond to better care on one timetable?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6271564"
+      ],
+      "sha256": "73dc6009727e731a63b1ae24fc91dc2cb6470e1354a5b23c6fab3dfba6716414"
+    },
+    {
       "path": "fields/face/COASTTRAUMA.md",
       "title": "Did coastal conflict put more pressure on the brow?",
       "review": "open",
@@ -9563,7 +9573,7 @@
       "sources": [
         "pmc:pmc5770324"
       ],
-      "sha256": "d8a69f060cf55710e3bfe21336e90a3125a0f2d8c8db3fcf8cf39798b3c5473b"
+      "sha256": "91e8df31cb58a44be0b81c188d40a02bac9d4937cfb80e825cacadf5ecc068e4"
     },
     {
       "path": "fields/face/HALLEFIXED.md",

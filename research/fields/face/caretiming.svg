@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="365" viewBox="0 0 900 365">
+<rect width="900" height="365" fill="#fafaf8"/>
+<g font-family="sans-serif" fill="#173249">
+<text x="27" y="34" font-size="23">How closely can one response curve match three outcomes?</text>
+<text x="27" y="61" font-size="14">Foster care minus care as usual, in reference standard deviations</text>
+<text x="56" y="98" font-size="17">Height</text>
+<text x="28" y="267" font-size="12">0.0</text>
+<path d="M56 263h230" stroke="#d4dfe2"/>
+<text x="28" y="219" font-size="12">0.3</text>
+<path d="M56 215h230" stroke="#d4dfe2"/>
+<text x="28" y="171" font-size="12">0.6</text>
+<path d="M56 167h230" stroke="#d4dfe2"/>
+<text x="28" y="123" font-size="12">0.9</text>
+<path d="M56 119h230" stroke="#d4dfe2"/>
+<text x="68" y="282" font-size="12">30m</text>
+<text x="132" y="282" font-size="12">42m</text>
+<text x="196" y="282" font-size="12">8y</text>
+<text x="260" y="282" font-size="12">12y</text>
+<polyline points="80,201.16 144,148.84 208,160.60 272,189.40" fill="none" stroke="#bb501b" stroke-width="2.4" stroke-dasharray="6 4"/>
+<polyline points="80,216.60 144,133.40 208,171.80 272,176.60" fill="none" stroke="#036573" stroke-width="2.4" stroke-dasharray="none"/>
+<circle cx="80" cy="216.60" r="4" fill="#036573"/>
+<circle cx="144" cy="133.40" r="4" fill="#036573"/>
+<circle cx="208" cy="171.80" r="4" fill="#036573"/>
+<circle cx="272" cy="176.60" r="4" fill="#036573"/>
+<text x="346" y="98" font-size="17">Weight</text>
+<text x="318" y="267" font-size="12">0.0</text>
+<path d="M346 263h230" stroke="#d4dfe2"/>
+<text x="318" y="219" font-size="12">0.3</text>
+<path d="M346 215h230" stroke="#d4dfe2"/>
+<text x="318" y="171" font-size="12">0.6</text>
+<path d="M346 167h230" stroke="#d4dfe2"/>
+<text x="318" y="123" font-size="12">0.9</text>
+<path d="M346 119h230" stroke="#d4dfe2"/>
+<text x="358" y="282" font-size="12">30m</text>
+<text x="422" y="282" font-size="12">42m</text>
+<text x="486" y="282" font-size="12">8y</text>
+<text x="550" y="282" font-size="12">12y</text>
+<polyline points="370,200.04 434,146.76 498,158.74 562,188.06" fill="none" stroke="#bb501b" stroke-width="2.4" stroke-dasharray="6 4"/>
+<polyline points="370,184.60 434,162.20 498,147.80 562,197.40" fill="none" stroke="#036573" stroke-width="2.4" stroke-dasharray="none"/>
+<circle cx="370" cy="184.60" r="4" fill="#036573"/>
+<circle cx="434" cy="162.20" r="4" fill="#036573"/>
+<circle cx="498" cy="147.80" r="4" fill="#036573"/>
+<circle cx="562" cy="197.40" r="4" fill="#036573"/>
+<text x="636" y="98" font-size="17">Head circumference</text>
+<text x="608" y="267" font-size="12">0.0</text>
+<path d="M636 263h230" stroke="#d4dfe2"/>
+<text x="608" y="219" font-size="12">0.3</text>
+<path d="M636 215h230" stroke="#d4dfe2"/>
+<text x="608" y="171" font-size="12">0.6</text>
+<path d="M636 167h230" stroke="#d4dfe2"/>
+<text x="608" y="123" font-size="12">0.9</text>
+<path d="M636 119h230" stroke="#d4dfe2"/>
+<text x="648" y="282" font-size="12">30m</text>
+<text x="712" y="282" font-size="12">42m</text>
+<text x="776" y="282" font-size="12">8y</text>
+<text x="840" y="282" font-size="12">12y</text>
+<polyline points="660,233.94 724,209.34 788,214.87 852,228.41" fill="none" stroke="#bb501b" stroke-width="2.4" stroke-dasharray="6 4"/>
+<polyline points="660,229.40 724,221.40 788,221.40 852,213.40" fill="none" stroke="#036573" stroke-width="2.4" stroke-dasharray="none"/>
+<circle cx="660" cy="229.40" r="4" fill="#036573"/>
+<circle cx="724" cy="221.40" r="4" fill="#036573"/>
+<circle cx="788" cy="221.40" r="4" fill="#036573"/>
+<circle cx="852" cy="213.40" r="4" fill="#036573"/>
+<text x="27" y="317" font-size="14">Solid dots show published contrasts. Dashed lines show one shared profile scaled for each outcome.</text>
+<text x="27" y="342" font-size="13">Visits are equally spaced here. Actual time intervals differ. Group means only. Johnson et al., Table.</text>
+</g></svg>
