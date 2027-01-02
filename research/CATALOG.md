@@ -37,6 +37,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does the hospitalisation conclusion depend on which count we use?](fields/acute-response/BASKET_POOL.md)
 * [Which Welcome Basket participants went back into hospital?](fields/acute-response/BASKET_RETURN.md)
 * [Does the postpartum depression review agree with itself about diphenhydramine?](fields/acute-response/BAYESFLAGS.md)
+* [Accuracy rose without changing a single decision](fields/acute-response/BENIGN.md)
 * [When does applying a clinical cutoff erase a group difference?](fields/acute-response/BERLINCLINICAL.md)
 * [Can 105 correct pair tables tell us how many people had difficulty in several areas?](fields/acute-response/BERLINPAIRS.md)
 * [Does the Berlin result survive a different age mix?](fields/acute-response/BERLINSPLIT.md)

@@ -359,6 +359,16 @@
       "sha256": "fc5f9f45b7d6f309397f5b871d4ea28bdf493728fea5eae9b318daa610fadca3"
     },
     {
+      "path": "fields/acute-response/BENIGN.md",
+      "title": "Accuracy rose without changing a single decision",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/bib/bbag189"
+      ],
+      "sha256": "d7b7a7e57c561ff2ae2fa1cc6e19485c353461ee4c8e24798c4077c60d8d0291"
+    },
+    {
       "path": "fields/acute-response/BERLINCLINICAL.md",
       "title": "When does applying a clinical cutoff erase a group difference?",
       "review": "open",
@@ -2590,7 +2600,7 @@
       "sources": [
         "doi:10.1093/bib/bbag189"
       ],
-      "sha256": "9bffce4c0debf7ac8a0d05143250050ab5146616e29483e782af3ac9347f4d2a"
+      "sha256": "6e6c1e28eb32bfb11b1bd1e50066033994db16f8829d93bd983b1a89263941d2"
     },
     {
       "path": "fields/acute-response/MIRPOOL.md",
