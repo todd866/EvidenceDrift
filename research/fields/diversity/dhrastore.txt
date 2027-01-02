@@ -1,0 +1,30 @@
+date, central 95 with median cal BP 9913 59 11228 11334 11627
+date, central 95 with median cal BP 9835 65 11151 11248 11494
+offsets, ordered mass, gap quantiles, ordered fraction <=50 0 0 0.80174 6 111 420 0.22286
+offsets, ordered mass, gap quantiles, ordered fraction <=50 50 0 0.62702 3 92 387 0.306
+offsets, ordered mass, gap quantiles, ordered fraction <=50 100 0 0.43847 3 90 358 0.33017
+offsets, ordered mass, gap quantiles, ordered fraction <=50 0 100 0.94779 29 189 508 0.05203
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 125 5 0.16 1 0.413818 0.361738 0.30503
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 125 10 0.32 1 0.701541 0.641985 0.570544
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 125 20 0.64 1 0.966264 0.948521 0.921445
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 125 30 0.96 1 0.999992 0.999984 0.999965
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 125 50 1.6 2 1.0 1.0 1.0
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 250 5 0.08 1 0.223311 0.190612 0.156536
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 250 10 0.16 1 0.413818 0.361738 0.30503
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 250 20 0.32 1 0.701541 0.641985 0.570544
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 250 30 0.48 1 0.878078 0.836536 0.780841
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 250 50 0.8 1 0.996094 0.993056 0.987654
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 500 5 0.04 1 0.115813 0.097676 0.079168
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 500 10 0.08 1 0.223311 0.190612 0.156536
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 500 20 0.16 1 0.413818 0.361738 0.30503
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 500 30 0.24 1 0.57269 0.512434 0.443681
+window life mean concurrent minimum peak P(any overlap) 0/1/2 sequential pairs 500 50 0.4 1 0.802469 0.75 0.683594
+inside diameter, low-edge fill, litres, flat litres 2.0 0.2 250 628
+inside diameter, low-edge fill, litres, flat litres 2.0 0.4 871 1257
+inside diameter, low-edge fill, litres, flat litres 2.0 0.6 1499 1885
+inside diameter, low-edge fill, litres, flat litres 2.4 0.2 287 905
+inside diameter, low-edge fill, litres, flat litres 2.4 0.4 1143 1810
+inside diameter, low-edge fill, litres, flat litres 2.4 0.6 2048 2714
+inside diameter, low-edge fill, litres, flat litres 2.8 0.2 320 1232
+inside diameter, low-edge fill, litres, flat litres 2.8 0.4 1405 2463
+inside diameter, low-edge fill, litres, flat litres 2.8 0.6 2636 3695

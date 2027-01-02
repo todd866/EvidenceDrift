@@ -470,6 +470,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who had time to reach a meeting place?](fields/diversity/CONTACTREACH.md)
 * [What part of the face does the ancient marker predict?](fields/diversity/CREST.md)
 * [Did Gulf islanders and mainland potters live within a generation of each other?](fields/diversity/DALMA.md)
+* [Did several families use the same granary at Dhra’?](fields/diversity/DHRASTORE.md)
 * [Which survey points support the 45,700-year-old shoreline at Dibab?](fields/diversity/DIBAB.md)
 * [Can satellite radar independently locate a former Omani shoreline?](fields/diversity/DIBABRADAR.md)
 * [How early do we see low diversity in Eurasia?](fields/diversity/EARLYDIV.md)
