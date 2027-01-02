@@ -1697,6 +1697,16 @@
       "sha256": "85f5922e622e9ce6d0790b9640b56522ff571ff63077317b38d4ff09426e331b"
     },
     {
+      "path": "fields/acute-response/FIVEBREAST.md",
+      "title": "Which controls produced the breast cancer AUC?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/cas.12880"
+      ],
+      "sha256": "73a35261fda31bbc41447ee002697258cb194294dc56767f448d3a70b0cf0766"
+    },
+    {
       "path": "fields/acute-response/FIXED.md",
       "title": "Can a six-point difference hide disagreement about a quarter of patients?",
       "review": "open",

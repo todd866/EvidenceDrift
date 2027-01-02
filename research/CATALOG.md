@@ -151,6 +151,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How often can arbitrary specimen labels produce a significant cancer comparison?](fields/acute-response/FIELDJACK.md)
 * [Does cancer stand out after counting the papers searched?](fields/acute-response/FIELDRATE.md)
 * [Can the wrong severity label fit most people in a trial?](fields/acute-response/FINITEB1.md)
+* [Which controls produced the breast cancer AUC?](fields/acute-response/FIVEBREAST.md)
 * [Can a six-point difference hide disagreement about a quarter of patients?](fields/acute-response/FIXED.md)
 * [What did the seven randomised patients tell us about fluoxetine?](fields/acute-response/FLIRT.md)
 * [A retracted trial in four NICE depression plots](fields/acute-response/FLUOTRACE.md)
