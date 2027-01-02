@@ -12,6 +12,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 
 * [Did the chosen breast cancer model win on both published criteria?](fields/acute-response/AAMRANK.md)
 * [Which visit supplied the sick leave estimate?](fields/acute-response/ABSENCE.md)
+* [Which way does the liver cancer association run?](fields/acute-response/ADAM8.md)
 * [How many patients changed their account when the group looked stable?](fields/acute-response/ADMISSION_FLOWS.md)
 * [When two scales agree on the gain, do they agree on the patients?](fields/acute-response/ADOPT_JOINT.md)
 * [When did keeping age change the antidepressant warning?](fields/acute-response/AGE_MARGINS.md)
@@ -371,6 +372,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How did three depression scale points become a large effect?](fields/acute-response/SOFTRACE.md)
 * [How much of a treatment success is a mood response?](fields/acute-response/SOLUTIONJOINT.md)
 * [How hard is it to reverse the SOLUTION comparison?](fields/acute-response/SOLUTIONLINK.md)
+* [Did the NeoSphere mismatch reach the figures?](fields/acute-response/SPHEREPLOTS.md)
 * [What gets left out of a leave-one-out analysis?](fields/acute-response/SSRIPOOL.md)
 * [Did illness burden improve in every STAR*D nonremitter group?](fields/acute-response/STARBURDEN.md)
 * [What does symptom remission miss in STAR*D?](fields/acute-response/STARCOUNT.md)
