@@ -37,3 +37,5 @@ The evidence contradicts sample-level independence of the reported test set unde
 ## Checks
 
 [Table and molecular audit](mitest.py) takes the eight series matrices in [EIGHT order](EIGHT.md), the GSE211692 metadata and [processed matrix](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE211nnn/GSE211692/suppl/GSE211692_processed_data_matrix.txt.gz), [GPL21263 annotation](FOURCODES.md), [GSE73002 matrix](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73002) and the supplementary ZIP. All inputs are hash checked. The [raw check](spot.py) takes the GSE211692 and GSE73002 metadata matrices followed by that ZIP. [Search scope](ARCHIVESCREEN.md).
+
+[Follow-up](BENIGN.md) checks how many predictions changed when the positive class expanded to include benign disease.
