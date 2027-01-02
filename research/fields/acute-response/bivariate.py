@@ -33,7 +33,7 @@ def model(Y,N,k):
         np.testing.assert_allclose(loss(np.zeros(5)),len(Y)*np.log(4),atol=1e-9,rtol=0)
         return
     fit=minimize(loss,[2.5,1.7,.6,.2,0],method='L-BFGS-B',bounds=[(-6,7)]*2+[(-3,2)]*2+[(-2,2)],
-                 options={'ftol':1e-13,'gtol':1e-6,'eps':1e-6})
+                 options={'maxls':70,'ftol':1e-13,'gtol':1e-6,'eps':1e-6})
     assert fit.success and max(abs(fit.jac))<.002
     t=fit.x
     steps=np.eye(5)*.0005
@@ -48,32 +48,34 @@ def model(Y,N,k):
     for r,v in [(u/(1-w),np.array([1-u,w])),((1-u)/w,np.array([-u,w-1]))]:
         ans.append(r*np.exp(np.array([0,-1,1])*norm.ppf(.975)*np.sqrt(v@cov@v)))
     return np.array(ans)
-Y=np.array([[a[0],b[0]] for a,b in zip(s,c,strict=True)],dtype=float)
-N=np.full_like(Y,100.)
 
-assert Y.shape==(17,2)
-model(np.array([[0.,1.]]),np.ones((1,2)),25)
-res=model(Y,N,25)
-for k in [7,15]:
-    assert np.allclose(model(Y,N,k),res,rtol=.001)
-print('100/100',res.round(5))
-for i,(row,dec) in enumerate(zip([[.93,.83,.97],[.85,.74,.92],[74,22,247],[6.4,3.4,11.9],[.09,.04,.20]],[2,2,0,1,2])):
-    np.testing.assert_array_equal(np.round(res[i],dec),row)
-for version in ['drop relapse','Swellam 101 controls','Swellam 101 cases','Table 1 sizes']:
-    y,n=Y.copy(),N.copy()
-    if version=='drop relapse':
-        y,n=np.delete(y,1,0),np.delete(n,1,0)
-    elif version.startswith('Swellam'):
-        j=int(version.endswith('controls'))
-        y[5,j]=97
-        n[5,j]=101
-    else:
-        # Scenario only. Omit Papadaki (relapse), Eichelser (two stages
-        # with common controls), Huang (discovery and validation sets).
-        idx=[0,2,3,4,5,6,8,9,10,11,14,15,16]
-        n=np.array([[99,40],[41,32],[36,36],[37,34],[96,86],[80,30],[49,19],
-                    [99,21],[106,106],[100,30],[61,10],[103,55],[20,10]],float)
-        y=np.floor(Y[idx]*n/100+.5)
-        print('rate-preserving weights',model(Y[idx]*n/100,n,25)[:3].round(4))
-        print('same subset at 100',model(Y[idx],N[idx],25)[:3].round(4))
-    print(version,model(y,n,25)[:3].round(4))
+if __name__ == "__main__":
+    Y=np.array([[a[0],b[0]] for a,b in zip(s,c,strict=True)],dtype=float)
+    N=np.full_like(Y,100.)
+
+    assert Y.shape==(17,2)
+    model(np.array([[0.,1.]]),np.ones((1,2)),25)
+    res=model(Y,N,25)
+    for k in [7,15]:
+        assert np.allclose(model(Y,N,k),res,rtol=.001)
+    print('100/100',res.round(5))
+    for i,(row,dec) in enumerate(zip([[.93,.83,.97],[.85,.74,.92],[74,22,247],[6.4,3.4,11.9],[.09,.04,.20]],[2,2,0,1,2])):
+        np.testing.assert_array_equal(np.round(res[i],dec),row)
+    for version in ['drop relapse','Swellam 101 controls','Swellam 101 cases','Table 1 sizes']:
+        y,n=Y.copy(),N.copy()
+        if version=='drop relapse':
+            y,n=np.delete(y,1,0),np.delete(n,1,0)
+        elif version.startswith('Swellam'):
+            j=int(version.endswith('controls'))
+            y[5,j]=97
+            n[5,j]=101
+        else:
+            # Scenario only. Omit Papadaki (relapse), Eichelser (two stages
+            # with common controls), Huang (discovery and validation sets).
+            idx=[0,2,3,4,5,6,8,9,10,11,14,15,16]
+            n=np.array([[99,40],[41,32],[36,36],[37,34],[96,86],[80,30],[49,19],
+                        [99,21],[106,106],[100,30],[61,10],[103,55],[20,10]],float)
+            y=np.floor(Y[idx]*n/100+.5)
+            print('rate-preserving weights',model(Y[idx]*n/100,n,25)[:3].round(4))
+            print('same subset at 100',model(Y[idx],N[idx],25)[:3].round(4))
+        print(version,model(y,n,25)[:3].round(4))
