@@ -4709,6 +4709,18 @@
       "sha256": "149e5cb89e08c49033055eac458fd3d084d145cc75c60314055605a99323632c"
     },
     {
+      "path": "fields/acute-response/SPECIMEN.md",
+      "title": "Which tests belong in the urine rankings?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1007/s11010-022-04431-2",
+        "doi:10.1080/07853890.2023.2172206",
+        "doi:10.3389/fonc.2025.1649420"
+      ],
+      "sha256": "e5f597428a8d3d62d88e0b1b380c5c157667f2b2af3aab095c842bdd3dc80f08"
+    },
+    {
       "path": "fields/acute-response/SPHEREPLOTS.md",
       "title": "Did the NeoSphere mismatch reach the figures?",
       "review": "open",
