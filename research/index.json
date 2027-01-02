@@ -3048,6 +3048,20 @@
       "sha256": "74f0c59c1195d27544b923033fa90f2e81c9a9c9640a870ad2d46d405282d980"
     },
     {
+      "path": "fields/acute-response/OVARIAN.md",
+      "title": "How did a diagnostic threshold become an almost perfect cancer test?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/15384047.2026.2766699",
+        "pmc:pmc12781454",
+        "pmc:pmc9996378",
+        "pmid:31520466",
+        "pmid:35033662"
+      ],
+      "sha256": "b20c7583f5df0f0e011b350d574ac354acd304e8b51301b99deb8a2349246f8f"
+    },
+    {
       "path": "fields/acute-response/OVBINDING.md",
       "title": "Can a correct AUC tell us which eight patients the model flagged?",
       "review": "open",
