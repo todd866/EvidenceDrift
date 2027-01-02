@@ -1764,6 +1764,20 @@
       "sha256": "d79b9a3f445960bfc67665140f85ba3b2137318efc966f1433d82bf819191e2e"
     },
     {
+      "path": "fields/acute-response/FRAME52.md",
+      "title": "How did six serum tests become urine tests?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/07853890.2023.2172206",
+        "doi:10.1097/md.0000000000028061",
+        "doi:10.3389/fonc.2025.1649420",
+        "pmid:25501703",
+        "pmid:25904302"
+      ],
+      "sha256": "91d29f57e242e2a206cd570cf3c4487195d73203866d3f4e7b8f759c69d3a078"
+    },
+    {
       "path": "fields/acute-response/GASREPEAT.md",
       "title": "How did a combined gastric cancer test become two top-ranked biomarkers?",
       "review": "open",
