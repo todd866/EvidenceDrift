@@ -49,3 +49,5 @@ For example, the first row with a hypothetical 10 percentage point risk differen
 An association between a present-day social label and thousands of markers is evidence about the population sampled under a particular recruitment and labelling system. It cannot tell us whether a specific adaptation arose along a coast, spread through marriages between communities or appeared independently in multiple places. Those questions require evidence at the scale of the trait, its inheritance and its history.
 
 Run `sh replay_labelshift.sh` here with curl, uv and elan. [Replay](replay_labelshift.sh) checks two source hashes, [results](labelshift.txt), chart and [tests](test_labelshift.py). [Python](labelshift.py) reads the aggregate tables and chart. [Lean](LabelShift.lean) verifies the mixture identity in scaled integers. Neither the formal proof nor the tests validate the underlying biological associations.
+
+[Does earlier diabetes imply faster ageing?](LIFETEMPO.md) separates age-specific risks and life history claims.

@@ -5902,7 +5902,7 @@
         "pmc:pmc10383154",
         "pmc:pmc11291859"
       ],
-      "sha256": "c5f79a4786e35cfec0a233aa9a90b40cb315638178de7f0f00cf8d19acab657a"
+      "sha256": "0874dcbd2bf503e7386e089b5e21eb53c2a5cc21fc10cb4e01183fc6221ea551"
     },
     {
       "path": "fields/diversity/LANDFALL.md",
@@ -5940,6 +5940,18 @@
         "pmc:pmc5882562"
       ],
       "sha256": "8e0bad59f2931894f68fd1a5ce0ebb20b54cf27278252d2e3330664b1ea2aba3"
+    },
+    {
+      "path": "fields/diversity/LIFETEMPO.md",
+      "title": "Does diabetes at younger ages imply faster ageing?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/00664677.2015.1027657",
+        "doi:10.1136/bmjopen-2021-059716",
+        "pmc:pmc9125760"
+      ],
+      "sha256": "5722a33b43513bed81f4c7d88c0f68938910b70ef1ee35a4fbcb2cea07ab7eac"
     },
     {
       "path": "fields/diversity/LINEAGES.md",
