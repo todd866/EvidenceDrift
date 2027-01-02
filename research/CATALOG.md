@@ -394,6 +394,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did the same head and neck cohort enter the stroke estimate twice?](fields/acute-response/STROKEPATH.md)
 * [How many independent samples support the breast cancer comparison?](fields/acute-response/STROMAFIELDS.md)
 * [How many students had lower depression scores at both visits?](fields/acute-response/STUDENT_COURSE.md)
+* [The same four markers track surgery and distinguish control groups](fields/acute-response/SURGERY.md)
 * [How much of the evidence for sustained response tracked who stayed well?](fields/acute-response/SUSTAINED_FRAME.md)
 * [Can different patients explain the S1826 safety counts?](fields/acute-response/SWBRIDGE.md)
 * [What looks most closely related to coercion?](fields/acute-response/SWISS_PROJECTION.md)
