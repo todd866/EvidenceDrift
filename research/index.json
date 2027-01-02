@@ -5653,7 +5653,7 @@
       "sources": [
         "doi:10.1038/s41467-024-46161-7"
       ],
-      "sha256": "19d72665c1161fd089b0091c11c5367cfbb0f0127e48a09603572be7e0182622"
+      "sha256": "a28c720833724bfd3e79ef650181e23660eb87727b6536490a6d6be037952cad"
     },
     {
       "path": "fields/diversity/HUBARCHIVE.md",
@@ -6358,6 +6358,17 @@
         "doi:10.25921/fd45-gt74"
       ],
       "sha256": "bd3a9010e672fb8e562a91cdd36b25c1ec05cf5fd6e8bdf4e217c06538968eb7"
+    },
+    {
+      "path": "fields/diversity/SATBASAL.md",
+      "title": "How strongly does Satsurblia sediment distinguish early Eurasian groups?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41586-021-03335-3",
+        "pmc:pmc8409484"
+      ],
+      "sha256": "a69d7a10bab7f3be355abc8d7d6fcd5a93cdfca87c015bc27752ca393db0a0f6"
     },
     {
       "path": "fields/diversity/SDG.md",
