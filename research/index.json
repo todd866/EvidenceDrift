@@ -424,6 +424,14 @@
       "sha256": "b10444c3efec60ea9d973982e08f790ce5d9ed86551f21a529e775596625d8b1"
     },
     {
+      "path": "fields/acute-response/BLANKS.md",
+      "title": "Can blank spots rank cancer samples?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "1e7b845a107549572c43b90a846b5333bf8d2d64f060d9236239339264ec8653"
+    },
+    {
       "path": "fields/acute-response/BOULDERCHOICE.md",
       "title": "Did the better forecast pick the better therapy?",
       "review": "open",
@@ -536,6 +544,16 @@
         "doi:10.5281/zenodo.5645184"
       ],
       "sha256": "b968b0c6ead51d6d79ea4f3cf54e8adce001d3a0a0d8cd468996c874346addfe"
+    },
+    {
+      "path": "fields/acute-response/BRAINLINK.md",
+      "title": "How independent were the 241 validation tumours?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fsysb.2026.1771910"
+      ],
+      "sha256": "d8f703b516b896f96a4f371410abf208a54fa91459ec7470d75fd084237c2d77"
     },
     {
       "path": "fields/acute-response/BRAINVISIT.md",
