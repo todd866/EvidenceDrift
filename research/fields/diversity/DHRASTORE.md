@@ -53,3 +53,5 @@ The [delayed exchange model](GULFSTORE.md) needs someone to hold goods between v
 ## Reproduce
 
 Run `sh replay_dhrastore.sh` here with curl, uv and elan. [Code](dhrastore.py) uses the [existing calibration function](bahraage.py) and a hash-checked curve. [Tests](test_dhrastore.py) compare gap calculations to direct summation, volumes to numerical integration and overlap probabilities to 250,000 simulated schedules. [Lean](DhraStore.lean) checks the duration construction, the packing bound and the arithmetic of dividing a fixed stock. None of the formal statements establishes a particular historical schedule or ownership rule.
+
+[Haua Fteah](HAUASEASON.md) examines whether overlapping seasons of coastal resource use imply that the same people attended throughout a year.

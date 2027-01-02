@@ -1,0 +1,49 @@
+MT-10/SPIT 11 14 15 [7, 5, 2, 1]
+MT-10/SPIT 78 8 7 [5, 0, 2, 0]
+MT-11/SPIT 10 26 26 [7, 4, 5, 10]
+UT-1/135 CPP 3 3 [3, 0, 0, 0]
+UT-2/SPIT 7 29 29 [17, 2, 1, 9]
+UT-2/SPIT 6–8 5 5 [0, 1, 3, 1]
+UT-2/SPIT 8–9 12 12 [2, 4, 3, 3]
+UT-2/SPIT 9 22 22 [8, 6, 3, 5]
+UT-2/130 CPP 6 6 [2, 0, 1, 3]
+UT-2/131 CPP 7 7 [4, 0, 2, 1]
+UT-2/132 CPP 5 5 [4, 0, 1, 0]
+UT-2/133 CPP 3 3 [2, 1, 0, 0]
+Neolithic [14, 0, 0, 2]
+printed cutoffs differ MBO1503S3C 1.6 Winter Autumn
+printed cutoffs differ AROS747UK 1.6 Winter Autumn
+Capsian [13, 0, 1, 0]
+printed cutoffs differ AROC01S3A 2 Winter Autumn
+printed cutoffs differ AROC01S1K 2 Winter Autumn
+printed cutoffs differ AROC01S1L 2 Winter Spring
+Oranian [4, 5, 4, 3]
+printed cutoffs differ AROC06S3A 2.9 Spring Autumn
+printed cutoffs differ MBO1704S22A 2.8 Winter Autumn
+Neolithic limpets [39 14 14 22]
+Neolithic published first overlap as printed, moves W Sp Su A or unchanged, pooled 5 [5] 4
+Neolithic strict first overlap as printed, moves W Sp Su A or unchanged, pooled 3 [3] 2
+Neolithic 1 topshell lower, limpet upper, gap pp 7/8 39/89 43.6798
+Neolithic 2 topshell lower, limpet upper, gap pp 7/9 39/71 22.8482
+Neolithic 3 topshell lower, limpet upper, gap pp 5/7 39/62 8.5253
+Neolithic 4 topshell lower, limpet upper, gap pp 2/3 39/61 2.7322
+Neolithic 5 topshell lower, limpet upper, gap pp 3/5 39/59 -6.1017
+Neolithic 6 topshell lower, limpet upper, gap pp 3/5 39/58 -7.2414
+Neolithic 7 topshell lower, limpet upper, gap pp 1/2 39/58 -17.2414
+Neolithic 8 topshell lower, limpet upper, gap pp 1/2 39/58 -17.2414
+Neolithic 9 topshell lower, limpet upper, gap pp 1/2 13/19 -18.4211
+Neolithic 10 topshell lower, limpet upper, gap pp 1/2 13/19 -18.4211
+Capsian limpets [22  9  9 11]
+Capsian published first overlap as printed, moves W Sp Su A or unchanged, pooled 7 [7, 7, 7, 7] 5
+Capsian strict first overlap as printed, moves W Sp Su A or unchanged, pooled 2 [2, 2, 2, 2] 2
+without directly dated older winter shell 6
+Capsian 1 topshell lower, limpet upper, gap pp 13/14 22/51 49.7199
+Capsian 2 topshell lower, limpet upper, gap pp 7/8 11/19 29.6053
+Capsian 3 topshell lower, limpet upper, gap pp 5/6 22/35 20.4762
+Capsian 4 topshell lower, limpet upper, gap pp 4/5 2/3 13.3333
+Capsian 5 topshell lower, limpet upper, gap pp 3/4 11/15 1.6667
+Capsian 6 topshell lower, limpet upper, gap pp 3/4 11/15 1.6667
+Capsian 7 topshell lower, limpet upper, gap pp 2/3 11/15 -6.6667
+Capsian 8 topshell lower, limpet upper, gap pp 2/3 11/15 -6.6667
+Capsian 9 topshell lower, limpet upper, gap pp 2/3 11/15 -6.6667
+Capsian 10 topshell lower, limpet upper, gap pp 2/3 22/29 -9.1954

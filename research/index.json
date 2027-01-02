@@ -5446,7 +5446,7 @@
       "sources": [
         "pmc:pmc2700141"
       ],
-      "sha256": "3c702a5f83141158bb105525d2ddff58b8240922c82abf79db5702258d110ee5"
+      "sha256": "4daa1893a5c67966d92c46757318409c91b6ca9f44097f80450086173aefc1cd"
     },
     {
       "path": "fields/diversity/DIBAB.md",
@@ -5594,6 +5594,16 @@
         "pmc:pmc10432279"
       ],
       "sha256": "3d6ccb43432e6fa1c1b71e105d4d4e5c6918835fdfe580fa873063442798ef5a"
+    },
+    {
+      "path": "fields/diversity/HAUASEASON.md",
+      "title": "Did the same coastal community gather shellfish all year?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1080/14614103.2026.2639149"
+      ],
+      "sha256": "0d170c76f330a158b3416f4e1f1be5649f32a62414aaafb04a7718a4da5587a2"
     },
     {
       "path": "fields/diversity/HOUSEHOLDS.md",
