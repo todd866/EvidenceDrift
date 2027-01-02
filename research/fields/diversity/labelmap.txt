@@ -1,0 +1,29 @@
+N 5851 compatible tables 13
+also nearly equal quartile counts 4
+I(label;quartile) 0.56572 0.56735
+I(label;quartile|site) 0.39190 0.39366
+I(label;site|quartile) 0.10604 0.10627
+Pelotas I(label;quartile) 0.53020 0.53311
+Pelotas Q4 N 578.00000 580.00000
+Pelotas White N in Q4 18.00000 20.00000
+Pelotas White % of Q4 3.11419 3.44828
+Pelotas Pardo N in Q4 67.00000 67.00000
+Pelotas Pardo % of Q4 11.55172 11.59170
+Pelotas Black N in Q4 493.00000 493.00000
+Pelotas Black % of Q4 85.00000 85.29412
+Bambui I(label;quartile) 0.23994 0.23994
+Bambui Q4 N 121.00000 121.00000
+Bambui White N in Q4 7.00000 7.00000
+Bambui White % of Q4 5.78512 5.78512
+Bambui Pardo N in Q4 78.00000 78.00000
+Bambui Pardo % of Q4 64.46281 64.46281
+Bambui Black N in Q4 36.00000 36.00000
+Bambui Black % of Q4 29.75207 29.75207
+Salvador I(label;quartile) 0.08426 0.08426
+Salvador Q4 N 763.00000 763.00000
+Salvador White N in Q4 39.00000 39.00000
+Salvador White % of Q4 5.11140 5.11140
+Salvador Pardo N in Q4 304.00000 304.00000
+Salvador Pardo % of Q4 39.84273 39.84273
+Salvador Black N in Q4 420.00000 420.00000
+Salvador Black % of Q4 55.04587 55.04587
