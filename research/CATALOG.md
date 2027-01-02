@@ -400,6 +400,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How did three depression scale points become a large effect?](fields/acute-response/SOFTRACE.md)
 * [How much of a treatment success is a mood response?](fields/acute-response/SOLUTIONJOINT.md)
 * [How hard is it to reverse the SOLUTION comparison?](fields/acute-response/SOLUTIONLINK.md)
+* [Which tests belong in the urine rankings?](fields/acute-response/SPECIMEN.md)
 * [Did the NeoSphere mismatch reach the figures?](fields/acute-response/SPHEREPLOTS.md)
 * [What gets left out of a leave-one-out analysis?](fields/acute-response/SSRIPOOL.md)
 * [Did illness burden improve in every STAR*D nonremitter group?](fields/acute-response/STARBURDEN.md)
