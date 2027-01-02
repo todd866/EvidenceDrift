@@ -436,6 +436,16 @@
       "sha256": "19911cb4832f07b0bda5edaf98e2f4b372ce375ca78349af6809ba604713c469"
     },
     {
+      "path": "fields/acute-response/BIOPSYGRID.md",
+      "title": "Which prostate cancers would a second biopsy find?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1056/nejmoa1910038"
+      ],
+      "sha256": "0d5e022aeb15b0252146af61dc1fd719259e4acfc807b0102eb0d4e81ab17705"
+    },
+    {
       "path": "fields/acute-response/BITMEDIAN.md",
       "title": "Where did the same 1.94-month disadvantage for 88 patients come from?",
       "review": "open",
