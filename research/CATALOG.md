@@ -46,6 +46,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Whose survival did the fluoxetine study measure?](fields/acute-response/BIHOSPITAL.md)
 * [Where did the same 1.94-month disadvantage for 88 patients come from?](fields/acute-response/BITMEDIAN.md)
 * [Can the other patients in a batch change a breast cancer recommendation?](fields/acute-response/BITREPLAY.md)
+* [Can percentages alone reproduce the breast cancer review’s headline results?](fields/acute-response/BIVARIATE.md)
 * [Can blank spots rank cancer samples?](fields/acute-response/BLANKS.md)
 * [Did the better forecast pick the better therapy?](fields/acute-response/BOULDERCHOICE.md)
 * [When depression ratings disagree, what happens a year later?](fields/acute-response/BOULDERFOLLOW.md)
