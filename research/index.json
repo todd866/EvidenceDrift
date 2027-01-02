@@ -2633,6 +2633,26 @@
       "sha256": "fe0d5e7a9b5a84fc4ef58a2369c566ddf3d3bc52c9ada3da8df4fb3968172581"
     },
     {
+      "path": "fields/acute-response/MIR155.md",
+      "title": "Four reviews of miR-155 include a retraction and repeat the same primary reports",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1016/j.future.2018.09.030",
+        "doi:10.1016/j.future.2020.02.065",
+        "pmc:pmc4718262",
+        "pmc:pmc6270988",
+        "pmc:pmc8213678",
+        "pmc:pmc9885171",
+        "pmid:23071695",
+        "pmid:23334650",
+        "pmid:23748853",
+        "pmid:25644077",
+        "pmid:25886191"
+      ],
+      "sha256": "d55d8ced4ec455a04d89fd3e504c4ae1bb1235c7304ae744fbbb2b9e9494658e"
+    },
+    {
       "path": "fields/acute-response/MIRBIT.md",
       "title": "Different accessions, same serum measurements",
       "review": "open",
