@@ -6378,7 +6378,17 @@
         "doi:10.1038/s41586-021-03335-3",
         "pmc:pmc8409484"
       ],
-      "sha256": "a69d7a10bab7f3be355abc8d7d6fcd5a93cdfca87c015bc27752ca393db0a0f6"
+      "sha256": "c23269feabf73712d28ceeb0b2547735f044cd62a2811b148d82d01ea3ae6fcb"
+    },
+    {
+      "path": "fields/diversity/SATDRIFT.md",
+      "title": "Which statistic do the four extreme Satsurblia scores describe?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc8409484"
+      ],
+      "sha256": "77b19e41620f682d8d3b09e21388813df92952cca6a3ed70875ed0cde7fa29a6"
     },
     {
       "path": "fields/diversity/SDG.md",

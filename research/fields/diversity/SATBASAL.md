@@ -2,6 +2,8 @@
 
 > **Working source audit · open for review.** Recalculation of all 29 human comparisons in Table S3. [Suggest corrections](https://github.com/todd866/LeanScience/issues/new?title=Satsurblia%20Table%20S3). The original statistical output and sample key would help resolve the discrepancies.
 
+**Follow-up.** [The four final SD and Z pairs reproduce Figure S4B](SATDRIFT.md), which plots a different statistic. The ratios below diagnose internal inconsistency. They cannot establish corrected f4 scores. The combined calculations below are conditional arithmetic only.
+
 **Four rows report Z scores above 18. Dividing each estimate by its listed uncertainty gives values between 1.01 and 1.58.** Both versions point in the same direction. They imply very different levels of precision. The spreadsheet alone cannot tell us which column to trust.
 
 [Gelabert et al. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8409484/) recovered human DNA from sediment in Satsurblia Cave, western Georgia. The layer dates to about 25,500–24,200 years ago. The authors report calls at 11,116 nuclear positions and discuss the possibility of multiple contributors. Their genetic clustering and shared-drift analyses link the sample, SAT29, to Dzudzuana in the Caucasus. They explicitly caution that the low coverage limits finer comparisons.
