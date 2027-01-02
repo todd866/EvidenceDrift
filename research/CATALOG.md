@@ -440,6 +440,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How many extra people can two fewer sessions reach?](fields/acute-response/UGANDA_CAPACITY.md)
 * [What continued after group therapy ended in Uganda?](fields/acute-response/UGANDA_COURSE.md)
 * [Can a clinic drop two sessions of group therapy?](fields/acute-response/UGANDA_POLICY.md)
+* [How 22 breast cancer reviews became 30 rows and 46,019 observations](fields/acute-response/UMBREAST.md)
 * [Which patients did the depression screen detect?](fields/acute-response/VASIUK.md)
 * [Two sample sizes appear as response counts in NICE’s depression review](fields/acute-response/VERSIANI.md)
 * [How can a subgroup contain more cases than the whole trial pool?](fields/acute-response/VIL_SHIFT.md)

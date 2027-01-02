@@ -5163,6 +5163,18 @@
       "sha256": "18ed37d0b560cd90faa909f52d181e18fc4df9668481384d2cf6d615e17ea690"
     },
     {
+      "path": "fields/acute-response/UMBREAST.md",
+      "title": "How 22 breast cancer reviews became 30 rows and 46,019 observations",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5860138",
+        "pmc:pmc7238389",
+        "pmc:pmc9885171"
+      ],
+      "sha256": "e270de4d5a7c811b0ef09e93ec343b52b7d60d357afbfade5d80ea01ff579e86"
+    },
+    {
       "path": "fields/acute-response/VASIUK.md",
       "title": "Which patients did the depression screen detect?",
       "review": "open",
