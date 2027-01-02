@@ -257,6 +257,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can a registry give a cancer trial nearly four times its statistical weight?](fields/acute-response/OSPRECISION.md)
 * [When two trial registries agree, what have we checked?](fields/acute-response/OSSENSITIVITY.md)
 * [What does the average of ten different mindfulness programmes tell us?](fields/acute-response/OTHER_MBI.md)
+* [How did a diagnostic threshold become an almost perfect cancer test?](fields/acute-response/OVARIAN.md)
 * [Can a correct AUC tell us which eight patients the model flagged?](fields/acute-response/OVBINDING.md)
 * [What did 242 ovarian tumours become in later papers?](fields/acute-response/OVCITATIONS.md)
 * [Do separate hospital and tissue ROC curves tell us which tissue ranks better at each hospital?](fields/acute-response/OVINTERSECT.md)
