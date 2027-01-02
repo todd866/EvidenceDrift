@@ -856,6 +856,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Do the diving markers also predict forehead shape or heel density?](fields/face/DIVEVAULT.md)
 * [Who has to fight when a community gets more powerful?](fields/face/ESTEEM.md)
 * [A face records several histories](fields/face/EVIDENCE.md)
+* [What does one facial maturity score miss?](fields/face/FACETEMPO.md)
 * [Whose violence survives in a lagoon cemetery?](fields/face/FOREARMS.md)
 * [How many frontal signals can one genomic region contain?](fields/face/FRONTALBLOCK.md)
 * [Does a higher win rate mean a face can take a blow?](fields/face/GRAPPLING.md)

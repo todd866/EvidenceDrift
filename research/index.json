@@ -9325,6 +9325,17 @@
       "sha256": "ee8fcaad464c34249b3d356a4ac0cbbd8f73feb05f44d709a9643bbdca724287"
     },
     {
+      "path": "fields/face/FACETEMPO.md",
+      "title": "What does one facial maturity score miss?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc4841054",
+        "pmid:25090996"
+      ],
+      "sha256": "048efec7c397b6da3431f787a758d5a68bf7fe6dee7af4e7a57fc6293c79ee06"
+    },
+    {
       "path": "fields/face/FOREARMS.md",
       "title": "Whose violence survives in a lagoon cemetery?",
       "review": "open",
@@ -9376,7 +9387,7 @@
         "doi:10.1002/ar.25689",
         "pmc:pmc12803535"
       ],
-      "sha256": "8e81121d7e2580a3762a49f7b27e204aba2b8b0a224c5d47b97686c38638c8ab"
+      "sha256": "aadbbc7c2f8cc5165ac60f4aa016da5eb4f051c85ee7d9a12cf6c723c7aeac1b"
     },
     {
       "path": "fields/face/HALLEFIXED.md",
