@@ -4255,6 +4255,16 @@
       "sha256": "bfd93257594244e8e0e7efaf022e238aa844e9633532e094164752196afda048"
     },
     {
+      "path": "fields/acute-response/SERUMSPLIT.md",
+      "title": "An ovarian cancer score trained without ovarian samples",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6192980"
+      ],
+      "sha256": "8d2e4fc620f2dbe21966f252aae9fcbed00d8a499305c3086e3b35cd452c0f18"
+    },
+    {
       "path": "fields/acute-response/SEVERITYCLAIM.md",
       "title": "Did the review find greater antidepressant benefit in more severe postpartum depression?",
       "review": "open",
