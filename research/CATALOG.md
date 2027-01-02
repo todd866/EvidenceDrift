@@ -565,6 +565,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which travellers came back?](fields/diversity/PULSEROLES.md)
 * [How far from the sea were the people who wore shells at Qafzeh?](fields/diversity/QAFCLOCK.md)
 * [How well can a cut mark date a meal at Qesem Cave?](fields/diversity/QESEMMARKS.md)
+* [Can three communities be compared on the same ancestry distribution?](fields/diversity/QUARTILEMIX.md)
 * [Could most Neanderthal contact have happened before a Gulf departure?](fields/diversity/RANISCLOCK.md)
 * [How precise is the reported peak in diabetes incidence?](fields/diversity/RATEWIDTH.md)
 * [Can contemporary variation locate a Pleistocene population source?](fields/diversity/README.md)
