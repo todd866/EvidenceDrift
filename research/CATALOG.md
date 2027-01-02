@@ -157,6 +157,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What did the seven randomised patients tell us about fluoxetine?](fields/acute-response/FLIRT.md)
 * [A retracted trial in four NICE depression plots](fields/acute-response/FLUOTRACE.md)
 * [Two positive cancer tests and one lost distinction](fields/acute-response/FOURCODES.md)
+* [How did six serum tests become urine tests?](fields/acute-response/FRAME52.md)
 * [How did a combined gastric cancer test become two top-ranked biomarkers?](fields/acute-response/GASREPEAT.md)
 * [Different accession numbers, same gastric cancer profiles](fields/acute-response/GASTRIC.md)
 * [Can random recommendations look successful in a breast cancer AI benchmark?](fields/acute-response/GBAGREE.md)
