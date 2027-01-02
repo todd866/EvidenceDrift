@@ -3407,6 +3407,17 @@
       "sha256": "2d34e0607bf6eae56bec3e1b7dcd78eb162049f606f1e8fa8975bafd170610c2"
     },
     {
+      "path": "fields/acute-response/PAIREDVOTE.md",
+      "title": "Eight more cancers detected. Which ones?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fonc.2025.1649420",
+        "doi:10.3390/ijms21113814"
+      ],
+      "sha256": "a35ae41865a4847ccfcf3fc62ac40968fc6c504db798ce2767dcb78f26f2d223"
+    },
+    {
       "path": "fields/acute-response/PAIRED_EXIT.md",
       "title": "Would choosing by retention change the drug selected in another trial?",
       "review": "open",
