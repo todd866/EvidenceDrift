@@ -5493,7 +5493,7 @@
         "pmc:pmc3769933",
         "pmc:pmc4289685"
       ],
-      "sha256": "ed5f6b5414db593997d4dddace7e1314723493de269faf3ca1c86be761e048f5"
+      "sha256": "ea82aaec678aaf4d27a14dda2e691042fee1ff922097108be427eeb6ae4b3b7a"
     },
     {
       "path": "fields/diversity/COBRAAFIT.md",
@@ -5967,6 +5967,17 @@
         "doi:10.1371/journal.pone.0256761.s005"
       ],
       "sha256": "25773ab4a2bcd03858b8d3fc4e682b0f0da4f234ede315ca9ce9e9bd9537a3a3"
+    },
+    {
+      "path": "fields/diversity/LABELMAP.md",
+      "title": "What would make an ancestry category travel across communities?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11291859",
+        "pmc:pmc5386196"
+      ],
+      "sha256": "b093b417a6bc982a1509f6dba4b2804768e1506b169f2c285991012b59b78807"
     },
     {
       "path": "fields/diversity/LABELSHIFT.md",
