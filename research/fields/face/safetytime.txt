@@ -1,0 +1,21 @@
+Table 1 threat rows, female only, Add Health, nominal sum
+12 9 3 36229
+First author, reported size, sex, metric
+Amir 3,606 Female only Age at menarche
+Boynton-Jarrett & Harville 4,524 Female only Menarche < 11 years
+Colich 4,937 Female only Age at menarche
+Gur 9,498 52% Female Tanner stage
+Mendle 100 Female only PDS
+Mendle 100 Female only Age at menarche and PDS
+Mendle 6,273 Female only Age at menarche and secondary sex characteristics (breast and curve development)
+Negriff 454 47% Female PDS
+Noll 173 Female only Tanner stage
+Ryan 6,273 Female only Age at menarche
+Sumner 247 48% Female Tanner stage
+Turner 44 Female only Age at menarche
+model N percent of first N months normal-95%
+2 3606 100.0 +2.808 [+1.145,+4.471]
+6 1555 43.1 +2.328 [-0.330,+4.986]
+7 1504 41.7 +1.752 [-1.023,+4.527]
+unsafe safe t d implied pooled SD (years) 425 3181 3.304 0.1706 1.3713
+illustrative reverse OR per year 1.1325
