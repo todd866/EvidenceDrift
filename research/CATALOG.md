@@ -216,6 +216,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can a symptom trajectory stand in for functional response?](fields/acute-response/LINKED.md)
 * [Can two panel scores tell us which gastric cancer marker works?](fields/acute-response/LISCOPE.md)
 * [Which disagreements reached the NICE depression committee?](fields/acute-response/LOGMID.md)
+* [Does a repeat result change the lung cancer estimate?](fields/acute-response/LUNG21.md)
 * [Did the colon trial prediction result repeat in lung cancer?](fields/acute-response/LUNGPOLICY.md)
 * [Mouse and human cell measurements share seven runs of scaled values](fields/acute-response/LUNGSCALE.md)
 * [Can the same depression results favour either treatment in older people?](fields/acute-response/LUNG_SEVEN.md)
