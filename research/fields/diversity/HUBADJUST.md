@@ -65,3 +65,5 @@ For the five single-person groups, the Ust’-Ishim scores each admit one binary
 ## Reproduce
 
 Run `sh replay_hubadjust.sh` here with curl, uv and Lean via elan. The [code](hubadjust.py) checks the source hashes directly or through the [existing reader](oahub.py). It uses Supplementary Data 2, 3, 10 and 11, the reference lists, the retained site list and Fu's supplement. [Numerical report](hubadjust.txt) · [tests](test_hubadjust.py) · [replay](replay_hubadjust.sh). [Lean](HubAdjust.lean) checks the mean bracket and Muierii completion bound. The integer search and empirical interpretation remain outside those proofs.
+
+[The Satsurblia sediment comparison](SATBASAL.md) checks whether the reported standardized scores for four early Eurasian contrasts follow from the listed uncertainties.
