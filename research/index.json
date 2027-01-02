@@ -178,6 +178,28 @@
       "sha256": "dc2101e3b750ac5c437f0d513e9db8a68e54373e3a0fe86f1120254318c5fec4"
     },
     {
+      "path": "fields/acute-response/ARCHIVESCREEN.md",
+      "title": "Which papers need a check for reused serum profiles?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc10753537",
+        "pmc:pmc11031599",
+        "pmc:pmc11133711",
+        "pmc:pmc11224052",
+        "pmc:pmc11995330",
+        "pmc:pmc12578308",
+        "pmc:pmc12885918",
+        "pmc:pmc13109054",
+        "pmc:pmc13129089",
+        "pmc:pmc13286781",
+        "pmc:pmc13299059",
+        "pmc:pmc13381519",
+        "pmc:pmc13743256"
+      ],
+      "sha256": "3e1635034fae4177a25bdbf3d58eb0e0315fc864bbe45aef60ad1da2a423011e"
+    },
+    {
       "path": "fields/acute-response/ARM_GAP.md",
       "title": "How unusual was the two-response reversal?",
       "review": "open",
@@ -2559,6 +2581,16 @@
         "pmid:23272985"
       ],
       "sha256": "fe0d5e7a9b5a84fc4ef58a2369c566ddf3d3bc52c9ada3da8df4fb3968172581"
+    },
+    {
+      "path": "fields/acute-response/MIRBIT.md",
+      "title": "Different accessions, same serum measurements",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/bib/bbag189"
+      ],
+      "sha256": "9bffce4c0debf7ac8a0d05143250050ab5146616e29483e782af3ac9347f4d2a"
     },
     {
       "path": "fields/acute-response/MIRPOOL.md",
