@@ -653,6 +653,14 @@
       "sha256": "6337e89584e3f1160170fde88e6ed4b43c7c4ad98c492d04c4c2581143c8a9ce"
     },
     {
+      "path": "fields/acute-response/CAPACITYTEST.md",
+      "title": "A cancer classifier can predict a coin toss if it has seen the sample",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "61c47fe15dbc23bfa973197158d51d0d564d96e35a3cc5b42c70c6223438a28c"
+    },
+    {
       "path": "fields/acute-response/CAPCLOCK.md",
       "title": "What does the long-term odds ratio measure?",
       "review": "open",

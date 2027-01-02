@@ -63,6 +63,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Did patients function better at work?](fields/acute-response/BREX_DOMAINS.md)
 * [What connects ECT to sham in the depression response network?](fields/acute-response/BRIDGEAUDIT.md)
 * [One trial under two names in the antidepressant network](fields/acute-response/C1763.md)
+* [A cancer classifier can predict a coin toss if it has seen the sample](fields/acute-response/CAPACITYTEST.md)
 * [What does the long-term odds ratio measure?](fields/acute-response/CAPCLOCK.md)
 * [Does the binge-drinking result survive missing follow-up?](fields/acute-response/CAPDRINK.md)
 * [How much of the tobacco result measured smoking?](fields/acute-response/CAPMIX.md)
