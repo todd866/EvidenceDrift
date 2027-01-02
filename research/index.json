@@ -4647,6 +4647,17 @@
       "sha256": "ed51fe1a5a5984cf0b1b09e30aaed50ba6bf03761aa74fc675f800074424c30d"
     },
     {
+      "path": "fields/acute-response/SURGERY.md",
+      "title": "The same four markers track surgery and distinguish control groups",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-024-73783-0",
+        "pmc:pmc8946599"
+      ],
+      "sha256": "222a64db965a43daf05cad10b608ec243cc4bc5298b8993fd4f8d85879991138"
+    },
+    {
       "path": "fields/acute-response/SUSTAINED_FRAME.md",
       "title": "How much of the evidence for sustained response tracked who stayed well?",
       "review": "open",
