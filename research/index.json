@@ -2138,6 +2138,17 @@
       "sha256": "7665c386586798c990ac5225f0cbadb7c6e7a9bfc00cdf39bb53068bcd382729"
     },
     {
+      "path": "fields/acute-response/HUNDRED.md",
+      "title": "What happens when 10 controls get the precision of 100?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/fonc.2024.1374674",
+        "pmc:pmc8069787"
+      ],
+      "sha256": "a2ac048a19071242871ffa2b837a427182a1eda4d3c5451511be5a712a2466e9"
+    },
+    {
       "path": "fields/acute-response/HUSCURVE.md",
       "title": "Can the myeloma survival curves have the medians printed beside them?",
       "review": "open",
