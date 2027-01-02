@@ -55,6 +55,18 @@
       "sha256": "009955e1a4dfafefe6f1582a38df9165367b31173c71a134c09c09c3da2f0381"
     },
     {
+      "path": "fields/acute-response/ADAM8.md",
+      "title": "Which way does the liver cancer association run?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.3389/pore.2026.1612664",
+        "pmc:pmc10297143",
+        "pmid:22878099"
+      ],
+      "sha256": "d757ecb2555477fe44bcd38e5856705f03c506f1bddaa5bd540ac7025fdc45e8"
+    },
+    {
       "path": "fields/acute-response/ADMISSION_FLOWS.md",
       "title": "How many patients changed their account when the group looked stable?",
       "review": "open",
@@ -4367,6 +4379,17 @@
         "pmid:31990207"
       ],
       "sha256": "149e5cb89e08c49033055eac458fd3d084d145cc75c60314055605a99323632c"
+    },
+    {
+      "path": "fields/acute-response/SPHEREPLOTS.md",
+      "title": "Did the NeoSphere mismatch reach the figures?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11808614",
+        "pmc:pmc13739544"
+      ],
+      "sha256": "d688cef9ab147838a3e1245148efc996e28d230eb6f86c22f025e07baa8598ca"
     },
     {
       "path": "fields/acute-response/SSRIPOOL.md",
