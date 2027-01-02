@@ -5402,6 +5402,16 @@
       "sha256": "bfa44dcfda1a5666a930430285a3e703cebecda64323d72dcdbc0452a4a42e45"
     },
     {
+      "path": "fields/diversity/DHRASTORE.md",
+      "title": "Did several families use the same granary at Dhra’?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc2700141"
+      ],
+      "sha256": "3c702a5f83141158bb105525d2ddff58b8240922c82abf79db5702258d110ee5"
+    },
+    {
       "path": "fields/diversity/DIBAB.md",
       "title": "Which survey points support the 45,700-year-old shoreline at Dibab?",
       "review": "open",
@@ -5525,7 +5535,7 @@
         "doi:10.1126/sciadv.aav9822",
         "pmc:pmc6785254"
       ],
-      "sha256": "8c65ece49a1ed997592ae202064c24209fab6e40e3eed3f39cb7fdfb648c0bac"
+      "sha256": "ba88f054d3222b1841b28edd885b2b4ed463b3a384b2ee3b347de3fdc6c34298"
     },
     {
       "path": "fields/diversity/GULFTRACE.md",
