@@ -4372,6 +4372,19 @@
       "sha256": "a6bf5f709fed75fba8728150375de01ab7310def374782d465ab9514997f17e3"
     },
     {
+      "path": "fields/acute-response/SITESCORE.md",
+      "title": "What was inside the noncancer group?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-024-73783-0",
+        "pmc:pmc11436735",
+        "pmc:pmc6192980",
+        "pmc:pmc6996324"
+      ],
+      "sha256": "a731f003688dd8fa057fc02cb7925cecdfbc560d65a7ef5564a35e8cf4525e93"
+    },
+    {
       "path": "fields/acute-response/SMDSCREEN.md",
       "title": "When the abstract changes which side of zero a result falls on",
       "review": "open",
