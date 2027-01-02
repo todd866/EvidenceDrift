@@ -4272,6 +4272,16 @@
       "sha256": "0e49704bfcd7b0440035a2c38cb1d47a1faf355c446e78d4c85582bcccb4b91b"
     },
     {
+      "path": "fields/acute-response/SCORETIES.md",
+      "title": "Almost every cancer–control comparison crossed a study boundary",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/bib/bbag189"
+      ],
+      "sha256": "3929a2209e5406d375a03657eef8e30e6f3adffb2d0c34f7075c14107f096154"
+    },
+    {
       "path": "fields/acute-response/SCORE_PRICE.md",
       "title": "What would a more elaborate depression score buy?",
       "review": "open",
