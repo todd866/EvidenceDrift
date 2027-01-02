@@ -1,0 +1,24 @@
+csv, unique, rows after deduplication, folders 373 370 639219 140
+eligible files, shells by file count 179 [(1, 102), (2, 27), (3, 5), (4, 2)]
+mean absolute rank gaps: direct, allow reversal, first, last, unordered ends, unavoidable >=.25 share
+1 same 34 0.16252 0.15753 0.23315 0.22981 0.1799 0.45098
+1 unit 34 0.20879 0.1844 0.31147 0.26587 0.23804 0.62545
+1 nearest-length 34 0.21232 0.17894 0.26765 0.27589 0.22877 0.6348
+5 same 34 0.16252 0.15753 0.2712 0.20187 0.21675 0.63235
+5 unit 34 0.20879 0.1844 0.29795 0.27087 0.2416 0.66383
+5 nearest-length 34 0.21232 0.17894 0.28952 0.25615 0.23593 0.65931
+10 same 34 0.16252 0.15753 0.24664 0.17668 0.17428 0.40196
+10 unit 34 0.20879 0.1844 0.27486 0.26061 0.22326 0.5964
+10 nearest-length 34 0.21232 0.17894 0.29616 0.24864 0.21098 0.59069
+20 same 34 0.16252 0.15753 0.19742 0.13919 0.14071 0.29902
+20 unit 34 0.20879 0.1844 0.23471 0.22267 0.18988 0.47507
+20 nearest-length 34 0.21232 0.17894 0.24156 0.22975 0.18445 0.51471
+units [('MT-10/SPIT 11', 6), ('MT-10/SPIT 78', 2), ('MT-11/SPIT 10', 4), ('UT-2/131 CPP', 1), ('UT-2/133 CPP', 1), ('UT-2/SPIT 6–8', 1), ('UT-2/SPIT 7', 9), ('UT-2/SPIT 8–9', 5), ('UT-2/SPIT 9', 5)]
+shells closer than unit mean 27 24 21 25 25 20
+omit one unit min and max gap [0.04137 0.02288 0.00481 0.06332 0.03278 0.16493] [0.0537  0.03275 0.07955 0.12315 0.07166 0.25958]
+all pairs within each folder agree to <.25 after end matching 18
+all pairs within each folder fail .25 after end matching 11
+largest mean end gap UT-2/SPIT 7/HF_UT-2_7_O
+375 end ranks [0.97467 0.944  ] end medians [0.16281 0.07929]
+383 end ranks [0.29112 0.24151] end medians [0.0358  0.03432]
+paired shells for reassignment, observed, shuffled means, counts <= observed of 99999 31 [0.16155 0.17141] [0.18483 0.20747] [  20 1341]
