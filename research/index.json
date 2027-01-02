@@ -4881,6 +4881,16 @@
       "sha256": "502bf84179f7696671ca53919bc73757f98fcbc8ba9590d11f4d24cfcbb13332"
     },
     {
+      "path": "fields/acute-response/TWINCHECK.md",
+      "title": "How much did repeated serum profiles help?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6192980"
+      ],
+      "sha256": "1528b74374c7a4f9b878d31240839cdff71d86e1b73c1084dcde2bcf44c8c515"
+    },
+    {
       "path": "fields/acute-response/TWOWAVES.md",
       "title": "Can a trial summary tell us who stayed better?",
       "review": "open",

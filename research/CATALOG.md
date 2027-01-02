@@ -414,6 +414,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [How did 388 people get analysed in a phase that enrolled 129?](fields/acute-response/TRIALPHASE.md)
 * [How did the same two microscope fields come to illustrate three different cancers?](fields/acute-response/TRIFIELD.md)
 * [Which postpartum depression result reached the evidence review?](fields/acute-response/TRIPPD.md)
+* [How much did repeated serum profiles help?](fields/acute-response/TWINCHECK.md)
 * [Can a trial summary tell us who stayed better?](fields/acute-response/TWOWAVES.md)
 * [Does UBR5 point the other way in ovarian cancer?](fields/acute-response/UBRCHECK.md)
 * [How many extra people can two fewer sessions reach?](fields/acute-response/UGANDA_CAPACITY.md)
