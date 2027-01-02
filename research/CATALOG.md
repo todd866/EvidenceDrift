@@ -857,6 +857,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Who has to fight when a community gets more powerful?](fields/face/ESTEEM.md)
 * [A face records several histories](fields/face/EVIDENCE.md)
 * [What does one facial maturity score miss?](fields/face/FACETEMPO.md)
+* [Did later generations have younger facial proportions?](fields/face/FACEWAVES.md)
 * [Whose violence survives in a lagoon cemetery?](fields/face/FOREARMS.md)
 * [How many frontal signals can one genomic region contain?](fields/face/FRONTALBLOCK.md)
 * [Does a higher win rate mean a face can take a blow?](fields/face/GRAPPLING.md)
