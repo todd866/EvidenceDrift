@@ -869,6 +869,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Does a higher win rate mean a face can take a blow?](fields/face/GRAPPLING.md)
 * [Which brother grows stronger?](fields/face/GRIP.md)
 * [When does a projecting brow take shape?](fields/face/GROWTH.md)
+* [When more observations cannot distinguish two developmental histories](fields/face/GROWTHMIX.md)
 * [Which bone did we measure?](fields/face/HALLEFIXED.md)
 * [Does distributed brow support help on a second skull?](fields/face/HALLEFRONT.md)
 * [Could a small diving workforce change an island's gene frequencies?](fields/face/ISLANDWORK.md)

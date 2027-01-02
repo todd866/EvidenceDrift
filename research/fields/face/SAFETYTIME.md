@@ -41,3 +41,5 @@ For a coastal community, predictable access to food, protection from assault and
 ## Reproduce
 
 Run `sh replay_safetytime.sh` here with Python 3, curl, sha256sum and elan. [Replay](replay_safetytime.sh) verifies two XML hashes, [results](safetytime.txt), [tests](test_safetytime.py) and [Lean](SafetyTime.lean). [Python](safetytime.py) reads the review table and primary paper. Lean checks the finite-table identity and the change in squared deviations underlying the odds calculation. The distributional assumptions and causal interpretation remain outside the proof.
+
+[When more observations cannot distinguish two developmental histories](GROWTHMIX.md) examines a growth score and facial shape.
