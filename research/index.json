@@ -2016,6 +2016,16 @@
       "sha256": "e786167f3ecce81c76d060847b75b2be10113a4906b79766456ab33875f60b98"
     },
     {
+      "path": "fields/acute-response/HOLDSERIES.md",
+      "title": "A liver cancer score that works without cancer",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc6996324"
+      ],
+      "sha256": "7665c386586798c990ac5225f0cbadb7c6e7a9bfc00cdf39bb53068bcd382729"
+    },
+    {
       "path": "fields/acute-response/HUSCURVE.md",
       "title": "Can the myeloma survival curves have the medians printed beside them?",
       "review": "open",
