@@ -9354,7 +9354,15 @@
         "pmc:pmc4841054",
         "pmid:25090996"
       ],
-      "sha256": "048efec7c397b6da3431f787a758d5a68bf7fe6dee7af4e7a57fc6293c79ee06"
+      "sha256": "a5e515c78d7e45b2c328b1fccf92d72462c5f168b33ccbcad7b363cebce2b2f1"
+    },
+    {
+      "path": "fields/face/FACEWAVES.md",
+      "title": "Did later generations have younger facial proportions?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "8ec7b8bdcf7e1e93ac4d38eeac9f2f6f0c22d96b3e7b899bb0d0e48bdb24bdb2"
     },
     {
       "path": "fields/face/FOREARMS.md",
