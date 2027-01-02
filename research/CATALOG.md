@@ -252,6 +252,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [The same response label, different counts](fields/acute-response/NICE_BRIDGE.md)
 * [How one trial went from 5% to 24% of a pooled estimate](fields/acute-response/NICE_FULL.md)
 * [Three responder counts change a NICE subtotal. Does the conclusion change?](fields/acute-response/NICE_PAIRS.md)
+* [How independent were two near-perfect external cancer validations?](fields/acute-response/NINEPOOL.md)
 * [Can 52 node-positive liver cancers fit into 34 advanced stages?](fields/acute-response/NODESTAGE.md)
 * [Did grouping different kinds of support change the depression comparison?](fields/acute-response/NODE_AUDIT.md)
 * [How many alerts would a psychiatric note classifier generate?](fields/acute-response/NOTE_CHECK.md)

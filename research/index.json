@@ -2989,6 +2989,17 @@
       "sha256": "59bfae4c71421c2a1e6c5c756c9d35fb7388a7bc58edd2166b10c4075d9aba7e"
     },
     {
+      "path": "fields/acute-response/NINEPOOL.md",
+      "title": "How independent were two near-perfect external cancer validations?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc11031599",
+        "pmc:pmc11224052"
+      ],
+      "sha256": "b19f3fd1a8b3f6bdf1d3f29d87f7e74f0d71b5f0d7eb193dd5464c005ef312aa"
+    },
+    {
       "path": "fields/acute-response/NODESTAGE.md",
       "title": "Can 52 node-positive liver cancers fit into 34 advanced stages?",
       "review": "open",
