@@ -2249,6 +2249,16 @@
       "sha256": "2330789c7bd534328fbd8c3c18542f27bd869b72a600abdb76cc6a9cf51e652c"
     },
     {
+      "path": "fields/acute-response/LAYOUT.md",
+      "title": "Four filename characters classified 3,905 of 3,924 lung samples",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1038/s41598-024-73783-0"
+      ],
+      "sha256": "bcb3433099ca67ec58928f7ca001fd525d04511f93ba1d89b2ccdab99831167c"
+    },
+    {
       "path": "fields/acute-response/LCSSGAP.md",
       "title": "Did the best symptom scores occur together?",
       "review": "open",
