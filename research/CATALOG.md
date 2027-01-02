@@ -119,6 +119,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [What persists after psychotherapy for depression?](fields/acute-response/DURATION_RR.md)
 * [Did the depression guideline compare the treatment sequence it describes?](fields/acute-response/DUTCH_COURSE.md)
 * [Did early improvement last in two adolescent depression trials?](fields/acute-response/EARLY_COURSE.md)
+* [Which prostate cancers fell by more than half?](fields/acute-response/EAU26.md)
 * [Can the Swedish pregnancy ECT results be recovered from the matched counts?](fields/acute-response/ECTMATCH.md)
 * [What does 43% mean in the pregnancy ECT evidence?](fields/acute-response/ECTUNITS.md)
 * [Does the ECT discontinuation result survive competing counts?](fields/acute-response/ECT_POOL.md)

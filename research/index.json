@@ -1340,6 +1340,18 @@
       "sha256": "20da55919c5d7ea26f59f9e449af72de21a29a75a1b4c7de7df3c1ea5d941c95"
     },
     {
+      "path": "fields/acute-response/EAU26.md",
+      "title": "Which prostate cancers fell by more than half?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1056/nejmoa2406050",
+        "doi:10.1093/bjr/tqad027",
+        "doi:10.1111/bju.15277"
+      ],
+      "sha256": "99ff48e109f7b28b622ae48b2a99a221765ed4784164e402a223376662e432a7"
+    },
+    {
       "path": "fields/acute-response/ECTMATCH.md",
       "title": "Can the Swedish pregnancy ECT results be recovered from the matched counts?",
       "review": "open",
