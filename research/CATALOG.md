@@ -108,6 +108,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can a defence mechanism tell us how long therapy should last?](fields/acute-response/DBT_LINEAGE.md)
 * [Which adolescents should be offered DBT-A?](fields/acute-response/DBT_POOL.md)
 * [Who gets counted as back in work or education after DBT?](fields/acute-response/DBT_SERVICE.md)
+* [Which biopsy policy wins at 15%?](fields/acute-response/DECISIONCURVE.md)
 * [Does the strength-training result survive the shared control?](fields/acute-response/DEMO.md)
 * [Did randomization show that antidepressants saved lives after acute coronary syndrome?](fields/acute-response/DEPACS.md)
 * [Did the depression review miss funding reversals?](fields/acute-response/DEPRESSION_NEGATIVES.md)

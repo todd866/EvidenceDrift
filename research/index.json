@@ -1194,6 +1194,16 @@
       "sha256": "cad46f3347ccd5359d4be24394e8fd17a09c89a6b9d301b31b24b9d022671d3c"
     },
     {
+      "path": "fields/acute-response/DECISIONCURVE.md",
+      "title": "Which biopsy policy wins at 15%?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1093/bjr/tqad027"
+      ],
+      "sha256": "68bbd0e1a9b777f67bb69dedb6c322f499addd8451facdf5d9d1d89981a32dc3"
+    },
+    {
       "path": "fields/acute-response/DEMO.md",
       "title": "Does the strength-training result survive the shared control?",
       "review": "open",
