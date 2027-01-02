@@ -295,6 +295,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Two experiments, the same ANOVA, and a second pattern across 48 measurements](fields/acute-response/PANCREAS.md)
 * [Eight cancer studies inside a later validation archive](fields/acute-response/PANLINK.md)
 * [What did the error bars in these cancer tables measure?](fields/acute-response/PARTCHECK.md)
+* [Where did the reduction in low-grade prostate cancer diagnoses occur?](fields/acute-response/PATHWAY15.md)
 * [What happened to six-month benefit in Pathways to Wellness?](fields/acute-response/PATHWAYS.md)
 * [Who decides when the relationship ends?](fields/acute-response/PEER_CHOICE.md)
 * [Who disappears when the analysis requires a questionnaire?](fields/acute-response/PEER_NET.md)

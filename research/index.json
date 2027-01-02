@@ -3487,6 +3487,19 @@
       "sha256": "b2c1b908d181adfa9b9c1857921d470b3836bbd85966c400373f60f01bd3b822"
     },
     {
+      "path": "fields/acute-response/PATHWAY15.md",
+      "title": "Where did the reduction in low-grade prostate cancer diagnoses occur?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1056/nejmoa2209454",
+        "doi:10.1097/ju.0000000000003492",
+        "doi:10.1097/ju.0000000000004995",
+        "doi:10.3390/diagnostics14171864"
+      ],
+      "sha256": "8276f76fb07748f559325fd9e6893af26bb7cf4c1f6d8f7387316c9e30d9f863"
+    },
+    {
       "path": "fields/acute-response/PATHWAYS.md",
       "title": "What happened to six-month benefit in Pathways to Wellness?",
       "review": "open",
