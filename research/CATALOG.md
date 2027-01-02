@@ -488,6 +488,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Can more exchange mean fewer gatherings?](fields/diversity/GULFSTORE.md)
 * [How much exchange could a sparse coastal record conceal?](fields/diversity/GULFTRACE.md)
 * [How much of a family survives in one patch of a cemetery?](fields/diversity/GURGY.md)
+* [How much of a limpet’s chemical history survives a second scan?](fields/diversity/HAUASCAN.md)
 * [Did the same coastal community gather shellfish all year?](fields/diversity/HAUASEASON.md)
 * [Which way did the families go?](fields/diversity/HOUSEHOLDS.md)
 * [Which assumption changes the direction of the oldest genetic gradient?](fields/diversity/HUBADJUST.md)

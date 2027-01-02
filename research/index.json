@@ -5596,6 +5596,14 @@
       "sha256": "3d6ccb43432e6fa1c1b71e105d4d4e5c6918835fdfe580fa873063442798ef5a"
     },
     {
+      "path": "fields/diversity/HAUASCAN.md",
+      "title": "How much of a limpet’s chemical history survives a second scan?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [],
+      "sha256": "94b07a3f4d5c8935189df720b191ed2491cce96c12437e9394a26b8329ac4a88"
+    },
+    {
       "path": "fields/diversity/HAUASEASON.md",
       "title": "Did the same coastal community gather shellfish all year?",
       "review": "open",
@@ -5603,7 +5611,7 @@
       "sources": [
         "doi:10.1080/14614103.2026.2639149"
       ],
-      "sha256": "0d170c76f330a158b3416f4e1f1be5649f32a62414aaafb04a7718a4da5587a2"
+      "sha256": "0eb39f41db2d9fa65c5b9e8830d6dd833caac53b695e1c875d65f4853b50a325"
     },
     {
       "path": "fields/diversity/HOUSEHOLDS.md",
