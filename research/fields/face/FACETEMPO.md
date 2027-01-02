@@ -37,3 +37,5 @@ For generational change, compare repeated measurements at matched ages across bi
 Run `sh replay_facetempo.sh` here with Python 3, curl, sha256sum and elan. [Replay](replay_facetempo.sh) checks a pinned XML hash, [report](facetempo.txt), chart, [tests](test_facetempo.py) and [Lean](FaceTempo.lean). [Python](facetempo.py) uses exact fractions before rendering. Lean checks the two incompatibilities for rational scores under conservative rounding bounds and an angular identity. No causal or statistical inference is formalised.
 
 [Did later generations have younger facial proportions?](FACEWAVES.md) compares matched ages in four surveys of one city.
+
+[Do later adults resemble younger adults in the same service?](ADULTSHAPE.md) compares ten dimensions in two US Army surveys.
