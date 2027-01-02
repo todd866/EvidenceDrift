@@ -5342,6 +5342,17 @@
       "sha256": "dc9fab3a31a2cb9c0df89bb52587f5f6c42009768e2e761488411eecfddf5a2a"
     },
     {
+      "path": "fields/acute-response/XIN.md",
+      "title": "Two markers in a breast cancer review trace to one marker in nested groups",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "doi:10.1111/cas.12880",
+        "pmc:pmc4405843"
+      ],
+      "sha256": "ebde4db39109144e4233574c02d730a40c4eeb8d8ae3b7df44e52af138c7efbb"
+    },
+    {
       "path": "fields/acute-response/YAOALL.md",
       "title": "Can all thirteen classifications agree while the association reverses?",
       "review": "open",

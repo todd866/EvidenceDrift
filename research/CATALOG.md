@@ -454,6 +454,7 @@ These include plans, corrections, negative checks and unresolved questions. [How
 * [Which exams did readers pick when the votes looked the same?](fields/acute-response/VOTEBUDGET.md)
 * [How eight rows became eight randomized trials](fields/acute-response/WAN_PATH.md)
 * [Did 68 people leave the WRAP trial?](fields/acute-response/WRAP_EXIT.md)
+* [Two markers in a breast cancer review trace to one marker in nested groups](fields/acute-response/XIN.md)
 * [Can all thirteen classifications agree while the association reverses?](fields/acute-response/YAOALL.md)
 * [Can the same liver cancer table support opposite associations?](fields/acute-response/YAOOVERLAP.md)
 * [Can a plasma test detect 99% of gastric cancers at the stated cutoff?](fields/acute-response/ZHAOCUT.md)
