@@ -1,0 +1,41 @@
+Pelotas
+Q1 N 1136-1138
+Q2 N 1092-1094
+Q3 N 724-725
+Q4 N 578-580
+observed 0.530204 0.533115
+Q3-Q4 equal 0.507395 0.514734
+Fisher-Rao radians 1.833301 1.851658
+Q3-Q4 total variation 0.735359 0.738458
+all equal min 0.630551 0.635655
+all equal max 0.630551 0.635655
+Bambui
+Q1 N 326-326
+Q2 N 369-369
+Q3 N 626-626
+Q4 N 121-121
+observed 0.239938 0.239938
+Q3-Q4 equal 0.298584 0.298584
+Fisher-Rao radians 1.478218 1.478218
+Q3-Q4 total variation 0.438954 0.438954
+all equal min 0.410667 0.410667
+all equal max 0.410667 0.410667
+Salvador
+Q1 N 0-0
+Q2 N 1-1
+Q3 N 112-112
+Q4 N 763-763
+observed 0.084263 0.084263
+Q3-Q4 equal 0.185074 0.185074
+Fisher-Rao radians 1.046504 1.046504
+Q3-Q4 total variation 0.443316 0.443316
+all equal min 0.541863 0.541863
+all equal max 0.951588 0.951588
+Q1 Q2 free min 0.092537 0.092537
+Q1 Q2 free max 0.951588 0.951588
+Q2 White min 0.541863 0.541863
+Q2 White max 0.951588 0.951588
+Q2 pardo min 0.264646 0.264646
+Q2 pardo max 0.836528 0.836528
+Q2 Black min 0.379706 0.379706
+Q2 Black max 0.951588 0.951588

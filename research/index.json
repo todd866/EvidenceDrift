@@ -5989,7 +5989,7 @@
         "pmc:pmc11291859",
         "pmc:pmc5386196"
       ],
-      "sha256": "b093b417a6bc982a1509f6dba4b2804768e1506b169f2c285991012b59b78807"
+      "sha256": "e1a2accacfcb0cc067be4315c74e2cdbdac99333496ab24955f3c7f1e982f5ce"
     },
     {
       "path": "fields/diversity/LABELSHIFT.md",
@@ -6401,6 +6401,16 @@
         "pmc:pmc6785254"
       ],
       "sha256": "959f5d8df35902630e36ac12538282b59e38d80f28c22574b0085dc94dce81af"
+    },
+    {
+      "path": "fields/diversity/QUARTILEMIX.md",
+      "title": "Can three communities be compared on the same ancestry distribution?",
+      "review": "open",
+      "relation": "mentions",
+      "sources": [
+        "pmc:pmc5386196"
+      ],
+      "sha256": "1bc70dd028ecd280c2fde1357e7bc1f733e722db41e94a9c9f2ced4284507bd1"
     },
     {
       "path": "fields/diversity/RANISCLOCK.md",
